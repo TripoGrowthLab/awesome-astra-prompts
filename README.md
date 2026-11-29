@@ -29,7 +29,7 @@
 
 Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine, Unity and the browser.
 
-**397 examples · 14 languages · 14 examples with source code**
+**403 examples · 14 languages · 15 examples with source code**
 
 ## Featured projects
 
@@ -53,12 +53,7 @@ Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine
 
 - [Design a 3D print with cad](#2121330766919688268) · GitHub
 - [Procedural Hummingbird POV Film in Blender](#2125142421960815075) · GitHub
-- [3D-printable J-hook for a strength test](#2104590493191479337)
-- [Interactive educational 3D CRISPR representation](#2104605522640970208)
-- [Interactive moonlit jungle boat ride](#2104613125093998674)
-- [Transforming sports car with x-ray exploded view](#2104654448878387313)
-- [Highly detailed 3D human eye](#2104841727496323479)
-- [Time, Undone.](#2105009377002299711)
+- [DeLorean Time Machine 3D Model in Blender](#2126381294569292123) · GitHub
 - [Realistic F-22 Raptor model and Godot flight video](#2105027152617918852)
 - [Cinematic photorealistic rocket launch scene](#2105047166733746209)
 - [Blender render of the Golden Gate Bridge](#2105278999861526953)
@@ -148,6 +143,11 @@ Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine
 - [Loaded logging truck on a mountain road](#2125683094019772805)
 - [Real-Time 3D Starship Launch and Booster Tower Catch Simulation](#2125910899437269077)
 - [Ultra-realistic seaplane flying over Bora Bora and landing on the water](#2125960271386578991)
+- [Voxel Ramune Shop in a Japanese Town](#2126071232265417076)
+- [Interactive 3D Atlas of Human Viruses](#2126237466911027700)
+- [AAA-quality ornate pistol prop modeled in Blender from a side-view reference](#2126446209195782182)
+- [Interactive Wedge Tornado Simulation on a Rural Highway](#2126448267030630619)
+- [Interactive 3D globe with location markers](#2126499811457130946)
 - [Red Light, Green Light: 3D Survival Game](#red-light-green-light)
 - [Golden Miner: 24-Level 3D Mining Game](#golden-miner)
 - [Jelly Villa](#jelly-villa)
@@ -208,239 +208,25 @@ Render test frames to inspect and fix your own visual bugs.
 
 ---
 
-<a id="2104590493191479337"></a>
+<a id="2126381294569292123"></a>
 
-### 3D-printable J-hook for a strength test
+### DeLorean Time Machine 3D Model in Blender
 
-[Wësche](https://x.com/WescheNex1q) · 2026-09-28
+[noclipepe](https://x.com/noclipepe) · 2026-11-27
 
-<a href="https://www.tripo3d.ai/3d-prompts/3d-printable-j-hook-openscad-strength-test"><img src="assets/previews/643a23b0eaff495333c760e37ddc2036b908363d59f61d886f6598742a59a843.jpg" width="840" loading="lazy" alt="3D-printable J-hook for a strength test"></a>
+<a href="https://www.tripo3d.ai/3d-prompts/delorean-time-machine-blender-model"><img src="assets/previews/3d821f9e184f8ea879f6642b932e9bb897ea6d8b9cbaa6d7f34f2aed9f5c9400.jpg" width="840" loading="lazy" alt="DeLorean Time Machine 3D Model in Blender"></a>
 
-Design a single-part PLA J-hook for 3D printing and strength testing. It clips by hand onto an 8 mm steel bar and holds an 8 mm load pin, with dimensional, mass, retention, and anti-slip requirements. The requested output is a complete OpenSCAD file suitable for STL export.
-
-**Prompt**
-
-```text
-Design one 3D-printable J-hook for a strength test.
-The hook hangs from an 8 mm steel bar. An 8 mm pin sits in the bill and we hang weight from that pin. I want the highest breaking load I can get without the bar or the pin slipping out.
-Rules:
-- One printed part. No screws, inserts, glue, or extra pieces.
-- Must clip onto the bar and the pin by hand. No closed rings.
-- Pin seats 40 mm apart, center to center.
-- PLA. Max 35 g as printed.
-- Must fit 80 x 60 x 25 mm.
-- The pin should have to lift at least 10 mm to come out. If it can roll out the side, that design is invalid.
-Give me:
-1. A short explanation of the shape.
-2. A complete OpenSCAD file I can compile and export to STL for Bambu Studio.
-No STL text. No G-code. OpenSCAD only. If the first idea would slip off, replace it in the same answer.
-```
-
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/3d-printable-j-hook-openscad-strength-test) · [Original post](https://x.com/WescheNex1q/status/2104590493191479337) · [Back to examples](#all-prompts)
-
----
-
-<a id="2104605522640970208"></a>
-
-### Interactive educational 3D CRISPR representation
-
-[Alejandro](https://x.com/AlejandroRomaan) · 2026-09-28
-
-<a href="https://www.tripo3d.ai/3d-prompts/interactive-crispr-dna-3d-visualization"><img src="assets/previews/e9d956c6cfd11ddef0d83a4351ec53a5a04d44b4e42e72554986def5202e8d4a.jpg" width="840" loading="lazy" alt="Interactive educational 3D CRISPR representation"></a>
-
-<a href="https://www.tripo3d.ai/3d-prompts/interactive-crispr-dna-3d-visualization"><img src="assets/previews/549d486909b60fc933dfc5bff87aa14eb814f1a09c3bbbaf98bbe2601b322068.jpg" width="840" loading="lazy" alt="Interactive educational 3D CRISPR representation"></a>
-
-An interactive, readable 3D educational representation of CRISPR DNA technology. It should show a DNA strand and the full gene-editing process, identify each component, and let users select relevant parts to learn about them.
+Build a 3D model of the Back to the Future DeLorean with a brushed stainless steel body, gull-wing doors and time-machine details. The prompt uses the rules files from the linked Blender Autopilot repository.
 
 **Prompt**
 
 ```text
-I want you to create an interactive educational 3d represenation how CRISPR DNA technology works. You can choose what ever technology you want as long as its clear readable and has a dna strand, you can see a full work of gene editing and what each piece is, I should be able to select any relevant part of it and learn something
+Build the DeLorean DMC-12 time machine from Back to the Future (1985), as it looks in the first film: brushed stainless steel body, gull-wing doors, the time circuits and coils on the back, the cables and vents, Mr. Fusion on the rear hood. It must be instantly recognizable from the 3/4 front view.
+
+Follow the rules file in this folder (CLAUDE.md / AGENTS.md) exactly.
 ```
 
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/interactive-crispr-dna-3d-visualization) · [Original post](https://x.com/AlejandroRomaan/status/2104605522640970208) · [Back to examples](#all-prompts)
-
----
-
-<a id="2104613125093998674"></a>
-
-### Interactive moonlit jungle boat ride
-
-[Fazley](https://x.com/itsfazley) · 2026-09-28
-
-<a href="https://www.tripo3d.ai/3d-prompts/moonlit-jungle-boat-ride-threejs-scene"><img src="assets/previews/56d9ffba8a2359b42f24dc04f30b499e0cf7978bfdf55eae0aa43f35e533979c.jpg" width="840" loading="lazy" alt="Interactive moonlit jungle boat ride"></a>
-
-A fullscreen responsive Three.js boat ride through a narrow jungle waterway. Players steer an empty wooden rowboat using keyboard or touch controls, with animated water, wake effects, moonlight reflections, ambient audio, and toggles for moonlit night, dawn, and rain.
-
-**Prompt**
-
-```text
-Build a fullscreen, responsive Three.js boat ride set in a narrow jungle waterway. Use a third-person camera following an empty wooden rowboat with a pointed bow, broad sides, flat stern, visible floorboards and seats, no oars, a dry interior, and a hull slightly submerged in the water. Let users steer with WASD or arrow keys and touch controls. Make the scene nocturnal and mystical: dense, varied, realistic dark-green trees on both banks, subtle wind, a detailed full moon, and broken moonlight reflected across animated water. Use convincing moving waves, distorted reflections of the boat and trees, and a wake that follows the boat’s traveled path and fades naturally no fixed glowing marks or hard circular borders. Add a weather toggle for moonlit night, warm dawn, and overcast rain; in rain mode, show falling drops and small, short-lived impact ripples shaped by the water’s waves. Add optional, subtle water, jungle, and rain ambience. Keep the interface minimal. Verify the visuals, controls, audio, counter, and all three weather modes on desktop and mobile.
-```
-
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/moonlit-jungle-boat-ride-threejs-scene) · [Original post](https://x.com/itsfazley/status/2104613128017522813) · [Back to examples](#all-prompts)
-
----
-
-<a id="2104654448878387313"></a>
-
-### Transforming sports car with x-ray exploded view
-
-[Marcel](https://x.com/marcthecreatorr) · 2026-09-28
-
-<a href="https://www.tripo3d.ai/3d-prompts/transforming-sports-car-robot-exploded-view"><img src="assets/previews/487b700ccd9ea1cc1b22eefe925d0ca7231c3c4ba70772a05a71cd21dcce91ea.jpg" width="840" loading="lazy" alt="Transforming sports car with x-ray exploded view"></a>
-
-One-shot prompt supplied by Marcel for a comparison between GPT-6 Astra and Sonnet 5.5. It requests an interactive detailed sports car that transforms into a humanoid robot and includes x-ray and exploded-view modes.
-
-**Prompt**
-
-```text
-Build a detailed sports car that transforms into a humanoid robot, with an x-ray mode and interactive exploded view
-```
-
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/transforming-sports-car-robot-exploded-view) · [Original post](https://x.com/marcthecreatorr/status/2104654448878387313) · [Back to examples](#all-prompts)
-
----
-
-<a id="2104841727496323479"></a>
-
-### Highly detailed 3D human eye
-
-[Simonas](https://x.com/SimonasLTU1) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/3d-prompts/gpt-6-astra-2104841727496323479"><img src="assets/previews/8502c6ae82a02cae03c639bd0f95cd45392652b2fec20853d84a15e91abebafa.jpg" width="840" loading="lazy" alt="Highly detailed 3D human eye"></a>
-
-Create a local Three.js HTML/CSS/JS file containing a highly detailed 3D human eye modeled from scratch with a realistic macro-photograph appearance.
-
-**Prompt**
-
-```text
-Create a local HTML/CSS/JS file using Three.js. Make a highly detailed 3D model of a human eye that looks like a macro photograph of a real eye. Everything must be created from scratch.
-```
-
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/gpt-6-astra-2104841727496323479) · [Original post](https://x.com/SimonasLTU1/status/2104841727496323479) · [Back to examples](#all-prompts)
-
----
-
-<a id="2105009377002299711"></a>
-
-### Time, Undone.
-
-[Paruchh](https://x.com/theparuchh) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/3d-prompts/gpt-6-astra-2105009377002299711"><img src="assets/previews/ee95289365fb612e7b8bde2276b5c0744017b3bbe013b46a856b00cb4abd9ca2.jpg" width="840" loading="lazy" alt="Time, Undone."></a>
-
-Create a self-contained WebGPU and WGSL interactive 3D mechanical watch. The unbranded hand-wound Calibre 01 has a mechanically specified Swiss-lever movement, real-time power reserve, winding interaction, and a scroll-driven seven-stage exploded view that continues running while disassembled. It includes part inspection, camera controls, gold case presets, technical validation, and a macro-photography-inspired editorial interface.
-
-**Prompt**
-
-```text
-Build "Time, Undone." - a single self-contained HTML file (embedded JS and CSS) running a genuine WebGPU + WGSL interactive 3D mechanical watch that takes itself apart as you scroll, while it keeps running. No 3D engine libraries; all geometry is generated in code. This is issue No. 01 of a series about objects everyone has seen from the outside and almost no one has seen from the inside.
-THE OBJECT
-An original, unbranded, hand-wound mechanical watch in a round 40 mm case, with a classic Swiss-lever movement about 30 mm across.
-Layout: centre hours and minutes; small seconds sub-dial at 6 o'clock; crown at 3 o'clock.
-Dial: silver-opaline with a fine guilloché sunburst, applied polished indices, dauphine hands, a railroad minute track.
-Case: front sapphire crystal and a display caseback, so the movement is visible from behind.
-No brand names, logos or real calibre names anywhere. Call it "Calibre 01".
-THE MECHANISM (must be internally correct, not decorative)
-Beat rate 28,800 vph (4 Hz balance).
-Build a real going train with consistent tooth counts:mainspring barrel 96 teeth → centre pinion 12; the centre wheel turns once an hour and carries the minute hand;
-centre wheel 80 → third pinion 10;
-third wheel 75 → fourth pinion 10; the fourth wheel turns once a minute and carries the small seconds hand;
-fourth wheel 84 → escape pinion 7;
-escape wheel 20 teeth, turning once every 5 s.
-
-Motion works under the dial: cannon pinion 12 → minute wheel 36; minute pinion 10 → hour wheel 40 (12:1).
-Keyless works: crown, stem, crown wheel, ratchet wheel, click with spring.
-Escapement: escape wheel, pallet fork with two ruby pallet stones and banking pins, balance wheel with hairspring and impulse roller.
-Structure: mainplate, barrel bridge, train bridge, balance cock, ruby jewel bearings, blued screws.
-Gears: watch-style cycloidal tooth profiles, spoked wheel crossings, pinions with leaves, arbors and pivots. Centre distances are derived from a common module so every pair meshes visibly correctly when assembled.
-Motion, driven from ONE master clock:the balance oscillates as θ(t) = A·sin(2π·4·t), with amplitude A around 270° at full power;
-at each beat, the pallet fork flicks between its banking pins and the escape wheel advances half a tooth in a short eased impulse, then locks;
-every other wheel steps exactly by its ratio from the escape wheel;
-the seconds hand ticks 8 times per second; the minute and hour hands follow the train.
-On load, set the hands to the viewer's local time.
-
-Power: a power reserve of about 44 h that drains in real time.Amplitude falls from 290° to 180° as the reserve empties; at 0 the watch stops, the balance settling rather than freezing.
-Winding raises the reserve, with visible ratchet and click motion and a soft click sound (Web Audio, muted until the first user interaction).
-
-The mechanism keeps running in every exploded state: wheels spin in mid-air, the balance keeps beating, the seconds hand keeps ticking.
-THE EXPLODE (scroll-driven, with stops)
-Page scroll maps to a progress value from 0 to 1, split into seven chapters. Each chapter eases into a resting "stop" where scroll briefly settles (a soft snap, never a hard lock). The camera moves smoothly between chapters.
-Chapters:
-I. The case: front 3/4 view, assembled.
-II. The dial: the crystal and bezel lift away; the hands and dial rise.
-III. Motion works: the wheels under the dial separate.
-IV. The bridges: the watch turns over to show the back; the caseback lifts; the bridges and the balance cock rise, with their screws floating just above their holes.
-V. The going train: barrel, centre, third and fourth wheels spread upward along their own axes like a technical drawing.
-VI. The escapement: escape wheel, pallet fork and balance separate a little further, and the camera closes in.
-VII. The heart: a macro view of the beating balance and hairspring, with the full exploded column behind.
-Every part moves along a clear axis, mostly its own arbor axis or straight up from the plate. Parts that belong together stay together. Nothing intersects during the explode, and nothing leaves the frame.
-Thin hairline leader lines with small caps labels appear for the main parts at each stop, and fade between stops.
-INTERACTION
-Scroll (wheel, trackpad, touch swipe) drives the explode.
-Dragging on empty space turns the watch within limits; it eases back when released.
-Hovering a part outlines it softly with its name.
-Clicking a part:the part is highlighted, other parts dim to about 35%, and the camera eases to frame it;
-a card opens beside it, joined by a hairline leader. The card shows: name; role in one or two plain sentences; one precise fact (for example: "Escape wheel · 20 teeth · one turn every 5 s"); and one live value (current speed, angle, or beats so far).
-Esc, a close button, or clicking empty space returns.
-
-Dragging the crown sideways winds the watch (a tactile ratchet), when the crown is visible.
-Pointer capture, mouse and touch. Picking by an object-ID render pass or exact ray tests; no approximate bounding spheres.
-RENDERING (real metals, macro-photography feel — not a cartoon)
-Physically based materials, with a procedural studio environment (large softboxes, a strip light and a dim warm fill) for reflections.
-Finishes:Côtes de Genève stripes on the bridges (anisotropic brushed specular aligned to the stripes);
-perlage (circular graining) on the mainplate;
-mirror-polished bevels (anglage) catching bright edge highlights;
-thin-film heat-blued screws and hands;
-ruby jewels that are translucent red with internal sparkle;
-rhodium-plated steel parts;
-sapphire crystals with faint blue-violet reflections and a slight edge thickness.
-
-Case in the selected gold.
-Highlights: controlled bloom on specular highlights only; small star glints on jewels and polished edges that appear as the light or the watch moves. Glamour, not glitter.
-Soft contact shadows, gentle ambient occlusion, subtle depth of field that follows the focused part.
-Filmic tonemap with no clipped highlights; 4x MSAA or equivalent.
-Background: pale porcelain white with a soft vignette, like a seamless photo studio. Not yellow, not cream.
-UI (aristocratic, editorial, generous whitespace)
-Fonts: "Bodoni Moda" for display and numerals, "Jost" for UI text (Google Fonts, with serif and sans fallbacks). Small caps labels with 0.16em tracking; tabular numerals.
-Colours:ink #1B1A17 on the porcelain background;
-hairlines 1px at 15% ink;
-the accent follows the selected gold.
-
-No gradients on UI elements, no heavy shadows, no emoji.
-Top-left:kicker "OBJECTS, OPENED / NO. 01";
-large Bodoni heading on two lines, "Time," / "Undone.";
-three caption lines in Bodoni italic: "Wound by hand." "Opened by scroll." "Nothing is hidden."
-
-Top-right: status "WEBGPU · LIVE" with a small dot.
-Left edge, vertically centred: the chapter index "I. The case", "II. The dial", "III. Motion works", "IV. The bridges", "V. The going train", "VI. The escapement", "VII. The heart".The current chapter is highlighted, with a hairline progress rule; clicking a chapter scrolls to it.
-
-Right panel "THE MOVEMENT":three case presets: White gold, Yellow gold, Rose gold, with small metal swatches;
-live readouts: Beat rate "28,800 vph", Power reserve (h, with a thin bar), Amplitude (°), Beats since opened;
-buttons "Wind the crown" and "Set to local time";
-checkboxes "¼ speed" and "Trace the power". Trace the power makes a slow line of light flow along the energy path: mainspring → barrel → centre → third → fourth → escape wheel → pallet fork → balance, with each part glowing as it passes;
-a Pause/Resume button.
-
-Bottom-left hint: "Scroll to take it apart. Click any part to meet it. Drag to turn it."
-Bottom-right: a collapsible "How it works", with a short, accurate explanation of the going train, the escapement, the balance and the power reserve, plus a short note on how this page renders it.
-Mobile: the canvas fills the top about 65% of the screen, and the chapter index becomes a horizontal row of Roman numerals. The panel flows below; part cards become a bottom sheet. Nothing covers the watch.
-ENGINEERING
-Build all geometry once at start-up. Instance repeated parts (screws, jewels, teeth where useful). Update only transforms per frame; no shader compilation or buffer rebuilds during interaction.
-Animation time comes from one clock with ¼-speed scaling. Pause freezes the mechanism, not the UI.
-Respect prefers-reduced-motion: instant chapter transitions, no camera flights, no glints animation.
-If WebGPU is unavailable, show a clear, well-designed explanation. No fake fallback renderer.
-Handle device loss. Cap the pixel ratio at 2. Aim for 60 fps on a laptop and a smooth experience on a recent phone.
-VALIDATE BEFORE DELIVERING
-In code, assert the train ratios: the seconds hand turns once per 60 s, the minute hand once per 3600 s, the hour hand once per 12 h, the escape wheel once per 5 s. Log the check to the console.
-Every meshing pair is at the correct centre distance and visibly meshed when assembled.
-No part intersects another at any explode progress; no z-fighting.
-Scroll stops, chapter jumps, part picking, cards, winding, presets, trace-the-power, pause, ¼ speed and the mobile layout all work.
-Card texts are horologically accurate.
-No console errors.
-```
-
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/gpt-6-astra-2105009377002299711) · [Original post](https://x.com/theparuchh/status/2105009470292013286) · [Back to examples](#all-prompts)
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/delorean-time-machine-blender-model) · [Original post](https://x.com/noclipepe/status/2126388488790856080) · [Source code](https://github.com/noclipepe/blender-ai-autopilot) · [Back to examples](#all-prompts)
 
 ---
 
@@ -3988,6 +3774,177 @@ Ultra-realistic seaplane flying over Bora Bora, landing on the water and letting
 
 ---
 
+<a id="2126071232265417076"></a>
+
+### Voxel Ramune Shop in a Japanese Town
+
+[VETRA](https://x.com/0X_Vetra) · 2026-11-26
+
+<a href="https://www.tripo3d.ai/3d-prompts/voxel-ramune-shop-japanese-town"><img src="assets/previews/8128ea0bf1546e27a25b710f66526cb5d778ba71043415125b738aeb3e240fc8.jpg" width="840" loading="lazy" alt="Voxel Ramune Shop in a Japanese Town"></a>
+
+Create a small voxel-style ramune shop in a Japanese town, placed on a stone base. The author identifies this as the single prompt used to build and compare the 3D scene in Blender with GPT-6 Astra and GPT-6.2 Astra.
+
+**Prompt**
+
+```text
+a small ramune shop in a japanese town, voxel style, on a stone base
+```
+
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/voxel-ramune-shop-japanese-town) · [Original post](https://x.com/0X_Vetra/status/2126071232265417076) · [Back to examples](#all-prompts)
+
+---
+
+<a id="2126237466911027700"></a>
+
+### Interactive 3D Atlas of Human Viruses
+
+[m0h](https://x.com/exploraX_) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/3d-prompts/human-viruses-interactive-3d-atlas"><img src="assets/previews/9a4b6751442221458d07f9df1cc95e2f44f2a51c2ea9d5b0c81169e47df9cf3e.jpg" width="840" loading="lazy" alt="Interactive 3D Atlas of Human Viruses"></a>
+
+Build and publish a scientific field-guide-style atlas of ten human viruses, with interactive Three.js cutaways, anatomical callouts, illness information and public-health sources. The prompt also requests a short recorded walkthrough.
+
+**Prompt**
+
+```text
+Build and publish Microscopic Viruses, an interactive 3D atlas of ten human viruses. Use the Inkworks skill from Moh4696/inkworks-skill as the template. Use https://t.co/9Jz1W7uLZb as the visual and interaction reference.
+
+VISUAL DESIGN
+
+Style the site like an illustrated scientific field guide. Use warm off-white paper, a fine drafting grid, ink-colored rules, a large serif title, and muted brick-red accents. Give the 3D cutaway most of the space. On desktop, place the specimen index on the left, the model in the center, and the explanation panel on the right. On phones, put the specimen selector above the viewer and the full part names just below it.
+
+THE TEN VIRUSES
+
+Include SARS-CoV-2, Ebola virus, influenza A virus, rabies virus, dengue virus, measles virus, human adenovirus, norovirus, rotavirus A, and hepatitis B virus. Give each one a recognizable silhouette and interior. Make the difference between Ebola’s curved filament, rabies’ bullet shape, adenovirus’s faceted shell, and rotavirus’s concentric layers obvious at a glance. Use schematic geometry and identify the models as illustrative.
+
+INTERACTIVE ANATOMY
+
+Create real Three.js models with drag-to-orbit, zoom, reset, and toggles for cutaway, labels, and rotation. Open each specimen in cutaway view with its major structures visible.
+
+Give every model three or four numbered callouts. Each leader line must end on the visible surface of the structure it names and update as the camera moves. Hide the on-model marker when its structure is occluded. Selecting a marker or its matching row must highlight the part in 3D and explain its function in plain language. On phones, match the marker numbers to tappable full names beneath the model.
+
+ILLNESS AND SYMPTOMS
+
+Give each specimen an Anatomy tab and an Illness & Symptoms tab. Distinguish the virus name from the disease it causes, such as SARS-CoV-2 and COVID-19. Summarize common symptoms and possible complications, and link to a WHO or CDC source for each entry.
+
+PUBLISH AND RECORD
+
+Publish the finished site through GitHub Pages using a dedicated repository. Support direct links to individual specimens and verify that all ten models, labels, and illness panels work on the public site.
+
+Record a silent 1080p, 30 fps MP4 under 60 seconds for X. Start with the SARS-CoV-2 cutaway, demonstrate orbiting and toggling the exterior, then visit all ten specimens. Select at least one labeled structure on each model and open a few illness panels. Keep the cursor visible and leave enough time to read each specimen name and selected label.
+
+Deliver the public website URL, the GitHub repository URL, and the final MP4.
+```
+
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/human-viruses-interactive-3d-atlas) · [Original post](https://x.com/exploraX_/status/2126237553451847738) · [Back to examples](#all-prompts)
+
+---
+
+<a id="2126446209195782182"></a>
+
+### AAA-quality ornate pistol prop modeled in Blender from a side-view reference
+
+[Max](https://x.com/maxt3chno) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/3d-prompts/ornate-pistol-blender-model"><img src="assets/previews/815a87ea3465bcf11e4e45998110aae15e7f80c8463a57e81ac0d254797fac8d.jpg" width="840" loading="lazy" alt="AAA-quality ornate pistol prop modeled in Blender from a side-view reference"></a>
+
+Create an original, static 3D game prop in Blender from scratch: an ornate pistol with a matching silhouette, custom eagle relief, banner, stars, grip ornament, aged metal materials and textured grip. The prompt requires editable closed geometry, procedural materials where possible, orthographic and three-quarter renders, reference-overlay inspection, and delivery of the editable .blend file.
+
+**Prompt**
+
+```text
+Use Blender MCP to build an original, AAA-quality 3D game prop from scratch, matching the attached side-view image as closely as possible. Work directly in Blender and deliver the finished scene. The asset is a static, non-functional digital prop for close-up rendering. Model the visible exterior only, with solid, closed geometry and no internal mechanisms.
+
+Reference image:
+Use the image as the visual authority. Match this particular silhouette, ornament placement, and finish even where they differ from a familiar production pistol. The reference shows one side. Use artistic judgment for depth and unseen surfaces, keeping them consistent with the visible design.
+
+1. Establish the silhouette
+
+Load the reference as a camera-aligned guide and set up an orthographic camera with the pistol pointing right. Lock the camera once the framing matches. Trace the outer contour and the opening inside the trigger guard. Pay particular attention to the long, nearly level upper body, the angled front face, the swept rear overhang, the backward rake of the grip, and the thin stepped lip at its base. Check the silhouette against the reference before spending time on detail. Keep the checkerboard confined to the reference image.
+
+2. Build the three-dimensional form
+
+Create all geometry yourself in Blender. Do not import, download, or kitbash ready-made models, scans, weapon parts, or ornament meshes. Use deliberate cross-sections to shape the rounded upper ridge, broad side flats, recessed panels, and tapered grip. Give the trigger guard a changing cross-section that blends naturally into the frame. Build the visible sight silhouettes, diagonal rear serrations, shorter front grooves, exterior controls, screw heads, and inset grip panels. Match their placement and spacing to the image.
+
+Use bevel widths appropriate to each feature. The broad metal edges should catch a continuous strip of light, while the panel seams and engraved edges should stay crisp. Inspect the model from both three-quarter views under a moving studio light. Correct pinching, uneven highlights, and flat-looking transitions before adding surface wear.
+
+3. Recreate the ornament by hand
+
+The eagle is the focal point. Match its position on the forward side panel, its head facing left, the upward sweep of its wings, and the layered rows of feathers. Build the silhouette and main feather groups with custom curves or meshes. Give them shallow relief so the upper edges catch light and the cuts between feather groups hold shadow. Recreate the flowing banner beneath the eagle, the scrolls at its ends, and the stars above and beside the wings. Match the arrangement in the image, including its asymmetry.
+
+On the black grip panel, create a recessed border, a dense irregular stipple, and the large curling ornament around the two visible screw heads. Keep the stipple finer and lower than the ornamental lines so the pattern stays readable. The reference image is a modeling guide only. Do not project it onto the mesh or use it as a finished texture.
+
+4. Match the materials
+
+Recreate the aged silver-gray upper body, subtly warmer gunmetal frame, dark hardware, and nearly black textured grip. Build the finish in layers. Use broad roughness variation for the metal surface, fine directional marks for brushing, and sparse scratches for wear. Concentrate polished highlights on exposed ridges and corners. Preserve quieter areas across the side flats so the eagle remains legible.
+
+Prefer original procedural Blender materials. If an external texture is essential, use only a raster image from its original publisher with an explicit CC0 license. Record the source URL and license in a Blender text block. Skip any asset whose license cannot be verified. Do not download or execute third-party scripts, installers, add-ons, or asset packs.
+
+5. Verify and deliver
+
+Save the editable .blend file with named objects, materials, cameras, and collections. Keep the custom ornament curves or source meshes editable. Pack any approved external textures into the file.
+
+Render a matching orthographic side view, a front three-quarter view, and a close-up of the eagle and grip ornament. Use neutral studio lighting with a long, soft reflection across the upper metalwork so the surface curvature is easy to judge. Overlay the side render on the reference at partial opacity. Inspect the front profile, rear overhang, grip angle, trigger-guard opening, and eagle placement. Correct visible mismatches and render again.
+
+Finish by reporting the saved file paths and briefly identifying which unseen details were inferred from the single reference view.
+```
+
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/ornate-pistol-blender-model) · [Original post](https://x.com/maxt3chno/status/2126446209195782182) · [Back to examples](#all-prompts)
+
+---
+
+<a id="2126448267030630619"></a>
+
+### Interactive Wedge Tornado Simulation on a Rural Highway
+
+[Tony Simons](https://x.com/tonysimons) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/3d-prompts/wedge-tornado-interactive-storm-simulation"><img src="assets/previews/2f82a1f84394bd53ba888092d11586a55a9c17e55767c40787ebb3372f2c5129.jpg" width="840" loading="lazy" alt="Interactive Wedge Tornado Simulation on a Rural Highway"></a>
+
+Create a photorealistic, interactive tornado experience in a self-contained HTML file. The prompt specifies a progressively more violent storm, simulated atmospheric and environmental effects, and 360-degree viewing with mouse or touch controls.
+
+**Prompt**
+
+```text
+Create a photorealistic, interactive experience of standing on a rural highway as an enormous wedge tornado approaches across the plains.
+
+Build the entire environment through code in a single self-contained HTML file, without external assets. Simulate rotating supercell clouds, a dynamically evolving condensation funnel, airborne debris, bending trees, horizontal rain, lightning, power flashes, and changing atmospheric visibility.
+
+Allow the viewer to look around freely in 360 degrees and zoom using mouse or touch controls. Make the environment progressively more violent as the tornado approaches.
+
+Render, inspect, and iteratively improve the volumetric effects, particle physics, atmospheric lighting, and environmental reactions until the experience feels frighteningly real.
+```
+
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/wedge-tornado-interactive-storm-simulation) · [Original post](https://x.com/tonysimons/status/2126448267030630619) · [Back to examples](#all-prompts)
+
+---
+
+<a id="2126499811457130946"></a>
+
+### Interactive 3D globe with location markers
+
+[Barney](https://x.com/Barneyishere175) · 2026-11-28
+
+<a href="https://www.tripo3d.ai/3d-prompts/interactive-globe-location-markers"><img src="assets/previews/0ddb3d5619a538db8d88c8b7d619c31f0a6f580322a52f453b0117809543ec7f.jpg" width="840" loading="lazy" alt="Interactive 3D globe with location markers"></a>
+
+<a href="https://www.tripo3d.ai/3d-prompts/interactive-globe-location-markers"><img src="assets/previews/601f9d2e3501c95b825cdf25c4244f5871a0913a8918a7bcef565a3fc0037458.jpg" width="840" loading="lazy" alt="Interactive 3D globe with location markers"></a>
+
+<a href="https://www.tripo3d.ai/3d-prompts/interactive-globe-location-markers"><img src="assets/previews/475dd6cccf635570f3782bbe4397ab383b607a62507b15a258d62c430e70f005.jpg" width="840" loading="lazy" alt="Interactive 3D globe with location markers"></a>
+
+<a href="https://www.tripo3d.ai/3d-prompts/interactive-globe-location-markers"><img src="assets/previews/7b2228ae07e6a1555c5d28ea7be232ed818aad4d59287d8ff26b18fa0525969a.jpg" width="840" loading="lazy" alt="Interactive 3D globe with location markers"></a>
+
+Create a full-viewport 3D globe with glowing location markers, drag-to-spin interaction, click-to-focus, and a list of featured locations. Auto-rotation pauses during interaction, with ambient lighting, a subtle atmosphere, and smooth camera transitions.
+
+**Prompt**
+
+```text
+Build a rotating 3D globe with glowing location markers, drag-to-spin, and click-to-focus on a marker. Include a list of featured locations, soft ambient lighting, and auto-rotate that pauses while the user interacts. Make the scene full-viewport with a subtle atmosphere and smooth camera transitions.
+```
+
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/interactive-globe-location-markers) · [Original post](https://x.com/Barneyishere175/status/2126499811457130946) · [Back to examples](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Red Light, Green Light: 3D Survival Game
@@ -4203,7 +4160,7 @@ Publish a new jelly-villa prompt credited to jared, with the original author in 
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Explore all 397 examples →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Explore all 403 examples →</a></strong></p>
 <p><sub>To keep GitHub README rendering smooth, only the latest 100 examples are shown here.</sub></p>
 <br>
 </td></tr>

@@ -28,7 +28,7 @@
 **Un point de départ pour votre prochain jeu, scène ou monde interactif.**
 
 
-**397 · Derniers prompts Astra**
+**403 · Derniers prompts Astra**
 
 ## Projets à découvrir
 
@@ -52,12 +52,7 @@
 
 - [Concevoir une impression 3D avec cad](#2121330766919688268) · GitHub
 - [Film en vue subjective d’un colibri, entièrement procédural, dans Blender](#2125142421960815075) · GitHub
-- [Crochet en J imprimable en 3D pour test de résistance](#2104590493191479337)
-- [Représentation 3D interactive et pédagogique de CRISPR](#2104605522640970208)
-- [Balade interactive en barque dans une jungle éclairée par la lune](#2104613125093998674)
-- [Voiture de sport transformable avec vue éclatée aux rayons X](#2104654448878387313)
-- [Œil humain en 3D très détaillé](#2104841727496323479)
-- [Le temps, démonté.](#2105009377002299711)
+- [Modèle 3D de la machine à voyager dans le temps DeLorean sous Blender](#2126381294569292123) · GitHub
 - [Modèle réaliste de F-22 Raptor et vidéo de vol dans Godot](#2105027152617918852)
 - [Scène cinématographique et photoréaliste de lancement de fusée](#2105047166733746209)
 - [Rendu Blender du Golden Gate Bridge](#2105278999861526953)
@@ -147,6 +142,11 @@
 - [Camion grumier chargé sur une route de montagne](#2125683094019772805)
 - [Simulation 3D en temps réel du lancement de Starship et de la capture par la tour de récupération](#2125910899437269077)
 - [Un hydravion hyperréaliste survole Bora-Bora et amerrit](#2125960271386578991)
+- [Boutique de ramune en voxel dans une ville japonaise](#2126071232265417076)
+- [Atlas 3D interactif des virus humains](#2126237466911027700)
+- [Accessoire de jeu vidéo représentant un pistolet orné, modélisé dans Blender avec une qualité AAA à partir d’une vue latérale de référence](#2126446209195782182)
+- [Simulation interactive d’une tornade en coin sur une route rurale](#2126448267030630619)
+- [Globe 3D interactif avec marqueurs de lieux](#2126499811457130946)
 - [1, 2, 3, soleil : jeu de survie en 3D](#red-light-green-light)
 - [Golden Miner : jeu de minage 3D en 24 niveaux](#golden-miner)
 - [Villa en gelée](#jelly-villa)
@@ -207,239 +207,25 @@ Effectuez le rendu d’images de test pour inspecter et corriger vous-même les 
 
 ---
 
-<a id="2104590493191479337"></a>
+<a id="2126381294569292123"></a>
 
-### Crochet en J imprimable en 3D pour test de résistance
+### Modèle 3D de la machine à voyager dans le temps DeLorean sous Blender
 
-[Wësche](https://x.com/WescheNex1q) · 2026-09-28
+[noclipepe](https://x.com/noclipepe) · 2026-11-27
 
-<a href="https://www.tripo3d.ai/fr/3d-prompts/3d-printable-j-hook-openscad-strength-test"><img src="../assets/previews/643a23b0eaff495333c760e37ddc2036b908363d59f61d886f6598742a59a843.jpg" width="840" loading="lazy" alt="Crochet en J imprimable en 3D pour test de résistance"></a>
+<a href="https://www.tripo3d.ai/fr/3d-prompts/delorean-time-machine-blender-model"><img src="../assets/previews/3d821f9e184f8ea879f6642b932e9bb897ea6d8b9cbaa6d7f34f2aed9f5c9400.jpg" width="840" loading="lazy" alt="Modèle 3D de la machine à voyager dans le temps DeLorean sous Blender"></a>
 
-Concevez un crochet en J en PLA monobloc, destiné à l’impression 3D et aux tests de résistance. Il se fixe à la main sur une barre en acier de 8 mm et retient une broche de charge de 8 mm, avec des exigences dimensionnelles, de masse, de maintien et d’antidérapage. Le résultat demandé est un fichier OpenSCAD complet, adapté à l’export STL.
-
-**Prompt**
-
-```text
-Concevez un crochet en J imprimable en 3D pour un test de résistance.
-Le crochet est suspendu à une barre en acier de 8 mm. Une broche de 8 mm se place dans le bec, et un poids est suspendu à cette broche. Je veux obtenir la charge de rupture la plus élevée possible sans que la barre ni la broche ne glisse hors de leur logement.
-Règles :
-- Une seule pièce imprimée. Aucune vis, aucun insert, aucune colle ni pièce supplémentaire.
-- La pièce doit se fixer à la main sur la barre et la broche. Aucun anneau fermé.
-- Les logements de la broche doivent être espacés de 40 mm, d’axe à axe.
-- PLA. 35 g maximum une fois imprimé.
-- La pièce doit tenir dans un volume de 80 × 60 × 25 mm.
-- La broche doit devoir être soulevée d’au moins 10 mm pour sortir. Si elle peut rouler et sortir par le côté, la conception est invalide.
-Fournissez :
-1. Une brève explication de la forme.
-2. Un fichier OpenSCAD complet que je peux compiler et exporter en STL pour Bambu Studio.
-Pas de texte STL. Pas de G-code. OpenSCAD uniquement. Si la première idée risque de se décrocher, remplacez-la dans la même réponse.
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/3d-printable-j-hook-openscad-strength-test) · [Publication originale](https://x.com/WescheNex1q/status/2104590493191479337) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2104605522640970208"></a>
-
-### Représentation 3D interactive et pédagogique de CRISPR
-
-[Alejandro](https://x.com/AlejandroRomaan) · 2026-09-28
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/interactive-crispr-dna-3d-visualization"><img src="../assets/previews/e9d956c6cfd11ddef0d83a4351ec53a5a04d44b4e42e72554986def5202e8d4a.jpg" width="840" loading="lazy" alt="Représentation 3D interactive et pédagogique de CRISPR"></a>
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/interactive-crispr-dna-3d-visualization"><img src="../assets/previews/549d486909b60fc933dfc5bff87aa14eb814f1a09c3bbbaf98bbe2601b322068.jpg" width="840" loading="lazy" alt="Représentation 3D interactive et pédagogique de CRISPR"></a>
-
-Une représentation 3D interactive, claire et pédagogique de la technologie CRISPR appliquée à l’ADN. Elle doit montrer un brin d’ADN ainsi que l’ensemble du processus d’édition génétique, identifier chaque composant et permettre aux utilisateurs de sélectionner les éléments pertinents pour en apprendre davantage.
+Créez sous Blender un modèle 3D de la DeLorean de Retour vers le futur, avec une carrosserie en acier inoxydable brossé, des portes papillon et les détails de la machine à voyager dans le temps. Le prompt utilise les fichiers de règles du dépôt Blender Autopilot indiqué dans le lien.
 
 **Prompt**
 
 ```text
-Je veux que vous créiez une représentation 3D interactive et pédagogique montrant le fonctionnement de la technologie CRISPR appliquée à l’ADN. Vous pouvez choisir la technologie de votre choix, à condition que le résultat soit clair et lisible, qu’il comporte un brin d’ADN et qu’il montre l’ensemble du processus d’édition génétique ainsi que le rôle de chaque élément. Je dois pouvoir sélectionner n’importe quel composant pertinent et obtenir des informations à son sujet.
+Créez la machine à voyager dans le temps DeLorean DMC-12 de Retour vers le futur (1985), telle qu’elle apparaît dans le premier film : carrosserie en acier inoxydable brossé, portes papillon, circuits temporels et bobines à l’arrière, câbles et grilles d’aération, ainsi que Mr. Fusion sur le capot arrière. Elle doit être immédiatement reconnaissable vue de trois quarts avant.
+
+Suivez exactement le fichier de règles de ce dossier (CLAUDE.md / AGENTS.md).
 ```
 
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/interactive-crispr-dna-3d-visualization) · [Publication originale](https://x.com/AlejandroRomaan/status/2104605522640970208) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2104613125093998674"></a>
-
-### Balade interactive en barque dans une jungle éclairée par la lune
-
-[Fazley](https://x.com/itsfazley) · 2026-09-28
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/moonlit-jungle-boat-ride-threejs-scene"><img src="../assets/previews/56d9ffba8a2359b42f24dc04f30b499e0cf7978bfdf55eae0aa43f35e533979c.jpg" width="840" loading="lazy" alt="Balade interactive en barque dans une jungle éclairée par la lune"></a>
-
-Une balade en barque Three.js responsive en plein écran, au fil d’une étroite voie d’eau dans la jungle. Les joueurs pilotent une barque en bois vide à l’aide du clavier ou de commandes tactiles, avec une eau animée, des effets de sillage, des reflets de clair de lune, une ambiance sonore et des options pour la nuit éclairée par la lune, l’aube et la pluie.
-
-**Prompt**
-
-```text
-Créez une balade en barque Three.js responsive en plein écran, située sur une étroite voie d’eau dans la jungle. Utilisez une caméra à la troisième personne qui suit une barque en bois vide, avec une proue pointue, des flancs larges, un tableau arrière plat, un plancher et des bancs visibles, sans rames, un intérieur sec et une coque légèrement immergée. Permettez aux utilisateurs de diriger la barque avec les touches WASD ou les flèches, ainsi qu’avec des commandes tactiles. Donnez à la scène une atmosphère nocturne et mystique : des arbres denses, variés et réalistes, aux feuillages vert foncé, sur les deux rives, un vent léger, une pleine lune détaillée et des reflets de clair de lune fragmentés à la surface de l’eau animée. Créez des vagues convaincantes en mouvement, des reflets déformés de la barque et des arbres, ainsi qu’un sillage qui suit le trajet parcouru par la barque et s’estompe naturellement, sans marques lumineuses fixes ni bordures circulaires nettes. Ajoutez un sélecteur météo pour choisir entre nuit au clair de lune, aube chaleureuse et pluie couverte ; en mode pluie, affichez des gouttes qui tombent et de petites ondulations d’impact éphémères, déformées par les vagues. Ajoutez, en option et avec subtilité, des ambiances sonores d’eau, de jungle et de pluie. Gardez une interface minimale. Vérifiez les visuels, les commandes, l’audio, le compteur et les trois modes météo sur ordinateur et mobile.
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/moonlit-jungle-boat-ride-threejs-scene) · [Publication originale](https://x.com/itsfazley/status/2104613128017522813) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2104654448878387313"></a>
-
-### Voiture de sport transformable avec vue éclatée aux rayons X
-
-[Marcel](https://x.com/marcthecreatorr) · 2026-09-28
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/transforming-sports-car-robot-exploded-view"><img src="../assets/previews/487b700ccd9ea1cc1b22eefe925d0ca7231c3c4ba70772a05a71cd21dcce91ea.jpg" width="840" loading="lazy" alt="Voiture de sport transformable avec vue éclatée aux rayons X"></a>
-
-Prompt one-shot fourni par Marcel pour comparer GPT-6 Astra et Sonnet 5.5. Il demande une voiture de sport interactive et détaillée, capable de se transformer en robot humanoïde, avec des modes rayons X et vue éclatée.
-
-**Prompt**
-
-```text
-Créez une voiture de sport détaillée qui se transforme en robot humanoïde, avec un mode rayons X et une vue éclatée interactive.
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/transforming-sports-car-robot-exploded-view) · [Publication originale](https://x.com/marcthecreatorr/status/2104654448878387313) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2104841727496323479"></a>
-
-### Œil humain en 3D très détaillé
-
-[Simonas](https://x.com/SimonasLTU1) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/gpt-6-astra-2104841727496323479"><img src="../assets/previews/8502c6ae82a02cae03c639bd0f95cd45392652b2fec20853d84a15e91abebafa.jpg" width="840" loading="lazy" alt="Œil humain en 3D très détaillé"></a>
-
-Créez un fichier HTML/CSS/JS local avec Three.js contenant un modèle 3D d’œil humain très détaillé, modélisé de zéro avec l’apparence réaliste d’une macrophotographie.
-
-**Prompt**
-
-```text
-Créez un fichier HTML/CSS/JS local avec Three.js. Réalisez un modèle 3D très détaillé d’un œil humain, avec l’apparence d’une macrophotographie d’un véritable œil. Tout doit être créé de zéro.
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/gpt-6-astra-2104841727496323479) · [Publication originale](https://x.com/SimonasLTU1/status/2104841727496323479) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2105009377002299711"></a>
-
-### Le temps, démonté.
-
-[Paruchh](https://x.com/theparuchh) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/gpt-6-astra-2105009377002299711"><img src="../assets/previews/ee95289365fb612e7b8bde2276b5c0744017b3bbe013b46a856b00cb4abd9ca2.jpg" width="840" loading="lazy" alt="Le temps, démonté."></a>
-
-Créez une montre mécanique 3D interactive autonome en WebGPU et WGSL. Le Calibre 01, à remontage manuel et sans marque, intègre un mouvement à échappement à ancre suisse défini mécaniquement, une réserve de marche en temps réel, une interaction de remontage et une vue éclatée en sept étapes pilotée par le défilement, qui continue de fonctionner une fois démontée. Le projet comprend l’inspection des composants, des commandes de caméra, des préréglages de boîtier doré, une validation technique et une interface éditoriale inspirée de la macrophotographie.
-
-**Prompt**
-
-```text
-Construisez « Time, Undone. » — un fichier HTML autonome unique (avec JavaScript et CSS intégrés) qui exécute une véritable montre mécanique 3D interactive en WebGPU + WGSL et se démonte au fil du défilement tout en continuant de fonctionner. N’utilisez aucune bibliothèque de moteur 3D ; toute la géométrie doit être générée par le code. Il s’agit du numéro 01 d’une série consacrée à des objets que tout le monde a vus de l’extérieur et que presque personne n’a vus de l’intérieur.
-L’OBJET
-Une montre mécanique originale, sans marque, à remontage manuel, dans un boîtier rond de 40 mm, avec un mouvement classique à échappement à ancre suisse d’environ 30 mm de diamètre.
-Disposition : heures et minutes au centre ; petite seconde à 6 heures ; couronne à 3 heures.
-Cadran : argenté opalin, avec un fin guilloché soleil, des index appliqués polis, des aiguilles dauphine et un chemin de fer des minutes.
-Boîtier : glace saphir à l’avant et fond transparent, afin que le mouvement soit visible par l’arrière.
-Aucun nom de marque, logo ou nom de calibre réel. Appelez-le « Calibre 01 ».
-LE MÉCANISME (il doit être correct sur le plan mécanique, et non décoratif)
-Fréquence : 28 800 alternances par heure (balancier à 4 Hz).
-Construisez un rouage réel avec des nombres de dents cohérents : barillet de ressort moteur à 96 dents → pignon de centre à 12 dents ; la roue de centre effectue un tour par heure et porte l’aiguille des minutes ;
-roue de centre 80 → pignon de troisième roue 10 ;
-troisième roue 75 → pignon de quatrième roue 10 ; la quatrième roue effectue un tour par minute et porte la petite seconde ;
-quatrième roue 84 → pignon d’échappement 7 ;
-roue d’échappement à 20 dents, effectuant un tour toutes les 5 s.
-
-Mécanisme de minuterie sous le cadran : chaussée 12 → roue de minuterie 36 ; pignon de minuterie 10 → roue des heures 40 (rapport 12:1).
-Remontoir : couronne, tige, roue de couronne, rochet, cliquet avec ressort.
-Échappement : roue d’échappement, ancre avec deux palettes en rubis et des goupilles de limitation, balancier avec spiral et plateau d’impulsion.
-Structure : platine, pont de barillet, pont de rouage, coq de balancier, paliers en rubis, vis bleuies.
-Roues dentées : profils de dents cycloïdaux typiques de l’horlogerie, roues ajourées à rayons, pignons à ailes, arbres et pivots. Les entraxes sont dérivés d’un module commun afin que chaque paire s’engrène visiblement correctement une fois assemblée.
-Mouvement piloté par UNE horloge maîtresse : le balancier oscille selon θ(t) = A·sin(2π·4·t), avec une amplitude A d’environ 270° à pleine charge ;
-à chaque alternance, l’ancre oscille entre ses goupilles de limitation et la roue d’échappement avance d’une demi-dent selon une brève impulsion adoucie, puis se bloque ;
-toutes les autres roues avancent exactement selon leur rapport avec la roue d’échappement ;
-la trotteuse avance 8 fois par seconde ; les aiguilles des minutes et des heures suivent le rouage.
-Au chargement, réglez les aiguilles sur l’heure locale du spectateur.
-
-Énergie : une réserve de marche d’environ 44 h qui se décharge en temps réel. L’amplitude passe de 290° à 180° à mesure que la réserve s’épuise ; à 0, la montre s’arrête et le balancier se stabilise au lieu de se figer.
-Le remontage augmente la réserve, avec un mouvement visible du rochet et du cliquet ainsi qu’un doux son de cliquetis (Web Audio, désactivé jusqu’à la première interaction de l’utilisateur).
-
-Le mécanisme continue de fonctionner dans chaque état éclaté : les roues tournent dans le vide, le balancier continue de battre et la trotteuse continue d’avancer.
-L’ÉCLATEMENT (piloté par le défilement, avec des arrêts)
-Le défilement de la page correspond à une valeur de progression de 0 à 1, divisée en sept chapitres. Chaque chapitre se stabilise progressivement sur un « arrêt » où le défilement se pose brièvement (un léger accrochage, jamais un verrouillage brutal). La caméra se déplace fluidement entre les chapitres.
-Chapitres :
-I. Le boîtier : vue de trois quarts avant, assemblée.
-II. Le cadran : la glace et la lunette se soulèvent ; les aiguilles et le cadran montent.
-III. Le mécanisme de minuterie : les roues sous le cadran se séparent.
-IV. Les ponts : la montre se retourne pour montrer l’arrière ; le fond se soulève ; les ponts et le coq de balancier montent, leurs vis flottant juste au-dessus de leurs trous.
-V. Le rouage : le barillet, les roues de centre, de troisième et de quatrième roue s’écartent vers le haut le long de leurs propres axes, comme dans un dessin technique.
-VI. L’échappement : la roue d’échappement, l’ancre et le balancier se séparent davantage, tandis que la caméra se rapproche.
-VII. Le cœur : vue macro du balancier et du spiral en mouvement, avec la colonne entièrement éclatée à l’arrière-plan.
-Chaque composant se déplace selon un axe clair, principalement celui de son propre arbre ou directement vers le haut depuis la platine. Les éléments qui vont ensemble restent groupés. Aucun composant ne s’intersecte pendant l’éclatement et aucun ne sort du cadre.
-De fines lignes de rappel avec de petites extrémités et des étiquettes apparaissent pour les composants principaux à chaque arrêt, puis s’estompent entre les arrêts.
-INTERACTION
-Le défilement (molette, pavé tactile, balayage tactile) pilote l’éclatement.
-Faire glisser dans une zone vide fait pivoter la montre dans des limites définies ; elle revient progressivement en place lorsque le geste est relâché.
-Survoler un composant le souligne doucement et affiche son nom.
-Cliquer sur un composant : le composant est mis en évidence, les autres sont atténués à environ 35 %, et la caméra se déplace progressivement pour l’encadrer ;
-une fiche s’ouvre à côté, reliée par une fine ligne de rappel. La fiche affiche : le nom ; le rôle en une ou deux phrases simples ; un fait précis (par exemple : « Roue d’échappement · 20 dents · un tour toutes les 5 s ») ; et une valeur en temps réel (vitesse, angle ou nombre d’alternances actuel).
-Échap, le bouton de fermeture ou un clic dans une zone vide permettent de revenir en arrière.
-
-Faire glisser la couronne latéralement remonte la montre (avec un cliquet tactile) lorsque la couronne est visible.
-Capture du pointeur, souris et tactile. Sélection par passe de rendu avec identifiant d’objet ou par tests de rayon exacts ; aucune sphère englobante approximative.
-RENDU (métaux réalistes, sensation de macrophotographie — pas de style cartoon)
-Matériaux à rendu physique, avec un environnement de studio procédural (grandes boîtes à lumière, une lumière en bande et un faible éclairage chaud) pour les reflets.
-Finitions : rayures Côtes de Genève sur les ponts (spéculaire brossé anisotrope aligné sur les rayures) ;
-perlage (décor circulaire) sur la platine ;
-biseaux polis miroir (anglage) captant de brillants reflets de bord ;
-vis et aiguilles bleuies par traitement thermique, à effet de film mince ;
-rubis translucides rouges avec des scintillements internes ;
-composants en acier rhodié ;
-glaces saphir aux reflets bleu-violet très légers et présentant une faible épaisseur sur les bords.
-
-Boîtier dans l’or sélectionné.
-Reflets : bloom maîtrisé uniquement sur les reflets spéculaires ; petits éclats en étoile sur les rubis et les bords polis, qui apparaissent lorsque la lumière ou la montre bouge. Élégance, pas de paillettes.
-Ombres de contact douces, occlusion ambiante légère, profondeur de champ subtile qui suit le composant ciblé.
-Tone mapping cinématographique sans hautes lumières écrêtées ; MSAA 4x ou équivalent.
-Arrière-plan : blanc porcelaine pâle avec un vignettage doux, comme dans un studio photo sans raccord. Ni jaune ni crème.
-INTERFACE (aristocratique, éditoriale, avec beaucoup d’espace blanc)
-Polices : « Bodoni Moda » pour les éléments d’affichage et les chiffres, « Jost » pour le texte de l’interface (Google Fonts, avec des polices de repli serif et sans serif). Étiquettes en petites capitales avec un espacement de 0,16 em ; chiffres tabulaires.
-Couleurs : encre #1B1A17 sur l’arrière-plan porcelaine ;
-fins traits de 1 px à 15 % d’encre ;
-la couleur d’accent suit l’or sélectionné.
-
-Aucun dégradé sur les éléments de l’interface, aucune ombre lourde, aucun emoji.
-En haut à gauche : surtitre « OBJECTS, OPENED / NO. 01 » ;
-grand titre Bodoni sur deux lignes, « Time, » / « Undone. » ;
-trois lignes de légende en italique Bodoni : « Remontée à la main. » « Ouverte par défilement. » « Rien n’est caché. »
-
-En haut à droite : statut « WEBGPU · LIVE » avec un petit point.
-Sur le bord gauche, centré verticalement : l’index des chapitres « I. Le boîtier », « II. Le cadran », « III. Le mécanisme de minuterie », « IV. Les ponts », « V. Le rouage », « VI. L’échappement », « VII. Le cœur ». Le chapitre actuel est mis en évidence par une fine barre de progression ; cliquer sur un chapitre fait défiler la page jusqu’à celui-ci.
-
-Panneau de droite « LE MOUVEMENT » : trois préréglages de boîtier : or blanc, or jaune, or rose, avec de petits échantillons de métal ;
-données en temps réel : fréquence « 28 800 alternances par heure », réserve de marche (en h, avec une fine barre), amplitude (°), nombre d’alternances depuis l’ouverture ;
-boutons « Remonter la couronne » et « Régler sur l’heure locale » ;
-cases à cocher « ¼ vitesse » et « Suivre l’énergie ». Suivre l’énergie fait circuler lentement une ligne lumineuse le long du parcours énergétique : ressort moteur → barillet → centre → troisième roue → quatrième roue → roue d’échappement → ancre → balancier, chaque composant s’illuminant à son passage ;
-un bouton Pause/Reprendre.
-
-Indication en bas à gauche : « Faites défiler pour la démonter. Cliquez sur un composant pour le découvrir. Faites glisser pour la retourner. »
-En bas à droite : une section repliable « Comment ça marche », avec une explication courte et exacte du rouage, de l’échappement, du balancier et de la réserve de marche, ainsi qu’une brève note sur le rendu de la page.
-Mobile : le canvas occupe environ 65 % supérieurs de l’écran et l’index des chapitres devient une rangée horizontale de chiffres romains. Le panneau s’affiche en dessous ; les fiches des composants deviennent un panneau inférieur. Rien ne recouvre la montre.
-ENGINEERING
-Construisez toute la géométrie une seule fois au démarrage. Instanciez les éléments répétés (vis, rubis, dents lorsque c’est utile). Mettez à jour uniquement les transformations à chaque image ; aucune compilation de shader ni reconstruction de buffer pendant l’interaction.
-Le temps d’animation provient d’une seule horloge avec une mise à l’échelle au quart de la vitesse. La pause immobilise le mécanisme, pas l’interface.
-Respectez prefers-reduced-motion : transitions instantanées entre les chapitres, aucun déplacement de caméra, aucune animation des scintillements.
-Si WebGPU n’est pas disponible, affichez une explication claire et soignée. Aucun moteur de rendu de secours factice.
-Gérez la perte du périphérique. Limitez le ratio de pixels à 2. Visez 60 i/s sur un ordinateur portable et une expérience fluide sur un téléphone récent.
-VALIDER AVANT LIVRAISON
-Dans le code, vérifiez les rapports du rouage : la trotteuse effectue un tour toutes les 60 s, l’aiguille des minutes toutes les 3 600 s, l’aiguille des heures toutes les 12 h et la roue d’échappement toutes les 5 s. Consignez le résultat dans la console.
-Chaque paire de roues engrenées doit respecter l’entraxe correct et être visiblement engrenée une fois assemblée.
-Aucun composant ne doit en intersecter un autre, quelle que soit la progression de l’éclatement ; aucun z-fighting.
-Les arrêts du défilement, sauts de chapitre, sélection des composants, fiches, remontage, préréglages, suivi de l’énergie, pause, vitesse ¼ et mise en page mobile doivent tous fonctionner.
-Les textes des fiches doivent être exacts sur le plan horloger.
-Aucune erreur dans la console.
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/gpt-6-astra-2105009377002299711) · [Publication originale](https://x.com/theparuchh/status/2105009470292013286) · [Retour aux exemples](#all-prompts)
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/delorean-time-machine-blender-model) · [Publication originale](https://x.com/noclipepe/status/2126388488790856080) · [Code source](https://github.com/noclipepe/blender-ai-autopilot) · [Retour aux exemples](#all-prompts)
 
 ---
 
@@ -3987,6 +3773,177 @@ Un hydravion hyperréaliste survole Bora-Bora, amerrit et laisse les passagers d
 
 ---
 
+<a id="2126071232265417076"></a>
+
+### Boutique de ramune en voxel dans une ville japonaise
+
+[VETRA](https://x.com/0X_Vetra) · 2026-11-26
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/voxel-ramune-shop-japanese-town"><img src="../assets/previews/8128ea0bf1546e27a25b710f66526cb5d778ba71043415125b738aeb3e240fc8.jpg" width="840" loading="lazy" alt="Boutique de ramune en voxel dans une ville japonaise"></a>
+
+Créez une petite boutique de ramune dans le style voxel, dans une ville japonaise, installée sur un socle en pierre. L’auteur précise qu’il s’agit du prompt unique utilisé pour créer et comparer la scène 3D dans Blender avec GPT-6 Astra et GPT-6.2 Astra.
+
+**Prompt**
+
+```text
+une petite boutique de ramune dans une ville japonaise, style voxel, sur un socle en pierre
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/voxel-ramune-shop-japanese-town) · [Publication originale](https://x.com/0X_Vetra/status/2126071232265417076) · [Retour aux exemples](#all-prompts)
+
+---
+
+<a id="2126237466911027700"></a>
+
+### Atlas 3D interactif des virus humains
+
+[m0h](https://x.com/exploraX_) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/human-viruses-interactive-3d-atlas"><img src="../assets/previews/9a4b6751442221458d07f9df1cc95e2f44f2a51c2ea9d5b0c81169e47df9cf3e.jpg" width="840" loading="lazy" alt="Atlas 3D interactif des virus humains"></a>
+
+Créez et publiez un atlas scientifique de dix virus humains, présenté comme un guide de terrain, avec des vues en coupe interactives réalisées avec Three.js, des repères anatomiques, des informations sur les maladies et des sources de santé publique. Le prompt demande également une courte présentation enregistrée.
+
+**Prompt**
+
+```text
+Créez et publiez Microscopic Viruses, un atlas 3D interactif de dix virus humains. Utilisez la compétence Inkworks du dépôt Moh4696/inkworks-skill comme modèle. Utilisez https://t.co/9Jz1W7uLZb comme référence visuelle et interactive.
+
+CONCEPTION VISUELLE
+
+Donnez au site l’apparence d’un guide de terrain scientifique illustré. Utilisez un papier blanc cassé chaleureux, une fine grille de dessin technique, des filets couleur encre, un grand titre à empattements et des touches de rouge brique discret. Accordez la majeure partie de l’espace à la vue 3D en coupe. Sur ordinateur, placez l’index des spécimens à gauche, le modèle au centre et le panneau explicatif à droite. Sur mobile, placez le sélecteur de spécimen au-dessus de la visionneuse et les noms complets des parties juste en dessous.
+
+LES DIX VIRUS
+
+Incluez le SARS-CoV-2, le virus Ebola, le virus de la grippe A, le virus de la rage, le virus de la dengue, le virus de la rougeole, l’adénovirus humain, le norovirus, le rotavirus A et le virus de l’hépatite B. Donnez à chacun une silhouette et une structure interne reconnaissables. Rendez immédiatement évidente la différence entre le filament incurvé d’Ebola, la forme en balle du virus de la rage, la coque facettée de l’adénovirus et les couches concentriques du rotavirus. Utilisez une géométrie schématique et indiquez que les modèles sont illustratifs.
+
+ANATOMIE INTERACTIVE
+
+Créez de véritables modèles Three.js avec rotation par glisser-déposer, zoom, réinitialisation et boutons pour activer ou désactiver la vue en coupe, les étiquettes et la rotation. Ouvrez chaque spécimen en vue en coupe, avec ses principales structures visibles.
+
+Ajoutez à chaque modèle trois ou quatre repères numérotés. Chaque ligne de repère doit se terminer sur la surface visible de la structure qu’elle désigne et se mettre à jour lorsque la caméra se déplace. Masquez le marqueur sur le modèle lorsque sa structure est masquée. La sélection d’un marqueur ou de la ligne correspondante doit mettre la partie en évidence en 3D et expliquer sa fonction en termes simples. Sur mobile, faites correspondre les numéros des marqueurs aux noms complets cliquables situés sous le modèle.
+
+MALADIES ET SYMPTÔMES
+
+Ajoutez à chaque spécimen un onglet Anatomie et un onglet Maladie et symptômes. Distinguez le nom du virus de la maladie qu’il provoque, par exemple le SARS-CoV-2 et la COVID-19. Résumez les symptômes courants et les complications possibles, et ajoutez pour chaque entrée un lien vers une source de l’OMS ou des CDC.
+
+PUBLICATION ET ENREGISTREMENT
+
+Publiez le site final via GitHub Pages à l’aide d’un dépôt dédié. Gérez les liens directs vers chaque spécimen et vérifiez que les dix modèles, les étiquettes et les panneaux consacrés aux maladies fonctionnent sur le site public.
+
+Enregistrez pour X une vidéo MP4 muette en 1080p à 30 images/s, d’une durée inférieure à 60 secondes. Commencez par la vue en coupe du SARS-CoV-2, montrez la rotation et l’activation ou la désactivation de l’enveloppe extérieure, puis parcourez les dix spécimens. Sélectionnez au moins une structure étiquetée sur chaque modèle et ouvrez quelques panneaux consacrés aux maladies. Gardez le curseur visible et laissez suffisamment de temps pour lire le nom de chaque spécimen et l’étiquette sélectionnée.
+
+Fournissez l’URL du site public, l’URL du dépôt GitHub et le MP4 final.
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/human-viruses-interactive-3d-atlas) · [Publication originale](https://x.com/exploraX_/status/2126237553451847738) · [Retour aux exemples](#all-prompts)
+
+---
+
+<a id="2126446209195782182"></a>
+
+### Accessoire de jeu vidéo représentant un pistolet orné, modélisé dans Blender avec une qualité AAA à partir d’une vue latérale de référence
+
+[Max](https://x.com/maxt3chno) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/ornate-pistol-blender-model"><img src="../assets/previews/815a87ea3465bcf11e4e45998110aae15e7f80c8463a57e81ac0d254797fac8d.jpg" width="840" loading="lazy" alt="Accessoire de jeu vidéo représentant un pistolet orné, modélisé dans Blender avec une qualité AAA à partir d’une vue latérale de référence"></a>
+
+Créez dans Blender, de zéro, un accessoire de jeu vidéo 3D original et statique : un pistolet orné reprenant la silhouette de référence, avec un relief d’aigle personnalisé, une bannière, des étoiles, un ornement sur la crosse, des matériaux métalliques vieillis et une poignée texturée. Le prompt exige une géométrie fermée et modifiable, des matériaux procéduraux dans la mesure du possible, des rendus orthographiques et en trois-quarts, une vérification par superposition avec la référence, ainsi que la livraison du fichier .blend modifiable.
+
+**Prompt**
+
+```text
+Utilisez Blender MCP pour créer de zéro dans Blender un accessoire de jeu vidéo 3D original, d’une qualité AAA, en correspondant aussi fidèlement que possible à l’image latérale jointe. Travaillez directement dans Blender et livrez la scène terminée. L’asset est un accessoire numérique statique et non fonctionnel, destiné à des rendus en gros plan. Modélisez uniquement l’extérieur visible, avec une géométrie solide et fermée, sans mécanismes internes.
+
+Image de référence :
+Utilisez l’image comme référence visuelle faisant autorité. Reproduisez cette silhouette précise, l’emplacement des ornements et la finition, même lorsqu’ils diffèrent d’un pistolet de production familier. La référence montre un seul côté. Faites preuve de discernement artistique pour la profondeur et les surfaces non visibles, en veillant à leur cohérence avec le design visible.
+
+1. Établir la silhouette
+
+Chargez la référence comme guide aligné sur la caméra et configurez une caméra orthographique, le pistolet pointant vers la droite. Verrouillez la caméra une fois le cadrage correspondant à la référence. Suivez le contour extérieur ainsi que l’ouverture à l’intérieur du pontet. Portez une attention particulière au long corps supérieur presque horizontal, à la face avant inclinée, au surplomb arrière incurvé, à l’inclinaison vers l’arrière de la poignée et à la fine lèvre étagée à sa base. Vérifiez la silhouette par rapport à la référence avant de consacrer du temps aux détails. Limitez le damier à l’image de référence.
+
+2. Construire le volume tridimensionnel
+
+Créez toute la géométrie vous-même dans Blender. N’importez pas, ne téléchargez pas et ne réutilisez pas par kitbashing des modèles prêts à l’emploi, des scans, des pièces d’armes ou des maillages d’ornements. Utilisez des sections transversales réfléchies pour modeler l’arête supérieure arrondie, les larges méplats latéraux, les panneaux en retrait et la poignée effilée. Donnez au pontet une section transversale évolutive qui se fond naturellement dans la carcasse. Construisez les silhouettes visibles de la hausse et du guidon, les stries arrière diagonales, les rainures avant plus courtes, les commandes extérieures, les têtes de vis et les panneaux encastrés de la poignée. Faites correspondre leur emplacement et leur espacement à l’image.
+
+Utilisez des largeurs de biseau adaptées à chaque élément. Les larges arêtes métalliques doivent capter une bande de lumière continue, tandis que les joints des panneaux et les arêtes gravées doivent rester nets. Inspectez le modèle depuis les deux vues en trois-quarts sous une lumière de studio mobile. Corrigez les pincements, les reflets irréguliers et les transitions trop plates avant d’ajouter l’usure de surface.
+
+3. Reproduire l’ornement à la main
+
+L’aigle est le point focal. Faites correspondre sa position sur le panneau latéral avant, sa tête tournée vers la gauche, l’envolée ascendante de ses ailes et les rangées superposées de plumes. Construisez la silhouette et les principaux groupes de plumes à l’aide de courbes ou de maillages personnalisés. Donnez-leur un relief peu prononcé afin que les arêtes supérieures captent la lumière et que les séparations entre les groupes de plumes retiennent l’ombre. Reproduisez la bannière ondulante sous l’aigle, les volutes à ses extrémités et les étoiles au-dessus et à côté des ailes. Faites correspondre leur disposition à l’image, y compris son asymétrie.
+
+Sur le panneau noir de la poignée, créez une bordure en retrait, un stippling dense et irrégulier, ainsi que le grand ornement en volutes autour des deux têtes de vis visibles. Le stippling doit être plus fin et moins en relief que les lignes ornementales afin que le motif reste lisible. L’image de référence sert uniquement de guide de modélisation. Ne la projetez pas sur le maillage et ne l’utilisez pas comme texture finale.
+
+4. Reproduire les matériaux
+
+Reproduisez le corps supérieur gris argenté vieilli, la carcasse en acier bleui légèrement plus chaude, les pièces mécaniques sombres et la poignée texturée presque noire. Construisez la finition par couches. Utilisez une variation de rugosité étendue pour la surface métallique, de fines marques directionnelles pour le brossage et de rares rayures pour l’usure. Concentrez les reflets polis sur les arêtes et les angles exposés. Préservez des zones plus sobres sur les méplats latéraux afin que l’aigle reste lisible.
+
+Privilégiez les matériaux procéduraux originaux de Blender. Si une texture externe est indispensable, utilisez uniquement une image raster provenant de son éditeur d’origine et distribuée sous licence CC0 explicite. Consignez l’URL de la source et la licence dans un bloc de texte Blender. Écartez tout asset dont la licence ne peut pas être vérifiée. Ne téléchargez pas et n’exécutez pas de scripts, installateurs, modules complémentaires ou packs d’assets tiers.
+
+5. Vérifier et livrer
+
+Enregistrez le fichier .blend modifiable avec des objets, matériaux, caméras et collections nommés. Conservez les courbes ou les maillages sources de l’ornement personnalisé sous une forme modifiable. Intégrez au fichier toutes les textures externes approuvées.
+
+Réalisez un rendu latéral orthographique correspondant à la référence, un rendu avant en trois-quarts et un gros plan de l’aigle et de l’ornement de la poignée. Utilisez un éclairage de studio neutre avec un long reflet doux sur la partie métallique supérieure afin de faciliter l’évaluation de la courbure de la surface. Superposez le rendu latéral à la référence avec une opacité partielle. Inspectez le profil avant, le surplomb arrière, l’angle de la poignée, l’ouverture du pontet et le positionnement de l’aigle. Corrigez les écarts visibles et effectuez un nouveau rendu.
+
+Pour finir, indiquez les chemins des fichiers enregistrés et identifiez brièvement les détails non visibles déduits de l’unique vue de référence.
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/ornate-pistol-blender-model) · [Publication originale](https://x.com/maxt3chno/status/2126446209195782182) · [Retour aux exemples](#all-prompts)
+
+---
+
+<a id="2126448267030630619"></a>
+
+### Simulation interactive d’une tornade en coin sur une route rurale
+
+[Tony Simons](https://x.com/tonysimons) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/wedge-tornado-interactive-storm-simulation"><img src="../assets/previews/2f82a1f84394bd53ba888092d11586a55a9c17e55767c40787ebb3372f2c5129.jpg" width="840" loading="lazy" alt="Simulation interactive d’une tornade en coin sur une route rurale"></a>
+
+Créez une expérience de tornade photoréaliste et interactive dans un fichier HTML autonome. Le prompt décrit une tempête dont la violence augmente progressivement, des effets atmosphériques et environnementaux simulés, ainsi qu’une vue à 360 degrés contrôlable à la souris ou au toucher.
+
+**Prompt**
+
+```text
+Créez une expérience interactive photoréaliste où l’on se tient sur une route rurale tandis qu’une gigantesque tornade en coin approche à travers les plaines.
+
+Construisez l’intégralité de l’environnement par programmation dans un seul fichier HTML autonome, sans ressources externes. Simulez des nuages de supercellule en rotation, un entonnoir de condensation qui évolue dynamiquement, des débris emportés par le vent, des arbres qui ploient, de la pluie horizontale, des éclairs, des flashs électriques et une visibilité atmosphérique changeante.
+
+Permettez à l’utilisateur de regarder librement autour de lui à 360 degrés et de zoomer à l’aide de la souris ou de commandes tactiles. Rendez l’environnement progressivement plus violent à mesure que la tornade approche.
+
+Effectuez le rendu, examinez et améliorez itérativement les effets volumétriques, la physique des particules, l’éclairage atmosphérique et les réactions de l’environnement jusqu’à ce que l’expérience paraisse d’un réalisme effrayant.
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/wedge-tornado-interactive-storm-simulation) · [Publication originale](https://x.com/tonysimons/status/2126448267030630619) · [Retour aux exemples](#all-prompts)
+
+---
+
+<a id="2126499811457130946"></a>
+
+### Globe 3D interactif avec marqueurs de lieux
+
+[Barney](https://x.com/Barneyishere175) · 2026-11-28
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/interactive-globe-location-markers"><img src="../assets/previews/0ddb3d5619a538db8d88c8b7d619c31f0a6f580322a52f453b0117809543ec7f.jpg" width="840" loading="lazy" alt="Globe 3D interactif avec marqueurs de lieux"></a>
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/interactive-globe-location-markers"><img src="../assets/previews/601f9d2e3501c95b825cdf25c4244f5871a0913a8918a7bcef565a3fc0037458.jpg" width="840" loading="lazy" alt="Globe 3D interactif avec marqueurs de lieux"></a>
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/interactive-globe-location-markers"><img src="../assets/previews/475dd6cccf635570f3782bbe4397ab383b607a62507b15a258d62c430e70f005.jpg" width="840" loading="lazy" alt="Globe 3D interactif avec marqueurs de lieux"></a>
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/interactive-globe-location-markers"><img src="../assets/previews/7b2228ae07e6a1555c5d28ea7be232ed818aad4d59287d8ff26b18fa0525969a.jpg" width="840" loading="lazy" alt="Globe 3D interactif avec marqueurs de lieux"></a>
+
+Créez un globe 3D occupant toute la fenêtre, avec des marqueurs de lieux lumineux, une interaction de rotation par glisser-déposer, une mise au point au clic et une liste de lieux à découvrir. La rotation automatique se met en pause pendant les interactions, avec un éclairage ambiant, une atmosphère subtile et des transitions de caméra fluides.
+
+**Prompt**
+
+```text
+Créez un globe 3D en rotation avec des marqueurs de lieux lumineux, que l’on peut faire tourner par glisser-déposer, et une mise au point sur un marqueur au clic. Ajoutez une liste de lieux à découvrir, un éclairage ambiant doux et une rotation automatique qui se met en pause pendant les interactions de l’utilisateur. Faites occuper toute la fenêtre à la scène, avec une atmosphère subtile et des transitions de caméra fluides.
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/interactive-globe-location-markers) · [Publication originale](https://x.com/Barneyishere175/status/2126499811457130946) · [Retour aux exemples](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 1, 2, 3, soleil : jeu de survie en 3D
@@ -4202,7 +4159,7 @@ Publier un nouveau prompt jelly-villa attribué à jared, avec l’auteur origin
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/fr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Voir les 397 exemples sur le site officiel →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/fr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Voir les 403 exemples sur le site officiel →</a></strong></p>
 <p><sub>Pour préserver la fluidité du rendu du README sur GitHub, seuls les 100 exemples les plus récents sont affichés ici.</sub></p>
 <br>
 </td></tr>

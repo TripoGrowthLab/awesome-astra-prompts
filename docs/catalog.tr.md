@@ -28,7 +28,7 @@
 **Bir sonraki oyununuz, sahneniz veya etkileşimli dünyanız için bir başlangıç noktası.**
 
 
-**397 · En yeni Astra istemleri**
+**403 · En yeni Astra istemleri**
 
 ## Öne çıkan projeler
 
@@ -52,12 +52,7 @@
 
 - [CAD ile 3B baskı tasarla](#2121330766919688268) · GitHub
 - [Blender'da Prosedürel Sinek Kuşu POV Filmi](#2125142421960815075) · GitHub
-- [Mukavemet testi için 3B yazdırılabilir J kancası](#2104590493191479337)
-- [Etkileşimli eğitsel 3B CRISPR gösterimi](#2104605522640970208)
-- [Ay ışığında etkileşimli orman teknesi gezintisi](#2104613125093998674)
-- [X-ray patlatılmış görünümlü dönüşen spor otomobil](#2104654448878387313)
-- [Son derece ayrıntılı 3B insan gözü](#2104841727496323479)
-- [Zaman, Söküldü.](#2105009377002299711)
+- [Blender’da DeLorean Zaman Makinesi 3B Modeli](#2126381294569292123) · GitHub
 - [Gerçekçi F-22 Raptor modeli ve Godot uçuş videosu](#2105027152617918852)
 - [Sinematik fotogerçekçi roket fırlatma sahnesi](#2105047166733746209)
 - [Golden Gate Köprüsü'nün Blender render'ı](#2105278999861526953)
@@ -147,6 +142,11 @@
 - [Dağ yolunda tomruk yüklü kamyon](#2125683094019772805)
 - [Gerçek Zamanlı 3B Starship Fırlatma ve Güçlendirici Kule Yakalama Simülasyonu](#2125910899437269077)
 - [Ultra gerçekçi deniz uçağı Bora Bora Adası'nın üzerinden uçuyor ve suya iniş yapıyor](#2125960271386578991)
+- [Japon Kasabasında Voksel Ramune Dükkânı](#2126071232265417076)
+- [İnsan Virüsleri: Etkileşimli 3B Atlas](#2126237466911027700)
+- [Blender’da yan görünüş referansından modellenmiş AAA kalitesinde gösterişli tabanca prop’u](#2126446209195782182)
+- [Kırsal Bir Otoyolda Etkileşimli Kama Hortumu Simülasyonu](#2126448267030630619)
+- [Konum işaretçileriyle etkileşimli 3B küre](#2126499811457130946)
 - [Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu](#red-light-green-light)
 - [Golden Miner: 24 Seviyeli 3B Madencilik Oyunu](#golden-miner)
 - [Jöle Villa](#jelly-villa)
@@ -207,239 +207,25 @@ Görsel hataları inceleyip düzeltmek için test kareleri oluşturun.
 
 ---
 
-<a id="2104590493191479337"></a>
+<a id="2126381294569292123"></a>
 
-### Mukavemet testi için 3B yazdırılabilir J kancası
+### Blender’da DeLorean Zaman Makinesi 3B Modeli
 
-[Wësche](https://x.com/WescheNex1q) · 2026-09-28
+[noclipepe](https://x.com/noclipepe) · 2026-11-27
 
-<a href="https://www.tripo3d.ai/tr/3d-prompts/3d-printable-j-hook-openscad-strength-test"><img src="../assets/previews/643a23b0eaff495333c760e37ddc2036b908363d59f61d886f6598742a59a843.jpg" width="840" loading="lazy" alt="Mukavemet testi için 3B yazdırılabilir J kancası"></a>
+<a href="https://www.tripo3d.ai/tr/3d-prompts/delorean-time-machine-blender-model"><img src="../assets/previews/3d821f9e184f8ea879f6642b932e9bb897ea6d8b9cbaa6d7f34f2aed9f5c9400.jpg" width="840" loading="lazy" alt="Blender’da DeLorean Zaman Makinesi 3B Modeli"></a>
 
-3B yazdırma ve mukavemet testi için tek parçalı bir PLA J kancası tasarlayın. Kanca, 8 mm'lik çelik bir çubuğa elle takılmalı ve 8 mm'lik bir yük pimini taşımalıdır; ölçü, kütle, tutuculuk ve kaymayı önleme gereksinimleri karşılanmalıdır. İstenen çıktı, STL dışa aktarmaya uygun eksiksiz bir OpenSCAD dosyasıdır.
-
-**İstem**
-
-```text
-Mukavemet testi için 3B yazdırılabilir tek bir J kancası tasarlayın.
-Kanca, 8 mm'lik çelik bir çubuktan asılacak. 8 mm'lik bir pim kancanın ağzına oturacak ve ağırlığı bu pime asacağız. Çubuk veya pim yerinden kaymadan elde edilebilecek en yüksek kopma yükünü istiyorum.
-Kurallar:
-- Tek bir yazdırılmış parça. Vida, insert, yapıştırıcı veya ek parça kullanılmayacak.
-- Çubuğa ve pime elle takılabilmeli. Kapalı halka kullanılmayacak.
-- Pimlerin yuvaları merkezden merkeze 40 mm aralıklı olacak.
-- PLA. Yazdırılmış hâliyle en fazla 35 g.
-- 80 x 60 x 25 mm ölçülerine sığmalı.
-- Pimin çıkabilmesi için en az 10 mm kaldırılması gerekmeli. Yandan yuvarlanarak çıkabiliyorsa tasarım geçersizdir.
-Şunları verin:
-1. Şeklin kısa bir açıklaması.
-2. Bambu Studio'da derleyip STL olarak dışa aktarabileceğim eksiksiz bir OpenSCAD dosyası.
-STL metni yok. G-code yok. Yalnızca OpenSCAD. İlk fikir yerinden kayacaksa aynı yanıtta onun yerine geçerli bir tasarım sunun.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/3d-printable-j-hook-openscad-strength-test) · [Orijinal gönderi](https://x.com/WescheNex1q/status/2104590493191479337) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2104605522640970208"></a>
-
-### Etkileşimli eğitsel 3B CRISPR gösterimi
-
-[Alejandro](https://x.com/AlejandroRomaan) · 2026-09-28
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/interactive-crispr-dna-3d-visualization"><img src="../assets/previews/e9d956c6cfd11ddef0d83a4351ec53a5a04d44b4e42e72554986def5202e8d4a.jpg" width="840" loading="lazy" alt="Etkileşimli eğitsel 3B CRISPR gösterimi"></a>
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/interactive-crispr-dna-3d-visualization"><img src="../assets/previews/549d486909b60fc933dfc5bff87aa14eb814f1a09c3bbbaf98bbe2601b322068.jpg" width="840" loading="lazy" alt="Etkileşimli eğitsel 3B CRISPR gösterimi"></a>
-
-CRISPR DNA teknolojisini anlatan etkileşimli ve anlaşılır bir 3B eğitim modeli. Bir DNA sarmalını ve gen düzenleme sürecinin tamamını göstermeli, her bileşeni tanımlamalı ve kullanıcıların ilgili parçaları seçerek bunlar hakkında bilgi edinmesine olanak tanımalı.
+Geleceğe Dönüş’teki DeLorean’ın fırçalanmış paslanmaz çelik gövdeli, martı kanat kapılı ve zaman makinesi ayrıntılarına sahip 3B modelini oluşturun. Bu prompt, bağlantısı verilen Blender Autopilot deposundaki kural dosyalarını kullanır.
 
 **İstem**
 
 ```text
-CRISPR DNA teknolojisinin nasıl çalıştığını anlatan etkileşimli bir 3B eğitim modeli oluşturmanı istiyorum. Açık, anlaşılır ve okunabilir olduğu, bir DNA sarmalı içerdiği, gen düzenleme sürecinin tamamını ve her parçanın ne olduğunu gösterdiği sürece istediğin teknolojiyi seçebilirsin. İlgili parçaların herhangi birini seçebilmeli ve o parça hakkında bilgi edinebilmeliyim.
+Geleceğe Dönüş (1985) filmindeki DeLorean DMC-12 zaman makinesini, ilk filmdeki görünümüyle oluştur: fırçalanmış paslanmaz çelik gövde, martı kanat kapılar, arka bölümdeki zaman devreleri ve bobinler, kablolar ve havalandırma kanalları, arka kaputtaki Mr. Fusion. Önden üç çeyrek açıdan bakıldığında ilk bakışta tanınabilmeli.
+
+Bu klasördeki kural dosyasına (CLAUDE.md / AGENTS.md) eksiksiz uy.
 ```
 
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/interactive-crispr-dna-3d-visualization) · [Orijinal gönderi](https://x.com/AlejandroRomaan/status/2104605522640970208) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2104613125093998674"></a>
-
-### Ay ışığında etkileşimli orman teknesi gezintisi
-
-[Fazley](https://x.com/itsfazley) · 2026-09-28
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/moonlit-jungle-boat-ride-threejs-scene"><img src="../assets/previews/56d9ffba8a2359b42f24dc04f30b499e0cf7978bfdf55eae0aa43f35e533979c.jpg" width="840" loading="lazy" alt="Ay ışığında etkileşimli orman teknesi gezintisi"></a>
-
-Dar bir orman içi su yolunda geçen, tam ekran ve duyarlı bir Three.js tekne gezintisi. Oyuncular klavye veya dokunmatik kontrollerle boş bir ahşap kayığı yönlendirir; animasyonlu su, teknenin oluşturduğu iz efektleri, ay ışığı yansımaları, ortam sesleri ve ay ışıklı gece, şafak ve yağmur seçenekleri sunulur.
-
-**İstem**
-
-```text
-Dar bir orman içi su yolunda geçen, tam ekran ve duyarlı bir Three.js tekne gezintisi oluşturun. Sivri pruvaya, geniş yanlara, düz kıça, görünür taban tahtalarına ve oturma sıralarına sahip boş bir ahşap kayığı üçüncü şahıs kamerasıyla takip edin; kayıkta kürek bulunmasın, içi kuru olsun ve tekne gövdesi suya biraz gömülü dursun. Kullanıcıların WASD veya ok tuşlarıyla ve dokunmatik kontrollerle yön vermesini sağlayın. Sahneyi gece ve mistik bir atmosfere büründürün: Her iki kıyıda yoğun, çeşitli ve gerçekçi koyu yeşil ağaçlar, hafif rüzgâr, ayrıntılı bir dolunay ve animasyonlu suya dağılmış ay ışığı yansımaları kullanın. İnandırıcı hareketli dalgalar, teknenin ve ağaçların bozulmuş yansımaları ve teknenin izlediği yolu takip ederek doğal biçimde kaybolan bir tekne izi ekleyin; sabit parlayan işaretler veya belirgin dairesel sınırlar kullanmayın. Ay ışıklı gece, sıcak şafak ve kapalı yağmurlu hava seçenekleri için bir hava durumu geçişi ekleyin; yağmur modunda düşen yağmur damlaları ve suyun dalgalarının biçimlendirdiği, küçük ve kısa sürede kaybolan çarpma halkaları gösterin. İsteğe bağlı, hafif seviyede su, orman ve yağmur ortam sesleri ekleyin. Arayüzü minimal tutun. Görselleri, kontrolleri, sesi, sayacı ve üç hava durumu modunun tamamını masaüstü ve mobil cihazlarda doğrulayın.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/moonlit-jungle-boat-ride-threejs-scene) · [Orijinal gönderi](https://x.com/itsfazley/status/2104613128017522813) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2104654448878387313"></a>
-
-### X-ray patlatılmış görünümlü dönüşen spor otomobil
-
-[Marcel](https://x.com/marcthecreatorr) · 2026-09-28
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/transforming-sports-car-robot-exploded-view"><img src="../assets/previews/487b700ccd9ea1cc1b22eefe925d0ca7231c3c4ba70772a05a71cd21dcce91ea.jpg" width="840" loading="lazy" alt="X-ray patlatılmış görünümlü dönüşen spor otomobil"></a>
-
-Marcel tarafından GPT-6 Astra ile Sonnet 5.5 karşılaştırması için hazırlanan tek seferlik istem. İstem; insansı robota dönüşen, ayrıntılı ve etkileşimli bir spor otomobil ile X-ray ve patlatılmış görünüm modlarını talep ediyor.
-
-**İstem**
-
-```text
-X-ray modu ve etkileşimli patlatılmış görünümü olan, insansı robota dönüşen ayrıntılı bir spor otomobil oluştur
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/transforming-sports-car-robot-exploded-view) · [Orijinal gönderi](https://x.com/marcthecreatorr/status/2104654448878387313) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2104841727496323479"></a>
-
-### Son derece ayrıntılı 3B insan gözü
-
-[Simonas](https://x.com/SimonasLTU1) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2104841727496323479"><img src="../assets/previews/8502c6ae82a02cae03c639bd0f95cd45392652b2fec20853d84a15e91abebafa.jpg" width="840" loading="lazy" alt="Son derece ayrıntılı 3B insan gözü"></a>
-
-Gerçekçi bir makro fotoğraf görünümüne sahip, sıfırdan modellenmiş son derece ayrıntılı bir 3B insan gözü içeren yerel bir Three.js HTML/CSS/JS dosyası oluşturun.
-
-**İstem**
-
-```text
-Three.js kullanarak yerel bir HTML/CSS/JS dosyası oluşturun. Gerçek bir gözün makro fotoğrafı gibi görünen, son derece ayrıntılı bir 3B insan gözü modeli oluşturun. Her şey sıfırdan oluşturulmalıdır.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2104841727496323479) · [Orijinal gönderi](https://x.com/SimonasLTU1/status/2104841727496323479) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2105009377002299711"></a>
-
-### Zaman, Söküldü.
-
-[Paruchh](https://x.com/theparuchh) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2105009377002299711"><img src="../assets/previews/ee95289365fb612e7b8bde2276b5c0744017b3bbe013b46a856b00cb4abd9ca2.jpg" width="840" loading="lazy" alt="Zaman, Söküldü."></a>
-
-Kendi içinde çalışan, WebGPU ve WGSL tabanlı etkileşimli bir 3B mekanik saat oluşturun. Markasız, kurmalı Calibre 01; mekanik açıdan tanımlanmış İsviçre kollu bir mekanizmaya, gerçek zamanlı güç rezervine, kurma etkileşimine ve sökülmüş durumdayken de çalışmayı sürdüren, kaydırmayla ilerleyen yedi aşamalı patlatılmış görünüme sahip. Parça inceleme, kamera kontrolleri, altın kasa ön ayarları, teknik doğrulama ve makro fotoğrafçılıktan ilham alan editoryal bir arayüz içerir.
-
-**İstem**
-
-```text
-"Time, Undone." projesini oluşturun: kaydırdıkça kendi kendini söken ve bu sırada çalışmayı sürdüren, gerçek WebGPU + WGSL tabanlı etkileşimli bir 3B mekanik saat içeren, tek başına çalışan tek bir HTML dosyası (gömülü JS ve CSS). Hiçbir 3B motor kütüphanesi kullanmayın; tüm geometri kodla oluşturulmalı. Bu, herkesin dışarıdan gördüğü, ancak neredeyse hiç kimsenin içini görmediği nesneler üzerine bir serinin 01 numaralı bölümüdür.
-NESNE
-40 mm çapında yuvarlak kasaya ve yaklaşık 30 mm genişliğinde klasik bir İsviçre kollu mekanizmaya sahip, özgün, markasız, elle kurulan mekanik bir saat.
-Yerleşim: merkezde saat ve dakika; 6 yönünde küçük saniye alt kadranı; 3 yönünde kurma kolu.
-Kadran: ince guilloché güneş ışını desenli gümüş opalin yüzey, uygulamalı polisajlı indeksler, dauphine ibreler ve demiryolu tipi dakika skalası.
-Kasa: mekanizmanın arkadan görülebilmesi için önde safir cam ve sergileme amaçlı arka kapak.
-Hiçbir yerde marka adı, logo veya gerçek kalibre adı kullanmayın. Adı "Calibre 01" olsun.
-MEKANİZMA (dekoratif değil, kendi içinde doğru olmalı)
-Salınım frekansı 28.800 vph (4 Hz balans).
-Tutarlı diş sayılarına sahip gerçek bir güç aktarım treni oluşturun: zemberek tamburu 96 diş → merkez pinyon 12; merkez çark saatte bir tur atar ve dakika ibresini taşır;
-merkez çark 80 → üçüncü pinyon 10;
-üçüncü çark 75 → dördüncü pinyon 10; dördüncü çark dakikada bir tur atar ve küçük saniye ibresini taşır;
-dördüncü çark 84 → eşapman pinyonu 7;
-eşapman çarkı 20 dişli, her 5 saniyede bir tur atar.
-
-Kadran altındaki hareket aktarımı: kanon pinyon 12 → dakika çarkı 36; dakika pinyonu 10 → saat çarkı 40 (12:1).
-Kurma düzeni: kurma kolu, mil, kurma çarkı, mandal çarkı ve yaylı mandal.
-Eşapman: eşapman çarkı, iki yakut palet taşı ve dayama pimlerine sahip palet çatalı, ayrıca saç yayı ve impuls rulosu bulunan balans çarkı.
-Yapı: ana plaka, tambur köprüsü, tren köprüsü, balans köprüsü, yakut yataklar ve mavileştirilmiş vidalar.
-Dişliler: saat tipi sikloidal diş profilleri, iskeletli çark kolları, yapraklı pinyonlar, miller ve pivotlar. Merkez mesafeleri ortak bir modülden türetilmeli; böylece her çift, monte edildiğinde gözle görülür biçimde doğru şekilde kavraşır.
-Tek bir ana saatten sürülen hareket: balans, θ(t) = A·sin(2π·4·t) şeklinde salınmalı; tam güçte genlik yaklaşık 270° olmalı;
-her vuruşta palet çatalı dayama pimleri arasında hızla hareket etmeli ve eşapman çarkı kısa, yumuşatılmış bir impulsla yarım diş ilerledikten sonra kilitlenmeli;
-diğer tüm çarklar, eşapman çarkından gelen oranlarına göre tam adımlarla ilerlemeli;
-saniye ibresi saniyede 8 kez tıklamalı; dakika ve saat ibreleri treni takip etmeli.
-Yükleme sırasında ibreleri izleyicinin yerel saatine ayarlayın.
-
-Güç: gerçek zamanlı olarak azalan yaklaşık 44 saatlik güç rezervi. Rezerv tükendikçe genlik 290°'den 180°'ye düşmeli; 0'da saat durmalı ve balans donmak yerine durularak yerleşmeli.
-Kurma işlemi rezervi artırmalı; mandal çarkı ile mandalın görünür hareketi ve yumuşak bir klik sesi olmalı (Web Audio, ilk kullanıcı etkileşimine kadar sessize alınmış).
-
-Mekanizma her patlatılmış görünüm durumunda çalışmayı sürdürmeli: çarklar havada dönmeli, balans vurmaya devam etmeli ve saniye ibresi tıklamalı.
-PATLATMA (duraklamalı, kaydırmayla ilerleyen)
-Sayfa kaydırması, 0 ile 1 arasındaki bir ilerleme değerine eşlenmeli ve yedi bölüme ayrılmalı. Her bölüm, kaydırmanın kısa süreliğine yerleştiği bir "durak" noktasına yumuşakça geçmeli (yumuşak bir kenetlenme, asla sert bir kilit değil). Kamera bölümler arasında akıcı biçimde hareket etmeli.
-Bölümler:
-I. Kasa: önden 3/4 görünüm, monte edilmiş.
-II. Kadran: cam ve çerçeve yukarı doğru ayrılır; ibreler ve kadran yükselir.
-III. Hareket aktarımı: kadranın altındaki çarklar ayrılır.
-IV. Köprüler: saat arkayı gösterecek şekilde döner; arka kapak kalkar; köprüler ve balans köprüsü yükselirken vidaları deliklerinin hemen üzerinde havada durur.
-V. Güç aktarım treni: tambur, merkez, üçüncü ve dördüncü çarklar teknik çizimdeki gibi kendi eksenleri boyunca yukarı doğru açılır.
-VI. Eşapman: eşapman çarkı, palet çatalı ve balans biraz daha ayrılır; kamera yaklaşır.
-VII. Kalp: atan balans ve saç yayının makro görünümü; arkada tam patlatılmış kolon.
-Her parça, çoğunlukla kendi mil ekseni boyunca veya plakadan doğrudan yukarıya doğru, net bir eksen üzerinde hareket etmeli. Birbirine ait parçalar birlikte kalmalı. Patlatma sırasında hiçbir parça kesişmemeli ve hiçbir parça kadrajdan çıkmamalı.
-Her durak noktasında ana parçalar için küçük kapaklı etiketlere sahip ince kılavuz çizgileri görünmeli; duraklar arasında solmalı.
-INTERACTION
-Kaydırma (tekerlek, dokunmatik yüzey, dokunarak kaydırma) patlatmayı sürüklemeli.
-Boş alanda sürüklemek, saati sınırlar içinde döndürmeli; bırakıldığında saat yumuşakça geri dönmeli.
-Bir parçanın üzerine gelindiğinde parça, adıyla birlikte yumuşakça konturlanmalı.
-Bir parçaya tıklandığında: parça vurgulanmalı, diğer parçalar yaklaşık %35'e kadar karartılmalı ve kamera parçayı kadraja alacak şekilde yumuşakça yaklaşmalı;
-yanında bir kart açılmalı ve karta ince bir kılavuz çizgisiyle bağlanmalı. Kartta şunlar gösterilmeli: ad; bir veya iki yalın cümleyle görevi; kesin bir bilgi (örneğin: "Eşapman çarkı · 20 diş · her 5 saniyede bir tur"); ve bir canlı değer (mevcut hız, açı veya o ana kadarki vuruş sayısı).
-Esc, kapatma düğmesi veya boş alana tıklama ile geri dönülmeli.
-
-Kurma kolu görünür durumdayken yana doğru sürüklemek, dokunsal bir mandal hareketiyle saati kurmalı.
-İşaretçi yakalama, fare ve dokunma desteği. Nesne kimliği render geçişi veya kesin ışın testleriyle seçim; yaklaşık sınırlayıcı küreler kullanılmamalı.
-RENDER (gerçek metaller, makro fotoğraf hissi — çizgi film değil)
-Yansımalar için prosedürel bir stüdyo ortamıyla (büyük softbox'lar, bir şerit ışık ve loş sıcak dolgu ışığı) fiziksel tabanlı malzemeler kullanın.
-Yüzeyler: köprülerde Côtes de Genève şeritleri (şeritlerle hizalanmış anizotropik fırçalanmış parlaklık);
-ana plakada perlage (dairesel gren);
-parlak kenar yansımalarını yakalayan ayna polisajlı pahlar (anglage);
-ince film ısısıyla mavileştirilmiş vidalar ve ibreler;
-iç ışıltıya sahip, yarı saydam kırmızı yakut taşları;
-rodyum kaplı çelik parçalar;
-hafif mavi-mor yansımalara ve az miktarda kenar kalınlığına sahip safir camlar.
-
-Kasa, seçilen altın renginde olmalı.
-Vurgular: yalnızca parlak yansımalarında kontrollü bloom; ışık veya saat hareket ettikçe taşlarda ve polisajlı kenarlarda beliren küçük yıldız parıltıları. Gösterişli, ama simli değil.
-Yumuşak temas gölgeleri, nazik ortam örtülülüğü ve odaklanan parçayı takip eden ince alan derinliği.
-Parlak alanları kırpılmamış filmik ton eşleme; 4x MSAA veya eşdeğeri.
-Arka plan: kesintisiz bir fotoğraf stüdyosu gibi, yumuşak vignette'li soluk porselen beyazı. Sarı değil, krem değil.
-ARAYÜZ (aristokratik, editoryal, ferah boşluk kullanımı)
-Yazı tipleri: başlık ve rakamlar için "Bodoni Moda", arayüz metni için "Jost" (Google Fonts; serif ve sans-serif yedekleriyle). 0.16em harf aralığına sahip küçük büyük harfli etiketler; tablosal rakamlar.
-Renkler: porselen arka plan üzerinde mürekkep #1B1A17;
-ince çizgiler, mürekkebin %15'i opaklığında 1 px;
-vurgu rengi seçilen altını takip eder.
-
-Arayüz öğelerinde degrade kullanmayın; ağır gölgeler ve emoji kullanmayın.
-Sol üst: kicker "OBJECTS, OPENED / NO. 01";
-iki satırda büyük Bodoni başlığı, "Time," / "Undone.";
-Bodoni italik yazı tipinde üç açıklama satırı: "Elle kuruldu." "Kaydırmayla açıldı." "Hiçbir şey gizli değil."
-
-Sağ üst: küçük bir noktayla birlikte durum "WEBGPU · LIVE".
-Sol kenarda, dikey olarak ortalanmış bölüm dizini: "I. Kasa", "II. Kadran", "III. Hareket aktarımı", "IV. Köprüler", "V. Güç aktarım treni", "VI. Eşapman", "VII. Kalp". Geçerli bölüm vurgulanmalı ve ince bir ilerleme çizgisi gösterilmeli; bir bölüme tıklamak sayfayı o bölüme kaydırmalı.
-
-Sağ panel "THE MOVEMENT": üç kasa ön ayarı: White gold, Yellow gold, Rose gold; küçük metal renk örnekleriyle;
-canlı okumalar: vuruş frekansı "28,800 vph", güç rezervi (saat, ince bir çubukla), genlik (°), açılıştan bu yana vuruşlar;
-"Wind the crown" ve "Set to local time" düğmeleri;
-"¼ speed" ve "Trace the power" onay kutuları. Trace the power, enerji yolu boyunca yavaşça ilerleyen bir ışık çizgisi oluşturur: zemberek → tambur → merkez → üçüncü → dördüncü → eşapman çarkı → palet çatalı → balans; ışık geçerken her parça parlar;
-Bir Duraklat/Devam Et düğmesi.
-
-Sol alt ipucu: "Sökmek için kaydırın. Tanışmak için herhangi bir parçaya tıklayın. Döndürmek için sürükleyin."
-Sağ alt: güç aktarım treni, eşapman, balans ve güç rezervi hakkında kısa ve doğru bir açıklamanın yanı sıra bu sayfanın bunu nasıl görüntülediğine dair kısa bir not içeren, daraltılabilir "How it works" bölümü.
-Mobil: tuval ekranın üst yaklaşık %65'ini doldurmalı ve bölüm dizini yatay bir Romen rakamları satırına dönüşmeli. Panel aşağıda akmalı; parça kartları alt sayfaya dönüşmeli. Hiçbir şey saatin üzerini kapatmamalı.
-ENGINEERING
-Tüm geometriyi başlangıçta bir kez oluşturun. Tekrarlanan parçaları (vidalar, taşlar ve uygun yerlerde dişler) örnekleyin. Kare başına yalnızca dönüşümleri güncelleyin; etkileşim sırasında shader derlemesi veya tampon yeniden oluşturma yapmayın.
-Animasyon zamanı, ¼ hız ölçeklendirmesine sahip tek bir saatten gelmeli. Duraklatma mekanizmayı dondurmalı, arayüzü değil.
-prefers-reduced-motion tercihlerine uyun: anlık bölüm geçişleri, kamera uçuşları ve parıltı animasyonu olmasın.
-WebGPU kullanılamıyorsa açık ve iyi tasarlanmış bir açıklama gösterin. Sahte bir yedek render motoru kullanmayın.
-Cihaz kaybını yönetin. Piksel oranını 2 ile sınırlayın. Bir dizüstü bilgisayarda 60 fps, güncel bir telefonda akıcı bir deneyim hedefleyin.
-TESLİM ETMEDEN ÖNCE DOĞRULAYIN
-Kod içinde tren oranlarını doğrulayın: saniye ibresi 60 saniyede bir, dakika ibresi 3600 saniyede bir, saat ibresi 12 saatte bir ve eşapman çarkı 5 saniyede bir tur atmalı. Kontrolü konsola yazdırın.
-Birbirine geçen her dişli çifti doğru merkez mesafesinde olmalı ve monte edildiğinde gözle görülür biçimde kavraşmalı.
-Hiçbir patlatma ilerleme değerinde hiçbir parça bir diğeriyle kesişmemeli; z-fighting olmamalı.
-Kaydırma durakları, bölüm atlamaları, parça seçimi, kartlar, kurma, ön ayarlar, Trace the power, duraklatma, ¼ hız ve mobil yerleşim çalışmalı.
-Kart metinleri horoloji açısından doğru olmalı.
-Konsol hatası olmamalı.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2105009377002299711) · [Orijinal gönderi](https://x.com/theparuchh/status/2105009470292013286) · [Örneklere dön](#all-prompts)
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/delorean-time-machine-blender-model) · [Orijinal gönderi](https://x.com/noclipepe/status/2126388488790856080) · [Kaynak kodu](https://github.com/noclipepe/blender-ai-autopilot) · [Örneklere dön](#all-prompts)
 
 ---
 
@@ -3987,6 +3773,177 @@ Ultra gerçekçi bir deniz uçağı Bora Bora Adası'nın üzerinden uçsun, suy
 
 ---
 
+<a id="2126071232265417076"></a>
+
+### Japon Kasabasında Voksel Ramune Dükkânı
+
+[VETRA](https://x.com/0X_Vetra) · 2026-11-26
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/voxel-ramune-shop-japanese-town"><img src="../assets/previews/8128ea0bf1546e27a25b710f66526cb5d778ba71043415125b738aeb3e240fc8.jpg" width="840" loading="lazy" alt="Japon Kasabasında Voksel Ramune Dükkânı"></a>
+
+Japon kasabasında, taş bir kaide üzerine yerleştirilmiş küçük, voksel tarzı bir ramune dükkânı oluşturun. Yazar, bunu Blender’da GPT-6 Astra ve GPT-6.2 Astra ile 3B sahneyi oluşturup karşılaştırmak için kullanılan tek prompt olarak tanımlıyor.
+
+**İstem**
+
+```text
+Japon kasabasında taş bir kaide üzerinde, voksel tarzında küçük bir ramune dükkânı
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/voxel-ramune-shop-japanese-town) · [Orijinal gönderi](https://x.com/0X_Vetra/status/2126071232265417076) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2126237466911027700"></a>
+
+### İnsan Virüsleri: Etkileşimli 3B Atlas
+
+[m0h](https://x.com/exploraX_) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/human-viruses-interactive-3d-atlas"><img src="../assets/previews/9a4b6751442221458d07f9df1cc95e2f44f2a51c2ea9d5b0c81169e47df9cf3e.jpg" width="840" loading="lazy" alt="İnsan Virüsleri: Etkileşimli 3B Atlas"></a>
+
+On insan virüsünü; etkileşimli Three.js kesit görünümleri, anatomik açıklama etiketleri, hastalık bilgileri ve halk sağlığı kaynaklarıyla bilimsel bir saha rehberi tarzında sunan bir atlas oluşturup yayımlayın. İstemde ayrıca kısa bir ekran kaydıyla anlatım isteniyor.
+
+**İstem**
+
+```text
+Microscopic Viruses adlı, on insan virüsünü içeren etkileşimli bir 3B atlas oluşturup yayımlayın. Şablon olarak Moh4696/inkworks-skill içindeki Inkworks becerisini kullanın. Görsel ve etkileşim referansı olarak https://t.co/9Jz1W7uLZb kullanın.
+
+GÖRSEL TASARIM
+
+Siteyi resimli bir bilimsel saha rehberi gibi tasarlayın. Sıcak kırık beyaz kâğıt, ince bir çizim ızgarası, mürekkep renginde çizgiler, büyük bir serif başlık ve mat tuğla kırmızısı vurgular kullanın. 3B kesit görünümüne alanın çoğunu ayırın. Masaüstünde örnek dizinini sola, modeli ortaya, açıklama panelini sağa yerleştirin. Telefonlarda örnek seçiciyi görüntüleyicinin üstüne, parçaların tam adlarını hemen altına koyun.
+
+ON VİRÜS
+
+SARS-CoV-2, Ebola virüsü, influenza A virüsü, kuduz virüsü, dang virüsü, kızamık virüsü, insan adenovirüsü, norovirüs, rotavirüs A ve hepatit B virüsünü ekleyin. Her birine kolayca tanınan bir silüet ve iç yapı verin. Ebola’nın kıvrımlı filamentini, kuduz virüsünün mermi biçimini, adenovirüsün çok yüzlü kabuğunu ve rotavirüsün eş merkezli katmanlarını ilk bakışta belirgin kılın. Şematik geometri kullanın ve modellerin temsili olduğunu belirtin.
+
+ETKİLEŞİMLİ ANATOMİ
+
+Sürükleyerek yörüngede döndürme, yakınlaştırma, sıfırlama ve kesit görünümü, etiketler ve döndürme için açma-kapama seçenekleri bulunan gerçek Three.js modelleri oluşturun. Her örneği, başlıca yapıları görünür olacak şekilde kesit görünümünde açın.
+
+Her modele üç veya dört numaralı açıklama etiketi verin. Her kılavuz çizgisi, adını verdiği yapının görünür yüzeyinde sona ermeli ve kamera hareket ettikçe güncellenmelidir. Yapısı başka bir bölüm tarafından örtüldüğünde model üzerindeki işaretçiyi gizleyin. Bir işaretçi veya ona karşılık gelen satır seçildiğinde parçayı 3B olarak vurgulayın ve işlevini sade bir dille açıklayın. Telefonlarda işaretçi numaralarını modelin altındaki dokunulabilir tam adlarla eşleştirin.
+
+HASTALIKLAR VE BELİRTİLER
+
+Her örneğe Anatomi ve Hastalıklar ve Belirtiler sekmeleri ekleyin. SARS-CoV-2 ile neden olduğu COVID-19 gibi virüs adını ve yol açtığı hastalığı birbirinden ayırın. Yaygın belirtileri ve olası komplikasyonları özetleyin; her kayıt için WHO veya CDC kaynağına bağlantı verin.
+
+YAYIMLAYIN VE KAYDEDİN
+
+Tamamlanan siteyi özel bir depo kullanarak GitHub Pages üzerinden yayımlayın. Tek tek örneklere doğrudan bağlantıları destekleyin ve herkese açık sitede on modelin, etiketlerin ve hastalık panellerinin tamamının çalıştığını doğrulayın.
+
+X için 60 saniyeden kısa, sessiz, 1080p ve 30 fps MP4 kaydedin. SARS-CoV-2 kesit görünümüyle başlayın; yörüngede döndürmeyi ve dış görünümü açıp kapatmayı gösterin, ardından on örneğin tamamını ziyaret edin. Her modelde en az bir etiketli yapı seçin ve birkaç hastalık panelini açın. İmleci görünür tutun; her örnek adını ve seçili etiketi okumak için yeterli süre bırakın.
+
+Herkese açık web sitesi URL’sini, GitHub deposu URL’sini ve son MP4 dosyasını teslim edin.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/human-viruses-interactive-3d-atlas) · [Orijinal gönderi](https://x.com/exploraX_/status/2126237553451847738) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2126446209195782182"></a>
+
+### Blender’da yan görünüş referansından modellenmiş AAA kalitesinde gösterişli tabanca prop’u
+
+[Max](https://x.com/maxt3chno) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/ornate-pistol-blender-model"><img src="../assets/previews/815a87ea3465bcf11e4e45998110aae15e7f80c8463a57e81ac0d254797fac8d.jpg" width="840" loading="lazy" alt="Blender’da yan görünüş referansından modellenmiş AAA kalitesinde gösterişli tabanca prop’u"></a>
+
+Blender’da sıfırdan özgün, statik bir 3B oyun prop’u oluşturun: eşleşen silüete, özel kartal kabartmasına, flamaya, yıldızlara, kabza süslemesine, eskitilmiş metal malzemelere ve dokulu kabzaya sahip gösterişli bir tabanca. İstem; düzenlenebilir, kapalı geometriyi, mümkün olduğunca prosedürel malzemeleri, ortografik ve üç çeyrek açı render’larını, referans bindirme kontrolünü ve düzenlenebilir .blend dosyasının teslimini gerektirir.
+
+**İstem**
+
+```text
+Blender MCP kullanarak, ekli yan görünüş görselini mümkün olduğunca yakından eşleştiren özgün ve AAA kalitesinde bir 3B oyun prop’unu sıfırdan oluşturun. Doğrudan Blender’da çalışın ve tamamlanmış sahneyi teslim edin. Varlık, yakın plan render için tasarlanmış statik ve işlevsiz bir dijital prop’tur. Yalnızca görünen dış yüzeyi modelleyin; katı, kapalı geometri kullanın ve iç mekanizma oluşturmayın.
+
+Referans görsel:
+Görseli görsel otorite olarak kullanın. Tanıdık bir üretim tabancasından farklı olsa bile bu özel silüeti, süslemelerin yerleşimini ve yüzey bitişini eşleştirin. Referans tek bir tarafı gösteriyor. Derinlik ve görünmeyen yüzeyler için sanatsal değerlendirme kullanın; bunları görünen tasarımla tutarlı tutun.
+
+1. Silüeti oluşturun
+
+Referansı kamerayla hizalanmış bir kılavuz olarak yükleyin ve tabanca sağa bakacak şekilde ortografik bir kamera kurun. Kadraj eşleştiğinde kamerayı kilitleyin. Dış konturu ve tetik korkuluğunun iç açıklığını izleyin. Uzun ve neredeyse yatay üst gövdeye, açılı ön yüze, geriye doğru taşan arka bölüme, kabzanın geriye eğimine ve tabanındaki ince kademeli dudağa özellikle dikkat edin. Ayrıntılara zaman ayırmadan önce silüeti referansla karşılaştırın. Damalı arka planı yalnızca referans görselinin içinde tutun.
+
+2. Üç boyutlu formu oluşturun
+
+Tüm geometriyi Blender’da kendiniz oluşturun. Hazır modelleri, taramaları, silah parçalarını veya süsleme mesh’lerini içe aktarmayın, indirmeyin ya da kitbash yöntemiyle birleştirmeyin. Yuvarlak üst sırtı, geniş yan düz yüzeyleri, girintili panelleri ve konik kabzayı şekillendirmek için bilinçli kesitler kullanın. Tetik korkuluğuna, gövdeyle doğal biçimde birleşen değişken bir kesit verin. Görünen nişangâh silüetlerini, çapraz arka tırtıkları, daha kısa ön kanalları, dış kontrolleri, vida başlarını ve gömme kabza panellerini oluşturun. Bunların yerleşimini ve aralıklarını görselle eşleştirin.
+
+Her özelliğe uygun bevel genişlikleri kullanın. Geniş metal kenarlar kesintisiz bir ışık şeridi yakalamalı; panel birleşimleri ve kazınmış kenarlar ise keskin kalmalıdır. Modeli, hareketli bir stüdyo ışığı altında her iki üç çeyrek açıdan inceleyin. Yüzey aşınması eklemeden önce büzülmeleri, düzensiz yansımaları ve düz görünen geçişleri düzeltin.
+
+3. Süslemeyi elle yeniden oluşturun
+
+Odak noktası kartaldır. Ön yan paneldeki konumunu, sola bakan başını, kanatlarının yukarı doğru kıvrılışını ve katmanlı tüy sıralarını eşleştirin. Silüeti ve ana tüy gruplarını özel eğriler veya mesh’lerle oluşturun. Üst kenarların ışık yakalaması ve tüy grupları arasındaki kesiklerin gölge tutması için bunlara sığ bir kabartma verin. Kartalın altındaki akıcı flamayı, uçlarındaki kıvrımları ve kanatların üstündeki ve yanındaki yıldızları yeniden oluşturun. Asimetri de dahil olmak üzere düzenlemeyi görselle eşleştirin.
+
+Siyah kabza panelinde gömme bir kenarlık, yoğun ve düzensiz bir noktalı doku ve görünen iki vida başının çevresinde uzanan büyük kıvrımlı süslemeyi oluşturun. Desenin okunabilir kalması için noktalı dokuyu süsleme çizgilerinden daha ince ve daha alçak tutun. Referans görseli yalnızca modelleme kılavuzu olarak kullanın. Görseli mesh üzerine projekte etmeyin veya bitmiş doku olarak kullanmayın.
+
+4. Malzemeleri eşleştirin
+
+Eskitilmiş gümüş grisi üst gövdeyi, biraz daha sıcak tonlu silah metali gövdeyi, koyu renkli donanımı ve neredeyse siyah dokulu kabzayı yeniden oluşturun. Yüzey bitişini katmanlar hâlinde oluşturun. Metal yüzeyde geniş ölçekli pürüzlülük değişimleri, fırçalanmış görünüm için ince yönlü izler ve aşınma için seyrek çizikler kullanın. Parlak vurguları açıkta kalan sırt ve köşelerde yoğunlaştırın. Kartalın okunaklı kalması için yan düz yüzeylerdeki daha sakin bölgeleri koruyun.
+
+Önceliği özgün prosedürel Blender malzemelerine verin. Harici bir doku zorunluysa yalnızca özgün yayıncısı tarafından açık CC0 lisansıyla sunulan bir raster görsel kullanın. Kaynak URL’sini ve lisansı bir Blender metin bloğuna kaydedin. Lisansı doğrulanamayan hiçbir varlığı kullanmayın. Üçüncü taraf komut dosyalarını, yükleyicileri, eklentileri veya varlık paketlerini indirmeyin ya da çalıştırmayın.
+
+5. Doğrulayın ve teslim edin
+
+Düzenlenebilir .blend dosyasını adlandırılmış nesneler, malzemeler, kameralar ve koleksiyonlarla kaydedin. Özel süsleme eğrilerini veya kaynak mesh’lerini düzenlenebilir durumda tutun. Onaylanan harici dokuları dosyaya paketleyin.
+
+Eşleşen bir ortografik yan görünüş, önden üç çeyrek görünüş ve kartal ile kabza süslemesinin yakın planını render alın. Üst metal işçiliği boyunca yüzey eğriliğinin kolayca değerlendirilebilmesi için uzun ve yumuşak bir yansıma oluşturan nötr stüdyo aydınlatması kullanın. Yan görünüş render’ını kısmi opaklıkla referansın üzerine bindirin. Ön profili, arka taşmayı, kabza açısını, tetik korkuluğu açıklığını ve kartalın konumunu inceleyin. Görünen uyumsuzlukları düzeltin ve yeniden render alın.
+
+Son olarak kaydedilen dosya yollarını bildirin ve tek referans görünümünden çıkarılan, görünmeyen ayrıntıları kısaca belirtin.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/ornate-pistol-blender-model) · [Orijinal gönderi](https://x.com/maxt3chno/status/2126446209195782182) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2126448267030630619"></a>
+
+### Kırsal Bir Otoyolda Etkileşimli Kama Hortumu Simülasyonu
+
+[Tony Simons](https://x.com/tonysimons) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/wedge-tornado-interactive-storm-simulation"><img src="../assets/previews/2f82a1f84394bd53ba888092d11586a55a9c17e55767c40787ebb3372f2c5129.jpg" width="840" loading="lazy" alt="Kırsal Bir Otoyolda Etkileşimli Kama Hortumu Simülasyonu"></a>
+
+Tek bir HTML dosyasında çalışan, fotogerçekçi ve etkileşimli bir hortum deneyimi oluşturun. Fırtına giderek şiddetlensin; atmosfer ve çevre etkileri simüle edilsin. Fare veya dokunmatik kontrollerle 360 derece etrafa bakılabilsin.
+
+**İstem**
+
+```text
+Ovaların üzerinden devasa bir kama hortumunun yaklaştığı sırada kırsal bir otoyolda duruyormuş hissi veren, fotogerçekçi ve etkileşimli bir deneyim oluşturun.
+
+Tüm ortamı harici varlıklar kullanmadan, tek bir HTML dosyasında kodla oluşturun. Dönen süper hücre bulutlarını, dinamik biçimde değişen yoğuşma hunisini, havada savrulan enkazı, rüzgârda eğilen ağaçları, yatay yağan yağmuru, yıldırımları, elektrik şebekesindeki parlama patlamalarını ve atmosferik görüş mesafesindeki değişimleri simüle edin.
+
+Kullanıcının fare veya dokunmatik kontrollerle 360 derece özgürce etrafa bakmasına ve yakınlaştırma yapmasına olanak tanıyın. Hortum yaklaştıkça ortam giderek daha şiddetli hâle gelsin.
+
+Deneyim ürkütücü derecede gerçekçi olana kadar hacimsel efektleri, parçacık fiziğini, atmosferik aydınlatmayı ve çevrenin tepkilerini oluşturun, inceleyin ve yinelemeli olarak iyileştirin.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/wedge-tornado-interactive-storm-simulation) · [Orijinal gönderi](https://x.com/tonysimons/status/2126448267030630619) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2126499811457130946"></a>
+
+### Konum işaretçileriyle etkileşimli 3B küre
+
+[Barney](https://x.com/Barneyishere175) · 2026-11-28
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/interactive-globe-location-markers"><img src="../assets/previews/0ddb3d5619a538db8d88c8b7d619c31f0a6f580322a52f453b0117809543ec7f.jpg" width="840" loading="lazy" alt="Konum işaretçileriyle etkileşimli 3B küre"></a>
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/interactive-globe-location-markers"><img src="../assets/previews/601f9d2e3501c95b825cdf25c4244f5871a0913a8918a7bcef565a3fc0037458.jpg" width="840" loading="lazy" alt="Konum işaretçileriyle etkileşimli 3B küre"></a>
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/interactive-globe-location-markers"><img src="../assets/previews/475dd6cccf635570f3782bbe4397ab383b607a62507b15a258d62c430e70f005.jpg" width="840" loading="lazy" alt="Konum işaretçileriyle etkileşimli 3B küre"></a>
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/interactive-globe-location-markers"><img src="../assets/previews/7b2228ae07e6a1555c5d28ea7be232ed818aad4d59287d8ff26b18fa0525969a.jpg" width="840" loading="lazy" alt="Konum işaretçileriyle etkileşimli 3B küre"></a>
+
+Tam ekran bir 3B küre oluşturun. Parlayan konum işaretçileri, sürükleyerek döndürme, odaklanmak için tıklama ve öne çıkan konumlar listesi ekleyin. Etkileşim sırasında otomatik dönüş duraklatılsın; ortam aydınlatması, hafif bir atmosfer efekti ve akıcı kamera geçişleri kullanın.
+
+**İstem**
+
+```text
+Parlayan konum işaretçileri bulunan, döndürülebilen bir 3B küre oluşturun. Küreyi sürükleyerek döndürmeyi ve bir işaretçiye tıklayarak odaklanmayı sağlayın. Öne çıkan konumlar listesi, yumuşak ortam aydınlatması ve kullanıcı etkileşimdeyken duran otomatik dönüş ekleyin. Sahne tam ekranı kaplasın; hafif bir atmosfer efekti ve akıcı kamera geçişleri kullanın.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/interactive-globe-location-markers) · [Orijinal gönderi](https://x.com/Barneyishere175/status/2126499811457130946) · [Örneklere dön](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu
@@ -4202,7 +4159,7 @@ jared adına atıf yapılan yeni bir jelly-villa istemi yayımlayın; özgün ya
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 397 örneğin tümünü keşfet →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 403 örneğin tümünü keşfet →</a></strong></p>
 <p><sub>GitHub README sayfasının akıcı görüntülenmesi için burada yalnızca en yeni 100 örnek gösterilir.</sub></p>
 <br>
 </td></tr>

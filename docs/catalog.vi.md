@@ -28,7 +28,7 @@
 **Khởi đầu cho trò chơi, cảnh 3D hoặc thế giới tương tác tiếp theo của bạn.**
 
 
-**397 · Prompt Astra mới nhất**
+**403 · Prompt Astra mới nhất**
 
 ## Dự án nổi bật
 
@@ -52,12 +52,7 @@
 
 - [Thiết kế mẫu in 3D bằng CAD](#2121330766919688268) · GitHub
 - [Phim POV chim ruồi dựng quy trình trong Blender](#2125142421960815075) · GitHub
-- [Móc chữ J có thể in 3D để thử độ bền](#2104590493191479337)
-- [Mô hình 3D tương tác về CRISPR dành cho giáo dục](#2104605522640970208)
-- [Chuyến du ngoạn bằng thuyền trong rừng rậm dưới ánh trăng tương tác](#2104613125093998674)
-- [Xe thể thao biến hình với chế độ X-quang bung tách](#2104654448878387313)
-- [Mắt người 3D độ chi tiết cao](#2104841727496323479)
-- [Thời gian, được tháo rời.](#2105009377002299711)
+- [Mô hình cỗ máy thời gian DeLorean trong Blender](#2126381294569292123) · GitHub
 - [Mô hình F-22 Raptor chân thực và video bay trong Godot](#2105027152617918852)
 - [Cảnh phóng tên lửa chân thực như phim điện ảnh](#2105047166733746209)
 - [Bản render Blender của cầu Golden Gate](#2105278999861526953)
@@ -147,6 +142,11 @@
 - [Xe tải chở gỗ trên đường núi](#2125683094019772805)
 - [Mô phỏng 3D thời gian thực: phóng Starship và tháp bắt tầng đẩy](#2125910899437269077)
 - [Thủy phi cơ siêu chân thực bay qua đảo Bora Bora và hạ cánh trên mặt nước](#2125960271386578991)
+- [Cửa hàng ramune phong cách voxel ở thị trấn Nhật Bản](#2126071232265417076)
+- [Bách khoa toàn thư 3D tương tác về virus ở người](#2126237466911027700)
+- [Mô hình súng lục trang trí chất lượng AAA dựng trong Blender từ ảnh tham chiếu góc nhìn bên](#2126446209195782182)
+- [Mô phỏng lốc xoáy hình nêm tương tác trên đường cao tốc vùng nông thôn](#2126448267030630619)
+- [Quả địa cầu 3D tương tác với các điểm đánh dấu vị trí](#2126499811457130946)
 - [Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D](#red-light-green-light)
 - [Golden Miner: Game khai thác vàng 3D 24 cấp độ](#golden-miner)
 - [Biệt thự Thạch rau câu](#jelly-villa)
@@ -207,239 +207,25 @@ Kết xuất các khung hình thử để kiểm tra và tự sửa lỗi hình 
 
 ---
 
-<a id="2104590493191479337"></a>
+<a id="2126381294569292123"></a>
 
-### Móc chữ J có thể in 3D để thử độ bền
+### Mô hình cỗ máy thời gian DeLorean trong Blender
 
-[Wësche](https://x.com/WescheNex1q) · 2026-09-28
+[noclipepe](https://x.com/noclipepe) · 2026-11-27
 
-<a href="https://www.tripo3d.ai/vi/3d-prompts/3d-printable-j-hook-openscad-strength-test"><img src="../assets/previews/643a23b0eaff495333c760e37ddc2036b908363d59f61d886f6598742a59a843.jpg" width="840" loading="lazy" alt="Móc chữ J có thể in 3D để thử độ bền"></a>
+<a href="https://www.tripo3d.ai/vi/3d-prompts/delorean-time-machine-blender-model"><img src="../assets/previews/3d821f9e184f8ea879f6642b932e9bb897ea6d8b9cbaa6d7f34f2aed9f5c9400.jpg" width="840" loading="lazy" alt="Mô hình cỗ máy thời gian DeLorean trong Blender"></a>
 
-Thiết kế móc chữ J bằng PLA, dạng một chi tiết, để in 3D và thử độ bền. Móc được bằng tay vào thanh thép 8 mm và giữ chốt tải 8 mm, đáp ứng các yêu cầu về kích thước, khối lượng, khả năng giữ chốt và chống trượt. Đầu ra cần là một tệp OpenSCAD hoàn chỉnh, phù hợp để xuất STL.
-
-**Prompt**
-
-```text
-Thiết kế một móc chữ J có thể in 3D để thử độ bền.
-Móc treo trên một thanh thép 8 mm. Một chốt 8 mm nằm trong miệng móc và tải trọng được treo từ chốt này. Tôi muốn đạt tải trọng phá hủy cao nhất có thể mà không để thanh hoặc chốt bị tuột ra.
-Yêu cầu:
-- Một chi tiết in duy nhất. Không dùng vít, insert, keo hoặc chi tiết bổ sung.
-- Phải kẹp được vào thanh và chốt bằng tay. Không dùng vòng kín.
-- Khoảng cách giữa hai tâm vị trí đặt chốt là 40 mm.
-- PLA. Khối lượng tối đa 35 g sau khi in.
-- Phải nằm gọn trong kích thước 80 x 60 x 25 mm.
-- Chốt phải nâng lên ít nhất 10 mm mới có thể thoát ra. Nếu chốt có thể lăn ngang ra ngoài thì thiết kế đó không hợp lệ.
-Hãy cung cấp:
-1. Giải thích ngắn gọn về hình dạng.
-2. Tệp OpenSCAD hoàn chỉnh để tôi biên dịch và xuất STL cho Bambu Studio.
-Không cung cấp mã STL. Không cung cấp G-code. Chỉ dùng OpenSCAD. Nếu ý tưởng đầu tiên có thể bị tuột ra, hãy thay thế bằng phương án khác ngay trong cùng câu trả lời.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/3d-printable-j-hook-openscad-strength-test) · [Bài đăng gốc](https://x.com/WescheNex1q/status/2104590493191479337) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2104605522640970208"></a>
-
-### Mô hình 3D tương tác về CRISPR dành cho giáo dục
-
-[Alejandro](https://x.com/AlejandroRomaan) · 2026-09-28
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-crispr-dna-3d-visualization"><img src="../assets/previews/e9d956c6cfd11ddef0d83a4351ec53a5a04d44b4e42e72554986def5202e8d4a.jpg" width="840" loading="lazy" alt="Mô hình 3D tương tác về CRISPR dành cho giáo dục"></a>
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-crispr-dna-3d-visualization"><img src="../assets/previews/549d486909b60fc933dfc5bff87aa14eb814f1a09c3bbbaf98bbe2601b322068.jpg" width="840" loading="lazy" alt="Mô hình 3D tương tác về CRISPR dành cho giáo dục"></a>
-
-Mô hình 3D tương tác, dễ hiểu về công nghệ DNA CRISPR dành cho giáo dục. Mô hình cần hiển thị một mạch DNA và toàn bộ quy trình chỉnh sửa gen, xác định từng thành phần, đồng thời cho phép người dùng chọn các bộ phận liên quan để tìm hiểu.
+Dựng mô hình 3D chiếc DeLorean trong Back to the Future với thân xe bằng thép không gỉ xước, cửa cánh chim và các chi tiết của cỗ máy thời gian. Prompt sử dụng các tệp quy tắc từ kho Blender Autopilot được liên kết.
 
 **Prompt**
 
 ```text
-Tạo một mô hình 3D tương tác dành cho giáo dục, minh họa cách công nghệ DNA CRISPR hoạt động. Bạn có thể chọn bất kỳ công nghệ nào, miễn là mô hình rõ ràng, dễ theo dõi và có một mạch DNA; người dùng có thể xem toàn bộ quy trình chỉnh sửa gen, hiểu từng thành phần là gì, chọn bất kỳ bộ phận liên quan nào và tìm hiểu về bộ phận đó.
+Dựng cỗ máy thời gian DeLorean DMC-12 trong Back to the Future (1985) theo diện mạo trong phần phim đầu tiên: thân xe bằng thép không gỉ xước, cửa cánh chim, các mạch thời gian và cuộn dây ở phía sau, dây cáp và khe thông gió, cùng Mr. Fusion trên nắp khoang sau. Mô hình phải lập tức được nhận ra khi nhìn từ góc 3/4 phía trước.
+
+Tuân thủ chính xác tệp quy tắc trong thư mục này (CLAUDE.md / AGENTS.md).
 ```
 
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/interactive-crispr-dna-3d-visualization) · [Bài đăng gốc](https://x.com/AlejandroRomaan/status/2104605522640970208) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2104613125093998674"></a>
-
-### Chuyến du ngoạn bằng thuyền trong rừng rậm dưới ánh trăng tương tác
-
-[Fazley](https://x.com/itsfazley) · 2026-09-28
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/moonlit-jungle-boat-ride-threejs-scene"><img src="../assets/previews/56d9ffba8a2359b42f24dc04f30b499e0cf7978bfdf55eae0aa43f35e533979c.jpg" width="840" loading="lazy" alt="Chuyến du ngoạn bằng thuyền trong rừng rậm dưới ánh trăng tương tác"></a>
-
-Trải nghiệm chèo thuyền Three.js toàn màn hình, thích ứng trên một tuyến đường thủy hẹp xuyên qua rừng rậm. Người chơi điều khiển một chiếc thuyền chèo gỗ trống bằng bàn phím hoặc thao tác chạm, với mặt nước chuyển động, hiệu ứng vệt sóng, ánh trăng phản chiếu, âm thanh môi trường và các tùy chọn chuyển đổi giữa đêm trăng, bình minh và mưa.
-
-**Prompt**
-
-```text
-Xây dựng trải nghiệm chèo thuyền Three.js toàn màn hình, thích ứng trên một tuyến đường thủy hẹp xuyên qua rừng rậm. Sử dụng camera góc nhìn người thứ ba bám theo một chiếc thuyền chèo gỗ trống có mũi nhọn, mạn thuyền rộng, đuôi thuyền phẳng, sàn và ghế có thể nhìn thấy, không có mái chèo, khoang bên trong khô ráo, thân thuyền hơi chìm trong nước. Cho phép người dùng điều khiển bằng phím WASD hoặc phím mũi tên, cũng như thao tác chạm. Tạo khung cảnh về đêm huyền bí: cây cối màu xanh đậm dày đặc, đa dạng và chân thực ở cả hai bờ, gió nhẹ, trăng tròn chi tiết và ánh trăng đứt quãng phản chiếu trên mặt nước chuyển động. Tạo sóng chuyển động thuyết phục, hình ảnh phản chiếu méo nhẹ của thuyền và cây cối, cùng vệt sóng bám theo đường đi của thuyền rồi tan dần tự nhiên, không dùng các vệt phát sáng cố định hay đường viền hình tròn cứng. Thêm tùy chọn thời tiết giữa đêm trăng, bình minh ấm áp và mưa âm u; ở chế độ mưa, hiển thị các hạt mưa rơi và những gợn sóng va chạm nhỏ, tồn tại trong thời gian ngắn, có hình dạng bị chi phối bởi sóng nước. Thêm âm thanh môi trường tùy chọn, tinh tế, gồm tiếng nước, rừng rậm và mưa. Giữ giao diện tối giản. Kiểm tra hình ảnh, thao tác điều khiển, âm thanh, bộ đếm và cả ba chế độ thời tiết trên máy tính lẫn thiết bị di động.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/moonlit-jungle-boat-ride-threejs-scene) · [Bài đăng gốc](https://x.com/itsfazley/status/2104613128017522813) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2104654448878387313"></a>
-
-### Xe thể thao biến hình với chế độ X-quang bung tách
-
-[Marcel](https://x.com/marcthecreatorr) · 2026-09-28
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/transforming-sports-car-robot-exploded-view"><img src="../assets/previews/487b700ccd9ea1cc1b22eefe925d0ca7231c3c4ba70772a05a71cd21dcce91ea.jpg" width="840" loading="lazy" alt="Xe thể thao biến hình với chế độ X-quang bung tách"></a>
-
-Prompt one-shot do Marcel cung cấp để so sánh GPT-6 Astra và Sonnet 5.5. Prompt yêu cầu một mẫu xe thể thao chi tiết, có tính tương tác, biến hình thành robot hình người và bao gồm chế độ X-quang cùng chế độ bung tách.
-
-**Prompt**
-
-```text
-Tạo một mẫu xe thể thao chi tiết có thể biến hình thành robot hình người, với chế độ X-quang và chế độ bung tách tương tác
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/transforming-sports-car-robot-exploded-view) · [Bài đăng gốc](https://x.com/marcthecreatorr/status/2104654448878387313) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2104841727496323479"></a>
-
-### Mắt người 3D độ chi tiết cao
-
-[Simonas](https://x.com/SimonasLTU1) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2104841727496323479"><img src="../assets/previews/8502c6ae82a02cae03c639bd0f95cd45392652b2fec20853d84a15e91abebafa.jpg" width="840" loading="lazy" alt="Mắt người 3D độ chi tiết cao"></a>
-
-Tạo một tệp HTML/CSS/JS Three.js chạy cục bộ, chứa mô hình mắt người 3D độ chi tiết cao được dựng hoàn toàn từ đầu với diện mạo chân thực như ảnh chụp macro.
-
-**Prompt**
-
-```text
-Tạo một tệp HTML/CSS/JS chạy cục bộ bằng Three.js. Dựng mô hình mắt người 3D độ chi tiết cao, có vẻ ngoài chân thực như ảnh macro chụp mắt thật. Mọi thành phần phải được tạo hoàn toàn từ đầu.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2104841727496323479) · [Bài đăng gốc](https://x.com/SimonasLTU1/status/2104841727496323479) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2105009377002299711"></a>
-
-### Thời gian, được tháo rời.
-
-[Paruchh](https://x.com/theparuchh) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2105009377002299711"><img src="../assets/previews/ee95289365fb612e7b8bde2276b5c0744017b3bbe013b46a856b00cb4abd9ca2.jpg" width="840" loading="lazy" alt="Thời gian, được tháo rời."></a>
-
-Tạo một chiếc đồng hồ cơ 3D tương tác tự chứa, chạy bằng WebGPU và WGSL. Calibre 01 lên cót tay, không thương hiệu, sử dụng bộ máy Swiss lever được đặc tả chính xác về cơ khí, hiển thị mức dự trữ năng lượng theo thời gian thực, hỗ trợ tương tác lên dây và chế độ bung tách bảy giai đoạn điều khiển bằng thao tác cuộn — đồng hồ vẫn tiếp tục chạy khi đã tháo rời. Trải nghiệm bao gồm kiểm tra từng linh kiện, điều khiển camera, các preset vỏ vàng, kiểm định kỹ thuật và giao diện biên tập lấy cảm hứng từ nhiếp ảnh macro.
-
-**Prompt**
-
-```text
-Xây dựng "Time, Undone." — một tệp HTML tự chứa duy nhất (nhúng JS và CSS), chạy một chiếc đồng hồ cơ 3D tương tác thực sự bằng WebGPU + WGSL. Đồng hồ tự bung tách khi người dùng cuộn trang nhưng vẫn tiếp tục chạy. Không dùng thư viện engine 3D; toàn bộ hình học được tạo bằng mã. Đây là số 01 trong một series về những vật thể ai cũng từng thấy từ bên ngoài nhưng gần như chưa ai thấy bên trong.
-VẬT THỂ
-Một chiếc đồng hồ cơ lên cót tay nguyên bản, không thương hiệu, trong vỏ tròn 40 mm, với bộ máy Swiss lever cổ điển có đường kính khoảng 30 mm.
-Bố cục: kim giờ và kim phút ở trung tâm; mặt số phụ chỉ giây nhỏ tại vị trí 6 giờ; núm chỉnh giờ tại vị trí 3 giờ.
-Mặt số: màu bạc opaline với họa tiết guilloché tỏa tia mảnh, cọc số nổi đánh bóng, kim dauphine và vạch phút kiểu đường sắt.
-Vỏ: kính sapphire phía trước và nắp đáy lộ máy để có thể quan sát bộ máy từ mặt sau.
-Không sử dụng tên thương hiệu, logo hay tên calibre có thật ở bất kỳ đâu. Gọi sản phẩm là "Calibre 01".
-CƠ CẤU (phải chính xác về mặt cơ khí, không chỉ mang tính trang trí)
-Tần số dao động 28.800 vph (bánh xe cân bằng 4 Hz).
-Xây dựng một train bánh răng thực với số răng nhất quán:thùng cót 96 răng → pinion bánh trung tâm 12 răng; bánh trung tâm quay một vòng mỗi giờ và mang kim phút;
-bánh trung tâm 80 răng → pinion bánh thứ ba 10 răng;
-bánh thứ ba 75 răng → pinion bánh thứ tư 10 răng; bánh thứ tư quay một vòng mỗi phút và mang kim giây nhỏ;
-bánh thứ tư 84 răng → pinion bánh thoát 7 răng;
-bánh thoát 20 răng, quay một vòng mỗi 5 giây.
-
-Bộ truyền dưới mặt số: pinion trung tâm 12 răng → bánh phút 36 răng; pinion phút 10 răng → bánh giờ 40 răng (tỷ số 12:1).
-Bộ lên cót: núm chỉnh giờ, trục núm, bánh cót, bánh cóc, cò hãm và lò xo.
-Bộ thoát: bánh thoát, càng gạt với hai ngựa ruby và chốt chặn, bánh xe cân bằng với dây tóc và con lăn truyền lực.
-Kết cấu: bản máy, cầu thùng cót, cầu train, cầu giữ bánh cân bằng, ổ chân kính ruby và vít nung xanh.
-Bánh răng: biên dạng răng cycloidal kiểu đồng hồ, các nan bánh đan chéo, pinion có cánh răng, trục và đầu trục. Khoảng cách tâm được tính từ một module chung để mọi cặp bánh răng ăn khớp chính xác và nhìn thấy rõ khi lắp ráp.
-Chuyển động được điều khiển từ MỘT đồng hồ chủ: bánh xe cân bằng dao động theo θ(t) = A·sin(2π·4·t), với biên độ A khoảng 270° khi đầy cót;
-ở mỗi nhịp, càng gạt bật qua lại giữa các chốt chặn, bánh thoát tiến nửa răng trong một xung lực ngắn có giảm tốc êm, rồi khóa lại;
-mọi bánh còn lại nhích đúng theo tỷ số truyền của bánh thoát;
-kim giây nhảy 8 lần mỗi giây; kim phút và kim giờ chuyển động theo train.
-Khi tải trang, đặt kim theo giờ địa phương của người xem.
-
-Năng lượng: mức dự trữ khoảng 44 giờ, giảm theo thời gian thực. Biên độ giảm từ 290° xuống 180° khi cót cạn; ở mức 0, đồng hồ dừng và bánh cân bằng lắng dần thay vì đứng khựng.
-Lên cót sẽ tăng mức dự trữ, đi kèm chuyển động nhìn thấy được của bánh cóc và cò hãm cùng âm thanh click nhẹ (Web Audio, tắt tiếng cho đến lần tương tác đầu tiên của người dùng).
-
-Cơ cấu tiếp tục chạy ở mọi trạng thái bung tách: bánh răng quay giữa không trung, bánh cân bằng vẫn dao động và kim giây vẫn nhảy.
-BUNG TÁCH (điều khiển bằng thao tác cuộn, có các điểm dừng)
-Thao tác cuộn trang được ánh xạ thành giá trị tiến độ từ 0 đến 1, chia thành bảy chương. Mỗi chương chuyển êm vào một "điểm dừng" ổn định, tại đó thao tác cuộn tạm thời lắng lại (snap nhẹ, tuyệt đối không khóa cứng). Camera di chuyển mượt giữa các chương.
-Các chương:
-I. Vỏ: góc nhìn 3/4 phía trước, đồng hồ đang lắp ráp.
-II. Mặt số: kính và vành bezel nâng ra; kim và mặt số nâng lên.
-III. Bộ truyền: các bánh dưới mặt số tách rời.
-IV. Các cầu: đồng hồ lật lại để lộ mặt sau; nắp đáy nâng lên; các cầu và cầu giữ bánh cân bằng nâng lên, cùng các vít lơ lửng ngay phía trên lỗ vít.
-V. Train bánh răng: thùng cót, bánh trung tâm, bánh thứ ba và bánh thứ tư tản lên trên dọc theo trục riêng, như một bản vẽ kỹ thuật.
-VI. Bộ thoát: bánh thoát, càng gạt và bánh cân bằng tách ra thêm một khoảng, camera tiến gần.
-VII. Trái tim: góc nhìn macro vào bánh cân bằng và dây tóc đang dao động, với toàn bộ cột linh kiện bung tách ở phía sau.
-Mỗi linh kiện di chuyển theo một trục rõ ràng, chủ yếu là trục riêng của nó hoặc thẳng đứng lên khỏi bản máy. Các linh kiện thuộc cùng một cụm vẫn đi cùng nhau. Không linh kiện nào giao cắt trong quá trình bung tách và không linh kiện nào ra khỏi khung hình.
-Các đường dẫn mảnh dạng hairline, có nhãn viết hoa nhỏ và đầu chặn nhỏ, xuất hiện cho những linh kiện chính tại mỗi điểm dừng rồi mờ đi khi chuyển điểm dừng.
-INTERACTION
-Thao tác cuộn (con lăn, trackpad, vuốt cảm ứng) điều khiển quá trình bung tách.
-Kéo trên vùng trống để xoay đồng hồ trong giới hạn cho phép; khi thả, đồng hồ chuyển êm về vị trí ban đầu.
-Di chuột lên một linh kiện sẽ viền sáng nhẹ và hiển thị tên linh kiện.
-Nhấp vào một linh kiện:linh kiện đó được làm nổi bật, các linh kiện khác giảm sáng còn khoảng 35% và camera chuyển êm để lấy trọn linh kiện;
-một thẻ thông tin mở bên cạnh, nối với linh kiện bằng đường dẫn hairline. Thẻ hiển thị: tên; vai trò trong một hoặc hai câu dễ hiểu; một thông tin chính xác (ví dụ: "Bánh thoát · 20 răng · một vòng mỗi 5 giây"); và một giá trị trực tiếp (tốc độ, góc hiện tại hoặc tổng số nhịp đã thực hiện).
-Nhấn Esc, nút đóng hoặc nhấp vào vùng trống để quay lại.
-
-Kéo núm chỉnh giờ theo chiều ngang để lên cót (cảm giác như cơ cấu bánh cóc), khi núm đang hiển thị.
-Bắt sự kiện con trỏ, chuột và cảm ứng. Chọn đối tượng bằng một lượt render object-ID hoặc phép kiểm tra tia chính xác; không dùng hình cầu bao quanh gần đúng.
-KẾT XUẤT (kim loại chân thực, cảm giác nhiếp ảnh macro — không hoạt hình)
-Vật liệu PBR, cùng môi trường studio tạo theo quy trình (hộp softbox lớn, đèn dải và nguồn sáng bù ấm, mờ) để tạo phản xạ.
-Bề mặt hoàn thiện:các sọc Côtes de Genève trên cầu (specular chải bất đẳng hướng, căn theo hướng sọc);
-perlage (vân tròn) trên bản máy;
-các cạnh vát đánh bóng gương (anglage) bắt sáng mạnh ở mép;
-vít và kim nung xanh bằng hiệu ứng màng mỏng;
-chân kính ruby đỏ trong mờ với ánh lấp lánh bên trong;
-các linh kiện thép mạ rhodium;
-kính sapphire với phản xạ xanh lam tím nhạt và độ dày nhẹ ở cạnh.
-
-Vỏ sử dụng màu vàng đã chọn.
-Điểm nhấn: bloom có kiểm soát chỉ trên vùng specular nổi bật; các tia lấp lánh nhỏ trên chân kính và cạnh đánh bóng xuất hiện khi ánh sáng hoặc đồng hồ chuyển động. Sang trọng, không lấp lánh quá mức.
-Bóng tiếp xúc mềm, ambient occlusion nhẹ và độ sâu trường ảnh tinh tế bám theo linh kiện đang lấy nét.
-Tone mapping kiểu phim, không làm cháy vùng sáng; 4x MSAA hoặc tương đương.
-Nền: trắng sứ nhạt với vignette mềm, như một studio chụp ảnh liền mạch. Không ngả vàng, không màu kem.
-GIAO DIỆN (quý phái, mang tính biên tập, nhiều khoảng trắng)
-Phông chữ: "Bodoni Moda" cho tiêu đề và chữ số, "Jost" cho văn bản giao diện (Google Fonts, có font serif và sans-serif dự phòng). Nhãn viết hoa nhỏ với tracking 0.16em; chữ số dạng bảng.
-Màu sắc:màu mực #1B1A17 trên nền sứ;
-đường hairline 1px ở mức 15% màu mực;
-màu nhấn theo màu vàng đã chọn.
-
-Không dùng gradient trên thành phần giao diện, không đổ bóng nặng, không emoji.
-Góc trên bên trái: kicker "OBJECTS, OPENED / NO. 01";
-tiêu đề Bodoni lớn trên hai dòng, "Time," / "Undone.";
-ba dòng chú thích in nghiêng bằng Bodoni: "Lên cót bằng tay." "Bung tách bằng thao tác cuộn." "Không gì bị che giấu."
-
-Góc trên bên phải: trạng thái "WEBGPU · LIVE" kèm một chấm nhỏ.
-Cạnh trái, căn giữa theo chiều dọc: mục lục chương "I. Vỏ", "II. Mặt số", "III. Bộ truyền", "IV. Các cầu", "V. Train bánh răng", "VI. Bộ thoát", "VII. Trái tim". Chương hiện tại được làm nổi bật bằng một đường tiến độ hairline; nhấp vào chương để cuộn đến chương đó.
-
-Panel bên phải "BỘ MÁY":ba preset vỏ: Vàng trắng, Vàng vàng, Vàng hồng, kèm các ô màu kim loại nhỏ;
-các chỉ số trực tiếp: Tần số dao động "28.800 vph", Mức dự trữ năng lượng (giờ, kèm thanh mảnh), Biên độ (°), Số nhịp kể từ khi mở;
-các nút "Lên cót" và "Đặt theo giờ địa phương";
-các checkbox "¼ tốc độ" và "Theo dõi dòng năng lượng". Tính năng theo dõi dòng năng lượng tạo một vệt sáng chậm chạy dọc theo đường truyền năng lượng: dây cót chính → thùng cót → bánh trung tâm → bánh thứ ba → bánh thứ tư → bánh thoát → càng gạt → bánh cân bằng, trong đó mỗi linh kiện phát sáng khi vệt sáng đi qua;
-một nút Tạm dừng/Tiếp tục.
-
-Gợi ý ở góc dưới bên trái: "Cuộn để tháo rời. Nhấp vào bất kỳ linh kiện nào để khám phá. Kéo để xoay."
-Góc dưới bên phải: mục "Cách hoạt động" có thể thu gọn, giải thích ngắn gọn và chính xác về train bánh răng, bộ thoát, bánh cân bằng và mức dự trữ năng lượng, cùng một ghi chú ngắn về cách trang này kết xuất chúng.
-Trên thiết bị di động: canvas chiếm khoảng 65% phía trên màn hình và mục lục chương chuyển thành một hàng ngang gồm các chữ số La Mã. Panel nằm bên dưới; thẻ linh kiện chuyển thành bottom sheet. Không thành phần nào che khuất đồng hồ.
-ENGINEERING
-Tạo toàn bộ hình học một lần khi khởi động. Dùng instancing cho các linh kiện lặp lại (vít, chân kính và răng khi phù hợp). Mỗi frame chỉ cập nhật transform; không biên dịch shader hoặc xây dựng lại buffer trong lúc tương tác.
-Thời gian animation lấy từ một đồng hồ duy nhất, có hệ số tốc độ ¼. Tạm dừng sẽ đóng băng cơ cấu, không phải giao diện.
-Tôn trọng prefers-reduced-motion: chuyển chương tức thì, không bay camera, không animation lấp lánh.
-Nếu không có WebGPU, hiển thị lời giải thích rõ ràng và được thiết kế chỉn chu. Không dùng trình kết xuất fallback giả.
-Xử lý mất thiết bị. Giới hạn pixel ratio ở mức 2. Hướng đến 60 fps trên laptop và trải nghiệm mượt trên điện thoại đời mới.
-KIỂM ĐỊNH TRƯỚC KHI BÀN GIAO
-Trong mã, assert các tỷ số truyền: kim giây quay một vòng mỗi 60 giây, kim phút một vòng mỗi 3600 giây, kim giờ một vòng mỗi 12 giờ và bánh thoát một vòng mỗi 5 giây. Ghi kết quả kiểm tra vào console.
-Mọi cặp bánh răng ăn khớp đều phải có khoảng cách tâm chính xác và nhìn thấy rõ trạng thái ăn khớp khi lắp ráp.
-Không linh kiện nào giao cắt với linh kiện khác ở bất kỳ mức tiến độ bung tách nào; không xảy ra z-fighting.
-Các điểm dừng khi cuộn, chuyển chương, chọn linh kiện, thẻ thông tin, lên cót, preset, theo dõi dòng năng lượng, tạm dừng, tốc độ ¼ và bố cục di động đều phải hoạt động.
-Nội dung thẻ phải chính xác về mặt thuật ngữ và cơ chế đồng hồ.
-Không có lỗi trong console.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2105009377002299711) · [Bài đăng gốc](https://x.com/theparuchh/status/2105009470292013286) · [Về danh sách ví dụ](#all-prompts)
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/delorean-time-machine-blender-model) · [Bài đăng gốc](https://x.com/noclipepe/status/2126388488790856080) · [Mã nguồn](https://github.com/noclipepe/blender-ai-autopilot) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
@@ -3997,6 +3783,177 @@ Thủy phi cơ siêu chân thực bay qua đảo Bora Bora, hạ cánh trên m�
 
 ---
 
+<a id="2126071232265417076"></a>
+
+### Cửa hàng ramune phong cách voxel ở thị trấn Nhật Bản
+
+[VETRA](https://x.com/0X_Vetra) · 2026-11-26
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/voxel-ramune-shop-japanese-town"><img src="../assets/previews/8128ea0bf1546e27a25b710f66526cb5d778ba71043415125b738aeb3e240fc8.jpg" width="840" loading="lazy" alt="Cửa hàng ramune phong cách voxel ở thị trấn Nhật Bản"></a>
+
+Tạo một cửa hàng ramune nhỏ theo phong cách voxel ở thị trấn Nhật Bản, đặt trên bệ đá. Tác giả cho biết đây là prompt duy nhất được dùng để dựng và so sánh cảnh 3D trong Blender với GPT-6 Astra và GPT-6.2 Astra.
+
+**Prompt**
+
+```text
+một cửa hàng ramune nhỏ ở thị trấn Nhật Bản, phong cách voxel, đặt trên bệ đá
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/voxel-ramune-shop-japanese-town) · [Bài đăng gốc](https://x.com/0X_Vetra/status/2126071232265417076) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2126237466911027700"></a>
+
+### Bách khoa toàn thư 3D tương tác về virus ở người
+
+[m0h](https://x.com/exploraX_) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/human-viruses-interactive-3d-atlas"><img src="../assets/previews/9a4b6751442221458d07f9df1cc95e2f44f2a51c2ea9d5b0c81169e47df9cf3e.jpg" width="840" loading="lazy" alt="Bách khoa toàn thư 3D tương tác về virus ở người"></a>
+
+Xây dựng và xuất bản một bách khoa toàn thư dạng cẩm nang thực địa khoa học về mười loại virus ở người, với các mô hình cắt lớp Three.js tương tác, chú thích giải phẫu, thông tin về bệnh và nguồn từ các cơ quan y tế công cộng. Prompt cũng yêu cầu một video ngắn ghi lại phần hướng dẫn sử dụng.
+
+**Prompt**
+
+```text
+Xây dựng và xuất bản Microscopic Viruses, một bách khoa toàn thư 3D tương tác về mười loại virus ở người. Sử dụng kỹ năng Inkworks từ Moh4696/inkworks-skill làm mẫu. Dùng https://t.co/9Jz1W7uLZb làm tham chiếu về hình ảnh và tương tác.
+
+THIẾT KẾ HÌNH ẢNH
+
+Thiết kế trang web theo phong cách cẩm nang thực địa khoa học minh họa. Sử dụng nền giấy trắng ngà ấm, lưới phác thảo mảnh, các đường kẻ màu mực, tiêu đề serif cỡ lớn và điểm nhấn đỏ gạch trầm. Dành phần lớn không gian cho mô hình 3D cắt lớp. Trên máy tính, đặt danh mục mẫu vật bên trái, mô hình ở giữa và bảng thuyết minh bên phải. Trên điện thoại, đặt bộ chọn mẫu vật phía trên khung xem và tên đầy đủ của các bộ phận ngay bên dưới.
+
+MƯỜI LOẠI VIRUS
+
+Bao gồm SARS-CoV-2, virus Ebola, virus cúm A, virus dại, virus dengue, virus sởi, adenovirus ở người, norovirus, rotavirus A và virus viêm gan B. Tạo cho mỗi loại một hình dáng tổng thể và cấu trúc bên trong dễ nhận biết. Làm nổi bật ngay từ cái nhìn đầu tiên sự khác biệt giữa sợi cong của Ebola, hình dạng đầu đạn của virus dại, vỏ đa diện của adenovirus và các lớp đồng tâm của rotavirus. Sử dụng hình học sơ đồ và ghi rõ rằng các mô hình chỉ mang tính minh họa.
+
+GIẢI PHẪU TƯƠNG TÁC
+
+Tạo các mô hình Three.js thực sự với thao tác kéo để xoay quanh, thu phóng, đặt lại và các nút bật/tắt cho chế độ cắt lớp, nhãn và xoay. Mở mỗi mẫu vật ở chế độ cắt lớp, hiển thị rõ các cấu trúc chính.
+
+Thêm cho mỗi mô hình ba hoặc bốn chú thích được đánh số. Mỗi đường dẫn chú thích phải kết thúc trên bề mặt đang hiển thị của cấu trúc được gọi tên và cập nhật theo chuyển động của camera. Ẩn điểm đánh dấu trên mô hình khi cấu trúc tương ứng bị che khuất. Khi chọn một điểm đánh dấu hoặc dòng tương ứng, hãy làm nổi bật bộ phận đó trong không gian 3D và giải thích chức năng của nó bằng ngôn ngữ dễ hiểu. Trên điện thoại, ghép số trên điểm đánh dấu với tên đầy đủ có thể chạm vào bên dưới mô hình.
+
+BỆNH VÀ TRIỆU CHỨNG
+
+Thêm cho mỗi mẫu vật một tab Giải phẫu và một tab Bệnh & Triệu chứng. Phân biệt tên virus với bệnh do virus đó gây ra, chẳng hạn SARS-CoV-2 và COVID-19. Tóm tắt các triệu chứng thường gặp và biến chứng có thể xảy ra, đồng thời liên kết đến nguồn của WHO hoặc CDC cho từng mục.
+
+XUẤT BẢN VÀ GHI HÌNH
+
+Xuất bản trang web hoàn chỉnh qua GitHub Pages bằng một kho lưu trữ riêng. Hỗ trợ liên kết trực tiếp đến từng mẫu vật và kiểm tra để bảo đảm cả mười mô hình, nhãn và bảng thông tin bệnh đều hoạt động trên trang web công khai.
+
+Ghi một video MP4 không có âm thanh, độ phân giải 1080p, 30 fps, dài dưới 60 giây để đăng lên X. Bắt đầu bằng mô hình cắt lớp SARS-CoV-2, trình diễn thao tác xoay quanh và bật/tắt phần vỏ ngoài, sau đó lần lượt xem cả mười mẫu vật. Chọn ít nhất một cấu trúc có nhãn trên mỗi mô hình và mở một vài bảng thông tin bệnh. Giữ con trỏ luôn hiển thị và dành đủ thời gian để đọc tên từng mẫu vật cũng như nhãn được chọn.
+
+Bàn giao URL của trang web công khai, URL của kho lưu trữ GitHub và tệp MP4 cuối cùng.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/human-viruses-interactive-3d-atlas) · [Bài đăng gốc](https://x.com/exploraX_/status/2126237553451847738) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2126446209195782182"></a>
+
+### Mô hình súng lục trang trí chất lượng AAA dựng trong Blender từ ảnh tham chiếu góc nhìn bên
+
+[Max](https://x.com/maxt3chno) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/ornate-pistol-blender-model"><img src="../assets/previews/815a87ea3465bcf11e4e45998110aae15e7f80c8463a57e81ac0d254797fac8d.jpg" width="840" loading="lazy" alt="Mô hình súng lục trang trí chất lượng AAA dựng trong Blender từ ảnh tham chiếu góc nhìn bên"></a>
+
+Tạo một đạo cụ game 3D tĩnh, nguyên bản trong Blender từ đầu: súng lục trang trí với dáng tổng thể khớp ảnh, phù điêu đại bàng tùy chỉnh, dải băng, các ngôi sao, họa tiết trang trí trên tay cầm, vật liệu kim loại cũ và tay cầm có kết cấu bề mặt. Prompt yêu cầu hình học kín có thể chỉnh sửa, ưu tiên vật liệu dựng theo quy trình khi có thể, các bản render chính diện trực giao và phối cảnh ba phần tư, kiểm tra chồng ảnh tham chiếu, đồng thời bàn giao tệp .blend có thể chỉnh sửa.
+
+**Prompt**
+
+```text
+Sử dụng Blender MCP để dựng một đạo cụ game 3D nguyên bản, chất lượng AAA từ đầu, khớp với ảnh bên đính kèm sát nhất có thể. Làm việc trực tiếp trong Blender và bàn giao cảnh hoàn chỉnh. Đây là một đạo cụ kỹ thuật số tĩnh, không có chức năng, dùng để render cận cảnh. Chỉ dựng phần bề mặt ngoài nhìn thấy, với hình học đặc chắc, kín và không có cơ cấu bên trong.
+
+Ảnh tham chiếu:
+Hãy dùng ảnh làm chuẩn trực quan chính. Khớp dáng tổng thể, vị trí họa tiết và lớp hoàn thiện cụ thể này, kể cả khi chúng khác với một khẩu súng dùng trong sản xuất quen thuộc. Ảnh tham chiếu chỉ thể hiện một mặt. Hãy dùng phán đoán nghệ thuật để xử lý chiều sâu và các bề mặt khuất, đồng thời giữ chúng nhất quán với thiết kế nhìn thấy.
+
+1. Xác lập dáng tổng thể
+
+Nạp ảnh tham chiếu làm hướng dẫn căn theo camera và thiết lập camera trực giao với nòng súng hướng sang phải. Khóa camera khi khung hình đã khớp. Vẽ theo đường bao ngoài và khoảng rỗng bên trong vành bảo vệ cò. Đặc biệt chú ý đến thân trên dài, gần như nằm ngang, mặt trước nghiêng, phần nhô phía sau vuốt cong, độ nghiêng ngả về sau của tay cầm và gờ bậc mỏng ở chân tay cầm. Kiểm tra dáng tổng thể với ảnh tham chiếu trước khi dành thời gian cho chi tiết. Chỉ giới hạn nền caro trong ảnh tham chiếu.
+
+2. Dựng hình khối ba chiều
+
+Tự tạo toàn bộ hình học trong Blender. Không nhập, tải xuống hoặc kitbash các mô hình, bản quét, bộ phận vũ khí hay lưới trang trí có sẵn. Sử dụng các mặt cắt có chủ đích để tạo sống bo tròn phía trên, các mảng phẳng rộng ở hai bên, các panel lõm và tay cầm thuôn. Tạo vành bảo vệ cò với mặt cắt thay đổi, chuyển tiếp tự nhiên vào thân súng. Dựng dáng các thước ngắm nhìn thấy, rãnh chống trượt chéo phía sau, các rãnh ngắn hơn phía trước, chi tiết điều khiển bên ngoài, đầu vít và các panel tay cầm âm vào bề mặt. Khớp vị trí và khoảng cách của chúng với ảnh.
+
+Sử dụng độ rộng bevel phù hợp với từng chi tiết. Các cạnh kim loại rộng cần bắt được một dải sáng liên tục, trong khi đường ráp panel và mép khắc phải vẫn sắc nét. Kiểm tra mô hình từ cả hai góc nhìn ba phần tư dưới ánh sáng studio di chuyển. Sửa hiện tượng móp, vùng sáng không đều và các chuyển tiếp trông phẳng trước khi thêm dấu hiệu hao mòn.
+
+3. Tự dựng họa tiết trang trí
+
+Đại bàng là điểm nhấn chính. Khớp vị trí của nó trên panel bên phía trước, đầu hướng sang trái, độ vút lên của cánh và các lớp lông xếp thành hàng. Tự tạo đường bao và các nhóm lông chính bằng curve hoặc mesh. Tạo phù điêu nông để các mép trên bắt sáng và các rãnh giữa những nhóm lông giữ được bóng. Dựng lại dải băng uốn lượn bên dưới đại bàng, các cuộn xoắn ở hai đầu, cùng những ngôi sao phía trên và bên cạnh cánh. Khớp bố cục trong ảnh, bao gồm cả tính bất đối xứng.
+
+Trên panel màu đen của tay cầm, tạo viền lõm, họa tiết chấm dày đặc không đều và họa tiết cuộn lớn bao quanh hai đầu vít nhìn thấy. Giữ họa tiết chấm nhỏ và thấp hơn các đường trang trí để hoa văn vẫn dễ nhận biết. Ảnh tham chiếu chỉ là hướng dẫn dựng hình. Không chiếu ảnh lên mesh và không dùng ảnh làm kết cấu bề mặt hoàn thiện.
+
+4. Khớp vật liệu
+
+Tái tạo thân trên màu bạc xám cũ, thân súng bằng gunmetal ấm hơn một chút, các chi tiết phần cứng tối màu và tay cầm gần như đen có kết cấu bề mặt. Dựng lớp hoàn thiện theo từng lớp. Sử dụng biến thiên độ nhám trên diện rộng cho bề mặt kim loại, các vết xước mảnh có hướng để tạo hiệu ứng chải và một số ít vết xước do hao mòn. Tập trung vùng bắt sáng bóng trên các sống và góc lộ ra ngoài. Giữ các mảng phẳng bên hông ít chi tiết hơn để hình đại bàng vẫn rõ ràng.
+
+Ưu tiên vật liệu Blender nguyên bản dựng theo quy trình. Nếu bắt buộc phải dùng kết cấu bên ngoài, chỉ sử dụng ảnh raster từ nhà phát hành gốc có giấy phép CC0 rõ ràng. Ghi lại URL nguồn và giấy phép trong một text block của Blender. Bỏ qua mọi tài sản không thể xác minh giấy phép. Không tải xuống hoặc thực thi script, trình cài đặt, add-on hay gói tài sản của bên thứ ba.
+
+5. Kiểm tra và bàn giao
+
+Lưu tệp .blend có thể chỉnh sửa với các object, vật liệu, camera và collection được đặt tên. Giữ các curve hoặc mesh nguồn của họa tiết tùy chỉnh ở trạng thái có thể chỉnh sửa. Đóng gói mọi kết cấu bên ngoài đã được phê duyệt vào tệp.
+
+Render một góc nhìn bên trực giao khớp ảnh, một góc nhìn trước ba phần tư và một ảnh cận cảnh đại bàng cùng họa tiết trang trí trên tay cầm. Sử dụng ánh sáng studio trung tính với vùng phản chiếu dài, mềm trên phần kim loại phía trên để dễ đánh giá độ cong bề mặt. Chồng ảnh render góc nhìn bên lên ảnh tham chiếu với độ mờ một phần. Kiểm tra biên dạng trước, phần nhô phía sau, góc tay cầm, khoảng rỗng của vành bảo vệ cò và vị trí đại bàng. Sửa các điểm lệch nhìn thấy được rồi render lại.
+
+Cuối cùng, báo cáo đường dẫn đến các tệp đã lưu và nêu ngắn gọn những chi tiết khuất nào đã được suy ra từ góc nhìn tham chiếu duy nhất.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/ornate-pistol-blender-model) · [Bài đăng gốc](https://x.com/maxt3chno/status/2126446209195782182) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2126448267030630619"></a>
+
+### Mô phỏng lốc xoáy hình nêm tương tác trên đường cao tốc vùng nông thôn
+
+[Tony Simons](https://x.com/tonysimons) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/wedge-tornado-interactive-storm-simulation"><img src="../assets/previews/2f82a1f84394bd53ba888092d11586a55a9c17e55767c40787ebb3372f2c5129.jpg" width="840" loading="lazy" alt="Mô phỏng lốc xoáy hình nêm tương tác trên đường cao tốc vùng nông thôn"></a>
+
+Tạo trải nghiệm lốc xoáy chân thực như ảnh và có tính tương tác trong một tệp HTML độc lập. Prompt mô tả một cơn bão ngày càng dữ dội, các hiệu ứng khí quyển và môi trường được mô phỏng, cùng khả năng quan sát 360 độ bằng thao tác chuột hoặc cảm ứng.
+
+**Prompt**
+
+```text
+Tạo trải nghiệm tương tác chân thực như ảnh, trong đó người xem đứng trên một tuyến đường cao tốc vùng nông thôn khi một lốc xoáy hình nêm khổng lồ tiến đến từ phía bên kia đồng bằng.
+
+Dựng toàn bộ môi trường bằng mã trong một tệp HTML độc lập duy nhất, không sử dụng tài nguyên bên ngoài. Mô phỏng các đám mây siêu tế bào xoay chuyển, phễu ngưng tụ biến đổi linh hoạt, mảnh vỡ bị cuốn bay, cây cối oằn mình, mưa quất ngang, tia chớp, chớp sáng từ lưới điện và tầm nhìn khí quyển thay đổi.
+
+Cho phép người xem tự do quan sát theo mọi hướng 360 độ và phóng to bằng thao tác chuột hoặc cảm ứng. Khi lốc xoáy đến gần, hãy khiến môi trường ngày càng dữ dội hơn.
+
+Render, kiểm tra và liên tục cải thiện các hiệu ứng thể tích, vật lý hạt, ánh sáng khí quyển và phản ứng của môi trường cho đến khi trải nghiệm trở nên chân thực đến mức đáng sợ.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/wedge-tornado-interactive-storm-simulation) · [Bài đăng gốc](https://x.com/tonysimons/status/2126448267030630619) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2126499811457130946"></a>
+
+### Quả địa cầu 3D tương tác với các điểm đánh dấu vị trí
+
+[Barney](https://x.com/Barneyishere175) · 2026-11-28
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-globe-location-markers"><img src="../assets/previews/0ddb3d5619a538db8d88c8b7d619c31f0a6f580322a52f453b0117809543ec7f.jpg" width="840" loading="lazy" alt="Quả địa cầu 3D tương tác với các điểm đánh dấu vị trí"></a>
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-globe-location-markers"><img src="../assets/previews/601f9d2e3501c95b825cdf25c4244f5871a0913a8918a7bcef565a3fc0037458.jpg" width="840" loading="lazy" alt="Quả địa cầu 3D tương tác với các điểm đánh dấu vị trí"></a>
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-globe-location-markers"><img src="../assets/previews/475dd6cccf635570f3782bbe4397ab383b607a62507b15a258d62c430e70f005.jpg" width="840" loading="lazy" alt="Quả địa cầu 3D tương tác với các điểm đánh dấu vị trí"></a>
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-globe-location-markers"><img src="../assets/previews/7b2228ae07e6a1555c5d28ea7be232ed818aad4d59287d8ff26b18fa0525969a.jpg" width="840" loading="lazy" alt="Quả địa cầu 3D tương tác với các điểm đánh dấu vị trí"></a>
+
+Tạo một quả địa cầu 3D phủ toàn bộ khung nhìn, với các điểm đánh dấu vị trí phát sáng, tương tác kéo để xoay, nhấp để lấy nét và danh sách các địa điểm nổi bật. Tạm dừng tự động xoay khi người dùng tương tác, đồng thời bổ sung ánh sáng môi trường, hiệu ứng khí quyển tinh tế và chuyển cảnh camera mượt mà.
+
+**Prompt**
+
+```text
+Xây dựng một quả địa cầu 3D tự xoay với các điểm đánh dấu vị trí phát sáng, cho phép kéo để xoay và nhấp vào điểm đánh dấu để lấy nét. Thêm danh sách các địa điểm nổi bật, ánh sáng môi trường dịu và chế độ tự động xoay sẽ tạm dừng khi người dùng tương tác. Tạo cảnh phủ toàn bộ khung nhìn, với hiệu ứng khí quyển tinh tế và chuyển cảnh camera mượt mà.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/interactive-globe-location-markers) · [Bài đăng gốc](https://x.com/Barneyishere175/status/2126499811457130946) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D
@@ -4212,7 +4169,7 @@ Xuất bản prompt jelly-villa mới, ghi công jared, ghi tác giả gốc tro
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 397 ví dụ trên trang chính thức →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 403 ví dụ trên trang chính thức →</a></strong></p>
 <p><sub>Để README trên GitHub hiển thị mượt mà, chỉ 100 ví dụ mới nhất được trình bày tại đây.</sub></p>
 <br>
 </td></tr>

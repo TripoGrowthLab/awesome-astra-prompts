@@ -13,3 +13,7 @@ Explore the linked projects and check their own licenses before reuse.
 ## [isiliconx/astra6.2-hummingbird](https://github.com/isiliconx/astra6.2-hummingbird)
 
 - [Procedural Hummingbird POV Film in Blender](catalog.en.md#2125142421960815075) · [isilicon 🇺🇸](https://x.com/isiliconx)
+
+## [noclipepe/blender-ai-autopilot](https://github.com/noclipepe/blender-ai-autopilot)
+
+- [DeLorean Time Machine 3D Model in Blender](catalog.en.md#2126381294569292123) · [noclipepe](https://x.com/noclipepe)
