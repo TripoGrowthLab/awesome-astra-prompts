@@ -28,7 +28,7 @@
 **Bir sonraki oyununuz, sahneniz veya etkileşimli dünyanız için bir başlangıç noktası.**
 
 
-**403 · En yeni Astra istemleri**
+**405 · En yeni Astra istemleri**
 
 ## Öne çıkan projeler
 
@@ -53,8 +53,6 @@
 - [CAD ile 3B baskı tasarla](#2121330766919688268) · GitHub
 - [Blender'da Prosedürel Sinek Kuşu POV Filmi](#2125142421960815075) · GitHub
 - [Blender’da DeLorean Zaman Makinesi 3B Modeli](#2126381294569292123) · GitHub
-- [Gerçekçi F-22 Raptor modeli ve Godot uçuş videosu](#2105027152617918852)
-- [Sinematik fotogerçekçi roket fırlatma sahnesi](#2105047166733746209)
 - [Golden Gate Köprüsü'nün Blender render'ı](#2105278999861526953)
 - [Blender'da 3B Minion Karakteri Oluştur](#2105298955307303100)
 - [Isaac Sim'de bir sahneyi yeniden oluşturun](#2105323534398763307)
@@ -146,7 +144,9 @@
 - [İnsan Virüsleri: Etkileşimli 3B Atlas](#2126237466911027700)
 - [Blender’da yan görünüş referansından modellenmiş AAA kalitesinde gösterişli tabanca prop’u](#2126446209195782182)
 - [Kırsal Bir Otoyolda Etkileşimli Kama Hortumu Simülasyonu](#2126448267030630619)
+- [Etkileşimli 3B Mekanik Synthesizer Masa Oyuncağı](#2126450955562701167)
 - [Konum işaretçileriyle etkileşimli 3B küre](#2126499811457130946)
+- [Three.js ile Hoth'ta yürüyen AT-AT](#2127057080884637859)
 - [Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu](#red-light-green-light)
 - [Golden Miner: 24 Seviyeli 3B Madencilik Oyunu](#golden-miner)
 - [Jöle Villa](#jelly-villa)
@@ -226,46 +226,6 @@ Bu klasördeki kural dosyasına (CLAUDE.md / AGENTS.md) eksiksiz uy.
 ```
 
 [Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/delorean-time-machine-blender-model) · [Orijinal gönderi](https://x.com/noclipepe/status/2126388488790856080) · [Kaynak kodu](https://github.com/noclipepe/blender-ai-autopilot) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2105027152617918852"></a>
-
-### Gerçekçi F-22 Raptor modeli ve Godot uçuş videosu
-
-[Demetrius Greses Jr](https://x.com/dgresesjr) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2105027152617918852"><img src="../assets/previews/53069c8ca05cdb52390b64d16519e81e5b77f7970af70c6a2e87fa2827406239.jpg" width="840" loading="lazy" alt="Gerçekçi F-22 Raptor modeli ve Godot uçuş videosu"></a>
-
-Lockheed Martin F-22 Raptor’ın gerçekçi bir 3B modelini isteyen bir karşılaştırma istemi; ardından uçağın Godot’ta uçtuğu ve X’e yüklenebilecek 60 saniyelik bir MP4 videosu oluşturuluyor. Ana gönderide, karşılaştırılan modeller arasında 6 Astra listeleniyor.
-
-**İstem**
-
-```text
-Blender MCP kullanarak bana Lockheed Martin F-22 Raptor’ın (yalnızca ABD) gerçekçi bir 3B modelini oluştur. Ardından Godot’ta uçuşunu gösteren ve X’e yükleyebileceğim 60 saniyelik bir MP4 oluştur.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2105027152617918852) · [Orijinal gönderi](https://x.com/dgresesjr/status/2105027152617918852) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2105047166733746209"></a>
-
-### Sinematik fotogerçekçi roket fırlatma sahnesi
-
-[Matthew Lebo](https://x.com/MatthewLebo_) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2105047166733746209"><img src="../assets/previews/8b297757174c79e883f61638f18822d20b93a44443582f60d59fc89779687a41.jpg" width="840" loading="lazy" alt="Sinematik fotogerçekçi roket fırlatma sahnesi"></a>
-
-Paylaşımı yapan kişinin, GPT-Astra, GPT-6.1-Sol ve Claude Opus 5.5 modellerini karşılaştırmak için kullandığı aynı girdiyi içeren yeniden kullanılabilir bir prompt. Three.js ile oluşturulmuş, sinematik, fotogerçekçi ve dokulu bir 3B roket fırlatma sahnesi ister.
-
-**İstem**
-
-```text
-Three.js kullanarak sinematik, fotogerçekçi ve zengin dokulara sahip bir roket fırlatma sahnesi oluştur
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2105047166733746209) · [Orijinal gönderi](https://x.com/MatthewLebo_/status/2105047166733746209) · [Örneklere dön](#all-prompts)
 
 ---
 
@@ -3918,6 +3878,39 @@ Deneyim ürkütücü derecede gerçekçi olana kadar hacimsel efektleri, parçac
 
 ---
 
+<a id="2126450955562701167"></a>
+
+### Etkileşimli 3B Mekanik Synthesizer Masa Oyuncağı
+
+[sou \| Ai &amp; Tech](https://x.com/sonuv_dev) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/mechanical-synthesizer-3d-desk-toy"><img src="../assets/previews/40c7242424c6f51d4e9b1f23ce9a13ff31eb8ab6a09cbe46eba48070113c1ba2.jpg" width="840" loading="lazy" alt="Etkileşimli 3B Mekanik Synthesizer Masa Oyuncağı"></a>
+
+Çalınabilir tuşlara, split-flap karolarına, senkronize dişlilere ve patlatılabilir beş katmanlı bir düzeneğe sahip, tek dosyalık etkileşimli bir 3B synthesizer oluşturun. İstem; prosedürel görseller ve ses, birden fazla renk seçeneği, bir sekanslayıcı, canlı saat ve kamera kontrolleri tanımlar.
+
+**İstem**
+
+```text
+"PRESS-01 // Tactile Mechanical Split-Flap & Synth Desk Toy" adlı, Three.js (CDN üzerinden r128), prosedürel CanvasTexture'lar ve Web Audio API kullanan, tek dosyada tamamen kendi kendine yeten bir HTML dosyası oluşturun (harici doku, model veya ses dosyası kullanmayın).
+
+### 1. Güneş Işığı Alan Stüdyo Aydınlatması ve Endüstriyel Tasarım
+- **Gün Işıklı Stüdyo Sahnesi:** Prosedürel bir PMREM stüdyo softbox ortam yansıma haritasına sahip sıcak kirli beyaz mimari arka plan, mat çizim ızgaralı masa üzerine net 2048x2048 PCFSoftShadowMap gölgeleri düşüren yönlü güneş ışığı ve her vuruşta genişleyen masa ses dalgası halkası.
+- **5 Katmanlı Patlatılabilir Mimari** (0% ile 100% arasında bir `EXPLODE TEARDOWN` kaydırıcısıyla Y ekseni boyunca yumuşak biçimde ayrılır):
+  1. **Taban Şasisi:** Kenarları pahlanmış, köşeleri yuvarlatılmış ExtrudeGeometry plakası, 4 kauçuk ayak ve dahili neodimyum hoparlör sürücü mıknatısı ile bakır ses bobini.
+  2. **Bakır İzli PCB:** Altın izlere sahip prosedürel koyu yeşil fiberglas PCB dokusu, siyah IC mikrodenetleyiciler, yanıp sönen amber durum LED'i ve sıkışan pirinç sarmal yaylara sahip 8 mekanik anahtar yuvası; ayrıca basıldığında yanıp sönen, her tuşa özel LED pedleri.
+  3. **Pirinç Dişli Aktarma Sistemi:** Miller üzerinde, flip hareketleri ve bant makaralarıyla senkronize şekilde zıt yönlerde dönen, birbirine geçen ve ekstrüzyonla oluşturulmuş 6 pirinç, bakır ve çelik dişli; ayrıca her split-flap dönüşünde tıklayan bakır bir eşapman mandal kolu.
+  4. **Etkileşimli Mekanizmalar:** Bireysel olarak menteşelenmiş 4 adet 3B split-flap karakter kartı (üst ve alt yarılara bölünmüş, CanvasTexture üzerinde İsviçre tarzı rakamlar/harfler ve düşen yaprak flip fiziği), koyu manyetik bant köprüsüne sahip çift dönen pirinç mikro kaset makarası, yay sönümlemeli fiziksel ibreye sahip gömülü analog VU metre ve serigrafiyle `A–K` lejantları işlenmiş, yay hareket fiziğine sahip 8 şekillendirilmiş ve kenarları pahlanmış tuş başlığı.
+  5. **Üst Ön Panel:** Kenarları pahlanmış alüminyum çerçeve, havşa başlı 4 paslanmaz çelik altıgen vida, Braun tarzı dairesel hoparlör delikli ızgara, VU/bant bölmesinin üzerinde şeffaf akrilik lens ve işlenmiş, tırtıklı 2 döner enkoder.
+
+### 2. Doğrudan 3B Etkileşim, Foley Sesi ve HUD
+- **Işın Taraması ve Klavye:** Herhangi bir 3B tuş başlığına tıklamak veya `A–K` tuşuna basmak, tuş başlığını aşağı indirir, pirinç sarmal yayını sıkıştırır, PCB LED'ini yakıp söndürür, VU ibresini hareket ettirir, sıcak ve detone bir Rhodes/OP-1 pocket synthesizer notasıyla kuru, yakın mikrofonlu plastik anahtar tıkırtısını çalar ve split-flap ekranını döndürür. Split-flap yuvasına tıklamak veya `Space` tuşuna basmak, 4 karonun art arda dönmesini tetikler. Başka herhangi bir yerde sürüklemek stüdyo kamerasını yörüngede döndürür; kaydırmak yakınlaştırır.
+- **Temiz Gün Işıklı İsviçre Tarzı HUD:** Hem 3B malzemeleri hem de CSS tema değişkenlerini güncelleyen 4 renk seçeneği (`BRAUN`, `TE-FIELD`, `STEALTH`, `CLAY`), 3 mod (`PLAY / KEYS`, `DEMO GROOVE` 118 BPM otomatik sekanslayıcı, `LIVE CLOCK`), `EXPLODE TEARDOWN` ve `SYNTH TONE` kaydırıcıları, `FOLEY ON/OFF`, `FLIP TILES`, `EXPLODE` (`E`), `ORBIT`, `RESET` ve `HUD` (`H`) gizleme anahtarı.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/mechanical-synthesizer-3d-desk-toy) · [Orijinal gönderi](https://x.com/sonuv_dev/status/2126451064321028236) · [Örneklere dön](#all-prompts)
+
+---
+
 <a id="2126499811457130946"></a>
 
 ### Konum işaretçileriyle etkileşimli 3B küre
@@ -3941,6 +3934,34 @@ Parlayan konum işaretçileri bulunan, döndürülebilen bir 3B küre oluşturun
 ```
 
 [Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/interactive-globe-location-markers) · [Orijinal gönderi](https://x.com/Barneyishere175/status/2126499811457130946) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2127057080884637859"></a>
+
+### Three.js ile Hoth'ta yürüyen AT-AT
+
+[Isabella](https://x.com/Isabell2987) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/at-at-hoth-threejs-scene"><img src="../assets/previews/cfd162910ad90e2d76ebecdef1996be3e46c94092d4a2cbeea219bfde5217280.jpg" width="840" loading="lazy" alt="Three.js ile Hoth'ta yürüyen AT-AT"></a>
+
+Hareketli bir AT-AT, uzaktaki yürüyücüler, kar birlikleri ve kar hız araçları içeren etkileşimli bir Hoth sahnesi oluşturun. İstemde ayrıntılı yürüyücü geometrisi, ayak yerleşimi, kar efektleri, inceleme kontrolleri ve çevrimdışı çalışabilen bağımsız bir HTML çıktısı tanımlanıyor.
+
+**İstem**
+
+```text
+The Empire Strikes Back filmindeki bir İmparatorluk AT-AT'sinin Hoth'ta yürüdüğü etkileşimli bir 3B sahne oluşturun. HTML5, CSS ve Three.js r160 kullanın. Sahneyi, THREE.WebGLRenderer ve WebGL 2 kullanarak pencerenin tamamını kaplayan bir <canvas> üzerinde işleyin. Three.js, sahne kodu, geometri ve dokular gömülü tek bir bağımsız .html dosyası teslim edin. Dosya doğrudan diskten açılmalı ve çevrimdışı çalışmalıdır.
+
+AT-AT'yi Three.js'te kendine özgü şekilleri için özel BufferGeometry kullanarak modelleyin. Özellikle eğimli gövdeyi, nervürlü boynu, dar kokpit vizörünü, çift çene toplarını, dairesel diz eklemlerini, kıvrımlı ayak bileği çatallarını ve geniş, dört tabanlı ayakları olmak üzere, 1980'de kullanılan özgün çekim minyatür modeline mümkün olduğunca sadık kalın. Fizik tabanlı malzemeler, önceden işlenmiş ortam örtüşmesi ve katmanlı dokular kullanın. İzleyici yakından baktığında kapak kenarlarındaki soyulmuş emayeyi, havalandırmaların altındaki kiri ve hareketli pistonlardaki parlatılmış metali görebilmelidir.
+
+Yürüyücüyü requestAnimationFrame, delta-time güncellemeleri ve ters kinematik kullanarak canlandırın. Gövde hareket ederken destek alan her ayağı dünya uzayında sabit tutun. Sıradaki bacağı kaldırmadan önce gövdenin ağırlığını kaydırın. Kar yüzeyi ve sıkışmış palet izleri için GLSL shader'ları, ayağın yere basmasıyla savrulan toz kar için parçacıklar kullanın. Her ayak izi, onu oluşturan tabanla eşleşmeli ve yürüyücü ilerlerken yerinde kalmalıdır.
+
+Sahneyi alçak açılı, üç çeyrek bir takip planıyla açın. Öndeki yürüyücünün tamamını uzaktaki dağ sırtlarının önünde kadraja alın; pusun içinde iki AT-AT daha, ayaklarının yakınında kar birlikleri ve buzul üzerinde süzülerek dönüş yapan iki Rebel T-47 kar hız aracı bulunsun. Sahneyi soğuk gün ışığı ve bulutların arasından süzülen sıcak bir ışıkla aydınlatın.
+
+Fare ve dokunmatik yörünge kontrolünü, yakınlaştırmayı ve odaklanarak incelemek için tıklamayı destekleyin. Sahneyi görünür metin, logo ve arayüz katmanlarından tamamen arındırın. Son dosyayı ağ bağlantısı devre dışı bırakılmış masaüstü Chrome'da test edin. Yatay, dikey ve yakın plan görünümlerde ekran görüntülerini inceleyin; animasyonu ve kontrolleri doğrulayın, teslimden önce tüm konsol ve işleme hatalarını düzeltin.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/at-at-hoth-threejs-scene) · [Orijinal gönderi](https://x.com/Isabell2987/status/2127057085557055758) · [Örneklere dön](#all-prompts)
 
 ---
 
@@ -4159,7 +4180,7 @@ jared adına atıf yapılan yeni bir jelly-villa istemi yayımlayın; özgün ya
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 403 örneğin tümünü keşfet →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 405 örneğin tümünü keşfet →</a></strong></p>
 <p><sub>GitHub README sayfasının akıcı görüntülenmesi için burada yalnızca en yeni 100 örnek gösterilir.</sub></p>
 <br>
 </td></tr>

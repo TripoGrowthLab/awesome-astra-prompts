@@ -29,7 +29,7 @@
 
 探索 GPT-6 Astra 在 Blender、Three.js、Unreal Engine、Unity 和浏览器中的提示词与 3D 作品。
 
-**403 条案例 · 14 种语言 · 15 条附项目源码**
+**405 条案例 · 14 种语言 · 15 条附项目源码**
 
 ## 精选作品
 
@@ -54,8 +54,6 @@
 - [使用 CAD 设计 3D 打印件](#2121330766919688268) · GitHub
 - [Blender 程序化蜂鸟第一人称视角影片](#2125142421960815075) · GitHub
 - [Blender 中的 DeLorean 时光机 3D 模型](#2126381294569292123) · GitHub
-- [逼真的 F-22“猛禽”战斗机模型与 Godot 飞行视频](#2105027152617918852)
-- [电影感照片级写实火箭发射场景](#2105047166733746209)
 - [金门大桥 Blender 渲染图](#2105278999861526953)
 - [在 Blender 中创建 3D 小黄人角色](#2105298955307303100)
 - [在 Isaac Sim 中重建场景](#2105323534398763307)
@@ -147,7 +145,9 @@
 - [人类病毒交互式 3D 图谱](#2126237466911027700)
 - [在 Blender 中根据侧视参考图制作的 AAA 级华丽手枪道具](#2126446209195782182)
 - [乡间公路上的互动式楔形龙卷风模拟](#2126448267030630619)
+- [互动式 3D 机械合成器桌面玩具](#2126450955562701167)
 - [带地点标记的交互式 3D 地球仪](#2126499811457130946)
+- [Three.js 中的霍斯星步行机](#2127057080884637859)
 - [一二三，木头人：3D 生存游戏](#red-light-green-light)
 - [黄金矿工：24 关 3D 挖矿游戏](#golden-miner)
 - [果冻别墅](#jelly-villa)
@@ -227,46 +227,6 @@
 ```
 
 [查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/delorean-time-machine-blender-model) · [查看原帖](https://x.com/noclipepe/status/2126388488790856080) · [项目源码](https://github.com/noclipepe/blender-ai-autopilot) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2105027152617918852"></a>
-
-### 逼真的 F-22“猛禽”战斗机模型与 Godot 飞行视频
-
-[Demetrius Greses Jr](https://x.com/dgresesjr) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/gpt-6-astra-2105027152617918852"><img src="assets/previews/53069c8ca05cdb52390b64d16519e81e5b77f7970af70c6a2e87fa2827406239.jpg" width="840" loading="lazy" alt="逼真的 F-22“猛禽”战斗机模型与 Godot 飞行视频"></a>
-
-一个对比提示词：先生成逼真的洛克希德·马丁 F-22“猛禽”战斗机 3D 模型，再制作一段飞机在 Godot 中飞行的 60 秒 MP4 视频，以便上传到 X。根帖子将 6 Astra 列为参与比较的模型之一。
-
-**提示词**
-
-```text
-使用 Blender MCP。为我制作一个逼真的 3D 模型：洛克希德·马丁 F-22“猛禽”战斗机（仅限美国版本）。然后制作一段 60 秒的 MP4 视频，展示它在 Godot 中飞行，以便我上传到 X。
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/gpt-6-astra-2105027152617918852) · [查看原帖](https://x.com/dgresesjr/status/2105027152617918852) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2105047166733746209"></a>
-
-### 电影感照片级写实火箭发射场景
-
-[Matthew Lebo](https://x.com/MatthewLebo_) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/gpt-6-astra-2105047166733746209"><img src="assets/previews/8b297757174c79e883f61638f18822d20b93a44443582f60d59fc89779687a41.jpg" width="840" loading="lazy" alt="电影感照片级写实火箭发射场景"></a>
-
-发帖作者分享的可复用提示词，使用完全相同的输入对比 GPT-Astra、GPT-6.1-Sol 和 Claude Opus 5.5。该提示词要求使用 Three.js 实现一个具有电影感、照片级写实效果和丰富纹理的 3D 火箭发射场景。
-
-**提示词**
-
-```text
-使用 Three.js 构建一个具有电影感、照片级写实效果和精美纹理的火箭发射场景
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/gpt-6-astra-2105047166733746209) · [查看原帖](https://x.com/MatthewLebo_/status/2105047166733746209) · [返回案例导航](#all-prompts)
 
 ---
 
@@ -3928,6 +3888,39 @@ UI 与城市画面应形成适当对比，但不能过度抢眼。
 
 ---
 
+<a id="2126450955562701167"></a>
+
+### 互动式 3D 机械合成器桌面玩具
+
+[sou \| Ai &amp; Tech](https://x.com/sonuv_dev) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/mechanical-synthesizer-3d-desk-toy"><img src="assets/previews/40c7242424c6f51d4e9b1f23ce9a13ff31eb8ab6a09cbe46eba48070113c1ba2.jpg" width="840" loading="lazy" alt="互动式 3D 机械合成器桌面玩具"></a>
+
+制作一个单文件互动式 3D 合成器，包含可弹奏的琴键、翻牌显示器、同步齿轮，以及可拆解展示的五层结构。提示词还指定了程序化视觉与音频、多种配色、音序器、实时钟表和摄像机控制。
+
+**提示词**
+
+```text
+制作一个名为“PRESS-01 // Tactile Mechanical Split-Flap & Synth Desk Toy”的独立 HTML 文件，使用 Three.js（通过 CDN 加载 r128）、程序化 CanvasTextures 和 Web Audio API（不使用外部纹理、模型或音频文件）。
+
+### 1. 阳光工作室灯光与工业设计
+- **日光工作室场景：**暖调米白色建筑背景，采用程序化 PMREM 工作室柔光箱环境反射贴图；定向阳光在哑光绘图网格桌面上投射清晰的 2048x2048 PCFSoftShadowMap 阴影，敲击时桌面会扩散出声波涟漪环。
+- **可拆解的五层结构**（沿 Y 轴平滑分离，可通过 `EXPLODE TEARDOWN` 滑块从 0% 调至 100%）：
+  1. **底盘：**带倒角圆角的 ExtrudeGeometry 板体、4 个橡胶脚垫，以及内置钕磁扬声器驱动磁体和铜制音圈。
+  2. **铜箔走线 PCB：**程序化深绿色玻纤 PCB 纹理，带金色走线、黑色 IC 微控制器、闪烁的琥珀色状态 LED，以及 8 个机械开关外壳；黄铜螺旋弹簧受压，每个按键配有按下时闪烁的 LED 焊盘。
+  3. **黄铜齿轮组：**6 个相互啮合、带齿的黄铜、铜和钢制挤出齿轮，安装在轴上，随翻牌和磁带卷盘同步反向旋转；另有铜制擒纵棘爪，每次翻牌时都会发出滴答声。
+  4. **互动机械结构：**4 张独立的 3D 铰接式翻牌字符卡（CanvasTexture 瑞士风格数字/字母分列上下两半，并具有落叶式翻牌物理效果）、一对旋转的黄铜微型盒式磁带卷盘及深色磁带连接段、带弹簧阻尼实体指针的嵌入式模拟 VU 表，以及 8 个雕刻倒角键帽，带丝印`A–K`标识和弹簧行程物理效果。
+  5. **顶部面板：**倒角铝合金框架，配有 4 颗沉头不锈钢六角螺丝、Braun 风格圆形扬声器穿孔网罩、覆盖 VU 表/磁带舱的透明亚克力镜片，以及 2 个精密加工的滚花旋转编码器。
+
+### 2. 直接 3D 交互、拟音与 HUD
+- **射线检测与键盘：**点击任意 3D 键帽或按下 `A–K`，即可压下键帽、压缩黄铜螺旋弹簧、点亮 PCB LED、带动 VU 表指针，并播放温暖、略微失谐的 Rhodes/OP-1 口袋合成器音符，以及干脆近距离拾取的塑料开关咔嗒声，同时触发翻牌显示。点击翻牌外壳或按下 `Space`，可触发 4 格连续翻牌。在其他位置拖动可环绕旋转工作室摄像机；滚动滚轮可缩放。
+- **清爽日光瑞士风 HUD：**4 种配色（`BRAUN`、`TE-FIELD`、`STEALTH`、`CLAY`），可同时更新 3D 材质和 CSS 主题变量；3 种模式（`PLAY / KEYS`、`DEMO GROOVE` 118 BPM 自动音序器、`LIVE CLOCK`）、`EXPLODE TEARDOWN`和`SYNTH TONE`滑块、`FOLEY ON/OFF`、`FLIP TILES`、`EXPLODE`（`E`）、`ORBIT`、`RESET`，以及`HUD`（`H`）隐藏切换。
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/mechanical-synthesizer-3d-desk-toy) · [查看原帖](https://x.com/sonuv_dev/status/2126451064321028236) · [返回案例导航](#all-prompts)
+
+---
+
 <a id="2126499811457130946"></a>
 
 ### 带地点标记的交互式 3D 地球仪
@@ -3951,6 +3944,34 @@ UI 与城市画面应形成适当对比，但不能过度抢眼。
 ```
 
 [查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/interactive-globe-location-markers) · [查看原帖](https://x.com/Barneyishere175/status/2126499811457130946) · [返回案例导航](#all-prompts)
+
+---
+
+<a id="2127057080884637859"></a>
+
+### Three.js 中的霍斯星步行机
+
+[Isabella](https://x.com/Isabell2987) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/at-at-hoth-threejs-scene"><img src="assets/previews/cfd162910ad90e2d76ebecdef1996be3e46c94092d4a2cbeea219bfde5217280.jpg" width="840" loading="lazy" alt="Three.js 中的霍斯星步行机"></a>
+
+创建一个交互式霍斯星场景，包含正在行走的 AT-AT、远处的步行机、雪地兵和雪地飞行艇。提示词要求细致还原步行机几何结构、脚部落点、积雪效果和检视控制，并交付一个可独立运行的离线 HTML 文件。
+
+**提示词**
+
+```text
+使用 HTML5、CSS 和 Three.js r160，构建一个帝国 AT-AT 在霍斯星上行走的交互式 3D 场景，场景取自《星球大战：帝国反击战》。使用 THREE.WebGLRenderer 和 WebGL 2，将场景渲染到占满窗口的 <canvas> 上。交付一个独立的 .html 文件，将 Three.js、场景代码、几何体和纹理全部嵌入其中。文件必须可直接从磁盘打开并离线运行。
+
+使用 Three.js 的自定义 BufferGeometry 建模 AT-AT 的标志性形体。尽可能贴近 1980 年电影拍摄模型，尤其要还原倾斜的主体、带肋条的颈部、狭窄的驾驶舱观察窗、成对的下颌炮、圆形膝关节、弯曲的脚踝叉臂以及宽大的四块脚垫。使用基于物理的材质、烘焙环境光遮蔽和分层纹理。近距离观察时，应能看到舱口边缘的掉漆、通风口下方的污垢，以及运动活塞上的抛光金属。
+
+使用 requestAnimationFrame、基于 delta-time 的更新和逆向运动学为步行机制作动画。步行机主体移动时，让每只支撑脚固定在世界空间中的位置。抬起下一条腿之前，先转移机体重量。使用 GLSL 着色器表现雪地表面和被压实的脚印，并用粒子表现落脚时扬起的粉雪。每个脚印都应与留下它的脚底形状相匹配，并在步行机前进时保持原位。
+
+以低机位三分之四跟拍镜头开场。将整台领头步行机置于远处山脊的背景前，雾霭中再安排两台 AT-AT，脚边安排雪地兵，并让两架 Rebel T-47 雪地飞行艇从冰川上空倾斜掠过。使用冷色日光照亮场景，并在云层间加入一束温暖的光。
+
+支持鼠标和触控旋转、缩放，以及点击聚焦检视。整个场景不得出现可见文字、徽标或界面叠加层。关闭网络后，在桌面版 Chrome 中测试最终文件。在横屏、竖屏和特写视图下检查截图，验证动画和控制功能，并在交付前修复所有控制台错误和渲染错误。
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/at-at-hoth-threejs-scene) · [查看原帖](https://x.com/Isabell2987/status/2127057085557055758) · [返回案例导航](#all-prompts)
 
 ---
 
@@ -4169,7 +4190,7 @@ UI 与城市画面应形成适当对比，但不能过度抢眼。
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/zh/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官网查看全部 403 条案例 →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/zh/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官网查看全部 405 条案例 →</a></strong></p>
 <p><sub>为保持 GitHub README 渲染流畅，这里仅展示最新 100 条案例。</sub></p>
 <br>
 </td></tr>

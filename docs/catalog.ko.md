@@ -28,7 +28,7 @@
 **다음 게임, 장면, 인터랙티브 세계를 위한 아이디어를 찾아보세요.**
 
 
-**403 · 최신 Astra 프롬프트**
+**405 · 최신 Astra 프롬프트**
 
 ## 추천 작품
 
@@ -53,8 +53,6 @@
 - [CAD로 3D 프린트 설계하기](#2121330766919688268) · GitHub
 - [Blender로 제작하는 절차적 벌새 1인칭 시점 영화](#2125142421960815075) · GitHub
 - [Blender로 제작하는 드로리안 타임머신 3D 모델](#2126381294569292123) · GitHub
-- [실사풍 F-22 랩터 모델 및 Godot 비행 영상](#2105027152617918852)
-- [시네마틱 실사풍 로켓 발사 장면](#2105047166733746209)
 - [금문교 Blender 렌더](#2105278999861526953)
 - [Blender에서 3D 미니언 캐릭터 만들기](#2105298955307303100)
 - [Isaac Sim에서 장면 재현하기](#2105323534398763307)
@@ -146,7 +144,9 @@
 - [인터랙티브 인체 바이러스 3D 아틀라스](#2126237466911027700)
 - [측면 레퍼런스를 바탕으로 Blender에서 제작한 AAA급 화려한 권총 소품](#2126446209195782182)
 - [시골 고속도로에서 펼쳐지는 인터랙티브 쐐기형 토네이도 시뮬레이션](#2126448267030630619)
+- [인터랙티브 3D 기계식 신시사이저 데스크 토이](#2126450955562701167)
 - [인터랙티브 3D 지구본과 위치 마커](#2126499811457130946)
+- [Three.js로 구현한 호스의 워킹 AT-AT](#2127057080884637859)
 - [무궁화꽃이 피었습니다: 3D 서바이벌 게임](#red-light-green-light)
 - [Golden Miner: 24레벨 3D 채굴 게임](#golden-miner)
 - [젤리 빌라](#jelly-villa)
@@ -226,46 +226,6 @@ Python, 헤드리스 Blender의 Cycles 패스 트레이싱, NumPy, FFmpeg를 사
 ```
 
 [자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/delorean-time-machine-blender-model) · [원본 게시물](https://x.com/noclipepe/status/2126388488790856080) · [소스 코드](https://github.com/noclipepe/blender-ai-autopilot) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2105027152617918852"></a>
-
-### 실사풍 F-22 랩터 모델 및 Godot 비행 영상
-
-[Demetrius Greses Jr](https://x.com/dgresesjr) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/gpt-6-astra-2105027152617918852"><img src="../assets/previews/53069c8ca05cdb52390b64d16519e81e5b77f7970af70c6a2e87fa2827406239.jpg" width="840" loading="lazy" alt="실사풍 F-22 랩터 모델 및 Godot 비행 영상"></a>
-
-Lockheed Martin F-22 랩터의 실사풍 3D 모델을 요청한 비교 프롬프트와, Godot에서 항공기가 비행하는 60초 MP4 영상 제작 요청입니다. X에 업로드할 수 있으며, 원 게시물에는 비교 대상 모델 중 6 Astra가 포함되어 있습니다.
-
-**프롬프트**
-
-```text
-Blender MCP를 사용해 주세요. 다음 항공기의 실사풍 3D 모델을 만들어 주세요: Lockheed Martin F-22 랩터(미국 전용). 그런 다음 Godot에서 항공기가 비행하는 60초 MP4 영상을 만들어 X에 업로드할 수 있게 해 주세요.
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/gpt-6-astra-2105027152617918852) · [원본 게시물](https://x.com/dgresesjr/status/2105027152617918852) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2105047166733746209"></a>
-
-### 시네마틱 실사풍 로켓 발사 장면
-
-[Matthew Lebo](https://x.com/MatthewLebo_) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/gpt-6-astra-2105047166733746209"><img src="../assets/previews/8b297757174c79e883f61638f18822d20b93a44443582f60d59fc89779687a41.jpg" width="840" loading="lazy" alt="시네마틱 실사풍 로켓 발사 장면"></a>
-
-게시 작성자가 GPT-Astra, GPT-6.1-Sol, Claude Opus 5.5를 비교하기 위해 동일한 입력으로 공유한 재사용 가능한 프롬프트입니다. Three.js로 구현한 시네마틱 실사풍 텍스처 3D 로켓 발사 장면을 요청합니다.
-
-**프롬프트**
-
-```text
-Three.js를 사용해 시네마틱하고 실사풍이며 텍스처가 아름답게 적용된 로켓 발사 장면을 제작하세요
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/gpt-6-astra-2105047166733746209) · [원본 게시물](https://x.com/MatthewLebo_/status/2105047166733746209) · [사례 목록으로](#all-prompts)
 
 ---
 
@@ -3918,6 +3878,39 @@ Blender의 오리지널 프로시저럴 재질을 우선 사용합니다. 외부
 
 ---
 
+<a id="2126450955562701167"></a>
+
+### 인터랙티브 3D 기계식 신시사이저 데스크 토이
+
+[sou \| Ai &amp; Tech](https://x.com/sonuv_dev) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/mechanical-synthesizer-3d-desk-toy"><img src="../assets/previews/40c7242424c6f51d4e9b1f23ce9a13ff31eb8ab6a09cbe46eba48070113c1ba2.jpg" width="840" loading="lazy" alt="인터랙티브 3D 기계식 신시사이저 데스크 토이"></a>
+
+연주 가능한 키, 플립 타일, 동기화된 기어, 분해 연출이 가능한 5층 구조를 갖춘 인터랙티브 3D 신시사이저를 단일 파일로 제작합니다. 프롬프트에는 프로시저럴 비주얼과 오디오, 여러 색상 테마, 시퀀서, 실시간 시계, 카메라 컨트롤이 포함되어 있습니다.
+
+**프롬프트**
+
+```text
+Three.js(r128, CDN 경유), 프로시저럴 CanvasTextures, Web Audio API를 사용해 "PRESS-01 // Tactile Mechanical Split-Flap & Synth Desk Toy"라는 이름의 독립 실행형 단일 HTML 파일을 제작합니다(외부 텍스처, 모델, 오디오 파일은 사용하지 않습니다).
+
+### 1. 햇살이 비치는 스튜디오 조명과 인더스트리얼 디자인
+- **자연광 스튜디오 장면:** 따뜻한 오프화이트 건축 배경에 프로시저럴 PMREM 스튜디오 소프트박스 환경 반사 맵을 적용합니다. 방향성 햇빛은 무광 제도용 그리드 데스크에 선명한 2048x2048 PCFSoftShadowMap 그림자를 드리우고, 입력이 발생하면 책상 위로 퍼지는 음파 리플 링을 표시합니다.
+- **5층 분해 구조**(`EXPLODE TEARDOWN` 슬라이더로 Y축을 따라 0%에서 100%까지 부드럽게 수직 분리):
+  1. **베이스 섀시:** 모서리를 둥글게 베벨 처리한 ExtrudeGeometry 슬래브, 고무 받침 4개, 내부 네오디뮴 스피커 드라이버 자석과 구리 보이스 코일로 구성합니다.
+  2. **구리 트레이스 PCB:** 골드 트레이스, 검은색 IC 마이크로컨트롤러, 점멸하는 앰버 상태 LED, 압축되는 황동 코일 스프링이 들어간 기계식 스위치 하우징 8개, 누를 때 점멸하는 키별 LED 패드를 포함한 프로시저럴 짙은 녹색 유리섬유 PCB 텍스처를 사용합니다.
+  3. **황동 기어 트레인:** 축에 장착된 황동, 구리, 강철 재질의 맞물린 톱니 기어 6개가 플립 및 테이프 릴과 동기화되어 서로 반대 방향으로 회전합니다. 구리 이스케이프먼트 래칫 암은 스플릿 플랩이 한 번 뒤집힐 때마다 똑딱 소리를 냅니다.
+  4. **인터랙티브 메커니즘:** 개별 힌지로 연결된 3D 스플릿 플랩 문자 카드 4개(CanvasTexture에 스위스풍 숫자/문자를 위아래 반쪽으로 나누어 표시하고 낙엽처럼 떨어지는 플립 물리 효과 적용), 어두운 자기 테이프 브리지로 연결된 황동 마이크로 카세트 테이프 릴 2개, 스프링으로 감쇠되는 물리식 니들이 달린 매립형 아날로그 VU 미터, 실크스크린 `A–K` 레전드와 스프링 스트로크 물리가 적용된 조각형 베벨 키캡 8개를 포함합니다.
+  5. **상단 페이스플레이트:** 베벨 처리한 알루미늄 프레임, 접시머리 스테인리스 육각 나사 4개, Braun 스타일 원형 스피커 타공 그릴, VU/테이프 베이 위의 투명 아크릴 렌즈, 가공된 널링 로터리 인코더 2개로 구성합니다.
+
+### 2. 직접적인 3D 인터랙션, 폴리 오디오와 HUD
+- **레이캐스팅 및 키보드:** 3D 키캡을 클릭하거나 `A–K`를 누르면 키캡이 눌리고 황동 코일 스프링이 압축되며 PCB LED가 점멸합니다. VU 미터 니들이 움직이고, 따뜻하게 디튠된 Rhodes/OP-1 포켓 신시사이저 음과 건조한 근접 마이킹 플라스틱 스위치 클릭음이 재생되며 스플릿 플랩 디스플레이가 뒤집힙니다. 스플릿 플랩 하우징을 클릭하거나 `Space`를 누르면 4개 타일이 연속으로 뒤집힙니다. 그 외의 영역을 드래그하면 스튜디오 카메라가 공전하고, 스크롤하면 확대/축소됩니다.
+- **깔끔한 자연광 스위스풍 HUD:** 3D 머티리얼과 CSS 테마 변수를 모두 업데이트하는 4가지 색상 테마(`BRAUN`, `TE-FIELD`, `STEALTH`, `CLAY`), 3가지 모드(`PLAY / KEYS`, `DEMO GROOVE` 118 BPM 자동 시퀀서, `LIVE CLOCK`), `EXPLODE TEARDOWN` 및 `SYNTH TONE` 슬라이더, `FOLEY ON/OFF`, `FLIP TILES`, `EXPLODE`(`E`), `ORBIT`, `RESET`, 그리고 `HUD`(`H`) 숨기기 토글을 제공합니다.
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/mechanical-synthesizer-3d-desk-toy) · [원본 게시물](https://x.com/sonuv_dev/status/2126451064321028236) · [사례 목록으로](#all-prompts)
+
+---
+
 <a id="2126499811457130946"></a>
 
 ### 인터랙티브 3D 지구본과 위치 마커
@@ -3941,6 +3934,34 @@ Blender의 오리지널 프로시저럴 재질을 우선 사용합니다. 외부
 ```
 
 [자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/interactive-globe-location-markers) · [원본 게시물](https://x.com/Barneyishere175/status/2126499811457130946) · [사례 목록으로](#all-prompts)
+
+---
+
+<a id="2127057080884637859"></a>
+
+### Three.js로 구현한 호스의 워킹 AT-AT
+
+[Isabella](https://x.com/Isabell2987) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/at-at-hoth-threejs-scene"><img src="../assets/previews/cfd162910ad90e2d76ebecdef1996be3e46c94092d4a2cbeea219bfde5217280.jpg" width="840" loading="lazy" alt="Three.js로 구현한 호스의 워킹 AT-AT"></a>
+
+애니메이션이 적용된 AT-AT와 멀리 보이는 워커, 스노우트루퍼, 스노스피더가 등장하는 인터랙티브 호스 장면을 제작합니다. 워커의 디테일한 기하 구조, 발 배치, 눈 효과, 검사 컨트롤, 독립 실행형 오프라인 HTML 결과물을 지정하는 프롬프트입니다.
+
+**프롬프트**
+
+```text
+The Empire Strikes Back에 등장하는 제국군 AT-AT가 호스를 가로질러 걷는 인터랙티브 3D 장면을 제작합니다. HTML5, CSS, JavaScript와 Three.js r160을 사용합니다. THREE.WebGLRenderer와 WebGL 2를 사용해 전체 창을 채우는 <canvas>에 장면을 렌더링합니다. Three.js, 장면 코드, 지오메트리, 텍스처를 모두 포함한 독립 실행형 .html 파일 하나로 제공해야 합니다. 디스크에서 직접 열 수 있고 오프라인에서도 작동해야 합니다.
+
+AT-AT의 독특한 형태는 Three.js의 커스텀 BufferGeometry로 모델링합니다. 경사진 선체, 리브가 있는 목 부분, 좁은 콕핏 바이저, 한 쌍의 턱포, 원형 무릎 관절, 휘어진 발목 포크, 넓적한 네 개의 발판 등 원본 1980년 촬영용 미니어처를 특히 충실하게 재현합니다. 물리 기반 머티리얼, 베이크된 앰비언트 오클루전, 레이어드 텍스처를 사용합니다. 가까이서 보면 해치 가장자리의 벗겨진 에나멜, 통풍구 아래의 때, 움직이는 피스톤의 광택 금속이 보여야 합니다.
+
+requestAnimationFrame, 델타 타임 업데이트, 역운동학으로 워커를 애니메이션합니다. 선체가 움직이는 동안 지지하는 발은 각각 월드 공간의 위치에 고정합니다. 다음 다리를 들어 올리기 전에 몸체의 무게중심을 이동합니다. 눈 표면과 눌린 발자국을 GLSL 셰이더로 표현하고, 발이 닿을 때 흩날리는 가루눈은 파티클로 구현합니다. 각각의 발자국은 해당 발자국을 만든 발의 밑창 형태와 일치해야 하며, 워커가 전진해도 제자리에 남아 있어야 합니다.
+
+낮은 시점의 3/4 트래킹 숏으로 시작합니다. 멀리 보이는 산 능선을 배경으로 선두 워커 전체를 담고, 안개 속에 AT-AT 두 대를 더 배치합니다. 워커의 발 주변에는 스노우트루퍼를, 빙하 위를 선회하며 가로지르는 반란군 T-47 스노스피더 두 대를 배치합니다. 차가운 주광과 구름 사이로 비치는 따뜻한 빛으로 장면을 조명합니다.
+
+마우스와 터치로 궤도 회전, 줌, 클릭하여 초점을 맞추는 검사를 지원합니다. 장면에는 보이는 텍스트, 로고, 인터페이스 오버레이가 전혀 없어야 합니다. 네트워크를 비활성화한 데스크톱 Chrome에서 최종 파일을 테스트합니다. 가로, 세로, 클로즈업 화면에서 스크린샷을 확인하고 애니메이션과 컨트롤을 검증한 뒤, 전달 전에 모든 콘솔 오류와 렌더링 오류를 수정합니다.
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/at-at-hoth-threejs-scene) · [원본 게시물](https://x.com/Isabell2987/status/2127057085557055758) · [사례 목록으로](#all-prompts)
 
 ---
 
@@ -4159,7 +4180,7 @@ jared를 크레딧으로 표시한 새 jelly-villa 프롬프트를 게시하고,
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/ko/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">공식 사이트에서 전체 사례 403개 보기 →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/ko/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">공식 사이트에서 전체 사례 405개 보기 →</a></strong></p>
 <p><sub>GitHub README가 원활하게 렌더링되도록 최신 사례 100개만 표시합니다.</sub></p>
 <br>
 </td></tr>

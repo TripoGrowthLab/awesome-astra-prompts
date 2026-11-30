@@ -28,7 +28,7 @@
 **Ideen für dein nächstes Spiel, deine nächste Szene oder interaktive Welt.**
 
 
-**403 · Neueste Astra-Prompts**
+**405 · Neueste Astra-Prompts**
 
 ## Ausgewählte Projekte
 
@@ -53,8 +53,6 @@
 - [3D-Druck mit CAD entwerfen](#2121330766919688268) · GitHub
 - [Prozeduraler Kolibri-POV-Film in Blender](#2125142421960815075) · GitHub
 - [DeLorean-Zeitmaschine als 3D-Modell in Blender](#2126381294569292123) · GitHub
-- [Realistisches F-22-Raptor-Modell und Flugvideo in Godot](#2105027152617918852)
-- [Filmisch-fotorealistische Raketenstartszene](#2105047166733746209)
 - [Blender-Render der Golden Gate Bridge](#2105278999861526953)
 - [Erstelle eine 3D-Minion-Figur in Blender](#2105298955307303100)
 - [Eine Szene in Isaac Sim nachbilden](#2105323534398763307)
@@ -146,7 +144,9 @@
 - [Interaktiver 3D-Atlas menschlicher Viren](#2126237466911027700)
 - [Hochwertiges, verschnörkeltes Pistolen-Asset in Blender nach einer Seitenansicht modelliert](#2126446209195782182)
 - [Interaktive Simulation eines Keil-Tornados auf einer Landstraße](#2126448267030630619)
+- [Interaktives mechanisches 3D-Synthesizer-Tischspielzeug](#2126450955562701167)
 - [Interaktiver 3D-Globus mit Standortmarkierungen](#2126499811457130946)
+- [Laufender AT-AT auf Hoth mit Three.js](#2127057080884637859)
 - [Rot, grünes Licht: 3D-Survival-Game](#red-light-green-light)
 - [Golden Miner: 3D-Bergbauspiel mit 24 Levels](#golden-miner)
 - [Jelly-Villa](#jelly-villa)
@@ -226,46 +226,6 @@ Befolge die Regeldatei in diesem Ordner (CLAUDE.md / AGENTS.md) exakt.
 ```
 
 [Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/delorean-time-machine-blender-model) · [Originalbeitrag](https://x.com/noclipepe/status/2126388488790856080) · [Quellcode](https://github.com/noclipepe/blender-ai-autopilot) · [Zurück zu den Beispielen](#all-prompts)
-
----
-
-<a id="2105027152617918852"></a>
-
-### Realistisches F-22-Raptor-Modell und Flugvideo in Godot
-
-[Demetrius Greses Jr](https://x.com/dgresesjr) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/de/3d-prompts/gpt-6-astra-2105027152617918852"><img src="../assets/previews/53069c8ca05cdb52390b64d16519e81e5b77f7970af70c6a2e87fa2827406239.jpg" width="840" loading="lazy" alt="Realistisches F-22-Raptor-Modell und Flugvideo in Godot"></a>
-
-Ein Vergleichsprompt für ein realistisches 3D-Modell einer Lockheed Martin F-22 Raptor, gefolgt von einer 60-sekündigen MP4-Datei des in Godot fliegenden Flugzeugs zum Hochladen auf X. Im Ausgangspost werden 6 Astra unter den verglichenen Modellen aufgeführt.
-
-**Prompt**
-
-```text
-Mit Blender MCP. Erstelle ein realistisches 3D-Modell der Lockheed Martin F-22 Raptor (nur USA). Erstelle anschließend eine 60-sekündige MP4-Datei, in der sie in Godot fliegt und die ich auf X hochladen kann.
-```
-
-[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/gpt-6-astra-2105027152617918852) · [Originalbeitrag](https://x.com/dgresesjr/status/2105027152617918852) · [Zurück zu den Beispielen](#all-prompts)
-
----
-
-<a id="2105047166733746209"></a>
-
-### Filmisch-fotorealistische Raketenstartszene
-
-[Matthew Lebo](https://x.com/MatthewLebo_) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/de/3d-prompts/gpt-6-astra-2105047166733746209"><img src="../assets/previews/8b297757174c79e883f61638f18822d20b93a44443582f60d59fc89779687a41.jpg" width="840" loading="lazy" alt="Filmisch-fotorealistische Raketenstartszene"></a>
-
-Ein wiederverwendbarer Prompt, den der Autor des Beitrags als exakt identische Eingabe zum Vergleich von GPT-Astra, GPT-6.1-Sol und Claude Opus 5.5 geteilt hat. Er fordert eine filmische, fotorealistische und detailliert texturierte 3D-Raketenstartszene, umgesetzt mit Three.js.
-
-**Prompt**
-
-```text
-Erstelle mit Three.js eine filmische, fotorealistische und detailreich texturierte Raketenstartszene.
-```
-
-[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/gpt-6-astra-2105047166733746209) · [Originalbeitrag](https://x.com/MatthewLebo_/status/2105047166733746209) · [Zurück zu den Beispielen](#all-prompts)
 
 ---
 
@@ -3918,6 +3878,39 @@ Rendere, überprüfe und verbessere die volumetrischen Effekte, die Partikelphys
 
 ---
 
+<a id="2126450955562701167"></a>
+
+### Interaktives mechanisches 3D-Synthesizer-Tischspielzeug
+
+[sou \| Ai &amp; Tech](https://x.com/sonuv_dev) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/de/3d-prompts/mechanical-synthesizer-3d-desk-toy"><img src="../assets/previews/40c7242424c6f51d4e9b1f23ce9a13ff31eb8ab6a09cbe46eba48070113c1ba2.jpg" width="840" loading="lazy" alt="Interaktives mechanisches 3D-Synthesizer-Tischspielzeug"></a>
+
+Erstelle einen interaktiven 3D-Synthesizer in einer einzigen Datei – mit spielbaren Tasten, Klappzahlen-Anzeige, synchronisierten Zahnrädern und einer zerlegbaren Baugruppe aus fünf Schichten. Vorgesehen sind prozedural erzeugte Grafik und Klänge, mehrere Farbvarianten, ein Sequencer, eine Live-Uhr und Kamerasteuerung.
+
+**Prompt**
+
+```text
+Erstelle eine in sich geschlossene HTML-Datei namens "PRESS-01 // Tactile Mechanical Split-Flap & Synth Desk Toy" mit Three.js (r128 via CDN), prozeduralen CanvasTextures und der Web Audio API (keine externen Texturen, Modelle oder Audiodateien).
+
+### 1. Sonniges Studiolicht und Industriedesign
+- **Tageslicht-Studio:** Warmer, cremeweißer architektonischer Hintergrund mit einer prozeduralen PMREM-Umgebungsreflexionskarte mit Studio-Softboxen. Gerichtetes Sonnenlicht wirft scharfe PCFSoftShadowMap-Schatten mit 2048 × 2048 Pixeln auf einen matten Zeichentisch mit Raster. Bei jedem Anschlag breitet sich ringförmig eine Schallwelle über den Tisch aus.
+- **Zerlegbare Architektur aus 5 Schichten** (lässt sich über einen `EXPLODE TEARDOWN`-Schieberegler von 0 % bis 100 % gleichmäßig entlang der Y-Achse auseinanderziehen):
+  1. **Basisgehäuse:** Abgeschrägte ExtrudeGeometry-Platte mit abgerundeten Ecken, 4 Gummifüßen und internem Neodym-Lautsprechermagnet samt Kupferschwingspule.
+  2. **Leiterplatte mit Kupferbahnen:** Prozedurale Textur aus dunkelgrünem Glasfaserlaminat mit Goldbahnen, schwarzen IC-Mikrocontrollern, blinkender gelber Status-LED und 8 mechanischen Schaltergehäusen mit zusammengedrückten Messingfedern und LED-Pads, die beim Drücken jeder Taste aufleuchten.
+  3. **Messing-Zahnradgetriebe:** 6 ineinandergreifende, extrudierte Zahnräder aus Messing, Kupfer und Stahl auf Achsen. Sie drehen sich synchron zu den Klappkarten und Kassettenrollen in Gegenrichtung. Ein kupferner Hemmungshebel mit Sperrklinke tickt bei jedem Umklappen.
+  4. **Interaktive Mechanik:** 4 einzelne, beweglich gelagerte 3D-Klappkarten mit Zeichen (CanvasTexture mit Schweizer Ziffern und Buchstaben, geteilt auf obere und untere Hälfte; Klappmechanik mit Fallblatteffekt), zwei rotierende Messing-Mikrokassettenrollen mit einem Band aus dunklem Magnetband dazwischen, ein eingelassenes analoges VU-Meter mit physischer, federnd gedämpfter Nadel sowie 8 modellierte, abgeschrägte Tastenkappen mit im Siebdruck aufgebrachten `A–K`-Beschriftungen und federndem Tastenhub.
+  5. **Obere Frontplatte:** Abgeschrägter Aluminiumrahmen mit 4 versenkten Innensechskantschrauben aus Edelstahl, rundem Braun-Lautsprechergitter mit Perforation, klarer Acrylabdeckung über dem VU-Meter- und Kassettenfach sowie 2 präzisionsgefrästen, gerändelten Drehgebern.
+
+### 2. Direkte 3D-Interaktion, Foley-Sounds und HUD
+- **Raycasting und Tastatur:** Beim Anklicken einer 3D-Tastenkappe oder Drücken von `A–K` wird die Tastenkappe heruntergedrückt, ihre Messingfeder zusammengedrückt, die LED auf der Leiterplatte aktiviert und die VU-Meternadel ausgeschlagen. Gleichzeitig erklingen ein warmer, leicht verstimmter Rhodes-/OP-1-Pocket-Synthesizer-Ton und das trockene, nah mikrofonierte Klacken eines Kunststoffschalters. Die Klappanzeige schaltet weiter. Beim Anklicken des Klappkarten-Gehäuses oder Drücken von `Space` werden alle 4 Karten nacheinander umgeklappt. Durch Ziehen an einer anderen Stelle lässt sich die Studiokamera drehen; mit dem Mausrad wird gezoomt.
+- **Klares Schweizer HUD bei Tageslicht:** 4 Farbvarianten (`BRAUN`, `TE-FIELD`, `STEALTH`, `CLAY`), die sowohl die 3D-Materialien als auch die CSS-Theme-Variablen aktualisieren; 3 Modi (`PLAY / KEYS`, `DEMO GROOVE`-Sequencer mit 118 BPM, `LIVE CLOCK`), `EXPLODE TEARDOWN`- und `SYNTH TONE`-Schieberegler, `FOLEY ON/OFF`, `FLIP TILES`, `EXPLODE` (`E`), `ORBIT`, `RESET` sowie ein Schalter zum Ausblenden von `HUD` (`H`).
+```
+
+[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/mechanical-synthesizer-3d-desk-toy) · [Originalbeitrag](https://x.com/sonuv_dev/status/2126451064321028236) · [Zurück zu den Beispielen](#all-prompts)
+
+---
+
 <a id="2126499811457130946"></a>
 
 ### Interaktiver 3D-Globus mit Standortmarkierungen
@@ -3941,6 +3934,34 @@ Erstelle einen rotierenden 3D-Globus mit leuchtenden Standortmarkierungen. Nutze
 ```
 
 [Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/interactive-globe-location-markers) · [Originalbeitrag](https://x.com/Barneyishere175/status/2126499811457130946) · [Zurück zu den Beispielen](#all-prompts)
+
+---
+
+<a id="2127057080884637859"></a>
+
+### Laufender AT-AT auf Hoth mit Three.js
+
+[Isabella](https://x.com/Isabell2987) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/de/3d-prompts/at-at-hoth-threejs-scene"><img src="../assets/previews/cfd162910ad90e2d76ebecdef1996be3e46c94092d4a2cbeea219bfde5217280.jpg" width="840" loading="lazy" alt="Laufender AT-AT auf Hoth mit Three.js"></a>
+
+Erstelle eine interaktive Hoth-Szene mit einem animierten AT-AT, entfernten Läufern, Schneetruppen und Snowspeedern. Der Prompt gibt detaillierte Läufergeometrie, Fußplatzierung, Schneeeffekte, Inspektionssteuerung und eine eigenständige Offline-HTML-Datei vor.
+
+**Prompt**
+
+```text
+Erstelle mit HTML5, CSS und JavaScript sowie Three.js r160 eine interaktive 3D-Szene eines imperialen AT-AT, der auf Hoth aus Das Imperium schlägt zurück entlangläuft. Rendere die Szene auf einem bildschirmfüllenden <canvas> mit THREE.WebGLRenderer und WebGL 2. Liefere eine einzige eigenständige .html-Datei mit eingebettetem Three.js, Szenencode, Geometrie und Texturen. Sie muss direkt von der Festplatte geöffnet werden können und offline funktionieren.
+
+Modelliere den AT-AT in Three.js mit eigener BufferGeometry für seine charakteristischen Formen. Orientiere dich eng an der originalen Filmminiatur von 1980, insbesondere an dem geneigten Rumpf, dem gerippten Hals, dem schmalen Cockpit-Visier, den paarweise angeordneten Kinnkanonen, den runden Kniegelenken, den gebogenen Knöchelgabeln und den breiten Füßen mit vier Auflageflächen. Verwende physikalisch basierte Materialien, gebackene Ambient Occlusion und geschichtete Texturen. Aus der Nähe soll der Betrachter abgeplatzten Lack an den Lukenrändern, Schmutz unter den Lüftungsöffnungen und poliertes Metall an den beweglichen Kolben sehen.
+
+Animieren den Läufer mit requestAnimationFrame, Delta-Zeit-Aktualisierungen und inverser Kinematik. Halte jeden belasteten Fuß im Weltraum verankert, während sich der Rumpf an ihm vorbeibewegt. Verlagere das Gewicht des Körpers, bevor du das nächste Bein anhebst. Verwende GLSL-Shader für die Schneeoberfläche und verdichtete Spuren sowie Partikel für den beim Aufsetzen verdrängten Pulverschnee. Jeder Fußabdruck soll zur Sohle passen, die ihn erzeugt hat, und an seiner Position bleiben, während der Läufer voranschreitet.
+
+Beginne mit einer tiefen Tracking-Aufnahme aus einer Dreiviertelperspektive. Zeige den gesamten vorderen Läufer vor entfernten Bergkämmen, zwei weitere AT-ATs im Dunst, Schneetruppen neben seinen Füßen und zwei Rebel-T-47-Snowspeeder, die über den Gletscher schwenken. Beleuchte die Szene mit kaltem Tageslicht und einem warmen Lichtstrahl zwischen den Wolken.
+
+Unterstütze Orbit-Steuerung, Zoom und Inspektion per Klick mit Maus und Touch. Die Szene muss vollständig frei von sichtbarem Text, Logos und UI-Overlays bleiben. Teste die fertige Datei in Desktop-Chrome bei deaktivierter Netzwerkverbindung. Prüfe Screenshots im Querformat, Hochformat und in Nahaufnahmen, verifiziere Animation und Steuerung und behebe vor der Auslieferung alle Konsolen- und Rendering-Fehler.
+```
+
+[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/at-at-hoth-threejs-scene) · [Originalbeitrag](https://x.com/Isabell2987/status/2127057085557055758) · [Zurück zu den Beispielen](#all-prompts)
 
 ---
 
@@ -4159,7 +4180,7 @@ Einen neuen Jelly-Villa-Prompt mit Credit für jared veröffentlichen, den urspr
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/de/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Alle 403 Beispiele auf der offiziellen Website ansehen →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/de/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Alle 405 Beispiele auf der offiziellen Website ansehen →</a></strong></p>
 <p><sub>Damit GitHub die README flüssig darstellen kann, zeigen wir hier nur die 100 neuesten Beispiele.</sub></p>
 <br>
 </td></tr>

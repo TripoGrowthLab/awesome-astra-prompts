@@ -28,7 +28,7 @@
 **Khởi đầu cho trò chơi, cảnh 3D hoặc thế giới tương tác tiếp theo của bạn.**
 
 
-**403 · Prompt Astra mới nhất**
+**405 · Prompt Astra mới nhất**
 
 ## Dự án nổi bật
 
@@ -53,8 +53,6 @@
 - [Thiết kế mẫu in 3D bằng CAD](#2121330766919688268) · GitHub
 - [Phim POV chim ruồi dựng quy trình trong Blender](#2125142421960815075) · GitHub
 - [Mô hình cỗ máy thời gian DeLorean trong Blender](#2126381294569292123) · GitHub
-- [Mô hình F-22 Raptor chân thực và video bay trong Godot](#2105027152617918852)
-- [Cảnh phóng tên lửa chân thực như phim điện ảnh](#2105047166733746209)
 - [Bản render Blender của cầu Golden Gate](#2105278999861526953)
 - [Tạo nhân vật Minion 3D trong Blender](#2105298955307303100)
 - [Tái tạo cảnh trong Isaac Sim](#2105323534398763307)
@@ -146,7 +144,9 @@
 - [Bách khoa toàn thư 3D tương tác về virus ở người](#2126237466911027700)
 - [Mô hình súng lục trang trí chất lượng AAA dựng trong Blender từ ảnh tham chiếu góc nhìn bên](#2126446209195782182)
 - [Mô phỏng lốc xoáy hình nêm tương tác trên đường cao tốc vùng nông thôn](#2126448267030630619)
+- [Đồ chơi để bàn mô hình 3D: bộ tổng hợp âm thanh cơ khí tương tác](#2126450955562701167)
 - [Quả địa cầu 3D tương tác với các điểm đánh dấu vị trí](#2126499811457130946)
+- [AT-AT bước đi trên Hoth bằng Three.js](#2127057080884637859)
 - [Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D](#red-light-green-light)
 - [Golden Miner: Game khai thác vàng 3D 24 cấp độ](#golden-miner)
 - [Biệt thự Thạch rau câu](#jelly-villa)
@@ -226,46 +226,6 @@ Tuân thủ chính xác tệp quy tắc trong thư mục này (CLAUDE.md / AGENT
 ```
 
 [Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/delorean-time-machine-blender-model) · [Bài đăng gốc](https://x.com/noclipepe/status/2126388488790856080) · [Mã nguồn](https://github.com/noclipepe/blender-ai-autopilot) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2105027152617918852"></a>
-
-### Mô hình F-22 Raptor chân thực và video bay trong Godot
-
-[Demetrius Greses Jr](https://x.com/dgresesjr) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2105027152617918852"><img src="../assets/previews/53069c8ca05cdb52390b64d16519e81e5b77f7970af70c6a2e87fa2827406239.jpg" width="840" loading="lazy" alt="Mô hình F-22 Raptor chân thực và video bay trong Godot"></a>
-
-Prompt so sánh yêu cầu tạo mô hình 3D chân thực của Lockheed Martin F-22 Raptor, sau đó tạo video MP4 dài 60 giây ghi lại máy bay bay trong Godot để đăng lên X. Bài đăng gốc liệt kê 6 Astra trong số các mô hình được so sánh.
-
-**Prompt**
-
-```text
-Sử dụng Blender MCP. Hãy tạo cho tôi một mô hình 3D chân thực của Lockheed Martin F-22 Raptor (chỉ phiên bản Mỹ). Sau đó tạo video MP4 dài 60 giây về máy bay này bay trong Godot để tôi có thể đăng lên X.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2105027152617918852) · [Bài đăng gốc](https://x.com/dgresesjr/status/2105027152617918852) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2105047166733746209"></a>
-
-### Cảnh phóng tên lửa chân thực như phim điện ảnh
-
-[Matthew Lebo](https://x.com/MatthewLebo_) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2105047166733746209"><img src="../assets/previews/8b297757174c79e883f61638f18822d20b93a44443582f60d59fc89779687a41.jpg" width="840" loading="lazy" alt="Cảnh phóng tên lửa chân thực như phim điện ảnh"></a>
-
-Prompt có thể tái sử dụng do tác giả bài đăng chia sẻ, sử dụng cùng một nội dung đầu vào chính xác để so sánh GPT-Astra, GPT-6.1-Sol và Claude Opus 5.5. Prompt yêu cầu xây dựng cảnh phóng tên lửa 3D mang phong cách điện ảnh, chân thực như ảnh và có kết cấu bề mặt bằng Three.js.
-
-**Prompt**
-
-```text
-Xây dựng một cảnh phóng tên lửa 3D mang phong cách điện ảnh, chân thực như ảnh và có kết cấu bề mặt đẹp mắt bằng Three.js
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2105047166733746209) · [Bài đăng gốc](https://x.com/MatthewLebo_/status/2105047166733746209) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
@@ -3928,6 +3888,39 @@ Render, kiểm tra và liên tục cải thiện các hiệu ứng thể tích, 
 
 ---
 
+<a id="2126450955562701167"></a>
+
+### Đồ chơi để bàn mô hình 3D: bộ tổng hợp âm thanh cơ khí tương tác
+
+[sou \| Ai &amp; Tech](https://x.com/sonuv_dev) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/mechanical-synthesizer-3d-desk-toy"><img src="../assets/previews/40c7242424c6f51d4e9b1f23ce9a13ff31eb8ab6a09cbe46eba48070113c1ba2.jpg" width="840" loading="lazy" alt="Đồ chơi để bàn mô hình 3D: bộ tổng hợp âm thanh cơ khí tương tác"></a>
+
+Tạo một bộ tổng hợp âm thanh 3D tương tác trong một tệp duy nhất, với các phím có thể chơi, bảng chữ số lật kiểu split-flap, bánh răng chuyển động đồng bộ và cụm lắp ráp 5 lớp có thể tách rời. Yêu cầu gồm hình ảnh và âm thanh tạo theo quy trình, nhiều phối màu, bộ sequencer, đồng hồ chạy theo thời gian thực và điều khiển camera.
+
+**Prompt**
+
+```text
+Tạo một tệp HTML độc lập duy nhất có tên "PRESS-01 // Tactile Mechanical Split-Flap & Synth Desk Toy", sử dụng Three.js (r128 qua CDN), CanvasTexture tạo theo quy trình và Web Audio API (không dùng kết cấu bề mặt, mô hình hay tệp âm thanh bên ngoài).
+
+### 1. Ánh sáng studio ngập nắng và thiết kế công nghiệp
+- **Khung cảnh studio ban ngày:** Phông nền kiến trúc màu trắng ngà ấm, bản đồ phản chiếu môi trường softbox studio PMREM tạo theo quy trình, ánh nắng có hướng đổ bóng PCFSoftShadowMap sắc nét ở độ phân giải 2048x2048 lên mặt bàn vẽ lưới mờ, cùng vòng gợn sóng âm thanh lan rộng trên bàn khi có tiếng gõ.
+- **Kiến trúc 5 lớp có thể tách rời** (trượt mượt theo trục Y bằng thanh trượt `EXPLODE TEARDOWN` từ 0% đến 100%):
+  1. **Khung đế:** Tấm ExtrudeGeometry vát cạnh, bo góc, 4 chân cao su và cụm loa bên trong gồm nam châm neodymium cùng cuộn dây đồng.
+  2. **Bo mạch PCB đường mạch đồng:** Kết cấu bề mặt sợi thủy tinh xanh đậm tạo theo quy trình, đường mạch vàng, vi điều khiển IC màu đen, đèn LED báo trạng thái màu hổ phách nhấp nháy và 8 vỏ công tắc cơ học với lò xo cuộn bằng đồng thau nén được cùng đệm LED dưới từng phím, phát sáng khi nhấn.
+  3. **Bộ truyền bánh răng bằng đồng thau:** 6 bánh răng có răng ăn khớp, làm từ đồng thau, đồng và thép, gắn trên trục; chúng quay đồng bộ ngược chiều nhau khi bảng lật và cuộn băng chuyển động. Ngoài ra có cần cóc hồi bằng đồng, kêu tích tắc mỗi lần bảng split-flap lật.
+  4. **Cơ cấu tương tác:** 4 thẻ ký tự split-flap 3D có bản lề riêng (CanvasTexture hiển thị chữ số/chữ cái kiểu Thụy Sĩ, chia thành nửa trên và dưới, với chuyển động lật vật lý như lá rơi), hai cuộn băng microcassette bằng đồng thau quay, nối bằng dải băng từ tối màu, đồng hồ VU analog chìm với kim vật lý có lò xo giảm chấn, và 8 keycap được tạo hình, vát cạnh, có `A–K` in lụa cùng chuyển động nhấn theo lò xo.
+  5. **Tấm mặt trên:** Khung nhôm vát cạnh với 4 vít lục giác thép không gỉ lắp chìm, lưới loa đục lỗ tròn kiểu Braun, thấu kính acrylic trong phủ khoang VU/băng cassette và 2 núm xoay encoder tiện khía chống trượt.
+
+### 2. Tương tác 3D trực tiếp, âm thanh foley và HUD
+- **Raycasting và bàn phím:** Nhấp vào bất kỳ keycap 3D nào hoặc nhấn `A–K` để làm keycap hạ xuống, nén lò xo cuộn bằng đồng thau, bật sáng LED trên PCB, làm kim VU giật lên, phát nốt synth bỏ túi Rhodes/OP-1 ấm, hơi lệch tông kèm tiếng lách cách khô, thu gần của công tắc nhựa, đồng thời lật màn hình split-flap. Nhấp vào vỏ split-flap hoặc nhấn `Space` để kích hoạt chuỗi lật 4 ô. Kéo ở bất kỳ vị trí nào khác để xoay camera quanh studio; cuộn để phóng to, thu nhỏ.
+- **HUD kiểu Thụy Sĩ, ánh sáng ban ngày trong trẻo:** 4 phối màu (`BRAUN`, `TE-FIELD`, `STEALTH`, `CLAY`) cập nhật cả vật liệu 3D lẫn biến giao diện CSS; 3 chế độ (`PLAY / KEYS`, `DEMO GROOVE` sequencer tự động 118 BPM, `LIVE CLOCK`), thanh trượt `EXPLODE TEARDOWN` và `SYNTH TONE`, `FOLEY ON/OFF`, `FLIP TILES`, `EXPLODE` (`E`), `ORBIT`, `RESET` và nút ẩn `HUD` (`H`).
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/mechanical-synthesizer-3d-desk-toy) · [Bài đăng gốc](https://x.com/sonuv_dev/status/2126451064321028236) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
 <a id="2126499811457130946"></a>
 
 ### Quả địa cầu 3D tương tác với các điểm đánh dấu vị trí
@@ -3951,6 +3944,34 @@ Xây dựng một quả địa cầu 3D tự xoay với các điểm đánh dấ
 ```
 
 [Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/interactive-globe-location-markers) · [Bài đăng gốc](https://x.com/Barneyishere175/status/2126499811457130946) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2127057080884637859"></a>
+
+### AT-AT bước đi trên Hoth bằng Three.js
+
+[Isabella](https://x.com/Isabell2987) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/at-at-hoth-threejs-scene"><img src="../assets/previews/cfd162910ad90e2d76ebecdef1996be3e46c94092d4a2cbeea219bfde5217280.jpg" width="840" loading="lazy" alt="AT-AT bước đi trên Hoth bằng Three.js"></a>
+
+Tạo một cảnh Hoth tương tác với AT-AT được hoạt ảnh, các walker ở xa, lính snowtrooper và snowspeeder. Prompt này yêu cầu hình học walker chi tiết, vị trí đặt chân, hiệu ứng tuyết, điều khiển quan sát và tệp HTML độc lập có thể chạy ngoại tuyến.
+
+**Prompt**
+
+```text
+Xây dựng một cảnh 3D tương tác về một AT-AT của Đế chế đang bước đi trên Hoth trong The Empire Strikes Back. Sử dụng HTML5, CSS và JavaScript với Three.js r160. Kết xuất cảnh trên một thẻ <canvas> phủ toàn bộ cửa sổ bằng THREE.WebGLRenderer và WebGL 2. Bàn giao một tệp .html độc lập duy nhất, trong đó Three.js, mã cảnh, hình học và kết cấu bề mặt đều được nhúng sẵn. Tệp phải mở trực tiếp từ ổ đĩa và hoạt động khi ngoại tuyến.
+
+Dựng AT-AT trong Three.js bằng BufferGeometry tùy chỉnh để tạo các hình dáng đặc trưng. Bám sát mô hình thu nhỏ dùng để quay phim bản gốc năm 1980, đặc biệt là thân dốc, cổ có các gân nổi, kính chắn hẹp của buồng lái, cặp pháo dưới cằm, khớp gối hình tròn, càng mắt cá cong và bốn bàn chân đế rộng. Sử dụng vật liệu dựa trên kết xuất vật lý, ambient occlusion được bake và các lớp kết cấu bề mặt. Khi quan sát ở cự ly gần, người xem phải thấy lớp men bị sứt ở mép cửa, bụi bẩn bên dưới các lỗ thông gió và kim loại được đánh bóng trên các pít-tông chuyển động.
+
+Tạo hoạt ảnh cho walker bằng requestAnimationFrame, cập nhật theo delta time và động học ngược. Giữ mỗi bàn chân đang chống đỡ cố định trong không gian thế giới khi thân xe di chuyển qua nó. Chuyển trọng lượng của thân trước khi nhấc chân kế tiếp. Sử dụng shader GLSL cho bề mặt tuyết và các vết chân bị nén, đồng thời dùng hạt để mô phỏng bột tuyết bị hất lên khi chân chạm đất. Mỗi dấu chân phải khớp với đế chân đã tạo ra nó và giữ nguyên vị trí khi walker tiến về phía trước.
+
+Mở đầu bằng một cú máy bám theo thấp, từ góc ba phần tư. Lấy trọn walker dẫn đầu trong khung hình, phía sau là các dãy núi xa; thêm hai AT-AT nữa giữa màn tuyết mờ, các lính snowtrooper gần chân walker và hai snowspeeder T-47 của quân Nổi dậy đang nghiêng cánh bay qua sông băng. Chiếu sáng cảnh bằng ánh sáng ban ngày lạnh giá cùng một khoảng mây hé lộ ánh sáng ấm áp.
+
+Hỗ trợ xoay quỹ đạo, thu phóng và nhấp để lấy nét quan sát bằng chuột và cảm ứng. Giữ cảnh hoàn toàn không có chữ, logo hoặc lớp phủ giao diện hiển thị. Kiểm thử tệp cuối trên Chrome máy tính để bàn khi đã tắt kết nối mạng. Kiểm tra ảnh chụp màn hình ở chế độ ngang, dọc và cận cảnh; xác minh hoạt ảnh và các điều khiển; đồng thời sửa mọi lỗi trong console và lỗi kết xuất trước khi bàn giao.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/at-at-hoth-threejs-scene) · [Bài đăng gốc](https://x.com/Isabell2987/status/2127057085557055758) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
@@ -4169,7 +4190,7 @@ Xuất bản prompt jelly-villa mới, ghi công jared, ghi tác giả gốc tro
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 403 ví dụ trên trang chính thức →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 405 ví dụ trên trang chính thức →</a></strong></p>
 <p><sub>Để README trên GitHub hiển thị mượt mà, chỉ 100 ví dụ mới nhất được trình bày tại đây.</sub></p>
 <br>
 </td></tr>

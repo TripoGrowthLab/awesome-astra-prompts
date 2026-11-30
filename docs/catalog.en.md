@@ -29,7 +29,7 @@
 
 Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine, Unity and the browser.
 
-**403 examples · 14 languages · 15 examples with source code**
+**405 examples · 14 languages · 15 examples with source code**
 
 ## Featured projects
 
@@ -54,8 +54,6 @@ Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine
 - [Design a 3D print with cad](#2121330766919688268) · GitHub
 - [Procedural Hummingbird POV Film in Blender](#2125142421960815075) · GitHub
 - [DeLorean Time Machine 3D Model in Blender](#2126381294569292123) · GitHub
-- [Realistic F-22 Raptor model and Godot flight video](#2105027152617918852)
-- [Cinematic photorealistic rocket launch scene](#2105047166733746209)
 - [Blender render of the Golden Gate Bridge](#2105278999861526953)
 - [Create a 3D Minion Character in Blender](#2105298955307303100)
 - [Recreate a scene in Isaac Sim](#2105323534398763307)
@@ -147,7 +145,9 @@ Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine
 - [Interactive 3D Atlas of Human Viruses](#2126237466911027700)
 - [AAA-quality ornate pistol prop modeled in Blender from a side-view reference](#2126446209195782182)
 - [Interactive Wedge Tornado Simulation on a Rural Highway](#2126448267030630619)
+- [Interactive 3D Mechanical Synthesizer Desk Toy](#2126450955562701167)
 - [Interactive 3D globe with location markers](#2126499811457130946)
+- [Walking AT-AT on Hoth in Three.js](#2127057080884637859)
 - [Red Light, Green Light: 3D Survival Game](#red-light-green-light)
 - [Golden Miner: 24-Level 3D Mining Game](#golden-miner)
 - [Jelly Villa](#jelly-villa)
@@ -227,46 +227,6 @@ Follow the rules file in this folder (CLAUDE.md / AGENTS.md) exactly.
 ```
 
 [View detail ↗](https://www.tripo3d.ai/3d-prompts/delorean-time-machine-blender-model) · [Original post](https://x.com/noclipepe/status/2126388488790856080) · [Source code](https://github.com/noclipepe/blender-ai-autopilot) · [Back to examples](#all-prompts)
-
----
-
-<a id="2105027152617918852"></a>
-
-### Realistic F-22 Raptor model and Godot flight video
-
-[Demetrius Greses Jr](https://x.com/dgresesjr) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/3d-prompts/gpt-6-astra-2105027152617918852"><img src="../assets/previews/53069c8ca05cdb52390b64d16519e81e5b77f7970af70c6a2e87fa2827406239.jpg" width="840" loading="lazy" alt="Realistic F-22 Raptor model and Godot flight video"></a>
-
-A comparison prompt requesting a realistic 3D model of a Lockheed Martin F-22 Raptor, followed by a 60-second MP4 of the aircraft flying in Godot for upload to X. The root post lists 6 Astra among the models being compared.
-
-**Prompt**
-
-```text
-Using blender mcp. Make me a realistic 3d model of the: Lockheed Martin F-22 Raptor (US only). Then create me 60 second mp4 of it flying around in Godot that I can upload to X.
-```
-
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/gpt-6-astra-2105027152617918852) · [Original post](https://x.com/dgresesjr/status/2105027152617918852) · [Back to examples](#all-prompts)
-
----
-
-<a id="2105047166733746209"></a>
-
-### Cinematic photorealistic rocket launch scene
-
-[Matthew Lebo](https://x.com/MatthewLebo_) · 2026-09-29
-
-<a href="https://www.tripo3d.ai/3d-prompts/gpt-6-astra-2105047166733746209"><img src="../assets/previews/8b297757174c79e883f61638f18822d20b93a44443582f60d59fc89779687a41.jpg" width="840" loading="lazy" alt="Cinematic photorealistic rocket launch scene"></a>
-
-A reusable prompt shared by the posting author as the same exact input used to compare GPT-Astra, GPT-6.1-Sol, and Claude Opus 5.5. It requests a cinematic, photorealistic, textured 3D rocket launch scene implemented with Three.js.
-
-**Prompt**
-
-```text
-Build a cinematic, photorealistic, beautifully textured rocket launch scene using Three.js
-```
-
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/gpt-6-astra-2105047166733746209) · [Original post](https://x.com/MatthewLebo_/status/2105047166733746209) · [Back to examples](#all-prompts)
 
 ---
 
@@ -3919,6 +3879,39 @@ Render, inspect, and iteratively improve the volumetric effects, particle physic
 
 ---
 
+<a id="2126450955562701167"></a>
+
+### Interactive 3D Mechanical Synthesizer Desk Toy
+
+[sou \| Ai &amp; Tech](https://x.com/sonuv_dev) · 2026-11-27
+
+<a href="https://www.tripo3d.ai/3d-prompts/mechanical-synthesizer-3d-desk-toy"><img src="../assets/previews/40c7242424c6f51d4e9b1f23ce9a13ff31eb8ab6a09cbe46eba48070113c1ba2.jpg" width="840" loading="lazy" alt="Interactive 3D Mechanical Synthesizer Desk Toy"></a>
+
+Build a single-file interactive 3D synthesizer with playable keys, split-flap tiles, synchronized gears and an explodable five-layer assembly. The prompt specifies procedural visuals and audio, multiple colorways, a sequencer, a live clock and camera controls.
+
+**Prompt**
+
+```text
+Build a single self-contained HTML file called "PRESS-01 // Tactile Mechanical Split-Flap & Synth Desk Toy" using Three.js (r128 via CDN), procedural CanvasTextures, and the Web Audio API (no external textures, models, or audio files).
+
+### 1. Sunlit Studio Lighting & Industrial Design
+- **Daylight Studio Scene:** Warm off-white architectural backdrop with a procedural PMREM studio softbox environment reflection map, directional sunlight casting crisp 2048x2048 PCFSoftShadowMap shadows onto a matte drafting-grid desk, and an expanding desk sound-wave ripple ring on hits.
+- **5-Layer Explodable Architecture** (smoothly separating vertically along Y via an `EXPLODE TEARDOWN` slider from 0% to 100%):
+  1. **Base Chassis:** Beveled rounded-corner ExtrudeGeometry slab, 4 rubber feet, and an internal neodymium speaker driver magnet + copper voice coil.
+  2. **Copper-Trace PCB:** Procedural dark-green fiberglass PCB texture with gold traces, black IC microcontrollers, blinking amber status LED, and 8 mechanical switch housings with compressing brass coil springs and per-key LED pads that flash when pressed.
+  3. **Brass Gear Train:** 6 interlocking extruded toothed brass, copper, and steel gears on axles that counter-rotate in sync with flips and tape reels, plus a copper escapement ratchet arm that ticks on every split-flap flip.
+  4. **Interactive Mechanisms:** 4 individual 3D hinged split-flap character cards (CanvasTexture Swiss numerals/letters split across top/bottom halves with falling-leaf flip physics), dual spinning brass micro-cassette tape reels with dark magnetic tape bridge, a recessed analog VU meter with a spring-damped physical needle, and 8 sculpted beveled keycaps with silkscreened `A–K` legends and spring-travel physics.
+  5. **Top Faceplate:** Beveled aluminum frame with 4 countersunk stainless hex screws, Braun circular speaker perforation grill, clear acrylic lens over the VU/tape bay, and 2 machined knurled rotary encoders.
+
+### 2. Direct 3D Interaction, Foley Audio & HUD
+- **Raycasting & Keyboard:** Clicking any 3D keycap or pressing `A–K` depresses the keycap, compresses its brass coil spring, flashes its PCB LED, kicks the VU needle, plays a warm detuned Rhodes/OP-1 pocket-synth note + dry close-mic plastic switch clack, and flips the split-flap display. Clicking the split-flap housing or pressing `Space` triggers a 4-tile cascade flip. Dragging anywhere else orbits the studio camera; scroll zooms.
+- **Clean Daylight Swiss HUD:** 4 colorways (`BRAUN`, `TE-FIELD`, `STEALTH`, `CLAY`) that update both the 3D materials and CSS theme variables, 3 modes (`PLAY / KEYS`, `DEMO GROOVE` 118 BPM auto-sequencer, `LIVE CLOCK`), `EXPLODE TEARDOWN` and `SYNTH TONE` sliders, `FOLEY ON/OFF`, `FLIP TILES`, `EXPLODE` (`E`), `ORBIT`, `RESET`, and `HUD` (`H`) hide toggle.
+```
+
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/mechanical-synthesizer-3d-desk-toy) · [Original post](https://x.com/sonuv_dev/status/2126451064321028236) · [Back to examples](#all-prompts)
+
+---
+
 <a id="2126499811457130946"></a>
 
 ### Interactive 3D globe with location markers
@@ -3942,6 +3935,34 @@ Build a rotating 3D globe with glowing location markers, drag-to-spin, and click
 ```
 
 [View detail ↗](https://www.tripo3d.ai/3d-prompts/interactive-globe-location-markers) · [Original post](https://x.com/Barneyishere175/status/2126499811457130946) · [Back to examples](#all-prompts)
+
+---
+
+<a id="2127057080884637859"></a>
+
+### Walking AT-AT on Hoth in Three.js
+
+[Isabella](https://x.com/Isabell2987) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/3d-prompts/at-at-hoth-threejs-scene"><img src="../assets/previews/cfd162910ad90e2d76ebecdef1996be3e46c94092d4a2cbeea219bfde5217280.jpg" width="840" loading="lazy" alt="Walking AT-AT on Hoth in Three.js"></a>
+
+Create an interactive Hoth scene featuring an animated AT-AT, distant walkers, snowtroopers and snowspeeders. The prompt specifies detailed walker geometry, foot placement, snow effects, inspection controls and a standalone offline HTML deliverable.
+
+**Prompt**
+
+```text
+Build an interactive 3D scene of an Imperial AT-AT walking across Hoth from The Empire Strikes Back. Use HTML5, CSS, and JavaScript with Three.js r160. Render the scene on a full-window <canvas> using THREE.WebGLRenderer and WebGL 2. Deliver one standalone .html file with Three.js, scene code, geometry, and textures embedded. It must open directly from disk and work offline.
+
+Model the AT-AT in Three.js using custom BufferGeometry for its distinctive shapes. Follow the original 1980 filming miniature closely, especially the sloping hull, ribbed neck, narrow cockpit visor, paired chin cannons, circular knee joints, curved ankle forks, and broad four-pad feet. Use physically based materials, baked ambient occlusion, and layered textures. Up close, the viewer should see chipped enamel on hatch edges, grime below vents, and polished metal on moving pistons.
+
+Animate the walker with requestAnimationFrame, delta-time updates, and inverse kinematics. Keep each supporting foot anchored in world space while the hull moves past it. Shift the body’s weight before lifting the next leg. Use GLSL shaders for the snow surface and compressed tread marks, and particles for the powder displaced at touchdown. Each footprint should match the sole that made it and stay in place as the walker advances.
+
+Open with a low three-quarter tracking shot. Frame the entire lead walker against distant mountain ridges, with two more AT-ATs in the haze, snowtroopers near its feet, and two Rebel T-47 snowspeeders banking across the glacier. Light the scene with cold daylight and a warm break in the clouds.
+
+Support mouse and touch orbit, zoom, and click-to-focus inspection. Keep the scene entirely free of visible text, logos, and interface overlays. Test the final file in desktop Chrome with networking disabled. Inspect screenshots in landscape, portrait, and close-up views, verify the animation and controls, and fix all console and rendering errors before delivery.
+```
+
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/at-at-hoth-threejs-scene) · [Original post](https://x.com/Isabell2987/status/2127057085557055758) · [Back to examples](#all-prompts)
 
 ---
 
@@ -4160,7 +4181,7 @@ Publish a new jelly-villa prompt credited to jared, with the original author in 
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Explore all 403 examples →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Explore all 405 examples →</a></strong></p>
 <p><sub>To keep GitHub README rendering smooth, only the latest 100 examples are shown here.</sub></p>
 <br>
 </td></tr>
