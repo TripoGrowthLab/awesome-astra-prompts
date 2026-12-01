@@ -29,7 +29,7 @@
 
 探索 GPT-6 Astra 在 Blender、Three.js、Unreal Engine、Unity 和浏览器中的提示词与 3D 作品。
 
-**405 条案例 · 14 种语言 · 15 条附项目源码**
+**406 条案例 · 14 种语言 · 15 条附项目源码**
 
 ## 精选作品
 
@@ -54,7 +54,6 @@
 - [使用 CAD 设计 3D 打印件](#2121330766919688268) · GitHub
 - [Blender 程序化蜂鸟第一人称视角影片](#2125142421960815075) · GitHub
 - [Blender 中的 DeLorean 时光机 3D 模型](#2126381294569292123) · GitHub
-- [金门大桥 Blender 渲染图](#2105278999861526953)
 - [在 Blender 中创建 3D 小黄人角色](#2105298955307303100)
 - [在 Isaac Sim 中重建场景](#2105323534398763307)
 - [金色微缩 3D 金字塔场景](#2105412081692352654)
@@ -148,6 +147,7 @@
 - [互动式 3D 机械合成器桌面玩具](#2126450955562701167)
 - [带地点标记的交互式 3D 地球仪](#2126499811457130946)
 - [Three.js 中的霍斯星步行机](#2127057080884637859)
+- [Three.js 交互式 PzH 2000 榴弹炮](#2127159730241941645)
 - [一二三，木头人：3D 生存游戏](#red-light-green-light)
 - [黄金矿工：24 关 3D 挖矿游戏](#golden-miner)
 - [果冻别墅](#jelly-villa)
@@ -227,26 +227,6 @@
 ```
 
 [查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/delorean-time-machine-blender-model) · [查看原帖](https://x.com/noclipepe/status/2126388488790856080) · [项目源码](https://github.com/noclipepe/blender-ai-autopilot) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2105278999861526953"></a>
-
-### 金门大桥 Blender 渲染图
-
-[EvoLink.ai](https://x.com/EvoLinkAi) · 2026-09-30
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/gpt-6-astra-2105278999861526953"><img src="../assets/previews/6784455d747367e9776ffa07c75661a0751b892423d15d910c2f57a886a08447.jpg" width="840" loading="lazy" alt="金门大桥 Blender 渲染图"></a>
-
-EvoLink.ai 分享的 Blender 金门大桥渲染基准提示词。该提示词要求从旧金山湾水面以极低机位仰视大桥，呈现雾蒙蒙的清晨氛围、复杂的钢桁架桥塔、细节丰富的道路车辆，以及崎岖的海岸岬地。
-
-**提示词**
-
-```text
-Blender 金门大桥渲染图。以旧金山湾水面为视点，采用开阔的极低机位仰拍，仰望刺入雾霭晨空的巨大而复杂的钢桁架桥塔。宽阔的桥面横跨整个桥身，布满无数细小且细节丰富的车辆；在崎岖的海岸岬地映衬下，突出大桥宏伟、恢弘的尺度感。
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/gpt-6-astra-2105278999861526953) · [查看原帖](https://x.com/EvoLinkAi/status/2105279002793345069) · [返回案例导航](#all-prompts)
 
 ---
 
@@ -3975,6 +3955,54 @@ UI 与城市画面应形成适当对比，但不能过度抢眼。
 
 ---
 
+<a id="2127159730241941645"></a>
+
+### Three.js 交互式 PzH 2000 榴弹炮
+
+[Vib3Coded](https://x.com/vib3coded) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/pzh-2000-interactive-3d-howitzer"><img src="../assets/previews/a4de8af031b25c1cf8870f94e656249206ea45e7de5f1cd9e18ab8ad297236ba.jpg" width="840" loading="lazy" alt="Three.js 交互式 PzH 2000 榴弹炮"></a>
+
+使用 Three.js 创建一辆程序化生成、可交互的 3D PzH 2000，包含精细几何体、北约迷彩、炮塔与火炮控制、行军锁定序列、射击特效和合成音效。输出要求为单个使用 Three.js 的 HTML 文件。
+
+**提示词**
+
+```text
+使用 Three.js（r160，通过 jsdelivr 的 importmap 以 ES 模块方式引入 OrbitControls、RoundedBoxGeometry、BufferGeometryUtils、EffectComposer、GTAOPass、UnrealBloomPass、OutputPass）构建一个单文件、完全可交互的 PzH 2000 自行榴弹炮 3D 场景。全部内容均通过程序生成——不使用外部模型或纹理。目标是达到博物馆级的细节与真实感。
+
+模型（真实比例，单位：米）：
+- 车体：低矮修长的坦克式车体，带有大倾角首上装甲、倒角边缘、左前方驾驶员舱盖、牵引环、带防护罩的车灯组、带螺栓的检修面板；右前方为发动机舱盖，配有百叶窗和排气格栅（PzH 的发动机位于前部）；后舱门和挡泥板。
+- 侧裙板：每侧八块轻型钢制面板，底部带橡胶条，配有成排螺栓和轻微凹痕。
+- 行军锁：位于首上装甲上的 A 形支架，行军时将炮管固定在约 −1°；支架可转动并向前折叠，贴平在首上装甲上，从而释放火炮。
+- 炮塔：体积非常大的箱式炮塔，明显后置；由放样生成的倒角轮廓构成，顶部装有带螺栓的附加装甲块；配备带潜望镜的车长舱盖、装填手舱盖、安装在桅杆上的独立车长瞄准具（CITV）、烟雾弹发射器、储物箱、后部弹药装填舱盖、扶手，以及两根会随动作摆动的鞭状天线。
+- 火炮：155 mm L52 炮管（约 8 米），以车削轮廓生成；带隔热套管分段、抽烟器、多孔式多挡板炮口制退器、带防尘罩的炮盾、摇架和驻退复进筒。后坐长度为 0.82 米。
+- 行走装置：每侧 7 个带橡胶轮胎和轮毂螺栓的负重轮，前部带齿主动轮、后部诱导轮、托带轮和扭力杆臂。履带：沿主动轮、负重轮、诱导轮和托带轮形成的凸包式履带带布置实例化履带节，并带有导向齿和橡胶履带板。
+- 按材质合并几何体以提升性能；重复部件使用实例化。
+
+外观：
+- 北约三色迷彩（绿色、棕色、黑色）通过着色器中的 3D 噪声生成；在同一着色器中实现旧化效果：朝上的表面积尘、车体下部和行走装置沾泥、边缘掉漆、右前方发动机舱盖上的排气烟灰，以及制退器和抽烟器上的炮口烟灰。
+- 将贴花渲染到画布：车辆编号“412”、黄色圆形桥梁等级标牌“60”、战术炮兵符号（带实心圆点）。
+- 明亮的阴天室外光照：带 PCF 阴影的柔和阳光、半球光补光、RoomEnvironment 反射、ACES 色调映射、GTAO 环境光遮蔽，以及炮口闪光上的微妙泛光。设置一块大型地面，呈现草地/泥土变化和履带车辙。
+
+交互：
+- 轨道摄像机（距离 6.5–46 米）。
+- 炮塔旋转和火炮俯仰滑块（−2.5° 至 +65°）。
+- “展开 / 行军锁”按钮运行分阶段序列：从支架上抬起炮管 → 支架向前折叠 → 火炮解锁；收纳时反向执行：炮塔回到 0，火炮降下，支架升起并锁定。
+- “射击”：确定性的爆炸效果——双重炮口闪光，制退器挡板两侧喷出火焰，地面冲击波环，扬起尘土与碎屑，扩散的烟雾精灵随风飘移，短暂点光源，0.82 米液压复位式后坐，摄像机震动。
+- “火力任务 · MRSI”：自动解锁火炮，将方位调整至 0.42 弧度，并以 56°、50.5°、45°、39.5°、34° 的递减仰角发射 5 发炮弹，每发间隔约 3 秒（多发炮弹同时命中），随后自动收纳回行军锁。
+- 键盘：F 键射击，M 键执行火力任务，L 键锁定行军状态。
+- HUD：密位偏差、角度制高、状态栏（已锁定 / 抬升中 / 折叠中 / 已解锁 / 射击中 / 收纳中）、剩余炮弹数 60 并逐发倒计数。使用 Inter + JetBrains Mono 打造简洁的战术界面。
+
+声音（Web Audio，通过首次点击启动并合成）：
+- 随活动状态变化的柴油机怠速声、行军锁与火炮俯仰的液压啸声、电动炮塔旋转马达声、厚重的炮声：尖锐爆鸣 + 深沉的超低频冲击 + 带回声的长距离滚动轰鸣，炮闩和后坐机构的金属撞击声，以及 MRSI 炮弹之间不含弹壳的自动装填机咔嗒声。
+
+输出一个自包含的 HTML 文件。
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/pzh-2000-interactive-3d-howitzer) · [查看原帖](https://x.com/vib3coded/status/2127167995634188759) · [返回案例导航](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 一二三，木头人：3D 生存游戏
@@ -4190,7 +4218,7 @@ UI 与城市画面应形成适当对比，但不能过度抢眼。
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/zh/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官网查看全部 405 条案例 →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/zh/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官网查看全部 406 条案例 →</a></strong></p>
 <p><sub>为保持 GitHub README 渲染流畅，这里仅展示最新 100 条案例。</sub></p>
 <br>
 </td></tr>

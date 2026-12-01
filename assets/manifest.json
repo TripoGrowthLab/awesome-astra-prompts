@@ -543,16 +543,6 @@
       ]
     },
     {
-      "path": "assets/previews/6784455d747367e9776ffa07c75661a0751b892423d15d910c2f57a886a08447.jpg",
-      "fingerprint": "4b7f040a233fed9d06af48b056dd87e87d99b05119f85e88fd91c278e7d4fc92",
-      "sha256": "6784455d747367e9776ffa07c75661a0751b892423d15d910c2f57a886a08447",
-      "bytes": 84043,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2105278484440375296/img/-OGi6V36WobeKko8.jpg",
-      "promptIds": [
-        "2105278999861526953"
-      ]
-    },
-    {
       "path": "assets/previews/6a90488e8a5e36abb4163a89e8ebb2d520f09472c068e038603b6611e99ff05f.jpg",
       "fingerprint": "8fba217b961969e6e492a1aee85b452faafbf660201cab45f697c1858030e548",
       "sha256": "6a90488e8a5e36abb4163a89e8ebb2d520f09472c068e038603b6611e99ff05f",
@@ -850,6 +840,16 @@
       "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2108096489369358336/img/e1xvJ6UfuAeFgIaT.jpg",
       "promptIds": [
         "2108096737537929361"
+      ]
+    },
+    {
+      "path": "assets/previews/a4de8af031b25c1cf8870f94e656249206ea45e7de5f1cd9e18ab8ad297236ba.jpg",
+      "fingerprint": "ae60691bd8780d62c6b3ab179a9ecedd10a9e5f7b27b6dad4b0277a697e0a867",
+      "sha256": "a4de8af031b25c1cf8870f94e656249206ea45e7de5f1cd9e18ab8ad297236ba",
+      "bytes": 80979,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2127159000542191616/img/ByyOvd12jCAYj1MH.jpg",
+      "promptIds": [
+        "2127159730241941645"
       ]
     },
     {

@@ -28,7 +28,7 @@
 **為你的下一個遊戲、場景或互動世界尋找靈感。**
 
 
-**405 · 最新 Astra 提示詞**
+**406 · 最新 Astra 提示詞**
 
 ## 精選作品
 
@@ -53,7 +53,6 @@
 - [使用 cad 設計 3D 列印模型](#2121330766919688268) · GitHub
 - [Blender 程序化蜂鳥第一人稱視角影片](#2125142421960815075) · GitHub
 - [Blender《回到未來》時光車 3D 模型](#2126381294569292123) · GitHub
-- [Blender 金門大橋渲染圖](#2105278999861526953)
 - [在 Blender 中建立 3D 小小兵角色](#2105298955307303100)
 - [在 Isaac Sim 中重建場景](#2105323534398763307)
 - [金色迷你 3D 金字塔微縮場景](#2105412081692352654)
@@ -147,6 +146,7 @@
 - [互動式 3D 機械合成器桌上玩具](#2126450955562701167)
 - [互動式 3D 地球儀與地點標記](#2126499811457130946)
 - [《星際大戰：帝國大反擊》霍斯星上的 AT-AT 行走場景｜Three.js](#2127057080884637859)
+- [Three.js 互動式 PzH 2000 榴彈砲](#2127159730241941645)
 - [紅燈綠燈：3D 生存遊戲](#red-light-green-light)
 - [Golden Miner：24 關 3D 採礦遊戲](#golden-miner)
 - [果凍別墅](#jelly-villa)
@@ -226,26 +226,6 @@
 ```
 
 [查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/delorean-time-machine-blender-model) · [查看原文](https://x.com/noclipepe/status/2126388488790856080) · [專案原始碼](https://github.com/noclipepe/blender-ai-autopilot) · [返回案例導覽](#all-prompts)
-
----
-
-<a id="2105278999861526953"></a>
-
-### Blender 金門大橋渲染圖
-
-[EvoLink.ai](https://x.com/EvoLinkAi) · 2026-09-30
-
-<a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/gpt-6-astra-2105278999861526953"><img src="../assets/previews/6784455d747367e9776ffa07c75661a0751b892423d15d910c2f57a886a08447.jpg" width="840" loading="lazy" alt="Blender 金門大橋渲染圖"></a>
-
-EvoLink.ai 分享的 Blender 金門大橋渲染基準提示詞。內容指定從舊金山灣拍攝的極端低角度視角、霧濛濛的清晨環境、結構繁複的鋼桁架橋塔、細節豐富的道路車輛，以及崎嶇的海岸高地。
-
-**提示詞**
-
-```text
-Blender 金門大橋渲染圖。從舊金山灣水面向上仰望，以廣闊且極端的低角度鏡頭捕捉巨大而結構繁複的鋼桁架橋塔，橋塔刺入霧濛濛的清晨天空。寬闊的道路延伸橫跨橋面，排列著無數細小且刻畫細緻的車輛，襯托出大橋相對於崎嶇海岸高地的宏偉與壓倒性尺度。
-```
-
-[查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/gpt-6-astra-2105278999861526953) · [查看原文](https://x.com/EvoLinkAi/status/2105279002793345069) · [返回案例導覽](#all-prompts)
 
 ---
 
@@ -3965,6 +3945,54 @@ UI 與城市畫面應形成適當對比，但不能過度搶眼。
 
 ---
 
+<a id="2127159730241941645"></a>
+
+### Three.js 互動式 PzH 2000 榴彈砲
+
+[Vib3Coded](https://x.com/vib3coded) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/pzh-2000-interactive-3d-howitzer"><img src="../assets/previews/a4de8af031b25c1cf8870f94e656249206ea45e7de5f1cd9e18ab8ad297236ba.jpg" width="840" loading="lazy" alt="Three.js 互動式 PzH 2000 榴彈砲"></a>
+
+使用 Three.js 建立具備程序化生成、互動式 3D 模型的 PzH 2000，包含細緻幾何結構、NATO 偽裝塗裝、砲塔與火砲控制、行軍鎖定序列、射擊效果及合成音效。輸出需為單一使用 Three.js 的 HTML 檔案。
+
+**提示詞**
+
+```text
+使用 Three.js 建立單一檔案、完整互動的 PzH 2000 自走榴彈砲 3D 場景（r160，透過 jsdelivr 的 importmap 載入 ES 模組：OrbitControls、RoundedBoxGeometry、BufferGeometryUtils、EffectComposer、GTAOPass、UnrealBloomPass、OutputPass）。所有內容皆以程序化方式生成，不使用外部模型或貼圖。以博物館等級的細節與寫實度為目標。
+
+模型（真實比例，單位：公尺）：
+- 車體：細長低矮的坦克車體，具大角度傾斜的首上裝甲與倒角邊緣；左前方駕駛艙蓋、拖曳環、帶護罩的頭燈組、以螺栓固定的檢修面板；右前方為引擎甲板，設有百葉窗與排氣格柵（PzH 的引擎位於前方）；後門與擋泥板。
+- 側裙：每側八塊輕型鋼製面板，底部附橡膠條，具螺栓排列與輕微凹痕。
+- 行軍鎖：首上裝甲上的 A 字形支架，行軍時將砲管固定在約 −1°；支架可繞鉸鏈向前折疊並貼平於首上裝甲，以釋放火砲。
+- 砲塔：位置明顯偏後的大型箱型砲塔，由放樣成形的倒角輪廓構成；頂部裝有以螺栓固定的附加裝甲磚；設有帶潛望鏡的車長艙蓋、裝填手艙蓋、安裝在桅杆上的獨立車長瞄準具（CITV）、煙霧彈發射器、置物箱、後方彈藥裝填艙蓋、扶手，以及兩支會隨風擺動的鞭狀天線。
+- 火砲：155 mm L52 砲管，以車床輪廓製作，包含隔熱套筒分段、砲管抽煙器、多孔擋焰制退器、帶防塵罩的砲盾、砲架與復進機油壓缸。復進行程為 0.82 m。
+- 行走裝置：每側 7 個帶橡膠輪胎與輪轂螺栓的負重輪；前方主動輪帶齒，後方為誘導輪，另有托帶輪與扭力桿搖臂。履帶：沿主動輪、負重輪、誘導輪與托帶輪構成的凸包帶狀路徑，使用實例化鏈節生成，並包含導向齒與橡膠履帶墊。
+- 依材質合併幾何以提升效能；重複部件使用實例化。
+
+外觀：
+- NATO 三色偽裝塗裝（綠、棕、黑），以 3D 雜訊在著色器中生成；同一著色器加入風化效果：朝上的表面積塵、車體下部與行走裝置沾附泥土、邊緣掉漆、前右側引擎甲板附著排氣煙灰，以及制退器與砲管抽煙器附著砲口煙灰。
+- 將標誌繪製到 canvas：車號「412」、黃色圓形橋梁級別標牌「60」、戰術砲兵符號（含實心圓點）。
+- 明亮的陰天戶外照明：搭配 PCF 陰影的柔和陽光、半球光補光、RoomEnvironment 反射、ACES 色調映射、GTAO 環境光遮蔽，以及砲口閃光的細微泛光。大型地面平面加入草地／泥土變化與履帶車轍。
+
+互動：
+- 軌道攝影機（距離 6.5–46 m）。
+- 砲塔旋轉與火砲俯仰滑桿（−2.5° 至 +65°）。
+- 「展開／行軍鎖」按鈕執行分階段序列：從支架抬起 → 支架向前折疊 → 火砲解鎖；收納時反向執行：砲塔轉至 0、火砲降低、支架升起並鎖定。
+- 「射擊」：確定性的爆炸效果——雙重砲口閃光、制退器孔板側向噴流、地面爆風環、揚起的塵土與碎屑、隨風飄移的擴散煙霧精靈、短暫的點光源、0.82 m 復進與液壓復位，以及攝影機震動。
+- 「射擊任務 · MRSI」：自動解鎖火砲，將方向設定為 0.42 rad，並以 56°、50.5°、45°、39.5°、34° 的遞減仰角，每隔約 3 秒發射 5 發砲彈（多發砲彈同時命中），接著自行收納回行軍鎖。
+- 鍵盤：F 射擊、M 射擊任務、L 行軍鎖。
+- HUD：密位偏角、以度數表示的象限仰角、狀態列（LOCKED／LIFTING／FOLDING／FREE／FIRING／STOWING）、剩餘彈量 60，並隨發射倒數。使用 Inter + JetBrains Mono 打造簡潔的戰術介面。
+
+音效（Web Audio，合成音效，首次點擊時啟動）：
+- 會隨活動狀態變化的柴油引擎怠速聲、行軍鎖與火砲俯仰的液壓嘯聲、電動砲塔旋轉馬達聲；厚重的射擊聲：尖銳爆裂聲＋深沉的超低頻重擊聲＋帶回音的長尾滾動轟鳴聲；炮閂與復進機的金屬碰撞聲；MRSI 砲彈之間不含彈殼的自動裝填機喀喀聲。
+
+輸出一個自包含的 HTML 檔案。
+```
+
+[查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/pzh-2000-interactive-3d-howitzer) · [查看原文](https://x.com/vib3coded/status/2127167995634188759) · [返回案例導覽](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 紅燈綠燈：3D 生存遊戲
@@ -4180,7 +4208,7 @@ yacht 會沿著封閉路線自動前進，速度約為每秒 0.38–0.48 個場�
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官網查看全部 405 個案例 →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官網查看全部 406 個案例 →</a></strong></p>
 <p><sub>為保持 GitHub README 渲染流暢，這裡僅展示最新 100 個案例。</sub></p>
 <br>
 </td></tr>

@@ -28,7 +28,7 @@
 **Un point de départ pour votre prochain jeu, scène ou monde interactif.**
 
 
-**405 · Derniers prompts Astra**
+**406 · Derniers prompts Astra**
 
 ## Projets à découvrir
 
@@ -53,7 +53,6 @@
 - [Concevoir une impression 3D avec cad](#2121330766919688268) · GitHub
 - [Film en vue subjective d’un colibri, entièrement procédural, dans Blender](#2125142421960815075) · GitHub
 - [Modèle 3D de la machine à voyager dans le temps DeLorean sous Blender](#2126381294569292123) · GitHub
-- [Rendu Blender du Golden Gate Bridge](#2105278999861526953)
 - [Créer un personnage 3D de Minion dans Blender](#2105298955307303100)
 - [Recréer une scène dans Isaac Sim](#2105323534398763307)
 - [Diorama 3D miniature de pyramides dorées](#2105412081692352654)
@@ -147,6 +146,7 @@
 - [Jouet de bureau synthétiseur mécanique 3D interactif](#2126450955562701167)
 - [Globe 3D interactif avec marqueurs de lieux](#2126499811457130946)
 - [AT-AT en marche sur Hoth avec Three.js](#2127057080884637859)
+- [Obusier PzH 2000 interactif dans Three.js](#2127159730241941645)
 - [1, 2, 3, soleil : jeu de survie en 3D](#red-light-green-light)
 - [Golden Miner : jeu de minage 3D en 24 niveaux](#golden-miner)
 - [Villa en gelée](#jelly-villa)
@@ -226,26 +226,6 @@ Suivez exactement le fichier de règles de ce dossier (CLAUDE.md / AGENTS.md).
 ```
 
 [Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/delorean-time-machine-blender-model) · [Publication originale](https://x.com/noclipepe/status/2126388488790856080) · [Code source](https://github.com/noclipepe/blender-ai-autopilot) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2105278999861526953"></a>
-
-### Rendu Blender du Golden Gate Bridge
-
-[EvoLink.ai](https://x.com/EvoLinkAi) · 2026-09-30
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/gpt-6-astra-2105278999861526953"><img src="../assets/previews/6784455d747367e9776ffa07c75661a0751b892423d15d910c2f57a886a08447.jpg" width="840" loading="lazy" alt="Rendu Blender du Golden Gate Bridge"></a>
-
-Prompt de référence partagé par EvoLink.ai pour le rendu du Golden Gate Bridge dans Blender. Il spécifie une vue en contre-plongée extrême depuis la baie de San Francisco, une brume matinale, des tours à treillis métallique complexes, des véhicules détaillés sur la chaussée et des promontoires côtiers escarpés.
-
-**Prompt**
-
-```text
-Rendu Blender du Golden Gate Bridge. Plan spectaculaire en contre-plongée extrême depuis la surface de la baie de San Francisco, dirigé vers les immenses tours à treillis métallique complexes qui percent le ciel brumeux du matin. La vaste chaussée s’étend sur toute la travée, parcourue d’innombrables véhicules minuscules et détaillés, soulignant l’échelle grandiose et imposante du pont face aux promontoires côtiers escarpés.
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/gpt-6-astra-2105278999861526953) · [Publication originale](https://x.com/EvoLinkAi/status/2105279002793345069) · [Retour aux exemples](#all-prompts)
 
 ---
 
@@ -3965,6 +3945,54 @@ Prenez en charge la rotation orbitale, le zoom et l’inspection par clic à la 
 
 ---
 
+<a id="2127159730241941645"></a>
+
+### Obusier PzH 2000 interactif dans Three.js
+
+[Vib3Coded](https://x.com/vib3coded) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/pzh-2000-interactive-3d-howitzer"><img src="../assets/previews/a4de8af031b25c1cf8870f94e656249206ea45e7de5f1cd9e18ab8ad297236ba.jpg" width="840" loading="lazy" alt="Obusier PzH 2000 interactif dans Three.js"></a>
+
+Créez un PzH 2000 3D procédural et interactif, avec une géométrie détaillée, un camouflage OTAN, des commandes de tourelle et de canon, une séquence de verrouillage de route, des effets de tir et un son synthétisé. Le résultat demandé est un fichier HTML unique utilisant Three.js.
+
+**Prompt**
+
+```text
+Créez dans Three.js (r160, modules ES via une importmap depuis jsdelivr : OrbitControls, RoundedBoxGeometry, BufferGeometryUtils, EffectComposer, GTAOPass, UnrealBloomPass, OutputPass) une scène 3D monofichier entièrement interactive représentant un obusier automoteur PzH 2000. Tout doit être procédural — aucun modèle ni aucune texture externe. Visez un niveau de détail et de réalisme digne d'une pièce de musée.
+
+MODÈLE (proportions réelles, en mètres) :
+- Châssis : long châssis de char bas, avec un glacis fortement incliné, des arêtes chanfreinées, une trappe de conducteur à l'avant gauche, des anneaux de remorquage, des blocs de phares avec protections, des panneaux d'accès boulonnés, un compartiment moteur à l'AVANT droit avec des persiennes et une grille d'échappement (le PzH possède un moteur à l'avant), une porte arrière et des garde-boue.
+- Jupes latérales : huit panneaux en acier léger de chaque côté, avec une bande en caoutchouc en partie basse, des rangées de boulons et de légères bosses.
+- Verrou de route : un berceau en A sur le glacis qui maintient le tube à environ −1° pendant les déplacements ; il s'articule et se rabat à plat sur le glacis pour libérer le canon.
+- Tourelle : très grande tourelle massive installée nettement vers l'arrière, construite à partir de profils chanfreinés loftés, avec des tuiles de blindage additionnel boulonnées sur le toit, une trappe de chef de char avec périscopes, une trappe de chargeur, un viseur de chef de char indépendant (CITV) sur mât, des lance-pots fumigènes, des coffres de rangement, une trappe de chargement des munitions à l'arrière, des mains courantes et deux antennes fouet qui oscillent.
+- Canon : tube de 155 mm L52 (environ 8 m) modélisé comme un profil de tournage, avec sections de manchon thermique, évacuateur de fumée, frein de bouche multiperforé de type poivrière, masque avec couvre-poussière, berceau et cylindres de récupération. Course du recul : 0,82 m.
+- Train de roulement : 7 galets de roulement par côté, avec bandages en caoutchouc et boulons de moyeu, barbotin avant denté, roue tendeuse arrière, galets de retour et bras de barres de torsion. Chenilles : maillons instanciés formant une bande à coque convexe autour du barbotin, des roues, de la roue tendeuse et des galets, avec guide-cornes et patins en caoutchouc.
+- Fusionnez la géométrie par matériau pour optimiser les performances ; utilisez l'instanciation pour les éléments répétés.
+
+ASPECT :
+- Camouflage OTAN tricolore (vert, brun, noir) généré dans un shader à partir d'un bruit 3D ; vieillissement dans le même shader : poussière déposée sur les faces supérieures, boue sur le bas du châssis et le train de roulement, peinture écaillée sur les arêtes, suie d'échappement sur le pont avant droit, suie de bouche sur le frein et l'évacuateur de fumée.
+- Marquages rendus sur canvas : numéro du véhicule « 412 », plaque ronde jaune de classe de pont « 60 », symbole tactique d'artillerie (avec un point plein).
+- Éclairage extérieur lumineux par ciel couvert : soleil doux avec ombres PCF, éclairage hémisphérique, réflexions RoomEnvironment, tone mapping ACES, occlusion ambiante GTAO et bloom subtil sur le flash de bouche. Ajoutez un grand plan de sol avec variations d'herbe et de terre, ainsi que des ornières de chenilles.
+
+INTERACTION :
+- Caméra orbitale (distance de 6,5 à 46 m).
+- Curseurs de rotation de la tourelle et d'élévation du canon (de −2,5° à +65°).
+- Le bouton « Déployer / verrou de route » exécute une séquence en plusieurs phases : soulèvement hors du berceau → rabattement du berceau vers l'avant → canon libéré ; la remise en position de route inverse la séquence : tourelle à 0, canon abaissé, berceau relevé et verrouillé.
+- « Tir » : un effet de déflagration déterministe — double flash de bouche avec jets latéraux sortant des déflecteurs du frein, anneau de souffle au sol, poussière et débris projetés, sprites de fumée qui se dilatent et dérivent, brève lumière ponctuelle, recul de 0,82 m avec retour hydraulique et tremblement de caméra.
+- « Mission de tir · MRSI » : déverrouille automatiquement le canon, le pointe sur l'azimut 0,42 rad et tire cinq coups à des élévations décroissantes de 56°, 50,5°, 45°, 39,5° et 34°, à environ 3 s d'intervalle (impact simultané de plusieurs coups), puis remet automatiquement le canon en position de route.
+- Clavier : F pour tirer, M pour la mission de tir, L pour le verrou de route.
+- HUD : déflexion en millièmes, élévation du quadrant en degrés, ligne d'état (VERROUILLÉ / SOULÈVEMENT / RABATTEMENT / LIBRE / TIR / REMISE EN POSITION), 60 coups à bord avec décompte. Interface tactique épurée avec Inter + JetBrains Mono.
+
+SON (Web Audio, synthétisé, démarrant au premier clic) :
+- Ralenti diesel qui change selon l'activité, sifflement hydraulique pour le verrou et l'élévation, moteur électrique de rotation de tourelle, tir puissant : claquement sec + grondement profond de sub-basses + long grondement roulant avec échos, claquements de culasse et de recul, cliquetis du chargeur automatique sans douilles entre les coups MRSI.
+
+Produisez un seul fichier HTML autonome.
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/pzh-2000-interactive-3d-howitzer) · [Publication originale](https://x.com/vib3coded/status/2127167995634188759) · [Retour aux exemples](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 1, 2, 3, soleil : jeu de survie en 3D
@@ -4180,7 +4208,7 @@ Publier un nouveau prompt jelly-villa attribué à jared, avec l’auteur origin
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/fr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Voir les 405 exemples sur le site officiel →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/fr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Voir les 406 exemples sur le site officiel →</a></strong></p>
 <p><sub>Pour préserver la fluidité du rendu du README sur GitHub, seuls les 100 exemples les plus récents sont affichés ici.</sub></p>
 <br>
 </td></tr>

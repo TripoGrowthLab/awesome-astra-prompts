@@ -28,7 +28,7 @@
 **Ideen für dein nächstes Spiel, deine nächste Szene oder interaktive Welt.**
 
 
-**405 · Neueste Astra-Prompts**
+**406 · Neueste Astra-Prompts**
 
 ## Ausgewählte Projekte
 
@@ -53,7 +53,6 @@
 - [3D-Druck mit CAD entwerfen](#2121330766919688268) · GitHub
 - [Prozeduraler Kolibri-POV-Film in Blender](#2125142421960815075) · GitHub
 - [DeLorean-Zeitmaschine als 3D-Modell in Blender](#2126381294569292123) · GitHub
-- [Blender-Render der Golden Gate Bridge](#2105278999861526953)
 - [Erstelle eine 3D-Minion-Figur in Blender](#2105298955307303100)
 - [Eine Szene in Isaac Sim nachbilden](#2105323534398763307)
 - [Goldenes Miniatur-3D-Pyramiden-Diorama](#2105412081692352654)
@@ -147,6 +146,7 @@
 - [Interaktives mechanisches 3D-Synthesizer-Tischspielzeug](#2126450955562701167)
 - [Interaktiver 3D-Globus mit Standortmarkierungen](#2126499811457130946)
 - [Laufender AT-AT auf Hoth mit Three.js](#2127057080884637859)
+- [Interaktive PzH 2000-Haubitze in Three.js](#2127159730241941645)
 - [Rot, grünes Licht: 3D-Survival-Game](#red-light-green-light)
 - [Golden Miner: 3D-Bergbauspiel mit 24 Levels](#golden-miner)
 - [Jelly-Villa](#jelly-villa)
@@ -226,26 +226,6 @@ Befolge die Regeldatei in diesem Ordner (CLAUDE.md / AGENTS.md) exakt.
 ```
 
 [Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/delorean-time-machine-blender-model) · [Originalbeitrag](https://x.com/noclipepe/status/2126388488790856080) · [Quellcode](https://github.com/noclipepe/blender-ai-autopilot) · [Zurück zu den Beispielen](#all-prompts)
-
----
-
-<a id="2105278999861526953"></a>
-
-### Blender-Render der Golden Gate Bridge
-
-[EvoLink.ai](https://x.com/EvoLinkAi) · 2026-09-30
-
-<a href="https://www.tripo3d.ai/de/3d-prompts/gpt-6-astra-2105278999861526953"><img src="../assets/previews/6784455d747367e9776ffa07c75661a0751b892423d15d910c2f57a886a08447.jpg" width="840" loading="lazy" alt="Blender-Render der Golden Gate Bridge"></a>
-
-Ein von EvoLink.ai geteilter Benchmark-Prompt zum Rendern der Golden Gate Bridge in Blender. Er beschreibt eine extreme Untersicht von der San Francisco Bay, neblige Morgenbedingungen, aufwendig detaillierte Stahlfachwerktürme, zahlreiche detaillierte Fahrzeuge auf der Fahrbahn und raue Küstenhänge.
-
-**Prompt**
-
-```text
-Ein Blender-Render der Golden Gate Bridge. Eine weitläufige Aufnahme aus extremer Untersicht von der Oberfläche der San Francisco Bay, die zu den kolossalen, aufwendig gestalteten Stahlfachwerktürmen hinaufblickt, die den nebligen Morgenhimmel durchstoßen. Die breite Fahrbahn erstreckt sich über die gesamte Spannweite, mit unzähligen winzigen, detaillierten Fahrzeugen, und betont die imposante Größe der Brücke vor den rauen Küstenhängen.
-```
-
-[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/gpt-6-astra-2105278999861526953) · [Originalbeitrag](https://x.com/EvoLinkAi/status/2105279002793345069) · [Zurück zu den Beispielen](#all-prompts)
 
 ---
 
@@ -3965,6 +3945,54 @@ Unterstütze Orbit-Steuerung, Zoom und Inspektion per Klick mit Maus und Touch. 
 
 ---
 
+<a id="2127159730241941645"></a>
+
+### Interaktive PzH 2000-Haubitze in Three.js
+
+[Vib3Coded](https://x.com/vib3coded) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/de/3d-prompts/pzh-2000-interactive-3d-howitzer"><img src="../assets/previews/a4de8af031b25c1cf8870f94e656249206ea45e7de5f1cd9e18ab8ad297236ba.jpg" width="840" loading="lazy" alt="Interaktive PzH 2000-Haubitze in Three.js"></a>
+
+Erstelle eine prozedurale, interaktive 3D-PzH 2000 mit detaillierter Geometrie, NATO-Tarnanstrich, Turm- und Geschützsteuerung, einer Abfolge für die Marschsicherung, Schusseffekten und synthetisiertem Sound. Die Ausgabe soll aus einer einzelnen HTML-Datei mit Three.js bestehen.
+
+**Prompt**
+
+```text
+Erstelle in Three.js (r160, ES-Module über eine Importmap von jsdelivr: OrbitControls, RoundedBoxGeometry, BufferGeometryUtils, EffectComposer, GTAOPass, UnrealBloomPass, OutputPass) eine vollständig interaktive 3D-Szene einer PzH 2000 in einer einzigen Datei. Alles soll prozedural erzeugt werden – keine externen Modelle oder Texturen. Ziel ist ein Detailgrad und Realismus auf Museumsniveau.
+
+MODELL (realistische Proportionen, Maße in Metern):
+- Wanne: lange, niedrige Panzerwanne mit stark geneigter Bugplatte, abgeschrägten Kanten, Fahrerluke vorne links, Zugösen, Scheinwerfergruppen mit Schutzbügeln, verschraubten Wartungsklappen, Motorabdeckung vorne rechts mit Lüftungslamellen und Auspuffgitter (die PzH hat einen Frontmotor), Hecktür und Schmutzfängern.
+- Seitenschürzen: acht leichte Stahlplatten pro Seite mit einem Gummistreifen an der Unterkante, Reihen von Bolzen und leichten Dellen.
+- Marschsicherung: ein A-förmiger Bock auf der Bugplatte, der das Rohr während der Fahrt bei etwa −1° hält; er ist schwenkbar und lässt sich flach auf die Bugplatte klappen, um das Geschütz freizugeben.
+- Turm: ein sehr großer, kantiger Turm weit hinten auf der Wanne, aus aufgeweiteten Profilen mit Abschrägungen aufgebaut, mit verschraubten Zusatzpanzerplatten auf dem Dach, Kommandantenluke mit Periskopen, Ladeschützenluke, unabhängigem Kommandantenzielgerät (CITV) auf einem Mast, Nebelwurfbechern, Staukästen, Munitionsluke am Heck, Handläufen und zwei peitschenartigen Antennen, die schwingen.
+- Geschütz: 155-mm-L52-Rohr (etwa 8 m lang) als Drehprofil, Abschnitte der Wärmeschutzhülle, Rauchabsauger, mehrteilige Pepperpot-Mündungsbremse, Blende mit Staubschutz, Wiege und Rücklaufzylinder. Rücklauflänge: 0,82 m.
+- Laufwerk: sieben Laufräder pro Seite mit Gummireifen und Nabenbolzen, vorderes Antriebsrad mit Zähnen, hinteres Leitrad, Stützrollen und Drehstablenker. Ketten: instanzierte Kettenglieder auf einem konvexen Kettenband um Antriebsrad, Laufräder, Leitrad und Stützrollen, mit Führungszähnen und Gummipolstern.
+- Geometrie pro Material für bessere Leistung zusammenführen; wiederholte Teile instanziieren.
+
+LOOK:
+- Dreifarbiger NATO-Tarnanstrich (Grün, Braun, Schwarz), in einem Shader aus 3D-Rauschen erzeugt; Verwitterung ebenfalls im selben Shader: Staubablagerungen auf den nach oben gerichteten Flächen, Schlamm an der unteren Wanne und am Laufwerk, abgeplatzter Lack an den Kanten, Auspuffruß auf dem vorderen rechten Deck und Mündungsruß an Mündungsbremse und Rauchabsauger.
+- Auf eine Canvas gerenderte Decals: Fahrzeugnummer „412“, rundes gelbes Brückentransport-Schild der Klasse „60“, taktisches Artilleriesymbol (mit ausgefülltem Punkt).
+- Helle Außenbeleuchtung bei bedecktem Himmel: weiches Sonnenlicht mit PCF-Schatten, Hemisphärenlicht, Reflexionen aus der RoomEnvironment, ACES-Tonemapping, GTAO-Umgebungsverdeckung und dezentes Bloom beim Mündungsfeuer. Eine große Bodenfläche mit variierendem Gras- und Erdanteil sowie Kettenspuren.
+
+INTERAKTION:
+- Orbit-Kamera (Entfernung 6,5–46 m).
+- Schieberegler für Turmdrehung und Geschützrohrerhöhung (−2,5° bis +65°).
+- Die Schaltfläche „Entfalten / Marschsicherung“ startet eine Ablaufsequenz in Phasen: Anheben aus dem Bock → Bock nach vorne klappen → Geschütz freigegeben; beim Verstauen läuft der Ablauf umgekehrt: Turm auf 0°, Geschütz absenken, Bock anheben und verriegeln.
+- „Feuern“: ein deterministischer Schusseffekt – doppeltes Mündungsfeuer plus seitliche Druckstrahlen aus den Leitblechen der Mündungsbremse, ringförmige Druckwelle am Boden, aufgewirbelter Staub und Schmutz, sich ausbreitende Rauch-Sprites, die abdriften, ein kurz aufleuchtendes Punktlicht, Rücklauf um 0,82 m mit hydraulischem Rücklauf und Kamerawackeln.
+- „Feuerauftrag · MRSI“: entriegelt das Geschütz automatisch, richtet es auf Azimut 0,42 rad aus und feuert fünf Schuss mit abnehmenden Erhöhungswinkeln von 56°, 50,5°, 45°, 39,5° und 34° im Abstand von etwa 3 s (mehrere Geschosse schlagen gleichzeitig ein); anschließend wird das Geschütz selbstständig wieder in der Marschsicherung verstaut.
+- Tastatur: F für Feuern, M für Feuerauftrag, L für Marschsicherung.
+- HUD: Seitenabweichung in mil, Quadrantenerhöhung in Grad, Statuszeile (VERRIEGELT / HEBT AN / KLAPPT / FREI / FEUERT / WIRD VERSTAUT), 60 Schuss an Bord, rückwärts gezählt. Klare taktische Benutzeroberfläche mit Inter + JetBrains Mono.
+
+SOUND (Web Audio, synthetisiert, startet beim ersten Klick):
+- Diesel-Leerlauf, der sich je nach Aktivität verändert, hydraulisches Heulen für Sicherung und Rohrerhöhung, Elektromotor für die Turmdrehung, ein schwerer Schuss: scharfer Knall + tiefer Subbass-Schlag + lang anhaltendes, rollendes Grollen mit Echos, Verschluss- und Rücklaufklappern, Klappern des automatischen Ladeautomaten ohne Hülsen zwischen den MRSI-Schüssen.
+
+Gib eine vollständig eigenständige HTML-Datei aus.
+```
+
+[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/pzh-2000-interactive-3d-howitzer) · [Originalbeitrag](https://x.com/vib3coded/status/2127167995634188759) · [Zurück zu den Beispielen](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Rot, grünes Licht: 3D-Survival-Game
@@ -4180,7 +4208,7 @@ Einen neuen Jelly-Villa-Prompt mit Credit für jared veröffentlichen, den urspr
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/de/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Alle 405 Beispiele auf der offiziellen Website ansehen →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/de/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Alle 406 Beispiele auf der offiziellen Website ansehen →</a></strong></p>
 <p><sub>Damit GitHub die README flüssig darstellen kann, zeigen wir hier nur die 100 neuesten Beispiele.</sub></p>
 <br>
 </td></tr>

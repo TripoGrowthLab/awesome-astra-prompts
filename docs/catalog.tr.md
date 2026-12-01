@@ -28,7 +28,7 @@
 **Bir sonraki oyununuz, sahneniz veya etkileşimli dünyanız için bir başlangıç noktası.**
 
 
-**405 · En yeni Astra istemleri**
+**406 · En yeni Astra istemleri**
 
 ## Öne çıkan projeler
 
@@ -53,7 +53,6 @@
 - [CAD ile 3B baskı tasarla](#2121330766919688268) · GitHub
 - [Blender'da Prosedürel Sinek Kuşu POV Filmi](#2125142421960815075) · GitHub
 - [Blender’da DeLorean Zaman Makinesi 3B Modeli](#2126381294569292123) · GitHub
-- [Golden Gate Köprüsü'nün Blender render'ı](#2105278999861526953)
 - [Blender'da 3B Minion Karakteri Oluştur](#2105298955307303100)
 - [Isaac Sim'de bir sahneyi yeniden oluşturun](#2105323534398763307)
 - [Altın minyatür 3B piramit dioraması](#2105412081692352654)
@@ -147,6 +146,7 @@
 - [Etkileşimli 3B Mekanik Synthesizer Masa Oyuncağı](#2126450955562701167)
 - [Konum işaretçileriyle etkileşimli 3B küre](#2126499811457130946)
 - [Three.js ile Hoth'ta yürüyen AT-AT](#2127057080884637859)
+- [Three.js'te etkileşimli PzH 2000 obüsü](#2127159730241941645)
 - [Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu](#red-light-green-light)
 - [Golden Miner: 24 Seviyeli 3B Madencilik Oyunu](#golden-miner)
 - [Jöle Villa](#jelly-villa)
@@ -226,26 +226,6 @@ Bu klasördeki kural dosyasına (CLAUDE.md / AGENTS.md) eksiksiz uy.
 ```
 
 [Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/delorean-time-machine-blender-model) · [Orijinal gönderi](https://x.com/noclipepe/status/2126388488790856080) · [Kaynak kodu](https://github.com/noclipepe/blender-ai-autopilot) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2105278999861526953"></a>
-
-### Golden Gate Köprüsü'nün Blender render'ı
-
-[EvoLink.ai](https://x.com/EvoLinkAi) · 2026-09-30
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2105278999861526953"><img src="../assets/previews/6784455d747367e9776ffa07c75661a0751b892423d15d910c2f57a886a08447.jpg" width="840" loading="lazy" alt="Golden Gate Köprüsü'nün Blender render'ı"></a>
-
-EvoLink.ai tarafından Blender'da Golden Gate Köprüsü'nü renderlamak için paylaşılan bir kıyaslama prompt'u. San Francisco Körfezi'nden ekstrem alçak açıyla görünüm, sisli sabah koşulları, ayrıntılı çelik kafes kuleler, detaylı yol araçları ve sarp kıyı burunları tanımlanıyor.
-
-**İstem**
-
-```text
-Golden Gate Köprüsü'nün Blender render'ı. San Francisco Körfezi'nin su yüzeyinden, sisli sabah göğünü delen devasa ve karmaşık çelik kafes kulelere yukarı doğru bakan, etkileyici ve ekstrem alçak açılı bir çekim. Geniş yol, açıklık boyunca sayısız küçük ve ayrıntılı araçla uzanıyor; köprünün sarp kıyı burunları karşısındaki görkemli ve heybetli ölçeğini vurguluyor.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2105278999861526953) · [Orijinal gönderi](https://x.com/EvoLinkAi/status/2105279002793345069) · [Örneklere dön](#all-prompts)
 
 ---
 
@@ -3965,6 +3945,54 @@ Fare ve dokunmatik yörünge kontrolünü, yakınlaştırmayı ve odaklanarak in
 
 ---
 
+<a id="2127159730241941645"></a>
+
+### Three.js'te etkileşimli PzH 2000 obüsü
+
+[Vib3Coded](https://x.com/vib3coded) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/pzh-2000-interactive-3d-howitzer"><img src="../assets/previews/a4de8af031b25c1cf8870f94e656249206ea45e7de5f1cd9e18ab8ad297236ba.jpg" width="840" loading="lazy" alt="Three.js'te etkileşimli PzH 2000 obüsü"></a>
+
+Ayrıntılı geometri, NATO kamuflajı, taret ve top kontrolleri, seyir kilidi sekansı, ateşleme efektleri ve sentezlenmiş ses içeren prosedürel, etkileşimli bir 3B PzH 2000 oluşturun. İstenen çıktı, Three.js kullanan tek bir HTML dosyasıdır.
+
+**İstem**
+
+```text
+Three.js'te (r160, jsdelivr üzerinden importmap ile ES modülleri: OrbitControls, RoundedBoxGeometry, BufferGeometryUtils, EffectComposer, GTAOPass, UnrealBloomPass, OutputPass) PzH 2000 kundağı motorlu obüsünün tek dosyalık, tamamen etkileşimli bir 3B sahnesini oluşturun. Her şey prosedürel olmalı; harici model veya doku kullanmayın. Müze kalitesinde ayrıntı ve gerçekçilik hedefleyin.
+
+MODEL (gerçek oranlar, metre):
+- Gövde: önde dik eğimli glacis plakası, pahlanmış kenarlar, ön sol tarafta sürücü kapağı, çekme mapaları, korumalı far grupları, cıvatalı erişim panelleri, ÖN sağda panjurlu motor güvertesi ve egzoz ızgarası (PzH'nin motoru öndedir), arka kapı ve çamurluklar içeren uzun, alçak tank gövdesi.
+- Yan etekler: her iki yanda, alt kısmında kauçuk şerit bulunan sekiz hafif çelik panel; cıvata sıraları ve hafif göçükler.
+- Seyir kilidi: seyir sırasında namluyu yaklaşık −1° konumunda tutan, glacis üzerindeki A biçimli bir beşik; topun serbest kalması için menteşelenir ve glacis üzerine düz biçimde katlanır.
+- Taret: geriye iyice konumlandırılmış, yükseltilmiş ve pahlanmış profillerden oluşturulmuş çok büyük, kutu biçimli taret; cıvatalı ek tavan zırhı plakaları, periskoplu komutan kapağı, doldurucu kapağı, direk üzerindeki bağımsız komutan görüş sistemi (CITV), sis bombası lançerleri, istif kutuları, arkada mühimmat yükleme kapağı, tutamaklar ve sallanan iki kamçı anten.
+- Top: torna profili olarak modellenmiş 155 mm L52 namlu (yaklaşık 8 m), termal kılıf bölümleri, gaz tahliye edici, çok gözlü pepperpot namlu freni, toz körüklü top mantleti, beşik ve geri tepme silindirleri. Geri tepme uzunluğu 0,82 m.
+- Yürüyen aksam: kauçuk lastikli ve göbek cıvatalı, her yanda 7 yol tekeri; dişli ön tahrik dişlisi, arka avara, taşıyıcı makaralar ve burulma çubuğu kolları. Paletler: tahrik dişlisi, tekerler, avara ve makaraların çevresinde dışbükey gövdeli bir bant üzerinde örneklenmiş palet baklaları; kılavuz boynuzları ve kauçuk pabuçlar.
+- Performans için her malzemeye ait geometrileri birleştirin; tekrarlanan parçaları instance olarak oluşturun.
+
+GÖRÜNÜM:
+- 3B gürültüden shader içinde oluşturulan NATO üç tonlu kamuflajı (yeşil, kahverengi, siyah) kullanın; hava koşullarına bağlı yıpranmayı da aynı shader'da oluşturun: yukarı bakan yüzeylerde biriken toz, alt gövde ve yürüyen aksamda çamur, kenarlarda dökülmüş boya, ön sağ güvertede egzoz isi, fren ve gaz tahliye edicide namlu isi.
+- Tuvale çizilen çıkartmalar: araç numarası "412", yuvarlak sarı köprü sınıfı plakası "60", taktik topçu sembolü (içi dolu noktayla).
+- Parlak, kapalı hava dış mekân aydınlatması: PCF gölgeli yumuşak güneş, hemisfer dolgu ışığı, RoomEnvironment yansımaları, ACES ton eşleme, GTAO ortam oklüzyonu ve namlu alevinde hafif bloom. Çim/toprak çeşitliliğine ve palet izlerine sahip geniş bir zemin düzlemi.
+
+ETKİLEŞİM:
+- Yörünge kamerası (mesafe 6,5–46 m).
+- Taret dönüşü ve top yükselişi için kaydırıcılar (−2,5° ila +65°).
+- "Konuşlandır / Seyir kilidi" düğmesi aşamalı bir sekans çalıştırır: beşikten kaldırma → beşiği öne katlama → topu serbest bırakma; istifleme bunun tersini yapar: taret 0° konumuna gelir, top indirilir, beşik yükselir ve kilitlenir.
+- "Ateş": deterministik bir patlama efekti — çift namlu alevi, fren gözlerinden çıkan yan jetler, zeminde patlama halkası, savrulan toz ve parçacıklar, sürüklenerek genişleyen duman sprite'ları, kısa süreli bir noktasal ışık, hidrolik geri dönüşlü 0,82 m geri tepme ve kamera sarsıntısı.
+- "Ateş görevi · MRSI": topun kilidini otomatik olarak açar, azimutu 0,42 radyana ayarlar ve yaklaşık 3 saniye aralıklarla alçalan yükseliş açılarıyla (56°, 50,5°, 45°, 39,5°, 34°) beş mermi ateşler (birden fazla mermi aynı anda hedefe isabet eder), ardından kendi kendine seyir kilidine geri istiflenir.
+- Klavye: F ateş, M ateş görevi, L seyir kilidi.
+- HUD: mil cinsinden sapma, derece cinsinden kadran yükselişi, durum satırı (LOCKED / LIFTING / FOLDING / FREE / FIRING / STOWING), geri sayımlı mevcut mermi sayısı 60. Inter + JetBrains Mono kullanan temiz bir taktik arayüz.
+
+SES (Web Audio, sentezlenmiş; ilk tıklamada başlar):
+- Aktiviteye göre değişen dizel rölanti, kilit ve yükseliş için hidrolik vızıltısı, elektrikli taret dönüş motoru, güçlü atış: keskin çatlama + derin sub-bas gümbürtüsü + yankılı, uzun ve yuvarlanan gürültü; mekanizma ve geri tepme takırtıları; MRSI mermileri arasında kovan kullanılmayan otomatik doldurucunun şakırtısı.
+
+Kendi kendine yeten tek bir HTML dosyası çıktısı ver.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/pzh-2000-interactive-3d-howitzer) · [Orijinal gönderi](https://x.com/vib3coded/status/2127167995634188759) · [Örneklere dön](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu
@@ -4180,7 +4208,7 @@ jared adına atıf yapılan yeni bir jelly-villa istemi yayımlayın; özgün ya
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 405 örneğin tümünü keşfet →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 406 örneğin tümünü keşfet →</a></strong></p>
 <p><sub>GitHub README sayfasının akıcı görüntülenmesi için burada yalnızca en yeni 100 örnek gösterilir.</sub></p>
 <br>
 </td></tr>

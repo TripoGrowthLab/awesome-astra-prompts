@@ -29,7 +29,7 @@
 
 Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine, Unity and the browser.
 
-**405 examples · 14 languages · 15 examples with source code**
+**406 examples · 14 languages · 15 examples with source code**
 
 ## Featured projects
 
@@ -54,7 +54,6 @@ Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine
 - [Design a 3D print with cad](#2121330766919688268) · GitHub
 - [Procedural Hummingbird POV Film in Blender](#2125142421960815075) · GitHub
 - [DeLorean Time Machine 3D Model in Blender](#2126381294569292123) · GitHub
-- [Blender render of the Golden Gate Bridge](#2105278999861526953)
 - [Create a 3D Minion Character in Blender](#2105298955307303100)
 - [Recreate a scene in Isaac Sim](#2105323534398763307)
 - [Golden miniature 3D pyramid diorama](#2105412081692352654)
@@ -148,6 +147,7 @@ Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine
 - [Interactive 3D Mechanical Synthesizer Desk Toy](#2126450955562701167)
 - [Interactive 3D globe with location markers](#2126499811457130946)
 - [Walking AT-AT on Hoth in Three.js](#2127057080884637859)
+- [Interactive PzH 2000 howitzer in Three.js](#2127159730241941645)
 - [Red Light, Green Light: 3D Survival Game](#red-light-green-light)
 - [Golden Miner: 24-Level 3D Mining Game](#golden-miner)
 - [Jelly Villa](#jelly-villa)
@@ -227,26 +227,6 @@ Follow the rules file in this folder (CLAUDE.md / AGENTS.md) exactly.
 ```
 
 [View detail ↗](https://www.tripo3d.ai/3d-prompts/delorean-time-machine-blender-model) · [Original post](https://x.com/noclipepe/status/2126388488790856080) · [Source code](https://github.com/noclipepe/blender-ai-autopilot) · [Back to examples](#all-prompts)
-
----
-
-<a id="2105278999861526953"></a>
-
-### Blender render of the Golden Gate Bridge
-
-[EvoLink.ai](https://x.com/EvoLinkAi) · 2026-09-30
-
-<a href="https://www.tripo3d.ai/3d-prompts/gpt-6-astra-2105278999861526953"><img src="assets/previews/6784455d747367e9776ffa07c75661a0751b892423d15d910c2f57a886a08447.jpg" width="840" loading="lazy" alt="Blender render of the Golden Gate Bridge"></a>
-
-A benchmark prompt shared by EvoLink.ai for rendering the Golden Gate Bridge in Blender. It specifies an extreme low-angle view from San Francisco Bay, foggy morning conditions, intricate steel-truss towers, detailed roadway vehicles, and rugged coastal headlands.
-
-**Prompt**
-
-```text
-A Blender render of the Golden Gate Bridge.  A sweeping, extreme low-angle shot from the surface of San Francisco Bay, looking up at the colossal, intricate steel-truss towers piercing the foggy morning sky. The expansive roadway stretches across the span with countless tiny, detailed vehicles, highlighting the bridge's grand, imposing scale against the rugged coastal headlands.
-```
-
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/gpt-6-astra-2105278999861526953) · [Original post](https://x.com/EvoLinkAi/status/2105279002793345069) · [Back to examples](#all-prompts)
 
 ---
 
@@ -3966,6 +3946,54 @@ Support mouse and touch orbit, zoom, and click-to-focus inspection. Keep the sce
 
 ---
 
+<a id="2127159730241941645"></a>
+
+### Interactive PzH 2000 howitzer in Three.js
+
+[Vib3Coded](https://x.com/vib3coded) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/3d-prompts/pzh-2000-interactive-3d-howitzer"><img src="assets/previews/a4de8af031b25c1cf8870f94e656249206ea45e7de5f1cd9e18ab8ad297236ba.jpg" width="840" loading="lazy" alt="Interactive PzH 2000 howitzer in Three.js"></a>
+
+Create a procedural, interactive 3D PzH 2000 with detailed geometry, NATO camouflage, turret and gun controls, a travel-lock sequence, firing effects and synthesized sound. The requested output is a single HTML file using Three.js.
+
+**Prompt**
+
+```text
+Build a single-file, fully interactive 3D scene of a PzH 2000 self-propelled howitzer in Three.js (r160, ES modules via importmap from jsdelivr: OrbitControls, RoundedBoxGeometry, BufferGeometryUtils, EffectComposer, GTAOPass, UnrealBloomPass, OutputPass). Everything procedural — no external models or textures. Aim for museum-grade detail and realism.
+
+MODEL (real proportions, metres):
+- Hull: long low tank hull with a steep sloped glacis, chamfered edges, driver's hatch front-left, tow eyes, headlight clusters with guards, bolted access panels, engine deck at the FRONT right with louvres and exhaust grille (the PzH has a front engine), rear door, mudflaps.
+- Side skirts: eight light steel panels per side with a rubber strip at the bottom, bolt rows, slight dents.
+- Travel lock: an A-frame cradle on the glacis that holds the barrel at about −1° when travelling; it hinges and folds flat onto the glacis to free the gun.
+- Turret: very large boxy turret set well back, built from lofted chamfered profiles, bolted add-on roof armour tiles, commander's hatch with periscopes, loader's hatch, independent commander sight (CITV) on a mast, smoke dischargers, stowage bins, ammunition loading hatch at the rear, handrails, two whip antennas that sway.
+- Gun: 155 mm L52 barrel (about 8 m) as a lathe profile, thermal sleeve sections, bore evacuator, multi-baffle pepperpot muzzle brake, mantlet with dust cover, cradle and recoil cylinders. Recoil length 0.82 m.
+- Running gear: 7 road wheels per side with rubber tyres and hub bolts, front drive sprocket with teeth, rear idler, return rollers, torsion-bar arms. Tracks: instanced links on a convex-hull belt around sprocket/wheels/idler/rollers, with guide horns and rubber pads.
+- Merge geometry per material for performance; instance repeated parts.
+
+LOOK:
+- NATO three-tone camouflage (green, brown, black) generated in a shader from 3D noise; weathering in the same shader: dust settling on upward faces, mud on the lower hull and running gear, chipped paint on edges, exhaust soot on the front-right deck, muzzle soot on the brake and bore evacuator.
+- Decals rendered to canvas: vehicle number "412", round yellow bridge-class plate "60", tactical artillery symbol (with a filled dot).
+- Bright overcast exterior lighting: soft sun with PCF shadows, hemisphere fill, RoomEnvironment reflections, ACES tone mapping, GTAO ambient occlusion, subtle bloom on the muzzle flash. A large ground plane with grass/dirt variation and track ruts.
+
+INTERACTION:
+- Orbit camera (distance 6.5–46 m).
+- Turret traverse and gun elevation sliders (−2.5° to +65°).
+- "Deploy / Travel lock" button runs a phased sequence: lifting off the cradle → cradle folds forward → gun free; stowing reverses it: turret to 0, gun lowered, cradle raises and locks.
+- "Fire": a deterministic blast effect — double muzzle flash plus side jets from the brake baffles, ground blast ring, dust and debris kicked up, expanding smoke sprites that drift, a brief point light, recoil 0.82 m with a hydraulic return, camera shake.
+- "Fire mission · MRSI": unlocks the gun automatically, lays to azimuth 0.42 rad and fires five rounds at descending elevations 56°, 50.5°, 45°, 39.5°, 34° about 3 s apart (multiple rounds simultaneous impact), then stows back into the travel lock by itself.
+- Keyboard: F fire, M fire mission, L travel lock.
+- HUD: deflection in mils, quadrant elevation in degrees, status line (LOCKED / LIFTING / FOLDING / FREE / FIRING / STOWING), rounds on board 60 counting down. Clean tactical UI with Inter + JetBrains Mono.
+
+SOUND (Web Audio, synthesized, starts on first click):
+- Diesel idle that changes with activity, hydraulic whine for the lock and elevation, electric turret traverse motor, a heavy shot: sharp crack + deep sub-bass thump + long rolling rumble with echoes, breech and recoil clanks, shell-casing-free automatic loader clatter between MRSI rounds.
+
+Output one self-contained HTML file.
+```
+
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/pzh-2000-interactive-3d-howitzer) · [Original post](https://x.com/vib3coded/status/2127167995634188759) · [Back to examples](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Red Light, Green Light: 3D Survival Game
@@ -4181,7 +4209,7 @@ Publish a new jelly-villa prompt credited to jared, with the original author in 
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Explore all 405 examples →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Explore all 406 examples →</a></strong></p>
 <p><sub>To keep GitHub README rendering smooth, only the latest 100 examples are shown here.</sub></p>
 <br>
 </td></tr>

@@ -28,7 +28,7 @@
 **Khởi đầu cho trò chơi, cảnh 3D hoặc thế giới tương tác tiếp theo của bạn.**
 
 
-**405 · Prompt Astra mới nhất**
+**406 · Prompt Astra mới nhất**
 
 ## Dự án nổi bật
 
@@ -53,7 +53,6 @@
 - [Thiết kế mẫu in 3D bằng CAD](#2121330766919688268) · GitHub
 - [Phim POV chim ruồi dựng quy trình trong Blender](#2125142421960815075) · GitHub
 - [Mô hình cỗ máy thời gian DeLorean trong Blender](#2126381294569292123) · GitHub
-- [Bản render Blender của cầu Golden Gate](#2105278999861526953)
 - [Tạo nhân vật Minion 3D trong Blender](#2105298955307303100)
 - [Tái tạo cảnh trong Isaac Sim](#2105323534398763307)
 - [Sa bàn kim tự tháp 3D thu nhỏ màu vàng](#2105412081692352654)
@@ -147,6 +146,7 @@
 - [Đồ chơi để bàn mô hình 3D: bộ tổng hợp âm thanh cơ khí tương tác](#2126450955562701167)
 - [Quả địa cầu 3D tương tác với các điểm đánh dấu vị trí](#2126499811457130946)
 - [AT-AT bước đi trên Hoth bằng Three.js](#2127057080884637859)
+- [Pháo tự hành PzH 2000 tương tác trong Three.js](#2127159730241941645)
 - [Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D](#red-light-green-light)
 - [Golden Miner: Game khai thác vàng 3D 24 cấp độ](#golden-miner)
 - [Biệt thự Thạch rau câu](#jelly-villa)
@@ -226,26 +226,6 @@ Tuân thủ chính xác tệp quy tắc trong thư mục này (CLAUDE.md / AGENT
 ```
 
 [Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/delorean-time-machine-blender-model) · [Bài đăng gốc](https://x.com/noclipepe/status/2126388488790856080) · [Mã nguồn](https://github.com/noclipepe/blender-ai-autopilot) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2105278999861526953"></a>
-
-### Bản render Blender của cầu Golden Gate
-
-[EvoLink.ai](https://x.com/EvoLinkAi) · 2026-09-30
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2105278999861526953"><img src="../assets/previews/6784455d747367e9776ffa07c75661a0751b892423d15d910c2f57a886a08447.jpg" width="840" loading="lazy" alt="Bản render Blender của cầu Golden Gate"></a>
-
-Prompt benchmark do EvoLink.ai chia sẻ để render cầu Golden Gate trong Blender. Prompt này mô tả góc nhìn cực thấp từ vịnh San Francisco, khung cảnh buổi sáng phủ sương, các tháp giàn thép phức tạp, phương tiện giao thông trên cầu được thể hiện chi tiết và những mũi đất ven biển gồ ghề.
-
-**Prompt**
-
-```text
-Bản render Blender của cầu Golden Gate. Góc quay bao quát, cực thấp từ mặt vịnh San Francisco, hướng lên các tháp giàn thép đồ sộ và phức tạp vươn xuyên qua bầu trời buổi sáng phủ sương. Mặt cầu rộng trải dài qua toàn bộ nhịp cầu, với vô số phương tiện nhỏ được thể hiện chi tiết, làm nổi bật quy mô hùng vĩ, bề thế của cây cầu giữa những mũi đất ven biển gồ ghề.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2105278999861526953) · [Bài đăng gốc](https://x.com/EvoLinkAi/status/2105279002793345069) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
@@ -3975,6 +3955,54 @@ Hỗ trợ xoay quỹ đạo, thu phóng và nhấp để lấy nét quan sát b
 
 ---
 
+<a id="2127159730241941645"></a>
+
+### Pháo tự hành PzH 2000 tương tác trong Three.js
+
+[Vib3Coded](https://x.com/vib3coded) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/pzh-2000-interactive-3d-howitzer"><img src="../assets/previews/a4de8af031b25c1cf8870f94e656249206ea45e7de5f1cd9e18ab8ad297236ba.jpg" width="840" loading="lazy" alt="Pháo tự hành PzH 2000 tương tác trong Three.js"></a>
+
+Tạo mô hình 3D PzH 2000 tương tác, dựng theo quy trình với hình học chi tiết, họa tiết ngụy trang NATO, điều khiển tháp pháo và nòng, chuỗi thao tác khóa hành quân, hiệu ứng khai hỏa và âm thanh tổng hợp. Đầu ra yêu cầu là một tệp HTML duy nhất sử dụng Three.js.
+
+**Prompt**
+
+```text
+Xây dựng một cảnh 3D PzH 2000 tự hành hoàn toàn tương tác trong một tệp duy nhất bằng Three.js (r160, ES modules thông qua importmap từ jsdelivr: OrbitControls, RoundedBoxGeometry, BufferGeometryUtils, EffectComposer, GTAOPass, UnrealBloomPass, OutputPass). Mọi thứ đều được dựng theo quy trình — không dùng mô hình hay kết cấu bề mặt bên ngoài. Hướng đến độ chi tiết và chân thực ở cấp độ trưng bày bảo tàng.
+
+MÔ HÌNH (tỷ lệ thực, đơn vị mét):
+- Thân xe: thân xe tăng dài và thấp với giáp trước nghiêng dốc, các cạnh vát, cửa nóc lái xe ở phía trước bên trái, móc kéo, cụm đèn pha có khung bảo vệ, các tấm tiếp cận bắt bu-lông, khoang động cơ ở phía trước bên phải với các lá chớp và lưới xả (PzH có động cơ phía trước), cửa sau, tấm chắn bùn.
+- Tấm chắn sườn: mỗi bên có tám tấm thép nhẹ, phía dưới là dải cao su, các hàng bu-lông và những vết lõm nhẹ.
+- Khóa hành quân: một giá đỡ dạng khung chữ A trên giáp trước, giữ nòng ở khoảng −1° khi di chuyển; giá đỡ có bản lề và gập phẳng xuống giáp trước để giải phóng nòng.
+- Tháp pháo: tháp pháo dạng hộp rất lớn đặt lùi về sau, tạo từ các biên dạng vát chuyển tiếp, các tấm giáp nóc bổ sung bắt bu-lông, cửa nóc trưởng xe với kính tiềm vọng, cửa nóc nạp đạn, kính ngắm trưởng xe độc lập (CITV) trên cột, cụm phóng lựu đạn khói, thùng chứa trang bị, cửa nạp đạn ở phía sau, tay vịn và hai ăng-ten roi đung đưa.
+- Pháo: nòng 155 mm L52 (dài khoảng 8 m) được dựng theo biên dạng tiện, các đoạn ống bọc cách nhiệt, bộ hút khói nòng, hãm đầu nòng nhiều vách dạng pepperpot, mặt nạ pháo có bọc che bụi, giá đỡ và các xi-lanh giật lùi. Hành trình giật lùi 0,82 m.
+- Cơ cấu di chuyển: mỗi bên có 7 bánh chịu tải với lốp cao su và bu-lông moay-ơ, bánh dẫn động phía trước có răng, bánh dẫn hướng phía sau, các bánh đỡ xích và tay đòn thanh xoắn. Xích: các mắt xích instanced tạo thành dải theo thân lồi quanh bánh dẫn động, bánh xe, bánh dẫn hướng và bánh đỡ, với guốc dẫn hướng và đệm cao su.
+- Gộp hình học theo từng vật liệu để tăng hiệu năng; dùng instancing cho các bộ phận lặp lại.
+
+HÌNH THỨC:
+- Ngụy trang ba màu NATO (xanh lá, nâu, đen) được tạo trong shader bằng nhiễu 3D; hiệu ứng thời tiết cũng nằm trong shader: bụi đọng trên các bề mặt hướng lên, bùn trên thân dưới và cơ cấu di chuyển, sơn tróc ở các cạnh, muội khí xả trên khoang trước bên phải, muội thuốc phóng trên hãm đầu nòng và bộ hút khói nòng.
+- Decal được kết xuất lên canvas: số xe "412", biển tròn màu vàng chỉ cấp cầu "60", ký hiệu pháo binh chiến thuật (có chấm đặc).
+- Ánh sáng ngoài trời nhiều mây sáng: nắng dịu với bóng PCF, ánh sáng môi trường từ bán cầu, phản xạ RoomEnvironment, tone mapping ACES, che khuất môi trường GTAO, bloom nhẹ trên chớp lửa đầu nòng. Một mặt phẳng nền lớn với biến thiên cỏ/đất và vệt xích.
+
+TƯƠNG TÁC:
+- Camera quỹ đạo (khoảng cách 6,5–46 m).
+- Thanh trượt xoay tháp pháo và nâng nòng (−2,5° đến +65°).
+- Nút "Triển khai / Khóa hành quân" chạy chuỗi theo từng giai đoạn: nhấc nòng khỏi giá đỡ → giá đỡ gập về phía trước → nòng được giải phóng; khi thu hồi, trình tự diễn ra ngược lại: tháp pháo về 0, hạ nòng, giá đỡ nâng lên và khóa lại.
+- "Khai hỏa": hiệu ứng khai hỏa xác định — chớp lửa kép ở đầu nòng cùng các luồng phụt bên hông từ các vách hãm, vòng xung kích trên mặt đất, bụi và mảnh vụn bị hất lên, các sprite khói mở rộng rồi trôi dạt, đèn điểm sáng trong thời gian ngắn, giật lùi 0,82 m với cơ cấu thủy lực hồi vị và rung camera.
+- "Nhiệm vụ hỏa lực · MRSI": tự động mở khóa nòng, đặt góc phương vị 0,42 rad và bắn năm viên ở các góc tà giảm dần 56°, 50,5°, 45°, 39,5°, 34°, cách nhau khoảng 3 giây (nhiều viên đạn chạm mục tiêu đồng thời), sau đó tự thu hồi về khóa hành quân.
+- Bàn phím: F khai hỏa, M thực hiện nhiệm vụ hỏa lực, L khóa hành quân.
+- HUD: hướng lệch tính bằng mil, góc tà phần tư tính bằng độ, dòng trạng thái (LOCKED / LIFTING / FOLDING / FREE / FIRING / STOWING), số viên còn trên xe là 60 và giảm dần. Giao diện chiến thuật gọn gàng với Inter + JetBrains Mono.
+
+ÂM THANH (Web Audio, âm thanh tổng hợp, bắt đầu từ lần nhấp đầu tiên):
+- Tiếng động cơ diesel chạy không tải thay đổi theo hoạt động, tiếng rít thủy lực cho khóa và nâng nòng, mô-tơ điện xoay tháp pháo, tiếng bắn nặng: tiếng nổ sắc + tiếng trầm siêu thấp sâu + tiếng ù trầm kéo dài có tiếng vọng, tiếng va của khóa nòng và cơ cấu giật lùi, tiếng lách cách của bộ nạp đạn tự động không dùng vỏ đạn giữa các loạt MRSI.
+
+Xuất một tệp HTML tự chứa duy nhất.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/pzh-2000-interactive-3d-howitzer) · [Bài đăng gốc](https://x.com/vib3coded/status/2127167995634188759) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D
@@ -4190,7 +4218,7 @@ Xuất bản prompt jelly-villa mới, ghi công jared, ghi tác giả gốc tro
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 405 ví dụ trên trang chính thức →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 406 ví dụ trên trang chính thức →</a></strong></p>
 <p><sub>Để README trên GitHub hiển thị mượt mà, chỉ 100 ví dụ mới nhất được trình bày tại đây.</sub></p>
 <br>
 </td></tr>
