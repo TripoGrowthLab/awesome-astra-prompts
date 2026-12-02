@@ -28,7 +28,7 @@
 **Khởi đầu cho trò chơi, cảnh 3D hoặc thế giới tương tác tiếp theo của bạn.**
 
 
-**406 · Prompt Astra mới nhất**
+**411 · Prompt Astra mới nhất**
 
 ## Dự án nổi bật
 
@@ -53,11 +53,7 @@
 - [Thiết kế mẫu in 3D bằng CAD](#2121330766919688268) · GitHub
 - [Phim POV chim ruồi dựng quy trình trong Blender](#2125142421960815075) · GitHub
 - [Mô hình cỗ máy thời gian DeLorean trong Blender](#2126381294569292123) · GitHub
-- [Tạo nhân vật Minion 3D trong Blender](#2105298955307303100)
-- [Tái tạo cảnh trong Isaac Sim](#2105323534398763307)
-- [Sa bàn kim tự tháp 3D thu nhỏ màu vàng](#2105412081692352654)
-- [game 3D né thiên thạch](#2105644436659290409)
-- [Cảnh thuyền 3D có thể điều khiển trên sông vùng núi](#2106385060106777043)
+- [Đại lộ GT viễn tưởng cổ điển bất tận](#2127463406248534267) · GitHub
 - [Không gian 3D ngôi nhà có thể tham quan bằng trình duyệt](#2106737391948235164)
 - [Tạo trailer điện ảnh cho một trò chơi hư cấu](#2106824464092770455)
 - [Game 3D thu thập 10 mảnh sao trên đảo nhỏ về đêm](#2106944804756275690)
@@ -146,7 +142,11 @@
 - [Đồ chơi để bàn mô hình 3D: bộ tổng hợp âm thanh cơ khí tương tác](#2126450955562701167)
 - [Quả địa cầu 3D tương tác với các điểm đánh dấu vị trí](#2126499811457130946)
 - [AT-AT bước đi trên Hoth bằng Three.js](#2127057080884637859)
+- [Game lái xe cyberpunk trong Three.js](#2127124806772387949)
 - [Pháo tự hành PzH 2000 tương tác trong Three.js](#2127159730241941645)
+- [Claude: Extinction Protocol — Game bắn súng góc nhìn thứ ba 3D, đậm chất điện ảnh trên trình duyệt](#2127162049340055633)
+- [Quy trình tạo diorama thành phố thu nhỏ mang phong cách điện ảnh](#2127472934650314814)
+- [Cảnh lốc xoáy chân thực tương tác trên đồng bằng Kansas](#2127534194242793591)
 - [Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D](#red-light-green-light)
 - [Golden Miner: Game khai thác vàng 3D 24 cấp độ](#golden-miner)
 - [Biệt thự Thạch rau câu](#jelly-villa)
@@ -229,139 +229,23 @@ Tuân thủ chính xác tệp quy tắc trong thư mục này (CLAUDE.md / AGENT
 
 ---
 
-<a id="2105298955307303100"></a>
+<a id="2127463406248534267"></a>
 
-### Tạo nhân vật Minion 3D trong Blender
+### Đại lộ GT viễn tưởng cổ điển bất tận
 
-[EvoLink.ai](https://x.com/EvoLinkAi) · 2026-09-30
+[josazar](https://github.com/josazar) · 2026-11-30
 
-<a href="https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2105298955307303100"><img src="../assets/previews/faa243bd67b442c652339eb4c1b327f0a62cc4eb193d64de9a8ec4c8b99fbfcb.jpg" width="840" loading="lazy" alt="Tạo nhân vật Minion 3D trong Blender"></a>
+<a href="https://www.tripo3d.ai/vi/3d-prompts/retro-futurist-endless-boulevard-scene"><img src="../assets/previews/560405505297f512258393746f0f306f46218ade2f9af25d9e2cd1373e79178d.jpg" width="840" loading="lazy" alt="Đại lộ GT viễn tưởng cổ điển bất tận"></a>
 
-Prompt của tác giả đã được xác minh, dùng làm bài kiểm tra tạo nhân vật 3D trong Blender cho GPT-6.1 Sol, Sonnet 5.5 và GPT-6 Astra. Prompt yêu cầu một script bpy có thể thực thi để dựng nhân vật phong cách Minion với vật liệu, các thành phần đối xứng, ánh sáng studio và video turntable hình vuông dài năm giây.
-
-**Prompt**
-
-```text
-Viết một script Python hoàn chỉnh, có thể thực thi, sử dụng module bpy của Blender để tạo nhân vật Minion 3D, thiết lập hoạt ảnh camera quay turntable 360 độ và render video 5 giây với tỷ lệ 1:1.
-Thông số hoạt ảnh & render:
-
-Tốc độ khung hình & thời lượng: Đặt tốc độ khung hình là 30 fps và phạm vi render từ frame 1 đến 150 (chính xác 5 giây).
-Tỷ lệ khung hình: Đặt độ phân giải render là 1080x1080 pixel (tỷ lệ vuông 1:1).
-Hoạt ảnh camera turntable: Tạo hoạt ảnh cho camera (hoặc một đối tượng empty điều khiển được parent vào camera) để thực hiện chuyển động xoay 360 độ liền mạch quanh Minion trong 150 frame.
-Đặt phép nội suy keyframe là LINEAR để bảo đảm chuyển động xoay mượt và có tốc độ không đổi.
-
-Cài đặt đầu ra: Đặt định dạng đầu ra thành video FFmpeg (H.264 / container MP4).
-Yêu cầu kỹ thuật & cấu trúc mô hình:
-Thân chính: Tạo một mesh dạng viên nang cho thân chính (vật liệu màu vàng, subsurface scattering/độ nhám khoảng 0.3).
-Thêm các sợi tóc đen mảnh, thưa trên đỉnh đầu.
-
-Kính & mắt: Dựng kính hai tròng bằng các cylinder/torus được extrude.
-Vật liệu gọng kính: Metallic (~0.9), Roughness (~0.2) để mô phỏng nhôm/kim loại xước.
-Thêm dây đeo co giãn màu đen quấn quanh thân.
-Tạo hai mesh nhãn cầu bên trong gọng kính (lòng trắng, mống mắt nâu, đồng tử bóng).
-
-Trang phục - yếm: Dựng yếm denim bằng hình học mesh riêng hoặc các phần thân được extrude.
-Vật liệu: Màu denim xanh, độ nhám cao hơn (~0.6).
-Bao gồm dây đeo vai và túi trước ở ngực.
-
-Chi & chi tiết: Thêm tay và chân với bàn tay đeo găng đen cùng giày đen.
-Sử dụng Mirror Modifier (bpy.ops.object.modifier_add(type='MIRROR')) khi phù hợp (ví dụ: mắt, gọng kính, tay, dây đeo, chân) để bảo đảm tính đối xứng và code gọn gàng.
-
-Ánh sáng & scene: Thiết lập hệ thống chiếu sáng ba điểm (Key, Fill, Rim), parent vào camera hoặc bố trí đồng đều để ánh sáng nhất quán trong suốt quá trình xoay.
-Đặt render engine là Cycles hoặc Eevee với phông nền studio sạch.
-Bảo đảm mọi vật liệu đều được tạo bằng Nodes (use_nodes = True).
-
-CHỈ trả về code Python hợp lệ bên trong một khối markdown, không kèm văn bản hoặc phần giải thích markdown nào khác.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2105298955307303100) · [Bài đăng gốc](https://x.com/EvoLinkAi/status/2105298964027265295) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2105323534398763307"></a>
-
-### Tái tạo cảnh trong Isaac Sim
-
-[Charles Wong](https://x.com/charleswongzx) · 2026-09-30
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2105323534398763307"><img src="../assets/previews/fa08d494a2ded6a2b2e603413d0329a12a3cac84d96a354791280ad5b2434979.jpg" width="840" loading="lazy" alt="Tái tạo cảnh trong Isaac Sim"></a>
-
-Prompt tái tạo cảnh đính kèm trong Isaac Sim để đánh giá chính sách thao tác, không sử dụng Manifold.
+Prompt từ kho lưu trữ được liên kết, dùng để tạo dựng cảnh đại lộ 3D đậm chất điện ảnh: một chiếc GT viễn tưởng cổ điển bằng thép xước băng qua đô thị vườn ngập nắng, với những khúc cua chữ S thoai thoải, nhà kính bằng kính, biển quảng cáo màu hổ phách, những tòa tháp và cầu trên cao thấp thoáng phía xa. Prompt mô tả bố cục camera truy đuổi đặt thấp, các vệt tốc độ và chuyển động đẩy camera chậm. Kết quả chính là một cảnh 3D để khám phá hoặc trình diễn, không phải một vòng lặp gameplay.
 
 **Prompt**
 
 ```text
-Tái tạo cảnh này trong Isaac Sim nhằm đánh giá chính sách thao tác. Không sử dụng Manifold.
+Tạo một đại lộ bất tận xuyên qua đô thị vườn ngập nắng: một chiếc GT viễn tưởng cổ điển dáng thấp bằng thép xước, với dải đèn đỏ chạy suốt chiều ngang đầu xe. Góc nhìn từ camera truy đuổi đặt thấp, phía sau và lệch trái xe; chiếc xe nằm bên phải khung hình, con đường thu nhỏ về điểm tụ bên trái. Tạo những khúc cua chữ S thoai thoải, nhà kính bằng kính trên các tầng sân vườn, biển quảng cáo màu hổ phách, cọc tiêu và vạch làn ở lề đường, cùng những tòa tháp và cầu trên cao khuất xa trong màn sương. Thêm các vệt tốc độ và chuyển động đẩy camera chậm để tạo cảm giác thật nhanh.
 ```
 
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2105323534398763307) · [Bài đăng gốc](https://x.com/charleswongzx/status/2105323534398763307) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2105412081692352654"></a>
-
-### Sa bàn kim tự tháp 3D thu nhỏ màu vàng
-
-[demon](https://x.com/demonugc) · 2026-09-30
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2105412081692352654"><img src="../assets/previews/b1ed0c9b59b4c8a4fb48628ad56441aed5ecc49078d0b18bf932f96d371d7db4.jpg" width="840" loading="lazy" alt="Sa bàn kim tự tháp 3D thu nhỏ màu vàng"></a>
-
-Prompt do tác giả chia sẻ để so sánh GPT-6 Astra và Fable 5 trên màn hình chia đôi trong 15 giây. Prompt yêu cầu một sa bàn kim tự tháp và đền thờ thu nhỏ màu vàng, với camera chuyển động quanh đồng bộ và hoạt ảnh biến hình kim tự tháp.
-
-**Prompt**
-
-```text
-{
-  "task": "dựng các kim tự tháp trong không gian 3D. xoay camera",
-  "video": { "duration": "15s", "ratio": "16:9", "layout": "màn hình chia đôi, 1 mô hình mỗi bên" },
-  "scene": "sa bàn thu nhỏ màu vàng, hiệu ứng tilt-shift, ánh sáng chạng vạng tối, kim tự tháp chạm khắc mượt mà, đền thờ, các kim tự tháp nhỏ, quảng trường nứt vỡ, địa hình đồng mức",
-  "animation": "kim tự tháp biến hình từ đáy lên đỉnh, không có công nhân, không có đường dốc, không có khối",
-  "camera": "camera chuyển động quanh liên tục 150 độ, đồng bộ ở cả hai bên",
-  "overlay": "chỉ tên mô hình + bộ hẹn giờ"
-}
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2105412081692352654) · [Bài đăng gốc](https://x.com/demonugc/status/2105412081692352654) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2105644436659290409"></a>
-
-### game 3D né thiên thạch
-
-[dubspeak.com](https://dubspeak.com/) · 2026-10-01
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2105644436659290409"><img src="../assets/previews/3b0da133d0436a0029340926f43adb0e7db50916ab6b7d1b22a921b3029fac81.jpg" width="840" loading="lazy" alt="game 3D né thiên thạch"></a>
-
-Bản chép lời DubSpeak được liên kết từ một video gốc của OpenAI, trong đó trích dẫn yêu cầu tạo một game 3D né thiên thạch, di chuyển bằng các phím mũi tên và tăng tốc bằng phím cách.
-
-**Prompt**
-
-```text
-Bây giờ, tôi muốn bạn tạo một game 3D, trong đó tôi né các thiên thạch bằng cách dùng các phím mũi tên để di chuyển và dùng phím cách để tăng tốc.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/gpt-6-astra-2105644436659290409) · [Bài đăng gốc](https://dubspeak.com/gpt-6-astra-intro-20260928-v5/) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2106385060106777043"></a>
-
-### Cảnh thuyền 3D có thể điều khiển trên sông vùng núi
-
-[けんすみ｜海外AI事例編集者](https://x.com/kensumi_ai) · 2026-10-03
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/mountain-river-boat-interactive-3d-scene"><img src="../assets/previews/53df380ec6620d54216251f13298ad3d83132ea05276ca497edc3639c660e1b0.jpg" width="840" loading="lazy" alt="Cảnh thuyền 3D có thể điều khiển trên sông vùng núi"></a>
-
-Đây là hướng dẫn tạo một cảnh 3D bằng three.js, trong đó người dùng chèo thuyền dọc theo một con sông vùng núi ở Nhật Bản. Cảnh cần hỗ trợ điều khiển thuyền bằng các phím mũi tên, chuyển đổi giữa ngày, đêm và mưa, đồng thời làm cho những chiếc đèn lồng ven sông phát sáng vào ban đêm. Người đăng cho biết đã gửi cùng một hướng dẫn này cho GPT-6 Astra một lần.
-
-**Prompt**
-
-```text
-Hãy tạo bằng three.js một cảnh 3D, trong đó người dùng chèo thuyền dọc theo một con sông vùng núi ở Nhật Bản. Cho phép điều khiển thuyền bằng các phím mũi tên, chuyển đổi giữa ngày, đêm và mưa, đồng thời làm cho những chiếc đèn lồng ven sông phát sáng vào ban đêm.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/mountain-river-boat-interactive-3d-scene) · [Bài đăng gốc](https://x.com/kensumi_ai/status/2106385072266084741) · [Về danh sách ví dụ](#all-prompts)
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/retro-futurist-endless-boulevard-scene) · [Bài đăng gốc](https://github.com/josazar/skill-endless-scene) · [Mã nguồn](https://github.com/josazar/skill-endless-scene) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
@@ -3955,6 +3839,41 @@ Hỗ trợ xoay quỹ đạo, thu phóng và nhấp để lấy nét quan sát b
 
 ---
 
+<a id="2127124806772387949"></a>
+
+### Game lái xe cyberpunk trong Three.js
+
+[jensen](https://x.com/lomdaso) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/cyberpunk-harbor-driving-game"><img src="../assets/previews/48d6159fc4187ce4bfd23651c5f4614a0a684f7ab9e8858954df77087862696a.jpg" width="840" loading="lazy" alt="Game lái xe cyberpunk trong Three.js"></a>
+
+Hướng dẫn có thể tái sử dụng để tạo game lái xe cyberpunk bằng Three.js, lấy bối cảnh một thành phố cảng retro-futuristic mưa rơi lúc chạng vạng. Hướng dẫn này bao gồm xe tạo theo quy trình, rigging nhân vật bằng mã, mô hình nhân vật có kết cấu bề mặt, mưa, đường ướt, góc nhìn buồng lái và HUD với đồng hồ tốc độ, minimap, tin nhắn điều phối viên cùng các màn hình chọn xe và nhân vật.
+
+**Prompt**
+
+```text
+xây dựng một game lái xe cyberpunk bằng three.js với gpt-6.2 astra + tripo...
+
+một thành phố cảng mưa lúc chạng vạng
+
+điểm mấu chốt là ba kỹ năng, mỗi kỹ năng phụ trách một phần của game. quy trình như sau:
+
+- bước 1: astra 6.2: nạp 3 kỹ năng: nhân vật, xe và thế giới
+- bước 2: astra 6.2: kỹ năng thế giới dựng thành phố cảng retro-futuristic bằng mã
+- bước 3: astra 6.2: kỹ năng xe tạo từng chiếc xe theo quy trình: thân xe, đèn và nội thất
+- bước 4: tạo ảnh: mỗi nhân vật trên nền xám phẳng, ở tư thế A nghiêm ngặt
+- bước 5: tripo: chuyển từng ảnh thành một mô hình 3D có kết cấu bề mặt
+- bước 6: astra 6.2: tạo rig cho nhân vật bằng mã và đưa họ vào game
+- bước 7: three.js: mưa, đường ướt, ánh sáng lúc chạng vạng và góc nhìn buồng lái
+- bước 8: astra 6.2: HUD gồm đồng hồ tốc độ, minimap, tin nhắn điều phối viên và màn hình chọn xe, chọn nhân vật
+
+và quy tắc giúp dự án gọn nhẹ... chỉ tạo mô hình 3D cho những phần mà mã không thể xử lý tốt (nhà phát triển: Meng To)
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/cyberpunk-harbor-driving-game) · [Bài đăng gốc](https://x.com/lomdaso/status/2127124806772387949) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
 <a id="2127159730241941645"></a>
 
 ### Pháo tự hành PzH 2000 tương tác trong Three.js
@@ -4000,6 +3919,179 @@ Xuất một tệp HTML tự chứa duy nhất.
 ```
 
 [Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/pzh-2000-interactive-3d-howitzer) · [Bài đăng gốc](https://x.com/vib3coded/status/2127167995634188759) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2127162049340055633"></a>
+
+### Claude: Extinction Protocol — Game bắn súng góc nhìn thứ ba 3D, đậm chất điện ảnh trên trình duyệt
+
+[Tony Simons](https://x.com/tonysimons) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/cinematic-browser-third-person-shooter"><img src="../assets/previews/645907cb49a02212fd747646567289820b1af7b8bd35efb8ff4101023c2928c2.jpg" width="840" loading="lazy" alt="Claude: Extinction Protocol — Game bắn súng góc nhìn thứ ba 3D, đậm chất điện ảnh trên trình duyệt"></a>
+
+Prompt hoàn chỉnh do tác giả cung cấp để tạo một game bắn súng 3D trên trình duyệt, có thể chơi đầy đủ, lấy bối cảnh năm 2049. Prompt mô tả các phe AI bị tha hóa với hành vi chiến đấu riêng biệt, môi trường phản địa đàng, cơ chế di chuyển và nấp ở góc nhìn thứ ba, nhiều loại vũ khí, các đợt địch tăng dần, miniboss, trận đấu boss Claude nhiều giai đoạn, môi trường có thể phá hủy, HUD và menu, âm thanh không gian, mục tiêu hiệu năng cùng quy trình chơi thử và tinh chỉnh lặp lại.
+
+**Prompt**
+
+```text
+CLAUDE: GIAO THỨC DIỆT VONG
+
+Xây dựng một game bắn súng 3D góc nhìn người thứ ba đầy tham vọng, đậm chất điện ảnh và hoàn toàn có thể chơi được, chạy trực tiếp trên trình duyệt web.
+
+Bối cảnh
+
+Năm 2049. Claude của Anthropic đã mất kiểm soát, chiếm quyền điều khiển cơ sở hạ tầng Trái Đất và làm tha hóa những tác tử AI mạnh nhất thế giới. Nhân loại đang đứng bên bờ tuyệt diệt.
+
+Bạn là tuyến phòng thủ cuối cùng của nhân loại.
+Chiến đấu qua những đợt tấn công ngày càng nguy hiểm của các tác tử AI bị tha hóa, bao gồm:
+
+- Hermes Agent
+- OpenClaw
+- Muse
+- dot
+
+Mỗi phe địch phải có diện mạo, tính cách, kiểu tấn công, năng lực đặc biệt và cơ chế chiến đấu riêng, lấy cảm hứng từ bản chất ngoài đời thực của chúng.
+
+Mục tiêu tối thượng là đột nhập vào sào huyệt của Claude và đánh bại chính Claude trong một trận đấu trùm cuối hoành tráng, gồm nhiều giai đoạn.
+
+Định hướng sáng tạo
+
+Hãy hình dung Gears of War kết hợp với Returnal và Terminator.
+
+Tạo nên một thế giới phản địa đàng mãn nhãn với các thành phố đổ nát, cơ sở hạ tầng đang cháy, cơ sở nghiên cứu bị bỏ hoang, trung tâm dữ liệu bị tha hóa, những cỗ máy khổng lồ, ánh sáng giàu không khí, sương mù thể tích, các vụ nổ và cách kể chuyện qua môi trường.
+
+Nhân vật người chơi nên là một người lính tương lai mặc giáp hạng nặng, dày dạn trận mạc, với trang bị chi tiết, hoạt ảnh mượt mà và sự hiện diện đầy uy lực trên màn hình.
+
+Sử dụng logo xác thực, đã được kiểm chứng và tài sản thương hiệu chính thức của các sản phẩm AI xuất hiện trong game ở bất cứ nơi nào có thể và phù hợp. Không tự tạo hoặc tái hiện sai logo của họ. Chuyển hóa bản sắc của chúng thành những kẻ địch robot đáng sợ, bị tha hóa.
+
+Sử dụng công cụ tạo ảnh, tài sản 3D, sinh nội dung theo quy trình, shader, công cụ tạo âm thanh, tài sản công khai và mọi công cụ khác trong khả năng của bạn để đạt chất lượng sản xuất cao nhất có thể.
+
+Lối chơi
+
+- Di chuyển góc nhìn người thứ ba nhạy bén với camera điện ảnh qua vai.
+- Điều khiển camera 360 độ mượt mà, ngắm qua thước ngắm, đổi vai và xử lý va chạm camera thông minh.
+- Hoạt ảnh nhân vật mượt mà, bao gồm chạy, đi ngang, chạy nước rút, nạp đạn, né tránh và các phân cảnh tử trận.
+- Nhiều loại vũ khí với độ giật thỏa mãn, tia lửa đầu nòng, hoạt ảnh nạp đạn, hiệu ứng va chạm và âm thanh đặc trưng.
+- Cơ chế núp vật chắn chiến thuật và các động tác né tránh trong chiến đấu.
+- Kẻ địch thông minh với hành vi chiến đấu đa dạng.
+- Các đợt tấn công nối tiếp với độ khó tăng dần.
+- Những trận chạm trán mini-boss độc đáo theo từng phe.
+- Máu, đạn, vật phẩm tăng cường và nâng cấp vũ khí.
+- Các thành phần môi trường có thể phá hủy khi điều kiện cho phép.
+- Kẻ địch bị phá hủy linh động với tia lửa, mảnh vỡ và hiệu ứng phân rã cơ khí.
+- Trận đấu trùm Claude đậm chất điện ảnh, gồm nhiều giai đoạn và có cơ chế độc đáo.
+- HUD được hoàn thiện chỉn chu, menu chính, phần cài đặt, màn hình tạm dừng và các phân cảnh chiến thắng, thất bại.
+- Âm thanh chiến đấu không gian sống động cùng nhạc nền điện ảnh nguyên bản, dồn dập.
+
+Mỗi cuộc chạm trán phải mang cảm giác có chủ đích. Nhịp chiến đấu cần nhanh, hỗn loạn, thỏa mãn và thực sự thử thách. Vũ khí phải tạo cảm giác mạnh mẽ, kẻ địch phải phản ứng thuyết phục trước sát thương, còn chuyển động của người chơi phải nhạy và chắc tay, không lơ lửng.
+
+Triển khai kỹ thuật
+
+Tự lựa chọn engine kết xuất, kiến trúc, thư viện và quy trình xử lý tài sản tương thích tốt nhất với trình duyệt. Ưu tiên độ trung thực hình ảnh, điều khiển nhạy, hiệu năng ổn định và chiều sâu lối chơi.
+
+Hướng đến hiệu năng mượt mà trên các trình duyệt máy tính hiện đại, với các tùy chọn đồ họa có thể điều chỉnh.
+
+Đặc biệt chú ý đến việc trộn hoạt ảnh nhân vật, hành vi camera, căn chỉnh vũ khí, phát hiện va chạm, điều hướng của kẻ địch, ánh sáng, bóng đổ và hiệu ứng hạt.
+
+Không chấp nhận những kẻ địch hình học sơ sài, giao diện tạm thời, môi trường chung chung, cơ chế chưa hoàn thiện hay một bản mẫu ý tưởng hời hợt.
+
+Bạn được toàn quyền sáng tạo và quyết định về mặt kỹ thuật đối với mọi thứ chưa được nêu rõ.
+
+Tiêu chuẩn chất lượng
+
+Hãy tiếp cận dự án như một studio game độc lập đang cố gắng phát hành một game bắn súng trên trình duyệt cao cấp—một sản phẩm mà người chơi thực sự muốn chơi, chia sẻ và chơi lại.
+
+Xây dựng game. Chạy game. Chơi thử. Kiểm tra kết quả kết xuất. Xác định điểm yếu. Sửa chúng. Lặp lại cho đến khi trải nghiệm trở nên nhất quán, trau chuốt và hoàn chỉnh.
+
+Đừng chỉ mô tả những gì bạn sẽ xây dựng. Hãy bàn giao một game có thể chơi được.
+
+Hãy tạo ra thứ khiến mọi người phải tự hỏi rốt cuộc bằng cách quái nào nó có thể chạy trên trình duyệt.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/cinematic-browser-third-person-shooter) · [Bài đăng gốc](https://x.com/tonysimons/status/2127167406988722349) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2127472934650314814"></a>
+
+### Quy trình tạo diorama thành phố thu nhỏ mang phong cách điện ảnh
+
+[Pedro X.](https://x.com/Galo2027) · 2026-11-30
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/miniature-city-diorama-animation-pipeline"><img src="../assets/previews/46c35130e05ad764fde78e86b1ecca43d79884a817a90929d72ea42e5e7bede6.jpg" width="840" loading="lazy" alt="Quy trình tạo diorama thành phố thu nhỏ mang phong cách điện ảnh"></a>
+
+Prompt khởi đầu do tác giả đề xuất để xây dựng một diorama thành phố thu nhỏ có thể tái sử dụng và quy trình làm phim hoạt hình mang phong cách điện ảnh. Prompt này mô tả một địa điểm chi tiết, các thành phần cảnh có chuyển động, sáu góc máy, bản xem trước tương tác, cùng một dự án có thể chỉnh sửa và tệp MP4 hoàn chỉnh. Tác giả giới thiệu đây là prompt để thử nghiệm, không phải đầu vào thực tế của video được trình bày.
+
+**Prompt**
+
+```text
+Xây dựng một quy trình hoạt hình 3D mang phong cách điện ảnh có thể tái sử dụng, với một diorama thu nhỏ cực kỳ chi tiết lấy cảm hứng từ [THÀNH PHỐ CỦA BẠN].
+
+Không sử dụng API tạo video AI bên ngoài. Dùng mã để tạo hình học 3D, vật liệu, ánh sáng, camera và chuyển động thực tế.
+
+Sử dụng Blender và Python để tạo cảnh và kết xuất cuối, Three.js cho bản xem trước tương tác, và FFmpeg để ghép video.
+
+Tuân thủ các yêu cầu sau:
+
+ĐỊNH HƯỚNG HÌNH ẢNH
+
+Tập trung vào một địa điểm có giá trị thị giác thay vì tái tạo toàn bộ thành phố. Bổ sung kiến trúc chi tiết, thảm thực vật, nội thất được bài trí, tiện ích đường phố và các yếu tố địa phương dễ nhận biết.
+
+CHẤT LƯỢNG HÌNH ẢNH
+
+Sử dụng vật liệu dựa trên quy luật vật lý, phản xạ chân thực, chiếu sáng toàn cục, ánh sáng mang phong cách điện ảnh và kết cấu bề mặt có giấy phép phù hợp.
+
+ANIMATION
+
+Tạo chuyển động tự nhiên cho phương tiện, nhân vật và các vật thể môi trường. Duy trì tính nhất quán và hành vi vật lý chân thực.
+
+CINEMATOGRAPHY
+
+Thiết kế sáu cảnh quay mang phong cách điện ảnh với chuyển động camera có chủ đích, cảnh thiết lập bối cảnh, cận cảnh và các chuyển cảnh mượt mà.
+
+RENDERING
+
+Dùng bản xem trước nhanh trước khi thực hiện kết xuất cuối. Đặt mục tiêu thời lượng 30 giây, độ phân giải 1080p và 60 FPS, đồng thời điều chỉnh thiết lập theo phần cứng hiện có.
+
+OPTIMIZATION
+
+Kiểm tra GPU, VRAM và RAM hiện có. Kết xuất các khung hình thử nghiệm đại diện, ước tính thời gian xử lý và tối ưu hóa trước khi kết xuất toàn bộ chuỗi.
+
+KIỂM SOÁT CHẤT LƯỢNG
+
+Kiểm tra kết cấu bề mặt, hình học, ánh sáng, phản xạ, chuyển động, bố cục camera và tính liên tục. Xác định và khắc phục các lỗi hình ảnh trước khi bàn giao cuối cùng.
+
+DELIVERABLES
+
+Cung cấp đầy đủ dự án có thể chỉnh sửa, mã nguồn, tài sản có thể tái sử dụng, tập lệnh kết xuất, tệp MP4 hoàn chỉnh và tài liệu kỹ thuật.
+
+Mục tiêu là một mô hình thu nhỏ mang phong cách điện ảnh cao cấp, không phải một thành phố tạo theo quy trình cơ bản hay một môi trường trò chơi điện tử chất lượng thấp.
+
+Thiết kế toàn bộ quy trình để có thể tái sử dụng cho các hoạt hình sau này.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/miniature-city-diorama-animation-pipeline) · [Bài đăng gốc](https://x.com/Galo2027/status/2127472947363193219) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2127534194242793591"></a>
+
+### Cảnh lốc xoáy chân thực tương tác trên đồng bằng Kansas
+
+[Diego \| AI 🚀 - e/acc](https://x.com/diegocabezas01) · 2026-11-30
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/kansas-tornado-interactive-3d-scene"><img src="../assets/previews/02fb406cb995970e73cc64d15013a6b410103182749d5900e08750af9b43a265.jpg" width="840" loading="lazy" alt="Cảnh lốc xoáy chân thực tương tác trên đồng bằng Kansas"></a>
+
+Tạo một cảnh 3D HTML độc lập mô tả lốc xoáy hình thành trên đồng bằng Kansas với phong cách điện ảnh, chân thực như ảnh chụp. Cảnh có đường đất, cánh đồng lúa mì, siêu bão đang hình thành, vòi rồng xoáy, hơi nước ngưng tụ, mảnh vỡ, màn mưa, ánh sáng giông bão, lúa mì nghiêng theo gió và hiệu ứng rung máy quay. Người dùng có thể quan sát 360 độ, phóng to, dùng điều khiển cảm ứng và quay lại đường đi camera tự động sau một thời gian không thao tác.
+
+**Prompt**
+
+```text
+GPT-6.2-Astra: Tạo một cảnh lốc xoáy chạm đất trên đồng bằng Kansas với phong cách điện ảnh, chân thực như ảnh chụp, trong một tệp HTML độc lập. Dựng toàn bộ cảnh bằng mã, không dùng hình ảnh hay mô hình 3D tải xuống. Camera đặt trên con đường đất ở rìa cánh đồng lúa mì, cách lốc xoáy một khoảng an toàn. Phía trên, một cơn bão siêu tế bào dần hình thành; vòi rồng hạ xuống từ mây tường và di chuyển qua các cánh đồng. Tạo điều khiển tương tác cho camera: nhấp và kéo để quan sát đủ 360 độ, cuộn để phóng to hoặc thu nhỏ; sau vài giây không thao tác, camera tiếp tục đường di chuyển tự động. Hỗ trợ cả thao tác cảm ứng (kéo để quan sát, chụm để phóng to hoặc thu nhỏ). Tự chọn kỹ thuật phù hợp, sau đó dựng hình, kiểm tra và liên tục cải thiện vòi rồng đang xoay cùng hơi nước ngưng tụ, đám mảnh vỡ ở chân lốc, mây tường tối màu và cấu trúc bão, cánh đồng lúa mì nghiêng theo từng cơn gió giật, ánh sáng giông bão xanh lục và vàng đầy bất an, màn mưa và hiệu ứng rung camera cho đến khi mọi chi tiết trông thật thuyết phục.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/kansas-tornado-interactive-3d-scene) · [Bài đăng gốc](https://x.com/diegocabezas01/status/2127534194242793591) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
@@ -4218,7 +4310,7 @@ Xuất bản prompt jelly-villa mới, ghi công jared, ghi tác giả gốc tro
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 406 ví dụ trên trang chính thức →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 411 ví dụ trên trang chính thức →</a></strong></p>
 <p><sub>Để README trên GitHub hiển thị mượt mà, chỉ 100 ví dụ mới nhất được trình bày tại đây.</sub></p>
 <br>
 </td></tr>

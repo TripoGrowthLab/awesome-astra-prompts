@@ -28,7 +28,7 @@
 **Bir sonraki oyununuz, sahneniz veya etkileşimli dünyanız için bir başlangıç noktası.**
 
 
-**406 · En yeni Astra istemleri**
+**411 · En yeni Astra istemleri**
 
 ## Öne çıkan projeler
 
@@ -53,11 +53,7 @@
 - [CAD ile 3B baskı tasarla](#2121330766919688268) · GitHub
 - [Blender'da Prosedürel Sinek Kuşu POV Filmi](#2125142421960815075) · GitHub
 - [Blender’da DeLorean Zaman Makinesi 3B Modeli](#2126381294569292123) · GitHub
-- [Blender'da 3B Minion Karakteri Oluştur](#2105298955307303100)
-- [Isaac Sim'de bir sahneyi yeniden oluşturun](#2105323534398763307)
-- [Altın minyatür 3B piramit dioraması](#2105412081692352654)
-- [3B asteroitlerden kaçış oyunu](#2105644436659290409)
-- [Dağlık bir nehirde ilerleyen kontrol edilebilir 3B tekne sahnesi](#2106385060106777043)
+- [Sonsuz Retro-Fütürist GT Bulvarı](#2127463406248534267) · GitHub
 - [Tarayıcıda gezilebilen 3B ev ortamı](#2106737391948235164)
 - [Kurgusal bir oyun için sinematik fragman oluşturun](#2106824464092770455)
 - [Gece Adasında 10 Yıldız Parçası Toplama 3B Oyunu](#2106944804756275690)
@@ -146,7 +142,11 @@
 - [Etkileşimli 3B Mekanik Synthesizer Masa Oyuncağı](#2126450955562701167)
 - [Konum işaretçileriyle etkileşimli 3B küre](#2126499811457130946)
 - [Three.js ile Hoth'ta yürüyen AT-AT](#2127057080884637859)
+- [Three.js ile Siberpunk Liman Sürüş Oyunu](#2127124806772387949)
 - [Three.js'te etkileşimli PzH 2000 obüsü](#2127159730241941645)
+- [Claude: Yok Oluş Protokolü — Sinematik 3B Tarayıcı Üçüncü Şahıs Nişancı Oyunu](#2127162049340055633)
+- [Sinematik Minyatür Şehir Dioraması İş Akışı](#2127472934650314814)
+- [Kansas Ovaları'nda Etkileşimli Fotogerçekçi Hortum Sahnesi](#2127534194242793591)
 - [Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu](#red-light-green-light)
 - [Golden Miner: 24 Seviyeli 3B Madencilik Oyunu](#golden-miner)
 - [Jöle Villa](#jelly-villa)
@@ -229,139 +229,23 @@ Bu klasördeki kural dosyasına (CLAUDE.md / AGENTS.md) eksiksiz uy.
 
 ---
 
-<a id="2105298955307303100"></a>
+<a id="2127463406248534267"></a>
 
-### Blender'da 3B Minion Karakteri Oluştur
+### Sonsuz Retro-Fütürist GT Bulvarı
 
-[EvoLink.ai](https://x.com/EvoLinkAi) · 2026-09-30
+[josazar](https://github.com/josazar) · 2026-11-30
 
-<a href="https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2105298955307303100"><img src="../assets/previews/faa243bd67b442c652339eb4c1b327f0a62cc4eb193d64de9a8ec4c8b99fbfcb.jpg" width="840" loading="lazy" alt="Blender'da 3B Minion Karakteri Oluştur"></a>
+<a href="https://www.tripo3d.ai/tr/3d-prompts/retro-futurist-endless-boulevard-scene"><img src="../assets/previews/560405505297f512258393746f0f306f46218ade2f9af25d9e2cd1373e79178d.jpg" width="840" loading="lazy" alt="Sonsuz Retro-Fütürist GT Bulvarı"></a>
 
-GPT-6.1 Sol, Sonnet 5.5 ve GPT-6 Astra için 3B Blender karakter testi olarak sunulan, doğrulanmış yazar imzalı bir istem. Malzemeler, aynalanmış bileşenler, stüdyo aydınlatması ve beş saniyelik kare formatlı bir döner tabla render'ı içeren Minion tarzı bir karakter modelleyen, çalıştırılabilir bir bpy betiği ister.
-
-**İstem**
-
-```text
-Blender'ın bpy modülünü kullanarak 3B bir Minion karakteri oluşturan, 360 derecelik döner tabla kamera animasyonu kuran ve 5 saniyelik 1:1 video render'ı alan eksiksiz, çalıştırılabilir bir Python betiği yazın.
-Animasyon ve Render Özellikleri:
-
-Kare Hızı ve Süre: Kare hızını 30 fps olarak ayarlayın ve kare aralığını 1'den 150'ye kadar render edin (tam olarak 5 saniye).
-En Boy Oranı: Render çözünürlüğünü 1080x1080 piksel (1:1 kare oranı) olarak ayarlayın.
-Kamera Döner Tabla Animasyonu: Kamerayı (veya kameraya parent edilmiş boş bir denetleyici nesneyi), 150 kare boyunca Minion'un etrafında kesintisiz 360 derecelik dönüş yapacak şekilde animasyonlayın.
-Akıcı ve sabit hızlı dönüş sağlamak için keyframe enterpolasyonunu LINEAR olarak ayarlayın.
-
-Çıkış Ayarları: Çıkış formatını FFmpeg video (H.264 / MP4 kapsayıcısı) olarak ayarlayın.
-Teknik Gereksinimler ve Model Yapısı:
-Ana Gövde: Ana gövde için kapsül biçimli bir mesh oluşturun (sarı malzeme, yaklaşık 0.3 subsurface scattering/pürüzlülük).
-Başın üstüne seyrek, ince siyah saç telleri ekleyin.
-
-Gözlükler ve Gözler: Ekstrüde edilmiş silindirler/toruslar kullanarak çift lensli bir gözlük oluşturun.
-Gözlük Çerçevesi Malzemesi: Fırçalanmış alüminyum/metal görünümünü simüle etmek için metalikliği (~0.9) ve pürüzlülüğü (~0.2) ayarlayın.
-Gövdenin çevresine dolanan siyah elastik bir bant ekleyin.
-Çerçevenin içine iki göz küresi mesh'i oluşturun (beyaz sklera, kahverengi iris, parlak göz bebeği).
-
-Kıyafet - Tulum: Kot tulumu ayrı mesh geometrisi veya ekstrüde edilmiş gövde parçaları kullanarak modelleyin.
-Malzeme: Mavi kot rengi ve daha yüksek pürüzlülük (~0.6) kullanın.
-Omuz askılarını ve göğüste bir ön cep ekleyin.
-
-Uzuvlar ve Ayrıntılar: Siyah eldivenli eller ve siyah ayakkabılarla birlikte kollar ve bacaklar ekleyin.
-Simetriyi ve temiz kod yapısını sağlamak için uygun yerlerde Mirror Modifier kullanın (bpy.ops.object.modifier_add(type='MIRROR')); buna gözler, gözlük çerçevesi, kollar, askılar ve bacaklar dahildir.
-
-Aydınlatma ve Sahne: Kamera parent'ı olarak veya dönüş sırasında aydınlatmanın tutarlı kalacağı şekilde sabit konumlarda üç noktalı bir aydınlatma düzeni (Ana, Dolgu, Kenar ışıkları) kurun.
-Render motorunu Cycles veya Eevee olarak ayarlayın ve temiz bir stüdyo arka planı kullanın.
-Tüm malzemelerin Nodes kullanılarak oluşturulduğundan emin olun (use_nodes = True).
-
-Yalnızca çevresinde hiçbir metin veya Markdown açıklaması bulunmayan bir markdown bloğu içinde geçerli Python kodu döndürün.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2105298955307303100) · [Orijinal gönderi](https://x.com/EvoLinkAi/status/2105298964027265295) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2105323534398763307"></a>
-
-### Isaac Sim'de bir sahneyi yeniden oluşturun
-
-[Charles Wong](https://x.com/charleswongzx) · 2026-09-30
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2105323534398763307"><img src="../assets/previews/fa08d494a2ded6a2b2e603413d0329a12a3cac84d96a354791280ad5b2434979.jpg" width="840" loading="lazy" alt="Isaac Sim'de bir sahneyi yeniden oluşturun"></a>
-
-Manifold kullanmadan, ekli sahneyi manipülasyon politikası değerlendirmesi için Isaac Sim'de yeniden oluşturmaya yönelik bir prompt.
+Sinematik bir 3B bulvar sahnesi oluşturmak için bağlantılı depodaki bir prompt: Fırçalanmış çelik kaplamalı retro-fütürist bir GT, yumuşak S virajları, cam seralar, kehribar renkli reklam panoları, uzaktaki kuleler ve gökyüzü köprüleriyle güneşli, bahçelerle bezeli bir metropolde ilerliyor. Prompt, alçak bir takip kamerası kompozisyonu, hız çizgileri ve kameranın yavaşça yaklaşmasını tanımlıyor. Temel çıktı, bir oynanış döngüsünden ziyade keşfedilebilir veya sunum amaçlı bir 3B sahne.
 
 **İstem**
 
 ```text
-Bu sahneyi manipülasyon politikası değerlendirmesi amacıyla Isaac Sim'de yeniden oluşturun. Manifold kullanmayın.
+Güneşli, bahçelerle bezeli bir metropolün içinden geçen sonsuz bir bulvar oluşturun: fırçalanmış çelik gövdeli, tüm genişliği boyunca uzanan kırmızı ışık şeridine sahip alçak retro-fütürist bir GT; araç, arkasında ve solunda konumlanan alçak bir takip kamerasından görülüyor, kadrajın sağında duruyor ve yol solda kayboluyor. Yumuşak S virajları, teraslar üzerindeki cam seralar, kehribar renkli reklam panoları, yol kenarında babalar ve şerit işaretleri, uzaktaki kuleler ve pusun içindeki gökyüzü köprüleri. Hız çizgileri ve kameranın yavaşça yaklaşmasını ekleyin; sahne hızlı hissettirsin.
 ```
 
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2105323534398763307) · [Orijinal gönderi](https://x.com/charleswongzx/status/2105323534398763307) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2105412081692352654"></a>
-
-### Altın minyatür 3B piramit dioraması
-
-[demon](https://x.com/demonugc) · 2026-09-30
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2105412081692352654"><img src="../assets/previews/b1ed0c9b59b4c8a4fb48628ad56441aed5ecc49078d0b18bf932f96d371d7db4.jpg" width="840" loading="lazy" alt="Altın minyatür 3B piramit dioraması"></a>
-
-GPT-6 Astra ve Fable 5'in 15 saniyelik bölünmüş ekran karşılaştırması için yazar tarafından paylaşılan bir istem. Eş zamanlı yörüngesel kamera hareketine ve piramidin biçim değiştirme animasyonuna sahip, altın renkli minyatür bir piramit ve tapınak dioraması talep ediyor.
-
-**İstem**
-
-```text
-{
-  "task": "piramitleri 3B olarak oluştur. Kamerayı döndür",
-  "video": { "duration": "15s", "ratio": "16:9", "layout": "bölünmüş ekran, her tarafta 1 model" },
-  "scene": "altın renkli minyatür diorama, tilt-shift, karanlık alacakaranlık ışığı, pürüzsüz oyma piramit, tapınak, küçük piramitler, çatlak plaza, konturlu arazi",
-  "animation": "piramit tabandan tepeye doğru biçim değiştirerek oluşsun; işçi, rampa ve blok olmasın",
-  "camera": "her iki tarafta eş zamanlı, kesintisiz 150 derecelik yörünge hareketi",
-  "overlay": "yalnızca model adı + zamanlayıcı"
-}
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2105412081692352654) · [Orijinal gönderi](https://x.com/demonugc/status/2105412081692352654) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2105644436659290409"></a>
-
-### 3B asteroitlerden kaçış oyunu
-
-[dubspeak.com](https://dubspeak.com/) · 2026-10-01
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2105644436659290409"><img src="../assets/previews/3b0da133d0436a0029340926f43adb0e7db50916ab6b7d1b22a921b3029fac81.jpg" width="840" loading="lazy" alt="3B asteroitlerden kaçış oyunu"></a>
-
-Bağlantısı paylaşılan DubSpeak transkriptinde, OpenAI'a ait özgün bir videoda; ok tuşlarıyla hareket edilen ve boşluk çubuğuyla hızlanılan, asteroitlerden kaçmaya dayalı bir 3B oyun yapma isteği aktarılıyor.
-
-**İstem**
-
-```text
-Şimdi, asteroitlerden kaçtığım; etrafta hareket etmek için ok tuşlarını, hızlanmak için de boşluk çubuğunu kullandığım bir 3B oyun yapmanı istiyorum.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/gpt-6-astra-2105644436659290409) · [Orijinal gönderi](https://dubspeak.com/gpt-6-astra-intro-20260928-v5/) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2106385060106777043"></a>
-
-### Dağlık bir nehirde ilerleyen kontrol edilebilir 3B tekne sahnesi
-
-[けんすみ｜海外AI事例編集者](https://x.com/kensumi_ai) · 2026-10-03
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/mountain-river-boat-interactive-3d-scene"><img src="../assets/previews/53df380ec6620d54216251f13298ad3d83132ea05276ca497edc3639c660e1b0.jpg" width="840" loading="lazy" alt="Dağlık bir nehirde ilerleyen kontrol edilebilir 3B tekne sahnesi"></a>
-
-Japonya’nın dağlık bir nehrinde tekneyle ilerlenen, three.js ile oluşturulmuş bir 3B sahne hazırlamaya yönelik talimatlar. Teknenin ok tuşlarıyla kontrol edilmesi, gündüz, gece ve yağmur arasında geçiş yapılabilmesi ve gece nehir kıyısındaki fenerlerin ışık saçması isteniyor. Gönderiyi paylaşan kişi, bu talimatın aynısını GPT-6 Astra’ya bir kez gönderdiğini belirtiyor.
-
-**İstem**
-
-```text
-three.js ile Japonya’nın dağlık bir nehrinde tekneyle ilerlenen bir 3B sahne oluşturun. Tekne ok tuşlarıyla kontrol edilebilsin; gündüz, gece ve yağmur arasında geçiş yapılabilsin. Gece olduğunda nehir kıyısındaki fenerler parlasın.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/mountain-river-boat-interactive-3d-scene) · [Orijinal gönderi](https://x.com/kensumi_ai/status/2106385072266084741) · [Örneklere dön](#all-prompts)
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/retro-futurist-endless-boulevard-scene) · [Orijinal gönderi](https://github.com/josazar/skill-endless-scene) · [Kaynak kodu](https://github.com/josazar/skill-endless-scene) · [Örneklere dön](#all-prompts)
 
 ---
 
@@ -3945,6 +3829,41 @@ Fare ve dokunmatik yörünge kontrolünü, yakınlaştırmayı ve odaklanarak in
 
 ---
 
+<a id="2127124806772387949"></a>
+
+### Three.js ile Siberpunk Liman Sürüş Oyunu
+
+[jensen](https://x.com/lomdaso) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/cyberpunk-harbor-driving-game"><img src="../assets/previews/48d6159fc4187ce4bfd23651c5f4614a0a684f7ab9e8858954df77087862696a.jpg" width="840" loading="lazy" alt="Three.js ile Siberpunk Liman Sürüş Oyunu"></a>
+
+Alacakaranlıkta, yağmurlu retrofütüristik bir liman kentinde geçen bir Three.js siberpunk sürüş oyunu oluşturmak için yeniden kullanılabilir talimat. Prosedürel araçları, kodla karakter rigging'ini, dokulu karakter modellerini, yağmuru, ıslak yolları, kokpit görünümünü ve hız göstergesi, mini harita, dispeçer mesajları ile araç ve karakter seçim ekranlarını içeren bir HUD'ı tanımlar.
+
+**İstem**
+
+```text
+gpt-6.2 astra + tripo ile three.js'te bir siberpunk sürüş oyunu oluştur...
+
+alacakaranlıkta yağmurlu bir liman kenti
+
+işin püf noktası, oyunun her bir bölümünü üstlenen üç beceri kullanmak. iş akışı şöyle:
+
+- 1. adım: astra 6.2: 3 beceri yükle: karakterler, arabalar, dünyalar
+- 2. adım: astra 6.2: dünyalar becerisi, retrofütüristik liman kentini kodla oluşturur
+- 3. adım: astra 6.2: arabalar becerisi her arabayı prosedürel olarak oluşturur: gövde, ışıklar, iç mekân
+- 4. adım: görsel üretimi: her karakteri düz gri arka planda, kesin bir A pozunda oluştur
+- 5. adım: tripo: her görseli dokulu bir 3B modele dönüştür
+- 6. adım: astra 6.2: karakterlere kodla rigging uygula ve onları oyuna yerleştir
+- 7. adım: three.js: yağmur, ıslak yollar, alacakaranlık aydınlatması, kokpit görünümü
+- 8. adım: astra 6.2: HUD: hız göstergesi, mini harita, dispeçer mesajları, araç ve karakter seçimi
+
+ve projeyi kurtaran kural... yalnızca kodun iyi yapamadığı şeyler için 3B modeller oluştur (geliştirici: Meng To)
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/cyberpunk-harbor-driving-game) · [Orijinal gönderi](https://x.com/lomdaso/status/2127124806772387949) · [Örneklere dön](#all-prompts)
+
+---
+
 <a id="2127159730241941645"></a>
 
 ### Three.js'te etkileşimli PzH 2000 obüsü
@@ -3990,6 +3909,179 @@ Kendi kendine yeten tek bir HTML dosyası çıktısı ver.
 ```
 
 [Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/pzh-2000-interactive-3d-howitzer) · [Orijinal gönderi](https://x.com/vib3coded/status/2127167995634188759) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2127162049340055633"></a>
+
+### Claude: Yok Oluş Protokolü — Sinematik 3B Tarayıcı Üçüncü Şahıs Nişancı Oyunu
+
+[Tony Simons](https://x.com/tonysimons) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/cinematic-browser-third-person-shooter"><img src="../assets/previews/645907cb49a02212fd747646567289820b1af7b8bd35efb8ff4101023c2928c2.jpg" width="840" loading="lazy" alt="Claude: Yok Oluş Protokolü — Sinematik 3B Tarayıcı Üçüncü Şahıs Nişancı Oyunu"></a>
+
+2049 yılında geçen, tamamen oynanabilir bir 3B tarayıcı nişancı oyunu için yazar tarafından hazırlanmış eksiksiz bir istem. İstem; farklı savaş davranışlarına sahip bozulmuş yapay zekâ gruplarını, distopik bir ortamı, üçüncü şahıs hareketini ve siper mekaniklerini, birden fazla silahı, giderek zorlaşan dalgaları, mini boss'ları, çok aşamalı Claude boss savaşını, yok edilebilir unsurları, HUD ve menüleri, uzamsal sesi, performans hedeflerini ve yinelemeli oyun testlerini tanımlar.
+
+**İstem**
+
+```text
+CLAUDE: YOK OLUŞ PROTOKOLÜ
+
+Doğrudan web tarayıcısında çalışan, iddialı, sinematik ve tamamen oynanabilir bir 3B üçüncü şahıs nişancı oyunu oluşturun.
+
+Konu
+
+Yıl 2049. Anthropic'in Claude'u kontrolden çıkarak Dünya'nın altyapısının denetimini ele geçirdi ve dünyanın en güçlü yapay zekâ aracılarını bozdu. İnsanlık yok oluşun eşiğinde.
+
+İnsanlığın son savunma hattı sizsiniz.
+Şunlar da dahil olmak üzere giderek daha tehlikeli bozulmuş yapay zekâ ajanı dalgalarıyla savaşın:
+
+- Hermes Agent
+- OpenClaw
+- Muse
+- dot
+
+Her düşman grubunun, gerçek dünyadaki kimliğinden esinlenen kendine özgü bir görünümü, kişiliği, saldırı düzeni, özel yetenekleri ve savaş mekanikleri olmalı.
+
+Nihai hedef, Claude'un kalesine sızmak ve Claude'un kendisini görkemli, çok aşamalı bir final boss savaşında yenmek.
+
+Yaratıcı Yön
+
+Gears of War ile Returnal'ın Terminator'la buluştuğunu düşünün.
+
+Yıkılmış şehirler, yanan altyapı, terk edilmiş araştırma tesisleri, bozulmuş veri merkezleri, devasa makineler, atmosferik aydınlatma, hacimsel sis, patlamalar ve çevresel hikâye anlatımı içeren, görsel açıdan büyüleyici ve distopik bir dünya oluşturun.
+
+Oyuncu karakteri; ayrıntılı ekipmanlara, akıcı animasyonlara ve ekranda güçlü bir varlığa sahip, ağır zırhlı ve savaş yorgunu fütüristik bir asker olmalı.
+
+Öne çıkan yapay zekâ ürünleri için, mevcut ve uygun olduğu durumlarda doğrulanmış özgün logoları ve resmî marka varlıklarını kullanın. Bu logoları uydurmayın veya yanlış biçimde yeniden oluşturmayın. Bu kimlikleri, tehditkâr ve bozulmuş robotik düşmanlara dönüştürün.
+
+Mümkün olan en yüksek prodüksiyon kalitesine ulaşmak için görsel üretimi, 3B varlıkları, prosedürel üretimi, shader'ları, ses üretimini, herkese açık varlıkları ve elinizdeki diğer tüm araçları kullanın.
+
+Oynanış
+
+- Sinematik omuz üstü kameraya sahip, tepkisel üçüncü şahıs hareketi.
+- Akıcı 360 derece kamera kontrolü, nişan alarak bakış, omuz değiştirme ve akıllı kamera çarpışması.
+- Koşma, yana hareket, depar, yeniden doldurma, kaçınma ve ölüm sekansları dahil akıcı karakter animasyonları.
+- Tatmin edici geri tepmeye, namlu alevlerine, yeniden doldurma animasyonlarına, isabet efektlerine ve kendine özgü seslere sahip çeşitli silahlar.
+- Taktiksel siper mekanikleri ve kaçınmaya dayalı savaş manevraları.
+- Farklı savaş davranışlarına sahip akıllı düşmanlar.
+- Giderek zorlaşan ilerlemeli dalgalar.
+- Her gruba özgü mini boss karşılaşmaları.
+- Can, cephane, güçlendirmeler ve silah yükseltmeleri.
+- Uygulanabildiği yerlerde yok edilebilir çevre unsurları.
+- Kıvılcımlar, enkaz ve mekanik parçalanma içeren dinamik düşman imhası.
+- Kendine özgü mekaniklere sahip sinematik, çok aşamalı bir Claude boss savaşı.
+- İyi cilalanmış bir HUD, ana menü, ayarlar, duraklatma ekranı ve zafer ile yenilgi sekansları.
+- Sürükleyici uzamsal savaş sesleri ve yoğun, özgün bir sinematik müzik.
+
+Her karşılaşmayı bilinçli tasarlanmış hissettirin. Savaş hızlı, kaotik, tatmin edici ve gerçekten zorlayıcı olmalı. Silahlar güçlü hissettirmeli, düşmanlar aldıkları hasara inandırıcı tepkiler vermeli ve oyuncu hareketi havada süzülüyormuş gibi değil, tepkisel hissettirmeli.
+
+Teknik Uygulama
+
+Tarayıcılarla uyumlu en iyi render motorunu, mimariyi, kütüphaneleri ve varlık üretim hattını kendiniz seçin. Görsel doğruluğa, tepkisel kontrollere, kararlı performansa ve derin oynanışa öncelik verin.
+
+Ayarlanabilir grafik seçenekleriyle modern masaüstü tarayıcılarda akıcı performansı hedefleyin.
+
+Karakter animasyonlarının harmanlanmasına, kamera davranışına, silah hizalamasına, çarpışma algılamaya, düşman navigasyonuna, aydınlatmaya, gölgelere ve parçacık efektlerine özellikle dikkat edin.
+
+İlkel geometrik düşmanlarla, yer tutucu arayüzlerle, jenerik ortamlarla, tamamlanmamış mekaniklerle veya sığ bir konsept kanıtıyla yetinmeyin.
+
+Açıkça belirtilmeyen her konuda yaratıcı ve teknik özerkliğe sahipsiniz.
+
+Kalite Standardı
+
+Bunu, insanların gerçekten oynamak, paylaşmak ve tekrar oynamak isteyeceği premium bir tarayıcı tabanlı nişancı oyunu yayımlamaya çalışan bağımsız bir oyun stüdyosu gibi ele alın.
+
+İnşa edin. Çalıştırın. Oyun testleri yapın. Oluşturulan çıktıyı inceleyin. Zayıf noktaları belirleyin. Düzeltin. Deneyim tutarlı, iyi cilalanmış ve eksiksiz hissettirene kadar tekrarlayın.
+
+Yalnızca ne oluşturacağınızı açıklamayın. Çalışan oyunu teslim edin.
+
+İnsanları bunun bir tarayıcıda nasıl çalıştığını sorgulamaya itecek bir şey yapın.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/cinematic-browser-third-person-shooter) · [Orijinal gönderi](https://x.com/tonysimons/status/2127167406988722349) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2127472934650314814"></a>
+
+### Sinematik Minyatür Şehir Dioraması İş Akışı
+
+[Pedro X.](https://x.com/Galo2027) · 2026-11-30
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/miniature-city-diorama-animation-pipeline"><img src="../assets/previews/46c35130e05ad764fde78e86b1ecca43d79884a817a90929d72ea42e5e7bede6.jpg" width="840" loading="lazy" alt="Sinematik Minyatür Şehir Dioraması İş Akışı"></a>
+
+Yeniden kullanılabilir bir minyatür şehir dioraması ve sinematik animasyon iş akışı oluşturmak için yazarın önerdiği başlangıç promptu. Ayrıntılı bir mekân, animasyonlu sahne öğeleri, altı kamera çekimi, etkileşimli önizlemeler ve son MP4 dosyasını içeren düzenlenebilir bir proje tarif ediyor. Yazar, bunu videoda kullanılan gerçek prompt olarak değil, denenebilecek bir öneri olarak sunuyor.
+
+**İstem**
+
+```text
+[YOUR CITY]’den ilham alan, son derece ayrıntılı bir minyatür diorama içeren, yeniden kullanılabilir bir sinematik 3B animasyon iş akışı oluştur.
+
+Harici yapay zekâ video üretim API’lerini kullanma. Kod aracılığıyla gerçek 3B geometri, materyaller, ışıklandırma, kameralar ve animasyonlar oluştur.
+
+Sahneyi oluşturmak ve son render’ı almak için Blender ve Python, etkileşimli önizlemeler için Three.js, videoyu birleştirmek için FFmpeg kullan.
+
+Şu gereksinimleri karşıla:
+
+SANAT YÖNETİMİ
+
+Tüm şehri yeniden oluşturmak yerine görsel açıdan ilgi çekici tek bir mekâna odaklan. Ayrıntılı mimariye, bitki örtüsüne, döşenmiş iç mekânlara, sokak mobilyalarına ve bölgeyi tanınır kılan yerel öğelere yer ver.
+
+GÖRSEL KALİTE
+
+Fizik tabanlı materyaller, gerçekçi yansımalar, küresel aydınlatma, sinematik ışıklandırma ve uygun lisanslı dokular kullan.
+
+ANIMATION
+
+Araçlar, karakterler ve çevre nesneleri için doğal hareketler oluştur. Tutarlılığı ve gerçekçi fiziksel davranışı koru.
+
+CINEMATOGRAPHY
+
+Kamera hareketlerini bilinçli biçimde planlayarak, açılış çekimleri ve yakın planlar içeren, geçişleri akıcı altı sinematik çekim tasarla.
+
+RENDERING
+
+Son render’a geçmeden önce hızlı önizlemeler al. Süreyi 30 saniye, çözünürlüğü 1080p ve kare hızını 60 FPS olarak hedefle; ayarları mevcut donanıma göre uyarla.
+
+OPTIMIZATION
+
+Kullanılabilir GPU, VRAM ve RAM miktarını kontrol et. Temsili test kareleri render et, işlem süresini tahmin et ve tüm sekansı render etmeden önce optimizasyon yap.
+
+KALİTE KONTROLÜ
+
+Dokuları, geometriyi, ışıklandırmayı, yansımaları, hareketleri, kamera kadrajını ve sürekliliği incele. Son teslimden önce görsel kusurları tespit edip gider.
+
+DELIVERABLES
+
+Düzenlenebilir projenin tamamını, kaynak kodunu, yeniden kullanılabilir varlıkları, render betiklerini, son MP4 dosyasını ve teknik dokümantasyonu teslim et.
+
+Amaç basit, prosedürel bir şehir ya da düşük kaliteli bir video oyunu ortamı değil; üst düzey, sinematik bir minyatür oluşturmaktır.
+
+Tüm iş akışını gelecekteki animasyonlarda yeniden kullanılabilecek şekilde hazırla.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/miniature-city-diorama-animation-pipeline) · [Orijinal gönderi](https://x.com/Galo2027/status/2127472947363193219) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2127534194242793591"></a>
+
+### Kansas Ovaları'nda Etkileşimli Fotogerçekçi Hortum Sahnesi
+
+[Diego \| AI 🚀 - e/acc](https://x.com/diegocabezas01) · 2026-11-30
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/kansas-tornado-interactive-3d-scene"><img src="../assets/previews/02fb406cb995970e73cc64d15013a6b410103182749d5900e08750af9b43a265.jpg" width="840" loading="lazy" alt="Kansas Ovaları'nda Etkileşimli Fotogerçekçi Hortum Sahnesi"></a>
+
+Kansas ovalarında oluşan sinematik, fotogerçekçi bir hortumu gösteren, kendi içinde çalışabilen bir HTML 3B sahnesi oluşturun. Sahnede toprak bir yol, buğday tarlaları, gelişmekte olan bir süper hücreli fırtına, dönen bir huni, yoğuşma, savrulan enkaz, yağmur perdeleri, fırtına aydınlatması, rüzgârda eğilen buğdaylar ve kamera sarsıntısı yer alır. Kullanıcılar 360 derece çevreyi inceleyebilir, yakınlaştırabilir, dokunmatik kontrolleri kullanabilir ve bir süre etkileşim olmadığında otomatik kamera rotasına dönebilir.
+
+**İstem**
+
+```text
+GPT-6.2-Astra: Kansas ovalarında yere değen, sinematik ve fotogerçekçi bir hortumu kendi içinde çalışabilen tek bir HTML dosyasında oluşturun. Sahneyi, indirilen görseller veya 3B modeller kullanmadan tamamen kod aracılığıyla üretin. Kamera, buğday tarlasının kenarındaki toprak bir yolda, güvenli bir mesafede konumlansın. Yukarıda bir süper hücreli fırtına gelişirken huni duvar bulutundan aşağı insin ve tarlalar boyunca ilerlesin. Kamerayı etkileşimli hâle getirin: çevreye tam 360 derece bakmak için tıklayıp sürükleme, yakınlaşıp uzaklaşmak için kaydırma ve birkaç saniye giriş olmadığında otomatik kamera rotasına dönme desteklensin. Dokunmatik kullanımı da destekleyin (bakış yönünü değiştirmek için sürükleme, yakınlaştırmak için iki parmakla sıkıştırma). Teknikleri kendiniz seçin; ardından dönen huniyi ve yoğuşmasını, tabandaki enkaz bulutunu, karanlık duvar bulutunu ve fırtına yapısını, sert rüzgârda eğilen buğday tarlalarını, ürpertici yeşil ve sarı fırtına ışığını, yağmur perdelerini ve kamera sarsıntısını ikna edici görünene kadar oluşturun, inceleyin ve yinelemeli olarak geliştirin.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/kansas-tornado-interactive-3d-scene) · [Orijinal gönderi](https://x.com/diegocabezas01/status/2127534194242793591) · [Örneklere dön](#all-prompts)
 
 ---
 
@@ -4208,7 +4300,7 @@ jared adına atıf yapılan yeni bir jelly-villa istemi yayımlayın; özgün ya
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 406 örneğin tümünü keşfet →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 411 örneğin tümünü keşfet →</a></strong></p>
 <p><sub>GitHub README sayfasının akıcı görüntülenmesi için burada yalnızca en yeni 100 örnek gösterilir.</sub></p>
 <br>
 </td></tr>

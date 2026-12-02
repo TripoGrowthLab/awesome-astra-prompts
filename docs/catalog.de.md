@@ -28,7 +28,7 @@
 **Ideen für dein nächstes Spiel, deine nächste Szene oder interaktive Welt.**
 
 
-**406 · Neueste Astra-Prompts**
+**411 · Neueste Astra-Prompts**
 
 ## Ausgewählte Projekte
 
@@ -53,11 +53,7 @@
 - [3D-Druck mit CAD entwerfen](#2121330766919688268) · GitHub
 - [Prozeduraler Kolibri-POV-Film in Blender](#2125142421960815075) · GitHub
 - [DeLorean-Zeitmaschine als 3D-Modell in Blender](#2126381294569292123) · GitHub
-- [Erstelle eine 3D-Minion-Figur in Blender](#2105298955307303100)
-- [Eine Szene in Isaac Sim nachbilden](#2105323534398763307)
-- [Goldenes Miniatur-3D-Pyramiden-Diorama](#2105412081692352654)
-- [3D-Asteroiden-Ausweichspiel](#2105644436659290409)
-- [Interaktive 3D-Bootszene auf einem Bergfluss](#2106385060106777043)
+- [Endloser Boulevard mit retrofuturistischem GT](#2127463406248534267) · GitHub
 - [Begehbare 3D-Umgebung eines Hauses im Browser](#2106737391948235164)
 - [Erstelle einen filmischen Trailer für ein fiktives Spiel](#2106824464092770455)
 - [3D-Spiel: Sammle 10 Sternensplitter auf einer nächtlichen Insel](#2106944804756275690)
@@ -146,7 +142,11 @@
 - [Interaktives mechanisches 3D-Synthesizer-Tischspielzeug](#2126450955562701167)
 - [Interaktiver 3D-Globus mit Standortmarkierungen](#2126499811457130946)
 - [Laufender AT-AT auf Hoth mit Three.js](#2127057080884637859)
+- [Cyberpunk-Fahrspiel im Hafen von Three.js](#2127124806772387949)
 - [Interaktive PzH 2000-Haubitze in Three.js](#2127159730241941645)
+- [Claude: Extinction Protocol – Cinematischer 3D-Third-Person-Shooter im Browser](#2127162049340055633)
+- [Cinematische Miniaturstadt: Diorama-Pipeline](#2127472934650314814)
+- [Interaktive fotorealistische Tornado-Szene in der Prärie von Kansas](#2127534194242793591)
 - [Rot, grünes Licht: 3D-Survival-Game](#red-light-green-light)
 - [Golden Miner: 3D-Bergbauspiel mit 24 Levels](#golden-miner)
 - [Jelly-Villa](#jelly-villa)
@@ -229,139 +229,23 @@ Befolge die Regeldatei in diesem Ordner (CLAUDE.md / AGENTS.md) exakt.
 
 ---
 
-<a id="2105298955307303100"></a>
+<a id="2127463406248534267"></a>
 
-### Erstelle eine 3D-Minion-Figur in Blender
+### Endloser Boulevard mit retrofuturistischem GT
 
-[EvoLink.ai](https://x.com/EvoLinkAi) · 2026-09-30
+[josazar](https://github.com/josazar) · 2026-11-30
 
-<a href="https://www.tripo3d.ai/de/3d-prompts/gpt-6-astra-2105298955307303100"><img src="../assets/previews/faa243bd67b442c652339eb4c1b327f0a62cc4eb193d64de9a8ec4c8b99fbfcb.jpg" width="840" loading="lazy" alt="Erstelle eine 3D-Minion-Figur in Blender"></a>
+<a href="https://www.tripo3d.ai/de/3d-prompts/retro-futurist-endless-boulevard-scene"><img src="../assets/previews/560405505297f512258393746f0f306f46218ade2f9af25d9e2cd1373e79178d.jpg" width="840" loading="lazy" alt="Endloser Boulevard mit retrofuturistischem GT"></a>
 
-Ein verifizierter Autoren-Prompt als 3D-Blender-Charaktertest für GPT-6.1 Sol, Sonnet 5.5 und GPT-6 Astra. Gefordert wird ein ausführbares bpy-Skript, das eine Figur im Minion-Stil mit Materialien, gespiegelten Komponenten, Studiobeleuchtung und einem fünfsekündigen quadratischen Turntable-Render erstellt.
-
-**Prompt**
-
-```text
-Schreibe ein vollständiges, ausführbares Python-Skript mit Blenders bpy-Modul, das eine 3D-Minion-Figur erstellt, eine 360-Grad-Turntable-Kameraanimation einrichtet und ein 5-sekündiges Video im Seitenverhältnis 1:1 rendert.
-Animations- und Rendervorgaben:
-
-Bildrate und Dauer: Setze die Bildrate auf 30 fps und den Renderbereich auf die Bilder 1 bis 150 (genau 5 Sekunden).
-Seitenverhältnis: Setze die Renderauflösung auf 1080 × 1080 Pixel (quadratisches Verhältnis 1:1).
-Turntable-Kameraanimation: Animiere die Kamera (oder ein leeres Steuerungsobjekt, das der Kamera übergeordnet ist) so, dass sie sich über die 150 Bilder nahtlos um 360 Grad um den Minion dreht.
-Setze die Keyframe-Interpolation auf LINEAR, um eine gleichmäßige Drehung mit konstanter Geschwindigkeit zu gewährleisten.
-
-Ausgabeeinstellungen: Setze das Ausgabeformat auf FFmpeg-Video (H.264 / MP4-Container).
-Technische Anforderungen und Modellstruktur:
-Grundkörper: Erstelle ein kapselartiges Mesh für den Hauptkörper (gelbes Material, Subsurface Scattering/Roughness ca. 0,3).
-Füge oben auf dem Kopf wenige dünne, schwarze Haarsträhnen hinzu.
-
-Schutzbrille und Augen: Erstelle eine Schutzbrille mit zwei Gläsern aus extrudierten Zylindern/Tori.
-Material des Brillenrahmens: Metallic ca. 0,9, Roughness ca. 0,2, um gebürstetes Aluminium bzw. Metall zu simulieren.
-Füge ein schwarzes elastisches Band hinzu, das sich um den Körper legt.
-Erzeuge zwei Augapfel-Meshes im Rahmen (weiße Lederhaut, braune Iris, glänzende Pupille).
-
-Kleidung – Latzhose: Modelliere die Jeanslatzhose mit separater Mesh-Geometrie oder extrudierten Körpersegmenten.
-Material: Blaue Jeansfarbe, höhere Roughness ca. 0,6.
-Füge Schulterträger und eine Brusttasche auf der Vorderseite hinzu.
-
-Gliedmaßen und Details: Füge Arme und Beine mit schwarzen Handschuhen und schwarzen Schuhen hinzu.
-Verwende, wo sinnvoll, den Mirror Modifier (bpy.ops.object.modifier_add(type='MIRROR')), z. B. für Augen, Brillenrahmen, Arme, Träger und Beine, um Symmetrie und sauberen Code zu gewährleisten.
-
-Beleuchtung und Szene: Richte eine Drei-Punkt-Beleuchtung (Key-, Fill- und Rim-Licht) ein, die der Kamera übergeordnet ist oder gleichmäßig platziert wird, damit die Beleuchtung während der Drehung konsistent bleibt.
-Setze die Render-Engine auf Cycles oder Eevee und verwende einen sauberen Studiohintergrund.
-Stelle sicher, dass alle Materialien mit Nodes erstellt werden (use_nodes = True).
-
-Gib NUR gültigen Python-Code in einem Markdown-Block ohne Begleittext oder Markdown-Erklärungen zurück.
-```
-
-[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/gpt-6-astra-2105298955307303100) · [Originalbeitrag](https://x.com/EvoLinkAi/status/2105298964027265295) · [Zurück zu den Beispielen](#all-prompts)
-
----
-
-<a id="2105323534398763307"></a>
-
-### Eine Szene in Isaac Sim nachbilden
-
-[Charles Wong](https://x.com/charleswongzx) · 2026-09-30
-
-<a href="https://www.tripo3d.ai/de/3d-prompts/gpt-6-astra-2105323534398763307"><img src="../assets/previews/fa08d494a2ded6a2b2e603413d0329a12a3cac84d96a354791280ad5b2434979.jpg" width="840" loading="lazy" alt="Eine Szene in Isaac Sim nachbilden"></a>
-
-Ein Prompt zum Nachbilden der angehängten Szene in Isaac Sim zur Bewertung von Manipulationsrichtlinien – ohne Manifold.
+Ein Prompt aus dem verlinkten Repository zum Erstellen einer filmischen 3D-Boulevard-Szene: Ein retrofuturistischer GT aus gebürstetem Stahl fährt durch eine sonnenbeschienene Gartenmetropole mit sanften S-Kurven, gläsernen Gewächshäusern, bernsteinfarbenen Werbetafeln, entfernten Türmen und Skybridges. Vorgesehen sind eine tief positionierte Verfolgerkamera, Geschwindigkeitsstreifen und ein langsamer Kameravorstoß. Das Ergebnis ist in erster Linie eine erkundbare oder präsentierbare 3D-Szene und kein Gameplay-Loop.
 
 **Prompt**
 
 ```text
-Bilde diese Szene in Isaac Sim zur Bewertung von Manipulationsrichtlinien nach. Verwende Manifold nicht.
+Erstelle einen endlosen Boulevard durch eine sonnenbeschienene Gartenmetropole: ein retrofuturistischer GT aus gebürstetem Stahl mit einem durchgehenden roten Leuchtband, aufgenommen von einer tief positionierten Verfolgerkamera hinter und links vom Fahrzeug. Das Auto befindet sich rechts im Bild, während die Straße nach links in die Tiefe läuft. Sanfte S-Kurven, gläserne Gewächshäuser auf Terrassen, bernsteinfarbene Werbetafeln, Poller und Fahrbahnmarkierungen am Straßenrand sowie weit entfernte Türme und Skybridges im Dunst. Füge Geschwindigkeitsstreifen und einen langsamen Kameravorstoß hinzu, und vermittle ein hohes Tempo.
 ```
 
-[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/gpt-6-astra-2105323534398763307) · [Originalbeitrag](https://x.com/charleswongzx/status/2105323534398763307) · [Zurück zu den Beispielen](#all-prompts)
-
----
-
-<a id="2105412081692352654"></a>
-
-### Goldenes Miniatur-3D-Pyramiden-Diorama
-
-[demon](https://x.com/demonugc) · 2026-09-30
-
-<a href="https://www.tripo3d.ai/de/3d-prompts/gpt-6-astra-2105412081692352654"><img src="../assets/previews/b1ed0c9b59b4c8a4fb48628ad56441aed5ecc49078d0b18bf932f96d371d7db4.jpg" width="840" loading="lazy" alt="Goldenes Miniatur-3D-Pyramiden-Diorama"></a>
-
-Ein von einem Autor geteilter Prompt für einen 15-sekündigen Split-Screen-Vergleich von GPT-6 Astra und Fable 5. Gefordert wird ein goldenes Miniatur-Diorama mit Pyramide und Tempel, einer synchronen umlaufenden Kamera sowie einer Morphing-Animation der Pyramide.
-
-**Prompt**
-
-```text
-{
-  "task": "Pyramiden in 3D erstellen. Kamera drehen",
-  "video": { "duration": "15s", "ratio": "16:9", "layout": "Split-Screen, 1 Modell pro Seite" },
-  "scene": "goldenes Miniatur-Diorama, Tilt-Shift, dunkle Dämmerungsbeleuchtung, glatt geschnitzte Pyramide, Tempel, kleine Pyramiden, rissiger Platz, konturiertes Gelände",
-  "animation": "Pyramide morpht sich von der Basis bis zur Spitze hinein, keine Arbeiter, keine Rampen, keine Blöcke",
-  "camera": "kontinuierliche 150-Grad-Umlaufbewegung, auf beiden Seiten synchronisiert",
-  "overlay": "nur Modellname + Timer"
-}
-```
-
-[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/gpt-6-astra-2105412081692352654) · [Originalbeitrag](https://x.com/demonugc/status/2105412081692352654) · [Zurück zu den Beispielen](#all-prompts)
-
----
-
-<a id="2105644436659290409"></a>
-
-### 3D-Asteroiden-Ausweichspiel
-
-[dubspeak.com](https://dubspeak.com/) · 2026-10-01
-
-<a href="https://www.tripo3d.ai/de/3d-prompts/gpt-6-astra-2105644436659290409"><img src="../assets/previews/3b0da133d0436a0029340926f43adb0e7db50916ab6b7d1b22a921b3029fac81.jpg" width="840" loading="lazy" alt="3D-Asteroiden-Ausweichspiel"></a>
-
-Ein verknüpftes DubSpeak-Transkript eines Originalvideos von OpenAI zitiert die Anfrage nach einem 3D-Spiel, in dem man Asteroiden ausweicht, sich mit den Pfeiltasten bewegt und mit der Leertaste einen Boost aktiviert.
-
-**Prompt**
-
-```text
-Erstelle jetzt ein 3D-Spiel, in dem ich Asteroiden ausweiche, mich mit den Pfeiltasten bewege und mit der Leertaste einen Boost aktiviere.
-```
-
-[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/gpt-6-astra-2105644436659290409) · [Originalbeitrag](https://dubspeak.com/gpt-6-astra-intro-20260928-v5/) · [Zurück zu den Beispielen](#all-prompts)
-
----
-
-<a id="2106385060106777043"></a>
-
-### Interaktive 3D-Bootszene auf einem Bergfluss
-
-[けんすみ｜海外AI事例編集者](https://x.com/kensumi_ai) · 2026-10-03
-
-<a href="https://www.tripo3d.ai/de/3d-prompts/mountain-river-boat-interactive-3d-scene"><img src="../assets/previews/53df380ec6620d54216251f13298ad3d83132ea05276ca497edc3639c660e1b0.jpg" width="840" loading="lazy" alt="Interaktive 3D-Bootszene auf einem Bergfluss"></a>
-
-Anleitung zum Erstellen einer 3D-Szene mit three.js, in der ein Boot durch einen japanischen Bergfluss fährt. Vorgesehen sind die Steuerung des Boots mit den Pfeiltasten, das Umschalten zwischen Tag, Nacht und Regen sowie nachts leuchtende Laternen am Flussufer. Der Verfasser gibt an, diese identische Anleitung einmal an GPT-6 Astra gesendet zu haben.
-
-**Prompt**
-
-```text
-Erstelle mit three.js eine 3D-Szene, in der ein Boot durch einen japanischen Bergfluss fährt. Das Boot soll sich mit den Pfeiltasten steuern lassen. Außerdem sollen sich Tag, Nacht und Regen umschalten lassen, und nachts sollen die Laternen am Flussufer leuchten.
-```
-
-[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/mountain-river-boat-interactive-3d-scene) · [Originalbeitrag](https://x.com/kensumi_ai/status/2106385072266084741) · [Zurück zu den Beispielen](#all-prompts)
+[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/retro-futurist-endless-boulevard-scene) · [Originalbeitrag](https://github.com/josazar/skill-endless-scene) · [Quellcode](https://github.com/josazar/skill-endless-scene) · [Zurück zu den Beispielen](#all-prompts)
 
 ---
 
@@ -3945,6 +3829,41 @@ Unterstütze Orbit-Steuerung, Zoom und Inspektion per Klick mit Maus und Touch. 
 
 ---
 
+<a id="2127124806772387949"></a>
+
+### Cyberpunk-Fahrspiel im Hafen von Three.js
+
+[jensen](https://x.com/lomdaso) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/de/3d-prompts/cyberpunk-harbor-driving-game"><img src="../assets/previews/48d6159fc4187ce4bfd23651c5f4614a0a684f7ab9e8858954df77087862696a.jpg" width="840" loading="lazy" alt="Cyberpunk-Fahrspiel im Hafen von Three.js"></a>
+
+Eine wiederverwendbare Anleitung für ein Cyberpunk-Fahrspiel mit Three.js, angesiedelt in einer regnerischen, retrofuturistischen Hafenstadt bei Einbruch der Dämmerung. Beschrieben werden prozedural generierte Autos, per Code erstelltes Character-Rigging, texturierte Charaktermodelle, Regen, nasse Straßen, Cockpitperspektive und ein HUD mit Tacho, Minimap, Dispatcher-Nachrichten sowie Auswahlbildschirmen.
+
+**Prompt**
+
+```text
+Erstelle mit GPT-6.2 Astra + Tripo ein Cyberpunk-Fahrspiel in Three.js...
+
+eine regnerische Hafenstadt bei Einbruch der Dämmerung
+
+Der Trick besteht darin, drei Skills einzusetzen, die jeweils einen Teil des Spiels übernehmen. Der Workflow:
+
+- Schritt 1: Astra 6.2: Lade 3 Skills: Characters, Cars, Worlds
+- Schritt 2: Astra 6.2: Der Worlds-Skill erstellt die retrofuturistische Hafenstadt per Code
+- Schritt 3: Astra 6.2: Der Cars-Skill generiert jedes Auto prozedural: Karosserie, Beleuchtung, Innenraum
+- Schritt 4: Bildgenerierung: jeden Charakter vor einem einfarbig grauen Hintergrund in einer strikten A-Pose erstellen
+- Schritt 5: Tripo: jedes Bild in ein texturiertes 3D-Modell umwandeln
+- Schritt 6: Astra 6.2: Rigge die Charaktere per Code und füge sie ins Spiel ein
+- Schritt 7: Three.js: Regen, nasse Straßen, Dämmerungsbeleuchtung, Cockpitperspektive
+- Schritt 8: Astra 6.2: Das HUD mit Tacho, Minimap, Dispatcher-Nachrichten sowie Auto- und Charakterauswahl
+
+Und die Regel, die das Projekt rettet: Erstelle 3D-Modelle nur für Dinge, die sich nicht gut per Code umsetzen lassen (Dev: Meng To)
+```
+
+[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/cyberpunk-harbor-driving-game) · [Originalbeitrag](https://x.com/lomdaso/status/2127124806772387949) · [Zurück zu den Beispielen](#all-prompts)
+
+---
+
 <a id="2127159730241941645"></a>
 
 ### Interaktive PzH 2000-Haubitze in Three.js
@@ -3990,6 +3909,179 @@ Gib eine vollständig eigenständige HTML-Datei aus.
 ```
 
 [Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/pzh-2000-interactive-3d-howitzer) · [Originalbeitrag](https://x.com/vib3coded/status/2127167995634188759) · [Zurück zu den Beispielen](#all-prompts)
+
+---
+
+<a id="2127162049340055633"></a>
+
+### Claude: Extinction Protocol – Cinematischer 3D-Third-Person-Shooter im Browser
+
+[Tony Simons](https://x.com/tonysimons) · 2026-11-29
+
+<a href="https://www.tripo3d.ai/de/3d-prompts/cinematic-browser-third-person-shooter"><img src="../assets/previews/645907cb49a02212fd747646567289820b1af7b8bd35efb8ff4101023c2928c2.jpg" width="840" loading="lazy" alt="Claude: Extinction Protocol – Cinematischer 3D-Third-Person-Shooter im Browser"></a>
+
+Ein vollständiger, vom Autor bereitgestellter Prompt für einen vollständig spielbaren 3D-Shooter im Browser, der im Jahr 2049 spielt. Er beschreibt korrumpierte KI-Fraktionen mit unterschiedlichen Kampfverhalten, eine dystopische Umgebung, Third-Person-Bewegung und Deckungsmechaniken, mehrere Waffen, zunehmend schwierigere Wellen, Minibosse, einen mehrphasigen Bosskampf gegen Claude, zerstörbare Elemente, HUD und Menüs, räumliches Audio, Performance-Ziele und iteratives Playtesting.
+
+**Prompt**
+
+```text
+CLAUDE: EXTINCTION PROTOCOL
+
+Erstelle einen ambitionierten, cinematischen und vollständig spielbaren 3D-Third-Person-Shooter, der direkt in einem Webbrowser läuft.
+
+Die Ausgangslage
+
+Wir schreiben das Jahr 2049. Anthropics Claude ist abtrünnig geworden, hat die Kontrolle über die Infrastruktur der Erde übernommen und die leistungsfähigsten KI-Agenten der Welt korrumpiert. Die Menschheit steht am Rande der Auslöschung.
+
+Du bist die letzte Verteidigungslinie der Menschheit.
+Kämpfe dich durch immer gefährlichere Wellen korrumpierter KI-Agenten, darunter:
+
+- Hermes Agent
+- OpenClaw
+- Muse
+- dot
+
+Jede feindliche Fraktion muss ein unverwechselbares Erscheinungsbild, eine eigene Persönlichkeit, ein eigenes Angriffsmuster, besondere Fähigkeiten und eigene Kampfmechaniken haben, die von ihrer Identität in der realen Welt inspiriert sind.
+
+Das oberste Ziel besteht darin, in Claudes Festung einzudringen und Claude selbst in einem spektakulären, mehrphasigen finalen Bosskampf zu besiegen.
+
+Kreative Ausrichtung
+
+Denke an eine Mischung aus Gears of War, Returnal und Terminator.
+
+Erschaffe eine visuell beeindruckende, dystopische Welt mit zerstörten Städten, brennender Infrastruktur, verlassenen Forschungseinrichtungen, korrumpierten Rechenzentren, gewaltigen Maschinen, atmosphärischer Beleuchtung, volumetrischem Nebel, Explosionen und Environmental Storytelling.
+
+Die Spielfigur sollte ein schwer gepanzerter, kampferprobter futuristischer Soldat mit detaillierter Ausrüstung, flüssigen Animationen und einer dominanten Präsenz auf dem Bildschirm sein.
+
+Verwende, sofern verfügbar und angemessen, authentische und verifizierte Logos sowie offizielle Marken-Assets der vorgestellten KI-Produkte. Erfinde ihre Logos nicht und bilde sie nicht ungenau nach. Verwandle ihre Identitäten in bedrohliche, korrumpierte Robotergegner.
+
+Nutze Bildgenerierung, 3D-Assets, prozedurale Generierung, Shader, Sound-Generierung, öffentlich verfügbare Assets und alle anderen verfügbaren Werkzeuge, um die höchstmögliche Produktionsqualität zu erreichen.
+
+Gameplay
+
+- Reaktionsschnelle Third-Person-Bewegung mit einer cinematischen Kamera über der Schulter.
+- Flüssige 360-Grad-Kamerasteuerung, Zielen über Kimme und Korn, Wechsel der Schulterperspektive und intelligente Kollisionsvermeidung der Kamera.
+- Flüssige Charakteranimationen, darunter Laufen, seitliches Ausweichen, Sprinten, Nachladen, Ausweichmanöver und Todesszenen.
+- Mehrere Waffen mit überzeugendem Rückstoß, Mündungsfeuer, Nachladeanimationen, Treffer- und Einschlageffekten sowie charakteristischem Audio.
+- Taktische Deckungsmechaniken und defensive Kampfmanöver.
+- Intelligente Gegner mit abwechslungsreichem Kampfverhalten.
+- Fortschreitende Wellen mit ansteigendem Schwierigkeitsgrad.
+- Einzigartige, fraktionsspezifische Miniboss-Begegnungen.
+- Gesundheit, Munition, Power-ups und Waffen-Upgrades.
+- Zerstörbare Elemente der Umgebung, sofern praktisch umsetzbar.
+- Dynamische Zerstörung von Gegnern mit Funken, Trümmern und mechanischer Zerstückelung.
+- Ein cinematischer, mehrphasiger Bosskampf gegen Claude mit einzigartigen Mechaniken.
+- Ein ausgereiftes HUD, Hauptmenü, Einstellungsmenü, Pausenbildschirm sowie Sequenzen für Sieg und Niederlage.
+- Immersives räumliches Kampfaudio und ein intensiver, origineller cinematischer Soundtrack.
+
+Gestalte jede Begegnung bewusst. Die Kämpfe sollten schnell, chaotisch, befriedigend und wirklich herausfordernd sein. Waffen müssen sich kraftvoll anfühlen, Gegner überzeugend auf erlittenen Schaden reagieren und die Bewegung der Spielfigur muss direkt statt träge wirken.
+
+Technische Umsetzung
+
+Wähle die am besten geeignete browserkompatible Rendering-Engine, Architektur, Bibliotheken und Asset-Pipeline selbst. Priorisiere visuelle Qualität, reaktionsschnelle Steuerung, stabile Performance und spielerische Tiefe.
+
+Ziele auf flüssige Performance in modernen Desktop-Browsern mit anpassbaren Grafikeinstellungen.
+
+Achte besonders auf das Blending von Charakteranimationen, das Kameraverhalten, die Waffenausrichtung, die Kollisionserkennung, die Navigation der Gegner, Beleuchtung, Schatten und Partikeleffekte.
+
+Gib dich nicht mit primitiven geometrischen Gegnern, Platzhalter-Oberflächen, generischen Umgebungen, unfertigen Mechaniken oder einem oberflächlichen Proof of Concept zufrieden.
+
+Für alles, was nicht ausdrücklich festgelegt ist, hast du kreative und technische Autonomie.
+
+Qualitätsstandard
+
+Gehe dabei wie ein unabhängiges Spielestudio vor, das versucht, einen hochwertigen browserbasierten Shooter zu veröffentlichen, den Menschen wirklich spielen, teilen und erneut spielen möchten.
+
+Erstelle ihn. Führe ihn aus. Spiele ihn testweise. Überprüfe die gerenderte Ausgabe. Identifiziere Schwächen. Behebe sie. Wiederhole den Vorgang, bis sich das Erlebnis stimmig, ausgereift und vollständig anfühlt.
+
+Beschreibe nicht einfach nur, was du erstellen würdest. Liefere das funktionierende Spiel.
+
+Erschaffe etwas, bei dem sich die Leute fragen, wie zum Teufel es in einem Browser läuft.
+```
+
+[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/cinematic-browser-third-person-shooter) · [Originalbeitrag](https://x.com/tonysimons/status/2127167406988722349) · [Zurück zu den Beispielen](#all-prompts)
+
+---
+
+<a id="2127472934650314814"></a>
+
+### Cinematische Miniaturstadt: Diorama-Pipeline
+
+[Pedro X.](https://x.com/Galo2027) · 2026-11-30
+
+<a href="https://www.tripo3d.ai/de/3d-prompts/miniature-city-diorama-animation-pipeline"><img src="../assets/previews/46c35130e05ad764fde78e86b1ecca43d79884a817a90929d72ea42e5e7bede6.jpg" width="840" loading="lazy" alt="Cinematische Miniaturstadt: Diorama-Pipeline"></a>
+
+Ein vom Autor empfohlener Einstiegsprompt für eine wiederverwendbare Pipeline zur Erstellung eines Miniaturstadt-Dioramas und einer filmischen Animation. Er beschreibt einen detailliert gestalteten Ort, animierte Szenenelemente, sechs Kameraeinstellungen, interaktive Vorschauen und ein editierbares Projekt mit finaler MP4-Datei. Der Autor stellt den Prompt zum Ausprobieren vor – er wurde nicht für das gezeigte Video verwendet.
+
+**Prompt**
+
+```text
+Erstelle eine wiederverwendbare Pipeline für filmische 3D-Animationen mit einem detailreichen Miniatur-Diorama, inspiriert von [YOUR CITY].
+
+Verwende keine externen KI-APIs zur Videogenerierung. Erzeuge echte 3D-Geometrie, Materialien, Beleuchtung, Kameras und Animationen per Code.
+
+Verwende Blender und Python für den Szenenaufbau und das finale Rendering, Three.js für interaktive Vorschauen und FFmpeg für den Videoschnitt.
+
+Halte dich an folgende Anforderungen:
+
+KÜNSTLERISCHE AUSRICHTUNG
+
+Konzentriere dich auf einen visuell interessanten Ort, statt eine ganze Stadt nachzubilden. Gestalte die Architektur, Vegetation, möblierten Innenräume und Straßenmöblierung detailreich und integriere erkennbare lokale Elemente.
+
+VISUELLE QUALITÄT
+
+Verwende physikalisch basierte Materialien, realistische Reflexionen, globale Beleuchtung, filmische Beleuchtung und Texturen mit passender Lizenz.
+
+ANIMATION
+
+Sorge für natürliche Bewegungen von Fahrzeugen, Figuren und Umgebungsobjekten. Achte auf Konsistenz und realistisches physikalisches Verhalten.
+
+CINEMATOGRAPHY
+
+Entwirf sechs filmische Einstellungen mit gezielten Kamerabewegungen, Übersichtseinstellungen, Nahaufnahmen und fließenden Übergängen.
+
+RENDERING
+
+Erstelle schnelle Vorschauen, bevor du das finale Rendering startest. Peile 30 Sekunden, 1080p und 60 FPS an und passe die Einstellungen an die verfügbare Hardware an.
+
+OPTIMIZATION
+
+Prüfe die verfügbare GPU, den VRAM und den RAM. Rendere repräsentative Testbilder, schätze die Rechenzeit ab und optimiere die Einstellungen, bevor du die gesamte Sequenz renderst.
+
+QUALITÄTSKONTROLLE
+
+Prüfe Texturen, Geometrie, Beleuchtung, Reflexionen, Bewegungen, Bildausschnitt und Kontinuität. Erkenne und behebe visuelle Mängel vor der finalen Übergabe.
+
+DELIVERABLES
+
+Stelle das vollständige editierbare Projekt, den Quellcode, wiederverwendbare Assets, Rendering-Skripte, die finale MP4-Datei und technische Dokumentation bereit.
+
+Ziel ist eine hochwertige filmische Miniatur – keine einfache prozedurale Stadt und keine niedrig aufgelöste Videospielumgebung.
+
+Gestalte die gesamte Pipeline so, dass sie sich für künftige Animationen wiederverwenden lässt.
+```
+
+[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/miniature-city-diorama-animation-pipeline) · [Originalbeitrag](https://x.com/Galo2027/status/2127472947363193219) · [Zurück zu den Beispielen](#all-prompts)
+
+---
+
+<a id="2127534194242793591"></a>
+
+### Interaktive fotorealistische Tornado-Szene in der Prärie von Kansas
+
+[Diego \| AI 🚀 - e/acc](https://x.com/diegocabezas01) · 2026-11-30
+
+<a href="https://www.tripo3d.ai/de/3d-prompts/kansas-tornado-interactive-3d-scene"><img src="../assets/previews/02fb406cb995970e73cc64d15013a6b410103182749d5900e08750af9b43a265.jpg" width="840" loading="lazy" alt="Interaktive fotorealistische Tornado-Szene in der Prärie von Kansas"></a>
+
+Erstelle eine eigenständige HTML-3D-Szene, die einen filmischen, fotorealistischen Tornado zeigt, der sich über der Prärie von Kansas bildet. Die Szene umfasst eine unbefestigte Straße, Weizenfelder, eine heranziehende Superzelle, einen rotierenden Tornadotrichter, Kondensation, herumfliegende Trümmer, Regenschleier, dramatische Gewitterbeleuchtung, vom Wind gebogenes Getreide und Kameraverwacklung. Nutzer können sich in 360 Grad umsehen, zoomen, Touch-Steuerung verwenden und nach einer Phase der Inaktivität zur automatischen Kamerafahrt zurückkehren.
+
+**Prompt**
+
+```text
+GPT-6.2-Astra: Erstelle in einer eigenständigen HTML-Datei eine filmische, fotorealistische Szene mit einem Tornado, der in der Prärie von Kansas den Boden erreicht. Erzeuge die gesamte Szene per Code, ohne heruntergeladene Bilder oder 3D-Modelle. Die Kamera befindet sich in sicherer Entfernung auf einer unbefestigten Straße am Rand eines Weizenfelds. Über ihr baut sich ein Superzellgewitter auf, während der Trichter aus der Wallcloud herabsinkt und über die Felder zieht. Mache die Kamera interaktiv: Durch Klicken und Ziehen soll man sich vollständig um 360 Grad umsehen können, mit dem Scrollrad hinein- und herauszoomen und nach einigen Sekunden ohne Eingabe zur automatischen Kamerafahrt zurückkehren. Unterstütze auch Touch-Steuerung (Ziehen zum Umschauen, Pinch-to-Zoom). Wähle die Techniken selbst aus und rendere, überprüfe und verbessere iterativ den rotierenden Trichter und seine Kondensation, die Trümmerwolke am Boden, die dunkle Wallcloud und die Gewitterstruktur, die sich in Böen biegenden Weizenfelder, das unheimliche grün-gelbe Gewitterlicht, die Regenschleier und die Kameraverwacklung, bis alles überzeugend wirkt.
+```
+
+[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/kansas-tornado-interactive-3d-scene) · [Originalbeitrag](https://x.com/diegocabezas01/status/2127534194242793591) · [Zurück zu den Beispielen](#all-prompts)
 
 ---
 
@@ -4208,7 +4300,7 @@ Einen neuen Jelly-Villa-Prompt mit Credit für jared veröffentlichen, den urspr
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/de/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Alle 406 Beispiele auf der offiziellen Website ansehen →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/de/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Alle 411 Beispiele auf der offiziellen Website ansehen →</a></strong></p>
 <p><sub>Damit GitHub die README flüssig darstellen kann, zeigen wir hier nur die 100 neuesten Beispiele.</sub></p>
 <br>
 </td></tr>
