@@ -28,7 +28,7 @@
 **Bir sonraki oyununuz, sahneniz veya etkileşimli dünyanız için bir başlangıç noktası.**
 
 
-**411 · En yeni Astra istemleri**
+**412 · En yeni Astra istemleri**
 
 ## Öne çıkan projeler
 
@@ -54,7 +54,6 @@
 - [Blender'da Prosedürel Sinek Kuşu POV Filmi](#2125142421960815075) · GitHub
 - [Blender’da DeLorean Zaman Makinesi 3B Modeli](#2126381294569292123) · GitHub
 - [Sonsuz Retro-Fütürist GT Bulvarı](#2127463406248534267) · GitHub
-- [Tarayıcıda gezilebilen 3B ev ortamı](#2106737391948235164)
 - [Kurgusal bir oyun için sinematik fragman oluşturun](#2106824464092770455)
 - [Gece Adasında 10 Yıldız Parçası Toplama 3B Oyunu](#2106944804756275690)
 - [Plush Örümcek — Malzeme Çalışmaları No. 015](#2107127712871505976)
@@ -147,6 +146,7 @@
 - [Claude: Yok Oluş Protokolü — Sinematik 3B Tarayıcı Üçüncü Şahıs Nişancı Oyunu](#2127162049340055633)
 - [Sinematik Minyatür Şehir Dioraması İş Akışı](#2127472934650314814)
 - [Kansas Ovaları'nda Etkileşimli Fotogerçekçi Hortum Sahnesi](#2127534194242793591)
+- [Blender’da Eskitilmiş Paletli Hurda Toplayıcı Robot Modeli](#2127841006355874227)
 - [Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu](#red-light-green-light)
 - [Golden Miner: 24 Seviyeli 3B Madencilik Oyunu](#golden-miner)
 - [Jöle Villa](#jelly-villa)
@@ -246,26 +246,6 @@ Güneşli, bahçelerle bezeli bir metropolün içinden geçen sonsuz bir bulvar 
 ```
 
 [Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/retro-futurist-endless-boulevard-scene) · [Orijinal gönderi](https://github.com/josazar/skill-endless-scene) · [Kaynak kodu](https://github.com/josazar/skill-endless-scene) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2106737391948235164"></a>
-
-### Tarayıcıda gezilebilen 3B ev ortamı
-
-[けんすみ｜海外AI事例編集者](https://x.com/kensumi_ai) · 2026-10-04
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/3d-house-browser-walkthrough"><img src="../assets/previews/7832ff805e07d9d042bfa48b9d6befded51c8aa09f65c3685af345c95f2a378b.jpg" width="840" loading="lazy" alt="Tarayıcıda gezilebilen 3B ev ortamı"></a>
-
-Tarayıcıda tek bir sayfa olarak açılan ve içinde yürüyerek gezilebilen bir evin 3B ortamını oluşturma talimatı.
-
-**İstem**
-
-```text
-Tarayıcıda tek bir sayfa olarak açılan ve içinde yürüyerek gezilebileceğiniz bir evin 3B ortamını oluşturun
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/3d-house-browser-walkthrough) · [Orijinal gönderi](https://x.com/kensumi_ai/status/2106737391948235164) · [Örneklere dön](#all-prompts)
 
 ---
 
@@ -4085,6 +4065,103 @@ GPT-6.2-Astra: Kansas ovalarında yere değen, sinematik ve fotogerçekçi bir h
 
 ---
 
+<a id="2127841006355874227"></a>
+
+### Blender’da Eskitilmiş Paletli Hurda Toplayıcı Robot Modeli
+
+[Max](https://x.com/maxt3chno) · 2026-12-01
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/weathered-scavenger-robot-blender-model"><img src="../assets/previews/360dd3a92ed4b54bdfa18c912868d529b755c8de66d78138b2c5f728f4dc24f7.jpg" width="840" loading="lazy" alt="Blender’da Eskitilmiş Paletli Hurda Toplayıcı Robot Modeli"></a>
+
+Blender’da bir referans görselden paletli bir hurda toplayıcı robot oluşturun. Prosedürel, yıpranmış malzemeler; çatlamış çamurlu bir ortam ve döngüsel bir animasyon kullanın. İstekte ayrıca yerel zemin doku haritaları isteniyor ve Eevee görünüm alanı ile geometri kısıtları belirtiliyor.
+
+**İstem**
+
+```text
+Blender MCP üzerinden, ekli görseli referans alarak robotu ve sahneyi Blender'da oluştur. Görsel; şekiller, oranlar, renkler ve aşınma için temel referanstır. Görselin göstermediği yerlerde (arka ve uzak taraf) aynı stile uygun ayrıntılar tasarla. Küçük script adımlarıyla ilerle ve süreç boyunca .blend dosyasını "FOLDER" olarak kaydet (klasör yoksa oluştur). Her aşamadan (bloklama, ayrıntılar, malzemeler, sahne, animasyon) sonra bir viewport ekran görüntüsü al, görselle karşılaştır ve farklılıkları düzelt. Başka doğrulama turu yapma.
+
+KESİN KURALLAR
+- Önce Eevee'ye ve Rendered viewport moduna geç, ardından bu modda kal. Cycles'ı yalnızca tek seferlik bake işlemleri için kullan, sonra doğrudan Eevee'ye dön.
+- Tüm robot malzemeleri prosedürel olmalı. Grafiti, gülen yüz, radyasyon sembolü ve yıldız Blender'ın içinde oluşturulmalı (curve/text veya Python ile üretilip .blend dosyasına paketlenen görseller). Hiçbir şey indirme.
+- Harici tek doku zemine ait: E:\Textures\Robot\mud_cracked_dry_riverbed_002\ (tam diff / nor_gl / rough 2K dosya adlarını görmek için klasörü listele; nor ve rough Non-Color olmalı).
+- Kamera, render kurulumu, gerçek volumetrik efektler ve mavi ışık kullanma.
+- Orta seviye bir bilgisayarda Eevee'de akıcı çalışmalı: tekrarlanan parçaları (perçinler, palet baklaları, tekerlekler, sivri uçlar) instance olarak kullan, yaklaşık 500 bin üçgenin altında kal, tek bir ortak aşınmış metal node grubundan yararlan ve görselleri 2K veya daha düşük çözünürlükte tut.
+
+ROBOT (sol/sağ, robotun kendi perspektifine göredir)
+Yaklaşık 1 m boyunda, kısa bacaklı ve üst kısmı ağır: tehditkâr olmaktan çok sevimli, becerikli ve meraklı küçük bir hurdacı. Dinlenme pozunda başı hafifçe eğik ve incelediği teneke kutuya biraz dönük olmalı.
+- Paletler, toplamda yaklaşık 0,8 m genişliğinde ve 0,28 m yüksekliğinde: her biri üçer adet çanak biçimli, cıvatalı çelik yürüyüş tekerleğinin etrafında kalın, blok biçimli ve paslı baklalardan oluşan iki iri palet ünitesi; aralarında alçak bir şasi ve önde iki çekme kancası bulunmalı. Her paletin ön tarafının üzerinde, solmuş sarı/siyah çapraz ikaz şeritlerine ve konik çelik sivri uçlara sahip açılı, bükülmüş sac bir koruma bulunmalı; paletlerin dış yanlarına da daha fazla sivri uç eklenmeli.
+- Gövde, yaklaşık 0,42 m genişliğinde ve yüksekliğinde: baştan biraz daha dar, dik duran bir kutu; perçinli kenarlar, panel birleşim çizgileri ve ön alt bölümde küçük, yarıklı bir havalandırma ızgarası olmalı.
+- Boyun: yay/körük ve iki ince çubuk içeren kısa, koyu renkli bir kolon.
+- Baş, yaklaşık 0,50 x 0,30 x 0,34 m: kenarları yumuşatılmış geniş bir kutu; perçinli paneller, gözlerin arasında dikey bir birleşim çizgisi ve ön üst sol köşede sarı boya kalıntıları bulunan, hafifçe bükülmüş küçük bir kaş plakası olmalı. Sağ yan yüzde iki yatay havalandırma yarığı bulunmalı.
+- Gözler: iki büyük yuvarlak göz, yüz yüksekliğinin büyük bölümünü doldurmalı. Her birinde vidalı kalın, koyu renkli bir çerçeve halkası, kademeli iç halkalar ve bombeli cam lens bulunmalı. Sağ lenste yoğun örümcek ağı çatlakları, sol lenste ise yalnızca birkaç çatlak olmalı. Camın arkasında parlayan bir çekirdek bulunmalı: sıcak sarı-beyaz merkez, turuncu halka ve koyu dış halka.
+- Anten: başın arka sağ köşesindeki kutu biçimli telsiz modülünde, tabanında helezon yaylar ve ucunda küçük kırmızı top bulunan ince çubuk anten olmalı. Modülün altından başın altına doğru siyah, oluklu bir hortum dolanmalı.
+- Mohawk: başın merkez hattı boyunca önden arkaya uzanan, baş yüksekliğinin yaklaşık yarısı kadar olan ve yukarı doğru açılıp arkaya uzanan kablo demeti. Renkler kırmızı, bordo ve hardal sarısı olmalı; aralara birkaç gri/siyah kablo eklenmeli. Üç veya dört adet, başın çatısına cıvatalanmış sonsuz vida tipi hortum kelepçesi demeti tabanda bir arada tutmalı.
+- Kollar: yuvarlak omuz göbekleri, açıkta duran çelik pistonlu üst kollar, mafsallı dirsekler, aşınmış sarı bantlara sahip kutu biçimli kırmızı ön kol muhafazaları ve segmentli çelik kavrayıcı parmaklar. İki el de göğüs hizasında, önde sol tarafta açık bir teneke kutu tutmalı. Kutu oluklu olmalı; kapağı hâlâ bağlı kalacak şekilde yukarı doğru soyulmuş ve bir çekme halkasına sahip olmalı.
+- Ekipman: büyük konik sivri uçları ve çivileri olan bir deri kayış, sol omuzdan başlayarak göğüs üzerinden çapraz geçmeli. Kirli, zeytin-kahverengi kanvas bir heybe, deri omuz askısıyla sağ kalçada asılı olmalı; kapağı ve tokalı iki kayışı bulunmalı. Büyük paslı tokaya sahip ikinci bir kemer alt gövde üzerinden geçmeli.
+- Gövdenin alt ön kısmında, kalın ve görünür dikişlerle gerçek geometri olarak özensizce dikilmiş yamalar bulunmalı: siyah beş köşeli yıldızlı krem kanvas kare, kırmızı/siyah ekose yama ve üzerine sarı gülen yüz düğme rozeti iğnelenmiş denim yama.
+
+- Modelleme: her sert kenara bevel uygula. Perçinler, cıvatalar, birleşim çizgileri, kelepçeler, tokalar ve dikişler gerçek geometri olmalı. Hafif göçükler ve bükülmüş saclar ekle; hiçbir şey tamamen düz olmasın. Arka tarafın da aynı ayrıntı yoğunluğuna sahip olmasını sağla (kapak, havalandırmalar, mohawk'tan başın içine uzanan kablo hatları).
+
+MALZEMELER (öncelik: yoğun, kirli, katmanlı ve kesinlikle düz olmayan bir görünüm)
+- Nesne uzayında ortak "worn painted metal" node grubu; aşağıdan yukarıya katmanlar:
+  1. Koyu silah metali çeliği.
+  2. Çok tonlu pas (çikolata, kızıl kahverengi, turuncu ve soluk okra benekleri); tamamen pürüzlü, granüllü ve gözenekli.
+  3. Güneşte solmuş, lekeli değer değişimlerine ve yarı parlak portakal kabuğu yüzeyine sahip tuğla kırmızısı boya.
+  4. Boyayı aşındırıp kaldıran dökülmeler: kenarlarda ve köşelerde büyük, düzensiz boya kopmaları; her yerde yoğun ince benekler ve soluk çizikler; sert kopma kenarları ve küçük bir yükseklik kademesi.
+  5. Perçinlerden, birleşim çizgilerinden ve boya kopmalarından aşağı doğru akan pas izleri.
+  6. Oyuklarda ve perçinlerin çevresinde koyu kir.
+  7. Üst yüzeylerde ve alt üçte birlik bölümde yoğun okra tozu; zeminle uyumlu olmalı.
+- Aynı grubun sarı varyantı ikaz şeritlerini, ön kol bantlarını ve kaş plakasını kaplamalı. Şeritler prosedürel olmalı.
+- Maskeler: Eevee Pointiness veya Bevel node'larını okuyamaz; bu nedenle eğriliği ve AO'yu Cycles'ta bir kez bake ederek parça grubu başına 1–2K maskeler oluştur. Yakın mesafede aşınmanın keskin kalması için shader içindeki nesne uzayı gürültüsüyle bu maskeleri kır. Screen-space AO kullanma.
+- Son haritalar: yalnızca shader'ı akıcı oynatım için fazla ağır olan parçalarda, yakın plan çözünürlüğünde bake et ve prosedürel orijinali dosyada tut.
+- Diğer malzemeler de aynı ölçüde aşınmış ve tozlu olmalı:
+  - Girintilerinde kir bulunan çizilmiş çelik pistonlar.
+  - Çerçeveler ve mafsallar için koyu döküm metal.
+  - Aralıklarına toz dolmuş, pasla kaplanmış palet baklaları.
+  - Kenarları soluk ve aşınmış, çatlamış koyu kahverengi deri.
+  - Dokuması görünür, lekeli kanvas.
+  - Dokuma kabartmasına ve yıpranmış kenarlara sahip ekose ve denim.
+  - Kutuda donuk teneke; büyük ölçüde turuncu pasla kaplanmış, iç kısmı ise daha koyu.
+  - Tozlu kauçuk kablo yalıtımı. Kablolar deforme oluyorsa dokuların kaymaması için UV veya Generated koordinatları kullan.
+  - Darbe noktasından yayılan prosedürel çatlaklara ve tozlu bir filme sahip göz camı. Sahte derinlikle opak tut; kırılma kullanma.
+- Dekaller: titrek çizgili, yumuşak kenarlı ve akıntılı, elle püskürtülmüş beyaz grafiti. Bunları, aşınma içlerinden geçecek şekilde boya kopmaları ve pasın altındaki boya katmanına karıştır; yalnızca bir taraftan projekte et.
+  - Başın sağ yan yüzünde daire içine alınmış A anarşi işareti.
+  - Sol gözün yanındaki yüzde üç uçlu taç çizimi.
+  - Üst göğüste X gözlü ve damlayan dişlere sahip kafatası.
+  - Heybe kapağına basılmış, solmuş sarı radyasyon yoncası.
+  - Gülen yüz: siyah yüzlü, çizilmiş sarı emaye rozet.
+
+SCENE
+- Zemin: çatlamış çamur dokusuna sahip, 8–10 m yarıçaplı bir disk; çatlak hücreleri yaklaşık 10–20 cm olacak şekilde ölçekle.
+- Döşeme: iki veya üç örneği farklı ölçeklerde ve ofsetlerde, büyük gürültü maskeleri üzerinden harmanla; ayrıca geniş ölçekli renk ve pürüzlülük çeşitliliği ekle. Bir örneği döndürürsen normal haritasının XY yönünü de buna uyacak şekilde döndür.
+- Pus: kenara doğru zemini emission olarak pus rengine soldur; böylece kenar görünmesin. Dünya da aynı koyu kahverengi-kehribar renginde olmalı; ufukta biraz daha parlak ve sıcak, yukarıda ise daha koyu olmalı. Her ikisini de tek bir ortak renkten türet.
+- Zemine oturuş: zemin shader'ında robotun altında yumuşak, sahte bir temas gölgesi gradyanı ekle ve paletlerin etrafına biraz birikmiş toz yerleştir.
+- Çakıl taşları: robotun yakınında, zeminin renklerinde birkaç küçük taş.
+- Işık: robotun ön sağından soluk, sıcak bir ana ışık; arkadan yumuşak, sıcak kehribar bir kenar ışığı; düşük seviyeli sıcak bir ortam ışığı ve her gözde gölge oluşturmayan zayıf turuncu bir noktasal ışık.
+- Toz: Geometry Nodes ile robotun çevresinde instance olarak dağıtılmış 200–400 küçük, opak ve sıcak renkli benek.
+
+ANİMASYON (kesintisiz döngü, 24 fps'de 1–240. kareler)
+Her hareketi, döngü başına tam sayıdaki çevrimlere sahip sinüslerden veya döngüsel keyframe'lerden oluştur.
+- Üzerine monte edilmiş her şeyle birlikte baş, boyun noktasında dönerek yavaşça yaklaşık ±7° açıyla ve yaklaşık ±2° eğimle hareket etmeli.
+- Gözler: emission düzensiz biçimde yaklaşık %85–100 aralığında titreşmeli. Biri çift göz kırpma olacak şekilde iki göz kırpma ekle; ışığı 4–5 kare boyunca hızlıca yaklaşık %5'e indirip geri getir. Göz ışıkları da buna uymalı.
+- Mohawk uçlarda birkaç derece sallanmalı; her demet için farklı faz ofsetleri ve başın hareketinin biraz gerisinde kalan hafif bir gecikme kullanılmalı. Fizik simülasyonu kullanma.
+- Toz benekleri rastgele fazlarla küçük kapalı yollarda sürüklenmeli.
+
+VIEWPORT KARARLILIĞI
+Yakınsamak için zamansal birikim gerektiren hiçbir şey kullanma.
+- Işın izlemeli ve screen-space yansımaları kapat. Yansımalar yalnızca dünyadan gelmeli.
+- Jitter'lı/yumuşak gölgeleri kapat. Yalnızca ana ışık ve kenar ışığı yüksek gölge çözünürlüğünde gölge oluşturmalı.
+- Hiçbir yerde dither'lı veya hash'li alpha kullanma. Geçişleri renk karışımlarıyla yap ve tozu opak tut.
+- Alan derinliği, motion blur, volumetrik efektler veya compositor kullanma.
+
+FINISH
+Viewport'u overlays kapalı şekilde Rendered modunda bırak ve görsele benzer bir ön üç çeyrek açıdan tek bir viewport ekran görüntüsü al. Kısaca nelerin oluşturulduğunu ve görselden farklı olan noktaları bildir.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/weathered-scavenger-robot-blender-model) · [Orijinal gönderi](https://x.com/maxt3chno/status/2127841274908782941) · [Örneklere dön](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu
@@ -4300,7 +4377,7 @@ jared adına atıf yapılan yeni bir jelly-villa istemi yayımlayın; özgün ya
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 411 örneğin tümünü keşfet →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 412 örneğin tümünü keşfet →</a></strong></p>
 <p><sub>GitHub README sayfasının akıcı görüntülenmesi için burada yalnızca en yeni 100 örnek gösterilir.</sub></p>
 <br>
 </td></tr>

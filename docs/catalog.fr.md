@@ -28,7 +28,7 @@
 **Un point de départ pour votre prochain jeu, scène ou monde interactif.**
 
 
-**411 · Derniers prompts Astra**
+**412 · Derniers prompts Astra**
 
 ## Projets à découvrir
 
@@ -54,7 +54,6 @@
 - [Film en vue subjective d’un colibri, entièrement procédural, dans Blender](#2125142421960815075) · GitHub
 - [Modèle 3D de la machine à voyager dans le temps DeLorean sous Blender](#2126381294569292123) · GitHub
 - [Boulevard GT rétrofuturiste sans fin](#2127463406248534267) · GitHub
-- [Espace 3D d’une maison à explorer à pied dans le navigateur](#2106737391948235164)
 - [Créer une bande-annonce cinématique pour un jeu fictif](#2106824464092770455)
 - [Jeu 3D : récupérer 10 fragments d’étoile sur une île nocturne](#2106944804756275690)
 - [Araignée en peluche — Études de matériaux n° 015](#2107127712871505976)
@@ -147,6 +146,7 @@
 - [Claude: Protocole d’extinction — Jeu de tir 3D cinématique à la troisième personne dans le navigateur](#2127162049340055633)
 - [Pipeline cinématographique pour un diorama urbain miniature](#2127472934650314814)
 - [Scène de tornade photoréaliste interactive dans les plaines du Kansas](#2127534194242793591)
+- [Modèle de robot récupérateur patiné dans Blender](#2127841006355874227)
 - [1, 2, 3, soleil : jeu de survie en 3D](#red-light-green-light)
 - [Golden Miner : jeu de minage 3D en 24 niveaux](#golden-miner)
 - [Villa en gelée](#jelly-villa)
@@ -246,26 +246,6 @@ Créez un boulevard sans fin traversant une métropole-jardin baignée de soleil
 ```
 
 [Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/retro-futurist-endless-boulevard-scene) · [Publication originale](https://github.com/josazar/skill-endless-scene) · [Code source](https://github.com/josazar/skill-endless-scene) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2106737391948235164"></a>
-
-### Espace 3D d’une maison à explorer à pied dans le navigateur
-
-[けんすみ｜海外AI事例編集者](https://x.com/kensumi_ai) · 2026-10-04
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/3d-house-browser-walkthrough"><img src="../assets/previews/7832ff805e07d9d042bfa48b9d6befded51c8aa09f65c3685af345c95f2a378b.jpg" width="840" loading="lazy" alt="Espace 3D d’une maison à explorer à pied dans le navigateur"></a>
-
-Instruction pour créer, dans une page web ouverte dans le navigateur, un espace 3D permettant de se déplacer dans une maison et de l’explorer.
-
-**Prompt**
-
-```text
-Créez, dans une page web ouverte dans le navigateur, un espace 3D permettant de se déplacer dans une maison et de l’explorer.
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/3d-house-browser-walkthrough) · [Publication originale](https://x.com/kensumi_ai/status/2106737391948235164) · [Retour aux exemples](#all-prompts)
 
 ---
 
@@ -4085,6 +4065,103 @@ GPT-6.2-Astra : crée une scène 3D cinématographique et photoréaliste montran
 
 ---
 
+<a id="2127841006355874227"></a>
+
+### Modèle de robot récupérateur patiné dans Blender
+
+[Max](https://x.com/maxt3chno) · 2026-12-01
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/weathered-scavenger-robot-blender-model"><img src="../assets/previews/360dd3a92ed4b54bdfa18c912868d529b755c8de66d78138b2c5f728f4dc24f7.jpg" width="840" loading="lazy" alt="Modèle de robot récupérateur patiné dans Blender"></a>
+
+Créez dans Blender un robot récupérateur à chenilles à partir d’une image de référence, avec des matériaux usés procéduraux, un environnement de boue craquelée et une animation en boucle. Le prompt exige également des cartes de textures locales pour le sol et précise des contraintes concernant la fenêtre d’affichage Eevee et la géométrie.
+
+**Prompt**
+
+```text
+Construis le robot et la scène à partir de l’image jointe dans Blender via le Blender MCP. L’image est la référence absolue pour les formes, les proportions, les couleurs et l’usure. Là où elle ne montre rien (arrière, côté opposé), invente des détails dans le même style. Travaille par petites étapes de script et enregistre progressivement le fichier .blend sous le nom « FOLDER » (crée le dossier s’il n’existe pas). Prends une capture du viewport après chaque étape (blockout, détails, matériaux, scène, animation), compare-la à l’image et corrige les différences. Aucune autre passe de vérification.
+
+RÈGLES IMPÉRATIVES
+- Passe d’abord à Eevee et au viewport en mode Rendu, puis reste dans ce mode. Utilise Cycles uniquement pour des calculs ponctuels de textures, puis reviens directement à Eevee.
+- Tous les matériaux du robot sont procéduraux. Le graffiti, le smiley, le symbole de radiation et l’étoile sont créés dans Blender (courbes/texte ou images générées en Python et intégrées au fichier .blend). Ne télécharge rien.
+- La seule texture externe est celle du sol : E:\Textures\Robot\mud_cracked_dry_riverbed_002\ (liste le dossier pour obtenir les noms exacts des fichiers diff / nor_gl / rough en 2K ; nor et rough sont en Non-Color).
+- Pas de caméra, pas de configuration de rendu, pas de vrais effets volumétriques, pas de lumière bleue.
+- Le résultat doit s’afficher fluidement dans Eevee sur un PC de gamme moyenne : instancie les éléments répétés (rivets, maillons de chenilles, roues, pointes), reste sous environ 500 000 triangles, utilise un seul groupe de nœuds partagé pour le métal usé et garde les images à 2K ou moins.
+
+ROBOT (gauche/droite du point de vue du robot)
+Environ 1 m de haut, trapu et lourd sur le haut : un petit récupérateur débrouillard et curieux, attachant plutôt que menaçant. Position de repos : la tête est légèrement inclinée et tournée vers la boîte qu’il inspecte.
+- Chenilles d’environ 0,8 m de largeur totale et 0,28 m de hauteur : deux unités massives composées de gros maillons rouillés et anguleux autour de trois roues porteuses en acier embouti et boulonné chacune, avec un châssis bas entre elles et deux crochets de remorquage à l’avant. À l’avant de chaque chenille se trouve un garde-boue en plaques anguleuses et pliées, orné de bandes diagonales de danger jaune et noir délavées et de pointes coniques en acier ; ajoute d’autres pointes sur les côtés extérieurs des chenilles.
+- Torse d’environ 0,42 m de largeur et de hauteur : un caisson vertical, légèrement plus étroit que la tête, avec des bords rivetés, des joints de panneaux et une petite grille d’aération à fentes dans la partie avant basse.
+- Cou : une courte colonne sombre avec un ressort/soufflet et deux tiges fines.
+- Tête d’environ 0,50 × 0,30 × 0,34 m : un caisson large aux bords adoucis, avec des panneaux rivetés, un joint vertical entre les yeux et une petite plaque de sourcil pliée, avec des restes de peinture jaune, dans l’angle avant supérieur gauche. La face latérale droite comporte deux fentes d’aération horizontales.
+- Yeux : deux grands yeux ronds occupent la majeure partie de la hauteur du visage. Chacun possède un épais anneau de monture sombre avec des vis, des anneaux intérieurs en gradins et une lentille en verre bombée. La lentille droite est parcourue de nombreuses fissures en toile d’araignée, tandis que la gauche n’en présente que quelques-unes. Derrière le verre se trouve un cœur lumineux : centre jaune-blanc très vif, anneau orange et anneau extérieur sombre.
+- Antenne : un module radio carré, situé sur l’angle arrière droit de la tête, porte une antenne à tige fine avec des ressorts hélicoïdaux à sa base et une petite boule rouge à son extrémité. Un tuyau noir annelé relie le module et passe sous la tête.
+- Crête iroquoise : une crête de câbles suit l’axe central de la tête, de l’avant vers l’arrière, sur environ la moitié de la hauteur de la tête, en éventail vers le haut et l’arrière. Les couleurs sont rouge, bordeaux et jaune moutarde, avec quelques câbles gris/noirs. Trois ou quatre colliers de serrage à vis sans fin, boulonnés sur le dessus de la tête, les regroupent à la base.
+- Bras : moyeux d’épaules ronds, bras supérieurs en pistons d’acier apparents, coudes articulés, gaines d’avant-bras rouges et carrées avec des bandes jaunes usées, et doigts de préhension segmentés en acier. Les deux mains tiennent une boîte de conserve ouverte à hauteur de poitrine, sur l’avant gauche. La boîte est nervurée et son couvercle est relevé mais toujours attaché, avec un anneau d’ouverture.
+- Équipement : une sangle en cuir ornée de grosses pointes coniques et de clous traverse le torse en diagonale depuis l’épaule gauche. Une besace en toile canvas olive-brun sale pend à la hanche droite, fixée par une bandoulière en cuir ; elle possède un rabat et deux sangles à boucles. Une seconde ceinture avec une grosse boucle rouillée traverse le bas du torse.
+- Écussons sur la partie avant basse du torse, cousus grossièrement avec de gros points bien visibles modélisés en vraie géométrie : un carré en toile crème avec une étoile noire à cinq branches, un écusson en tartan rouge/noir et un écusson en denim avec un badge-bouton smiley jaune épinglé dessus.
+
+- Modélisation : biseaute chaque arête dure. Les rivets, boulons, joints, colliers, boucles et points de couture doivent être de la vraie géométrie. Ajoute de légers enfoncements et des plaques pliées afin que rien ne soit parfaitement droit. Donne à l’arrière une densité de détails équivalente (trappe, aérations, câbles allant de la crête jusque dans la tête).
+
+MATÉRIAUX (priorité : denses, granuleux, superposés, jamais plats)
+- Groupe de nœuds partagé « métal peint usé » en espace objet, superposé de bas en haut :
+  1. Acier gunmetal sombre.
+  2. Rouille multitonale (chocolat, brun-rouge, orange, mouchetures ocre pâle), entièrement mate, granuleuse et piquée.
+  3. Peinture rouge brique délavée, avec des variations de valeur irrégulières dues au soleil et une surface semi-brillante peau d’orange.
+  4. Écaillage qui ronge la peinture : grosses écailles irrégulières sur les arêtes et les angles, plus un mouchetage fin et dense ainsi que des rayures pâles partout, avec des bords d’écailles nets et un léger relief.
+  5. Coulures de rouille partant des rivets, des joints et des écailles.
+  6. Saleté sombre dans les cavités et autour des rivets.
+  7. Poussière ocre sur les faces orientées vers le haut et en couche épaisse sur le tiers inférieur, assortie au sol.
+- Une variante jaune du même groupe couvre les bandes de danger, les bandes des avant-bras et le sourcil. Les bandes sont procédurales.
+- Masques : Eevee ne peut pas lire les nœuds Pointiness ou Bevel ; calcule donc une fois la courbure et l’AO dans Cycles afin de créer des masques de 1 à 2K pour chaque groupe de pièces. Déstructure-les avec du bruit en espace objet dans le shader pour que l’usure reste nette à courte distance. N’utilise pas d’AO en espace écran.
+- Maps finales : ne les calcule que pour une pièce dont le shader est trop lourd pour une lecture fluide, à une résolution adaptée aux gros plans, et conserve l’original procédural dans le fichier.
+- Autres matériaux, tous également usés et poussiéreux :
+  - Pistons en acier rayé, avec de la saleté dans les creux.
+  - Métal moulé sombre pour les montures et les articulations.
+  - Maillons de chenilles couverts de rouille, avec de la poussière tassée dans les interstices.
+  - Cuir brun foncé craquelé, aux bords pâles et usés.
+  - Toile tachée avec un tissage visible.
+  - Tartan et denim avec relief de tissage et bords effilochés.
+  - Étain terne sur la boîte, largement envahi par la rouille orange et plus sombre à l’intérieur.
+  - Gaine isolante en caoutchouc poussiéreux pour les câbles. Si les câbles se déforment, utilise des coordonnées UV ou Generated afin que les textures ne glissent pas.
+  - Verre des yeux avec des fissures procédurales rayonnant depuis un point d’impact et un film poussiéreux. Garde-le opaque avec une profondeur simulée, sans réfraction.
+- Décalcomanies : graffiti blancs peints à la main, aux traits irréguliers, aux bords doux et avec des coulures. Intègre-les à la couche de peinture, sous l’écaillage et la rouille, afin que l’usure les traverse, et projette-les depuis un seul côté.
+  - Symbole anarchiste A cerclé sur la face latérale droite de la tête.
+  - Contour de couronne à trois pointes sur le visage, à côté de l’œil gauche.
+  - Crâne aux yeux en X et aux dents dégoulinantes sur le haut du torse.
+  - Trèfle de radiation jaune délavé imprimé sur le rabat de la besace.
+  - Smiley : badge en émail jaune rayé avec un visage noir.
+
+SCENE
+- Sol : un disque de 8 à 10 m de rayon avec la texture de boue craquelée, mise à l’échelle de sorte que les cellules des fissures mesurent environ 10 à 20 cm.
+- Répétition : mélange deux ou trois échantillons à différentes échelles et avec différents décalages au moyen de grands masques de bruit, puis ajoute de grandes variations de couleur et de rugosité. Si tu fais pivoter un échantillon, fais pivoter aussi le XY de sa normale pour qu’il reste cohérent.
+- Brume : vers le bord, fais fondre le sol dans la couleur de la brume sous forme d’émission afin qu’aucun bord ne soit visible. Le monde reprend le même brun ambré sombre, légèrement plus clair et plus chaud à l’horizon et plus sombre au-dessus. Pilote les deux avec une seule couleur partagée.
+- Ancrage au sol : ajoute dans le shader du sol un dégradé doux simulant l’ombre de contact sous le robot, ainsi qu’un peu de poussière accumulée contre les chenilles.
+- Cailloux : quelques petits cailloux près du robot, dans les couleurs du sol.
+- Lumière : une lumière principale chaude et tamisée venant de l’avant droit du robot, un liseré ambré chaud et doux venant de l’arrière, une faible lumière ambiante chaude et une faible lumière ponctuelle orange au niveau de chaque œil, sans ombres.
+- Poussière : 200 à 400 minuscules particules chaudes opaques instanciées avec Geometry Nodes autour du robot.
+
+ANIMATION (boucle sans raccord, images 1 à 240 à 24 i/s)
+Construis chaque mouvement à partir de sinusoïdes ayant un nombre entier de cycles par boucle, ou à partir d’images clés cycliques.
+- La tête, avec tout ce qui y est fixé, pivote d’environ ±7°, avec une inclinaison d’environ ±2°, lentement, autour d’un pivot situé au niveau du cou.
+- Yeux : l’émission scintille irrégulièrement entre environ 85 et 100 %. Ajoute deux clignements, dont un double, sous la forme d’une baisse rapide jusqu’à environ 5 %, puis d’un retour sur 4 à 5 images. Les lumières des yeux suivent ce mouvement.
+- La crête iroquoise se balance de quelques degrés au niveau des pointes, avec des décalages de phase par touffe et un léger retard par rapport à la tête. Pas de simulation physique.
+- Les particules de poussière dérivent sur de petites trajectoires fermées, avec une phase aléatoire.
+
+STABILITÉ DU VIEWPORT
+N’utilise rien qui nécessite une accumulation temporelle pour converger.
+- Désactive les réflexions par lancer de rayons et en espace écran. Les réflexions proviennent uniquement du monde.
+- Désactive les ombres douces et avec jitter. Seules les lumières principale et de liseré projettent des ombres, avec une résolution d’ombres élevée.
+- N’utilise aucune transparence avec dithering ou hachage. Les fondus sont des mélanges de couleurs et la poussière est opaque.
+- Pas de profondeur de champ, de flou de mouvement, d’effets volumétriques ni de compositing.
+
+FINISH
+Laisse le viewport en mode Rendu, avec les overlays désactivés, et prends une capture du viewport depuis une vue avant trois-quarts similaire à celle de l’image. Indique brièvement ce qui a été construit et tout ce qui s’écarte de l’image.
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/weathered-scavenger-robot-blender-model) · [Publication originale](https://x.com/maxt3chno/status/2127841274908782941) · [Retour aux exemples](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 1, 2, 3, soleil : jeu de survie en 3D
@@ -4300,7 +4377,7 @@ Publier un nouveau prompt jelly-villa attribué à jared, avec l’auteur origin
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/fr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Voir les 411 exemples sur le site officiel →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/fr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Voir les 412 exemples sur le site officiel →</a></strong></p>
 <p><sub>Pour préserver la fluidité du rendu du README sur GitHub, seuls les 100 exemples les plus récents sont affichés ici.</sub></p>
 <br>
 </td></tr>

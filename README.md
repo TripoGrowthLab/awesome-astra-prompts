@@ -29,7 +29,7 @@
 
 Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine, Unity and the browser.
 
-**411 examples · 14 languages · 16 examples with source code**
+**412 examples · 14 languages · 16 examples with source code**
 
 ## Featured projects
 
@@ -55,7 +55,6 @@ Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine
 - [Procedural Hummingbird POV Film in Blender](#2125142421960815075) · GitHub
 - [DeLorean Time Machine 3D Model in Blender](#2126381294569292123) · GitHub
 - [Endless Retro-Futurist GT Boulevard](#2127463406248534267) · GitHub
-- [A Browser-Based 3D House You Can Walk Through](#2106737391948235164)
 - [Create a cinematic trailer for a fictional game](#2106824464092770455)
 - [3D Game: Collect 10 Star Fragments on a Small Island at Night](#2106944804756275690)
 - [Plush Spider — Material Studies No. 015](#2107127712871505976)
@@ -148,6 +147,7 @@ Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine
 - [Claude: Extinction Protocol — Cinematic 3D Browser Third-Person Shooter](#2127162049340055633)
 - [Cinematic Miniature City Diorama Pipeline](#2127472934650314814)
 - [Interactive Photorealistic Tornado Scene on the Kansas Plains](#2127534194242793591)
+- [Weathered scavenger robot model in Blender](#2127841006355874227)
 - [Red Light, Green Light: 3D Survival Game](#red-light-green-light)
 - [Golden Miner: 24-Level 3D Mining Game](#golden-miner)
 - [Jelly Villa](#jelly-villa)
@@ -247,26 +247,6 @@ Build an endless boulevard through a sunlit garden metropolis: a low retro-futur
 ```
 
 [View detail ↗](https://www.tripo3d.ai/3d-prompts/retro-futurist-endless-boulevard-scene) · [Original post](https://github.com/josazar/skill-endless-scene) · [Source code](https://github.com/josazar/skill-endless-scene) · [Back to examples](#all-prompts)
-
----
-
-<a id="2106737391948235164"></a>
-
-### A Browser-Based 3D House You Can Walk Through
-
-[けんすみ｜海外AI事例編集者](https://x.com/kensumi_ai) · 2026-10-04
-
-<a href="https://www.tripo3d.ai/3d-prompts/3d-house-browser-walkthrough"><img src="assets/previews/7832ff805e07d9d042bfa48b9d6befded51c8aa09f65c3685af345c95f2a378b.jpg" width="840" loading="lazy" alt="A Browser-Based 3D House You Can Walk Through"></a>
-
-Instructions for creating a 3D space that lets users walk through and explore a house in a single browser page.
-
-**Prompt**
-
-```text
-Create a 3D space that users can walk through and explore inside a house as a single browser page.
-```
-
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/3d-house-browser-walkthrough) · [Original post](https://x.com/kensumi_ai/status/2106737391948235164) · [Back to examples](#all-prompts)
 
 ---
 
@@ -4086,6 +4066,103 @@ GPT-6.2-Astra: Create a cinematic, photorealistic tornado touching down on the K
 
 ---
 
+<a id="2127841006355874227"></a>
+
+### Weathered scavenger robot model in Blender
+
+[Max](https://x.com/maxt3chno) · 2026-12-01
+
+<a href="https://www.tripo3d.ai/3d-prompts/weathered-scavenger-robot-blender-model"><img src="assets/previews/360dd3a92ed4b54bdfa18c912868d529b755c8de66d78138b2c5f728f4dc24f7.jpg" width="840" loading="lazy" alt="Weathered scavenger robot model in Blender"></a>
+
+Build a tracked scavenger robot from a reference image in Blender, with procedural worn materials, a cracked-mud setting and a looping animation. The prompt also requires local ground texture maps and specifies Eevee viewport and geometry constraints.
+
+**Prompt**
+
+```text
+Build the robot and scene from the attached image in Blender through the Blender MCP. The image is the ground truth for shapes, proportions, colours and wear. Where it shows nothing (back, far side), invent details in the same style. Work in small script steps and save the .blend as "FOLDER" as you go (create the folder if it doesn't exist). Take a viewport screenshot after each stage (blockout, details, materials, scene, animation), compare it with the image and fix what differs. No other verification passes.
+
+HARD RULES
+- Switch to Eevee and Rendered viewport first and stay there. Cycles only for one-off bakes, then straight back to Eevee.
+- All robot materials are procedural. Graffiti, smiley, radiation symbol and star are made inside Blender (curves/text or Python-generated images packed into the .blend). Download nothing.
+- The only external texture is the ground: E:\Textures\Robot\mud_cracked_dry_riverbed_002\ (list the folder for the exact diff / nor_gl / rough 2K filenames; nor and rough are Non-Color).
+- No camera, no render setup, no real volumetrics, no blue light.
+- Must run smoothly in Eevee on a mid-range PC: instance repeated parts (rivets, track links, wheels, spikes), stay under about 500k triangles, use one shared worn-metal node group, keep images at 2K or less.
+
+ROBOT (left/right are the robot's own)
+About 1 m tall, stubby and top-heavy: a scrappy, curious little scavenger, endearing rather than menacing. Rest pose: head cocked slightly and turned a little toward the can it is inspecting.
+- Tracks, about 0.8 m wide overall and 0.28 m high: two chunky units of thick blocky rusted links around three dished, bolted steel road wheels each, with a low chassis between them and two tow hooks at the front. Over the front of each track sits an angular bent-plate guard with faded yellow/black diagonal hazard stripes and conical steel spikes; more spikes on the outer track sides.
+- Torso, about 0.42 m wide and tall: an upright box, slightly narrower than the head, with riveted edges, panel seams and a small slotted vent at the bottom front.
+- Neck: a short dark column with a spring/bellows and two thin rods.
+- Head, about 0.50 x 0.30 x 0.34 m: a wide box with softened edges, riveted panels, a vertical seam between the eyes and a small bent brow plate with yellow paint remnants at the top front left corner. The right side face has two horizontal vent slots.
+- Eyes: two big round eyes fill most of the face height. Each has a thick dark bezel ring with screws, stepped inner rings and a domed glass lens. The right lens has heavy spider-web cracks, the left only a few. Behind the glass is a glowing core: hot yellow-white centre, orange ring, dark outer ring.
+- Antenna: a boxy radio module on the rear right corner of the head carries a thin rod antenna with coil springs at its base and a small red ball tip. A black corrugated hose loops from the module under the head.
+- Mohawk: a crest of cables along the head's centreline, front to back, about half the head's height, fanning up and back. Colours are red, maroon and mustard yellow with a few grey/black. Three or four worm-gear hose clamps bolted to the head roof bundle them at the base.
+- Arms: round shoulder hubs, exposed steel piston upper arms, hinged elbows, boxy red forearm casings with worn yellow bands, and segmented steel gripper fingers. Both hands hold an open tin can at chest height on the front left. The can is ribbed, and its lid is peeled up but still attached, with a pull-ring.
+- Gear: a leather strap with large conical spikes and studs runs diagonally across the chest from the left shoulder. A dirty olive-brown canvas satchel hangs at the right hip on a leather shoulder strap; it has a flap and two buckled straps. A second belt with a big rusty buckle crosses the lower torso.
+- Patches on the lower front torso, crudely sewn with thick visible stitches as real geometry: a cream canvas square with a black five-point star, a red/black tartan patch, and a denim patch with a yellow smiley button badge pinned to it.
+
+- Modelling: bevel every hard edge. Rivets, bolts, seams, clamps, buckles and stitches are real geometry. Add slight dents and bent plates so nothing is perfectly straight. Give the back the same density of detail (hatch, vents, cable runs from the mohawk into the head).
+
+MATERIALS (the priority: dense, gritty, layered, never flat)
+- Shared "worn painted metal" node group in object space, layered bottom to top:
+  1. Dark gunmetal steel.
+  2. Multi-tone rust (chocolate, red-brown, orange, pale ochre specks), fully rough, granular and pitted.
+  3. Faded brick-red paint with blotchy sun-bleached value shifts and a semi-gloss orange-peel surface.
+  4. Chipping that eats the paint: big ragged chips on edges and corners plus dense fine speckle and pale scratches everywhere, with hard chip edges and a small height step.
+  5. Rust streaks running down from rivets, seams and chips.
+  6. Dark grime in cavities and around rivets.
+  7. Ochre dust on upward faces and thick on the lower third, matching the ground.
+- A yellow variant of the same group covers the hazard stripes, forearm bands and brow. Stripes are procedural.
+- Masks: Eevee cannot read Pointiness or Bevel nodes, so bake curvature and AO once in Cycles to 1–2K masks per part group. Break them up with object-space noise in the shader so wear stays crisp at close range. Use no screen-space AO.
+- Final maps: bake them only for a part whose shader is too heavy for smooth playback, at close-up resolution, and keep the procedural original in the file.
+- Other materials, all equally worn and dusty:
+  - Scratched steel pistons with grime in the recesses.
+  - Dark cast metal for bezels and joints.
+  - Rust-caked track links with dust packed in the gaps.
+  - Cracked dark-brown leather with pale worn edges.
+  - Stained canvas with a visible weave.
+  - Tartan and denim with weave bump and frayed edges.
+  - Dull tin on the can, mostly overtaken by orange rust and darker inside.
+  - Dusty rubber cable insulation. If the cables deform, use UV or Generated coordinates so the textures do not swim.
+  - Eye glass with procedural cracks radiating from an impact point and a dusty film. Keep it opaque with faked depth, no refraction.
+- Decals: white hand-sprayed graffiti with wobbly strokes, soft edges and drips. Mix them into the paint layer below the chipping and rust so wear cuts through them, and project them from one side only.
+  - Circled-A anarchy sign on the head's right side face.
+  - Three-point crown outline on the face beside the left eye.
+  - Skull with X eyes and dripping teeth on the upper chest.
+  - Faded yellow radiation trefoil printed on the satchel flap.
+  - Smiley: a scratched yellow enamel badge with a black face.
+
+SCENE
+- Ground: a disc of 8–10 m radius with the cracked-mud texture, scaled so crack cells are roughly 10–20 cm.
+- Tiling: blend two or three samples at different scales and offsets through large noise masks, and add large-scale colour and roughness variation. If you rotate a sample, rotate its normal XY to match.
+- Haze: toward the rim, fade the ground into the haze colour as emission so no edge is visible. The world is the same dark brown-amber, slightly brighter and warmer at the horizon and darker above. Drive both from one shared colour.
+- Grounding: add a soft fake contact-shadow gradient under the robot in the ground shader, and a little dust banked against the tracks.
+- Pebbles: a few small ones near the robot, in the ground's colours.
+- Light: a dim warm key from the robot's front right, a soft warm amber rim from behind, a low warm ambient, and a weak orange point light at each eye with no shadows.
+- Dust: 200–400 tiny opaque warm specks instanced with Geometry Nodes around the robot.
+
+ANIMATION (seamless loop, frames 1–240 at 24 fps)
+Build every motion from sines with whole-number cycles per loop, or from cyclic keyframes.
+- Head, with everything mounted on it, turns about ±7° with about ±2° of tilt, slowly, pivoting at the neck.
+- Eyes: emission flickers irregularly within about 85–100%. Add two blinks, one of them a double-blink, as a fast dim to about 5% and back over 4–5 frames. The eye lights follow.
+- Mohawk sways a few degrees at the tips, with per-clump phase offsets and a slight lag behind the head. No physics simulation.
+- Dust specks drift on small closed paths with random phase.
+
+VIEWPORT STABILITY
+Use nothing that needs temporal accumulation to converge.
+- Ray-traced and screen-space reflections off. Reflections come from the world only.
+- Jittered/soft shadows off. Only the key and rim lights cast shadows, at high shadow resolution.
+- No dithered or hashed alpha anywhere. Fades are colour mixes and dust is opaque.
+- No depth of field, motion blur, volumetrics or compositor.
+
+FINISH
+Leave the viewport in Rendered mode with overlays off and take one viewport screenshot from a front three-quarter view like the image. Report briefly what was built and anything that deviates from the image.
+```
+
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/weathered-scavenger-robot-blender-model) · [Original post](https://x.com/maxt3chno/status/2127841274908782941) · [Back to examples](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Red Light, Green Light: 3D Survival Game
@@ -4301,7 +4378,7 @@ Publish a new jelly-villa prompt credited to jared, with the original author in 
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Explore all 411 examples →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Explore all 412 examples →</a></strong></p>
 <p><sub>To keep GitHub README rendering smooth, only the latest 100 examples are shown here.</sub></p>
 <br>
 </td></tr>

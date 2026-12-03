@@ -28,7 +28,7 @@
 **Khởi đầu cho trò chơi, cảnh 3D hoặc thế giới tương tác tiếp theo của bạn.**
 
 
-**411 · Prompt Astra mới nhất**
+**412 · Prompt Astra mới nhất**
 
 ## Dự án nổi bật
 
@@ -54,7 +54,6 @@
 - [Phim POV chim ruồi dựng quy trình trong Blender](#2125142421960815075) · GitHub
 - [Mô hình cỗ máy thời gian DeLorean trong Blender](#2126381294569292123) · GitHub
 - [Đại lộ GT viễn tưởng cổ điển bất tận](#2127463406248534267) · GitHub
-- [Không gian 3D ngôi nhà có thể tham quan bằng trình duyệt](#2106737391948235164)
 - [Tạo trailer điện ảnh cho một trò chơi hư cấu](#2106824464092770455)
 - [Game 3D thu thập 10 mảnh sao trên đảo nhỏ về đêm](#2106944804756275690)
 - [Nhện bông — Nghiên cứu vật liệu số 015](#2107127712871505976)
@@ -147,6 +146,7 @@
 - [Claude: Extinction Protocol — Game bắn súng góc nhìn thứ ba 3D, đậm chất điện ảnh trên trình duyệt](#2127162049340055633)
 - [Quy trình tạo diorama thành phố thu nhỏ mang phong cách điện ảnh](#2127472934650314814)
 - [Cảnh lốc xoáy chân thực tương tác trên đồng bằng Kansas](#2127534194242793591)
+- [Mô hình robot nhặt phế liệu cũ kỹ trong Blender](#2127841006355874227)
 - [Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D](#red-light-green-light)
 - [Golden Miner: Game khai thác vàng 3D 24 cấp độ](#golden-miner)
 - [Biệt thự Thạch rau câu](#jelly-villa)
@@ -246,26 +246,6 @@ Tạo một đại lộ bất tận xuyên qua đô thị vườn ngập nắng:
 ```
 
 [Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/retro-futurist-endless-boulevard-scene) · [Bài đăng gốc](https://github.com/josazar/skill-endless-scene) · [Mã nguồn](https://github.com/josazar/skill-endless-scene) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2106737391948235164"></a>
-
-### Không gian 3D ngôi nhà có thể tham quan bằng trình duyệt
-
-[けんすみ｜海外AI事例編集者](https://x.com/kensumi_ai) · 2026-10-04
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/3d-house-browser-walkthrough"><img src="../assets/previews/7832ff805e07d9d042bfa48b9d6befded51c8aa09f65c3685af345c95f2a378b.jpg" width="840" loading="lazy" alt="Không gian 3D ngôi nhà có thể tham quan bằng trình duyệt"></a>
-
-Hướng dẫn tạo không gian 3D để đi lại và tham quan bên trong ngôi nhà, mở dưới dạng một trang duy nhất trên trình duyệt.
-
-**Prompt**
-
-```text
-Hãy tạo một không gian 3D để đi lại và tham quan bên trong ngôi nhà, mở dưới dạng một trang duy nhất trên trình duyệt.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/3d-house-browser-walkthrough) · [Bài đăng gốc](https://x.com/kensumi_ai/status/2106737391948235164) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
@@ -4095,6 +4075,103 @@ GPT-6.2-Astra: Tạo một cảnh lốc xoáy chạm đất trên đồng bằng
 
 ---
 
+<a id="2127841006355874227"></a>
+
+### Mô hình robot nhặt phế liệu cũ kỹ trong Blender
+
+[Max](https://x.com/maxt3chno) · 2026-12-01
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/weathered-scavenger-robot-blender-model"><img src="../assets/previews/360dd3a92ed4b54bdfa18c912868d529b755c8de66d78138b2c5f728f4dc24f7.jpg" width="840" loading="lazy" alt="Mô hình robot nhặt phế liệu cũ kỹ trong Blender"></a>
+
+Dựng một robot nhặt phế liệu di chuyển bằng bánh xích trong Blender dựa trên hình ảnh tham chiếu, với vật liệu tạo theo quy trình mang vẻ ngoài mài mòn, bối cảnh bùn đất nứt nẻ và hoạt ảnh lặp. Prompt cũng yêu cầu các bản đồ kết cấu bề mặt cục bộ cho mặt đất, đồng thời nêu rõ các ràng buộc về khung nhìn Eevee và hình học.
+
+**Prompt**
+
+```text
+Dựng robot và bối cảnh từ hình ảnh đính kèm trong Blender thông qua Blender MCP. Hình ảnh là chuẩn tham chiếu cho hình dạng, tỷ lệ, màu sắc và mức độ hao mòn. Những phần không xuất hiện trong ảnh (mặt sau, phía xa) thì tự bổ sung chi tiết theo cùng phong cách. Làm việc theo các bước script nhỏ và lưu file .blend dưới tên "FOLDER" trong quá trình thực hiện (tạo thư mục nếu chưa tồn tại). Chụp ảnh màn hình viewport sau mỗi giai đoạn (blockout, chi tiết, vật liệu, bối cảnh, hoạt ảnh), so sánh với hình ảnh rồi sửa những điểm khác biệt. Không thực hiện thêm lượt kiểm tra nào khác.
+
+QUY TẮC BẮT BUỘC
+- Chuyển sang Eevee và viewport Rendered ngay từ đầu, sau đó luôn giữ ở chế độ này. Chỉ dùng Cycles cho các lần bake đơn lẻ, rồi chuyển thẳng lại Eevee.
+- Tất cả vật liệu của robot đều là vật liệu procedural. Graffiti, mặt cười, biểu tượng phóng xạ và ngôi sao phải được tạo bên trong Blender (bằng curve/text hoặc ảnh tạo bằng Python và đóng gói vào file .blend). Không tải xuống bất cứ thứ gì.
+- Kết cấu bên ngoài duy nhất là kết cấu mặt đất: E:\Textures\Robot\mud_cracked_dry_riverbed_002\ (liệt kê thư mục để lấy đúng tên file diff / nor_gl / rough 2K; nor và rough dùng Non-Color).
+- Không có camera, không thiết lập render, không volumetric thật, không dùng ánh sáng xanh dương.
+- Phải chạy mượt trong Eevee trên PC tầm trung: dùng instance cho các bộ phận lặp lại (đinh tán, mắt xích, bánh xe, gai), giữ dưới khoảng 500k tam giác, dùng một node group kim loại hao mòn dùng chung, giữ ảnh ở độ phân giải tối đa 2K.
+
+ROBOT (trái/phải được tính theo chính robot)
+Cao khoảng 1 m, thân ngắn và nặng phần trên: một robot nhặt phế liệu nhỏ bé, tò mò, vụng về nhưng đáng yêu hơn là đáng sợ. Tư thế nghỉ: đầu hơi nghiêng và xoay nhẹ về phía chiếc lon mà nó đang quan sát.
+- Bánh xích rộng tổng thể khoảng 0,8 m và cao 0,28 m: hai cụm chắc nịch gồm các mắt xích dày, dạng khối, phủ gỉ, chạy quanh ba bánh chịu tải bằng thép có lòng lõm và bắt bu-lông ở mỗi bên; giữa chúng là khung gầm thấp cùng hai móc kéo ở phía trước. Phía trước mỗi bánh xích có một tấm chắn góc cạnh, uốn cong, với các sọc cảnh báo chéo vàng/đen đã phai và các gai thép hình nón; mặt ngoài bánh xích có thêm nhiều gai.
+- Thân, rộng và cao khoảng 0,42 m: một khối hộp dựng đứng, hơi hẹp hơn đầu, với các cạnh có đinh tán, đường ghép tấm và một khe thông gió nhỏ dạng nan ở phần trước phía dưới.
+- Cổ: một cột ngắn màu tối với lò xo/ống xếp và hai thanh mảnh.
+- Đầu, khoảng 0,50 x 0,30 x 0,34 m: một khối hộp rộng, cạnh được làm mềm, các tấm có đinh tán, một đường ghép dọc giữa hai mắt và một tấm chân mày nhỏ bị uốn cong, còn sót sơn vàng, ở góc trước phía trên bên trái. Mặt bên phải có hai khe thông gió nằm ngang.
+- Mắt: hai mắt tròn lớn chiếm phần lớn chiều cao khuôn mặt. Mỗi mắt có một vòng viền tối dày gắn vít, các vòng trong dạng bậc và một thấu kính kính lồi. Thấu kính bên phải có mạng vết nứt hình mạng nhện dày đặc, bên trái chỉ có vài vết. Phía sau kính là lõi phát sáng: tâm vàng-trắng rực, vòng cam và vòng ngoài tối.
+- Ăng-ten: một mô-đun radio dạng hộp ở góc sau bên phải của đầu mang một cần ăng-ten mảnh, có lò xo cuộn ở chân và đầu bi đỏ nhỏ. Một ống cao su gân đen chạy vòng từ mô-đun xuống dưới đầu.
+- Mào tóc kiểu mohawk: một chùm cáp chạy dọc đường giữa đầu, từ trước ra sau, cao khoảng một nửa chiều cao đầu, xòe lên và ngả ra sau. Màu gồm đỏ, đỏ rượu vang và vàng mù tạt, xen vài sợi xám/đen. Ba hoặc bốn đai siết ống bánh vít được bắt bu-lông vào nóc đầu, bó các cáp lại ở chân.
+- Tay: bầu vai tròn, phần tay trên là piston thép lộ thiên, khuỷu tay có khớp, vỏ tay dưới dạng hộp màu đỏ với các dải vàng hao mòn và các ngón kẹp bằng thép phân đoạn. Hai tay cùng cầm một lon thiếc đã mở ở ngang ngực, phía trước bên trái. Lon có gân, nắp được bóc dựng lên nhưng vẫn còn dính, kèm vòng giật.
+- Trang bị: một dây đeo da có các gai hình nón lớn và đinh tán chạy chéo qua ngực từ vai trái. Một túi vải canvas màu ô liu nâu bẩn treo ở hông phải bằng dây đeo vai da; túi có nắp gập và hai dây khóa. Một đai thứ hai với khóa lớn phủ gỉ vắt ngang phần thân dưới.
+- Miếng vá ở phần trước phía dưới thân, được khâu thô bằng các mũi chỉ dày nhìn thấy rõ dưới dạng hình học thật: một miếng canvas màu kem hình vuông có ngôi sao năm cánh đen, một miếng vải tartan đỏ/đen và một miếng denim có huy hiệu nút mặt cười màu vàng ghim trên đó.
+
+- Dựng hình: bo cạnh mọi cạnh cứng. Đinh tán, bu-lông, đường ghép, đai siết, khóa và mũi khâu đều phải là hình học thật. Thêm các vết móp nhẹ và tấm kim loại bị uốn để không có gì hoàn toàn thẳng. Mặt sau phải có mật độ chi tiết tương đương (cửa thăm, khe thông gió, các đường cáp chạy từ mào vào đầu).
+
+VẬT LIỆU (ưu tiên: dày đặc, sần sùi, nhiều lớp, tuyệt đối không phẳng)
+- Node group "worn painted metal" dùng chung trong object space, xếp lớp từ dưới lên trên:
+  1. Thép gunmetal tối.
+  2. Gỉ nhiều tông (nâu sô-cô-la, nâu đỏ, cam, các đốm vàng đất nhạt), hoàn toàn rough, có hạt và rỗ bề mặt.
+  3. Sơn đỏ gạch phai với các biến thiên giá trị loang lổ do bạc màu dưới nắng và bề mặt bán bóng kiểu vỏ cam.
+  4. Lớp bong tróc ăn mòn lớp sơn: các mảng bong lớn, nham nhở ở cạnh và góc, cùng các đốm nhỏ dày đặc và vết xước nhạt ở khắp nơi, mép mảng bong sắc nét và có một bậc cao nhỏ.
+  5. Vệt gỉ chảy xuống từ đinh tán, đường ghép và mảng bong.
+  6. Bụi bẩn tối trong các hốc và quanh đinh tán.
+  7. Bụi vàng đất trên các bề mặt hướng lên và phủ dày ở một phần ba phía dưới, đồng nhất với mặt đất.
+- Một biến thể màu vàng của cùng node group phủ lên các sọc cảnh báo, dải trên tay dưới và tấm chân mày. Các sọc được tạo procedural.
+- Mask: Eevee không đọc được node Pointiness hoặc Bevel, vì vậy bake độ cong và AO một lần trong Cycles thành các mask 1–2K cho từng nhóm bộ phận. Phá tính đều của chúng bằng noise trong object space ở shader để lớp hao mòn vẫn sắc nét khi nhìn gần. Không dùng AO trong screen space.
+- Map cuối: chỉ bake cho bộ phận có shader quá nặng khiến phát lại không mượt, ở độ phân giải cận cảnh, và giữ bản procedural gốc trong file.
+- Các vật liệu khác, tất cả đều hao mòn và phủ bụi tương đương:
+  - Piston thép trầy xước với bụi bẩn trong các hốc.
+  - Kim loại đúc tối cho vòng viền và khớp nối.
+  - Mắt xích phủ đầy gỉ, bụi nén trong các khe.
+  - Da nâu đậm nứt nẻ với các mép bị mòn nhạt màu.
+  - Canvas ố bẩn, nhìn rõ sợi dệt.
+  - Tartan và denim có bump sợi dệt cùng các mép sờn.
+  - Thiếc xỉn trên lon, phần lớn bị gỉ cam lấn át và bên trong tối hơn.
+  - Lớp cách điện cao su của cáp phủ bụi. Nếu cáp biến dạng, dùng tọa độ UV hoặc Generated để kết cấu không bị trôi.
+  - Kính mắt có các vết nứt procedural tỏa ra từ điểm va đập và một lớp màng bụi. Giữ kính đục với chiều sâu giả, không dùng khúc xạ.
+- Decal: graffiti trắng phun bằng tay với nét nguệch ngoạc, mép mềm và vệt chảy. Trộn chúng vào lớp sơn bên dưới lớp bong tróc và gỉ để sự hao mòn cắt xuyên qua, đồng thời chỉ chiếu từ một phía.
+  - Biểu tượng vô chính phủ chữ A khoanh tròn trên mặt bên phải của đầu.
+  - Đường viền vương miện ba chóp trên khuôn mặt, cạnh mắt trái.
+  - Hộp sọ với mắt chữ X và răng chảy nhỏ giọt trên phần ngực phía trên.
+  - Biểu tượng cỏ ba lá phóng xạ màu vàng phai in trên nắp túi.
+  - Mặt cười: huy hiệu men vàng trầy xước với khuôn mặt đen.
+
+SCENE
+- Mặt đất: một đĩa bán kính 8–10 m với kết cấu bùn nứt, được scale để các ô nứt rộng khoảng 10–20 cm.
+- Tiling: trộn hai hoặc ba mẫu ở các tỷ lệ và độ lệch khác nhau thông qua các mask noise lớn, đồng thời thêm biến thiên màu sắc và độ roughness quy mô lớn. Nếu xoay một mẫu, hãy xoay cả normal XY tương ứng.
+- Sương mờ: về phía rìa, làm mặt đất hòa dần vào màu sương bằng emission để không nhìn thấy mép. World dùng cùng màu nâu hổ phách tối, hơi sáng và ấm hơn ở đường chân trời, tối hơn ở phía trên. Điều khiển cả hai bằng một màu dùng chung.
+- Tiếp đất: thêm gradient bóng tiếp xúc giả, mềm dưới robot trong shader mặt đất, cùng một ít bụi dồn sát vào bánh xích.
+- Sỏi: thêm vài viên nhỏ gần robot, dùng các màu của mặt đất.
+- Ánh sáng: key light ấm, mờ từ phía trước bên phải robot; rim light hổ phách ấm, mềm từ phía sau; ambient ấm ở mức thấp; và một point light cam yếu ở mỗi mắt, không đổ bóng.
+- Bụi: 200–400 đốm nhỏ, đục, màu ấm, được instance bằng Geometry Nodes quanh robot.
+
+HOẠT ẢNH (vòng lặp liền mạch, frame 1–240 ở 24 fps)
+Tạo mọi chuyển động bằng hàm sin có số chu kỳ nguyên trong mỗi vòng lặp, hoặc bằng keyframe tuần hoàn.
+- Đầu, cùng mọi thứ gắn trên đó, xoay khoảng ±7° với độ nghiêng khoảng ±2°, chậm rãi, lấy cổ làm trục xoay.
+- Mắt: emission nhấp nháy không đều trong khoảng 85–100%. Thêm hai lần chớp mắt, một lần là chớp kép, giảm nhanh xuống khoảng 5% rồi trở lại trong 4–5 frame. Đèn mắt chuyển động theo.
+- Mào tóc đung đưa vài độ ở các đầu mút, mỗi cụm có độ lệch pha riêng và trễ nhẹ so với đầu. Không mô phỏng vật lý.
+- Các đốm bụi trôi theo những quỹ đạo khép kín nhỏ với pha ngẫu nhiên.
+
+ĐỘ ỔN ĐỊNH CỦA VIEWPORT
+Không dùng bất cứ thứ gì cần tích lũy theo thời gian để hội tụ.
+- Tắt phản xạ ray-traced và screen-space. Phản xạ chỉ lấy từ world.
+- Tắt bóng mềm/jitter. Chỉ key light và rim light đổ bóng, ở độ phân giải bóng cao.
+- Không dùng alpha dạng dither hoặc hashed ở bất kỳ đâu. Các hiệu ứng chuyển mờ là phép trộn màu và bụi là vật liệu đục.
+- Không depth of field, motion blur, volumetric hoặc compositor.
+
+FINISH
+Để viewport ở chế độ Rendered, tắt overlays và chụp một ảnh màn hình viewport từ góc chính diện chếch ba phần tư giống hình ảnh. Báo cáo ngắn gọn những gì đã dựng và mọi điểm khác với hình ảnh.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/weathered-scavenger-robot-blender-model) · [Bài đăng gốc](https://x.com/maxt3chno/status/2127841274908782941) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D
@@ -4310,7 +4387,7 @@ Xuất bản prompt jelly-villa mới, ghi công jared, ghi tác giả gốc tro
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 411 ví dụ trên trang chính thức →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 412 ví dụ trên trang chính thức →</a></strong></p>
 <p><sub>Để README trên GitHub hiển thị mượt mà, chỉ 100 ví dụ mới nhất được trình bày tại đây.</sub></p>
 <br>
 </td></tr>

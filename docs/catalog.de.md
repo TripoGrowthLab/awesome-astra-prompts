@@ -28,7 +28,7 @@
 **Ideen für dein nächstes Spiel, deine nächste Szene oder interaktive Welt.**
 
 
-**411 · Neueste Astra-Prompts**
+**412 · Neueste Astra-Prompts**
 
 ## Ausgewählte Projekte
 
@@ -54,7 +54,6 @@
 - [Prozeduraler Kolibri-POV-Film in Blender](#2125142421960815075) · GitHub
 - [DeLorean-Zeitmaschine als 3D-Modell in Blender](#2126381294569292123) · GitHub
 - [Endloser Boulevard mit retrofuturistischem GT](#2127463406248534267) · GitHub
-- [Begehbare 3D-Umgebung eines Hauses im Browser](#2106737391948235164)
 - [Erstelle einen filmischen Trailer für ein fiktives Spiel](#2106824464092770455)
 - [3D-Spiel: Sammle 10 Sternensplitter auf einer nächtlichen Insel](#2106944804756275690)
 - [Plush Spider — Materialstudien Nr. 015](#2107127712871505976)
@@ -147,6 +146,7 @@
 - [Claude: Extinction Protocol – Cinematischer 3D-Third-Person-Shooter im Browser](#2127162049340055633)
 - [Cinematische Miniaturstadt: Diorama-Pipeline](#2127472934650314814)
 - [Interaktive fotorealistische Tornado-Szene in der Prärie von Kansas](#2127534194242793591)
+- [Verwittertes Plünderer-Robotermodell in Blender](#2127841006355874227)
 - [Rot, grünes Licht: 3D-Survival-Game](#red-light-green-light)
 - [Golden Miner: 3D-Bergbauspiel mit 24 Levels](#golden-miner)
 - [Jelly-Villa](#jelly-villa)
@@ -246,26 +246,6 @@ Erstelle einen endlosen Boulevard durch eine sonnenbeschienene Gartenmetropole: 
 ```
 
 [Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/retro-futurist-endless-boulevard-scene) · [Originalbeitrag](https://github.com/josazar/skill-endless-scene) · [Quellcode](https://github.com/josazar/skill-endless-scene) · [Zurück zu den Beispielen](#all-prompts)
-
----
-
-<a id="2106737391948235164"></a>
-
-### Begehbare 3D-Umgebung eines Hauses im Browser
-
-[けんすみ｜海外AI事例編集者](https://x.com/kensumi_ai) · 2026-10-04
-
-<a href="https://www.tripo3d.ai/de/3d-prompts/3d-house-browser-walkthrough"><img src="../assets/previews/7832ff805e07d9d042bfa48b9d6befded51c8aa09f65c3685af345c95f2a378b.jpg" width="840" loading="lazy" alt="Begehbare 3D-Umgebung eines Hauses im Browser"></a>
-
-Anleitung zum Erstellen einer 3D-Umgebung, in der man sich in einem Haus umsehen und bewegen kann – als einzelne Seite, die im Browser geöffnet wird.
-
-**Prompt**
-
-```text
-Erstellen Sie als einzelne, im Browser zu öffnende Seite eine 3D-Umgebung, in der man sich in einem Haus bewegen und umsehen kann.
-```
-
-[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/3d-house-browser-walkthrough) · [Originalbeitrag](https://x.com/kensumi_ai/status/2106737391948235164) · [Zurück zu den Beispielen](#all-prompts)
 
 ---
 
@@ -4085,6 +4065,103 @@ GPT-6.2-Astra: Erstelle in einer eigenständigen HTML-Datei eine filmische, foto
 
 ---
 
+<a id="2127841006355874227"></a>
+
+### Verwittertes Plünderer-Robotermodell in Blender
+
+[Max](https://x.com/maxt3chno) · 2026-12-01
+
+<a href="https://www.tripo3d.ai/de/3d-prompts/weathered-scavenger-robot-blender-model"><img src="../assets/previews/360dd3a92ed4b54bdfa18c912868d529b755c8de66d78138b2c5f728f4dc24f7.jpg" width="840" loading="lazy" alt="Verwittertes Plünderer-Robotermodell in Blender"></a>
+
+Erstelle in Blender anhand eines Referenzbilds einen Plünderer-Roboter mit Kettenantrieb, prozeduralen Abnutzungsmaterialien, einer Umgebung aus rissigem Schlamm und einer nahtlos wiederholbaren Animation. Der Prompt erfordert außerdem lokale Textur-Maps für den Boden und legt Bedingungen für die Eevee-Ansicht sowie die Geometrie fest.
+
+**Prompt**
+
+```text
+Erstelle Roboter und Szene anhand des angehängten Bildes in Blender über den Blender MCP. Das Bild ist die maßgebliche Referenz für Formen, Proportionen, Farben und Abnutzung. Wo nichts zu sehen ist (Rückseite, abgewandte Seite), ergänze Details im gleichen Stil. Arbeite in kleinen Skriptschritten und speichere die .blend-Datei währenddessen als "FOLDER" (erstelle den Ordner, falls er nicht existiert). Erstelle nach jeder Phase (Blockout, Details, Materialien, Szene, Animation) einen Viewport-Screenshot, vergleiche ihn mit dem Bild und korrigiere Abweichungen. Keine weiteren Prüfdurchläufe.
+
+HARTE REGELN
+- Wechsle zuerst zu Eevee und in den gerenderten Viewport und bleibe dort. Cycles nur für einmalige Bakes verwenden, danach direkt zurück zu Eevee.
+- Alle Robotermaterialien sind prozedural. Graffiti, Smiley, Strahlensymbol und Stern werden innerhalb von Blender erstellt (als Kurven/Text oder als per Python erzeugte und in die .blend-Datei gepackte Bilder). Nichts herunterladen.
+- Die einzige externe Textur ist der Boden: E:\Textures\Robot\mud_cracked_dry_riverbed_002\ (den Ordner auflisten, um die exakten Dateinamen für diff / nor_gl / rough in 2K zu ermitteln; nor und rough sind Non-Color).
+- Keine Kamera, kein Render-Setup, keine echten Volumetrics, kein blaues Licht.
+- Muss in Eevee auf einem PC der Mittelklasse flüssig laufen: wiederholte Teile instanzieren (Nieten, Kettenglieder, Räder, Spitzen), unter etwa 500.000 Dreiecken bleiben, eine gemeinsame Worn-Metal-Node-Gruppe verwenden und Bilder auf höchstens 2K beschränken.
+
+ROBOTER (links/rechts aus Sicht des Roboters)
+Etwa 1 m hoch, gedrungen und kopflastig: ein improvisierter, neugieriger kleiner Plünderer, eher liebenswert als bedrohlich. Ruhepose: Der Kopf ist leicht geneigt und ein wenig zu der Dose gedreht, die er untersucht.
+- Ketten, insgesamt etwa 0,8 m breit und 0,28 m hoch: zwei klobige Einheiten aus dicken, blockigen, verrosteten Kettengliedern, die jeweils um drei gewölbte, verschraubte Stahl-Laufräder laufen, mit einem niedrigen Chassis dazwischen und zwei Abschlepphaken vorn. Über der Vorderseite jeder Kette sitzt ein kantiger Schutz aus gebogenem Blech mit verblassten gelb-schwarzen diagonalen Warnstreifen und konischen Stahlspitzen; weitere Spitzen befinden sich an den Außenseiten der Ketten.
+- Rumpf, etwa 0,42 m breit und hoch: ein aufrecht stehender Kasten, etwas schmaler als der Kopf, mit vernieteten Kanten, Plattenfugen und einem kleinen geschlitzten Lüftungsschlitz unten an der Vorderseite.
+- Hals: eine kurze dunkle Säule mit Feder/Faltenbalg und zwei dünnen Stangen.
+- Kopf, etwa 0,50 × 0,30 × 0,34 m: ein breiter Kasten mit abgerundeten Kanten, vernieteten Platten, einer vertikalen Fuge zwischen den Augen und einer kleinen gebogenen Brauenplatte mit gelben Farbresten an der oberen vorderen linken Ecke. Die rechte Seitenfläche hat zwei horizontale Lüftungsschlitze.
+- Augen: Zwei große runde Augen nehmen den Großteil der Gesichtshöhe ein. Jedes hat einen dicken dunklen Einfassungsring mit Schrauben, abgestufte Innenringe und eine gewölbte Glaslinse. Die rechte Linse hat starke Spinnennetzrisse, die linke nur wenige. Hinter dem Glas sitzt ein leuchtender Kern: heißgelb-weiße Mitte, orangefarbener Ring, dunkler Außenring.
+- Antenne: Ein kantiges Funkmodul an der hinteren rechten Ecke des Kopfes trägt eine dünne Stabantenne mit Schraubenfedern am Ansatz und einer kleinen roten Kugelspitze. Ein schwarzer Wellschlauch führt vom Modul unter dem Kopf entlang.
+- Irokese: ein Kamm aus Kabeln entlang der Mittellinie des Kopfes, von vorn nach hinten, etwa halb so hoch wie der Kopf und nach oben und hinten aufgefächert. Die Farben sind Rot, Maroon und Senfgelb, ergänzt durch einige graue/schwarze Kabel. Drei oder vier mit dem Kopfdach verschraubte Schneckengetriebe-Schlauchschellen bündeln sie am Ansatz.
+- Arme: runde Schultergelenke, freiliegende obere Stahlkolben, angewinkelte Ellbogen, kantige rote Unterarmgehäuse mit abgenutzten gelben Bändern und segmentierte Stahlgreiffinger. Beide Hände halten vorn links auf Brusthöhe eine geöffnete Blechdose. Die Dose ist gerippt; ihr Deckel ist nach oben aufgeklappt, aber noch befestigt, und hat einen Aufreißring.
+- Ausrüstung: Ein Lederriemen mit großen konischen Spitzen und Nieten verläuft diagonal von der linken Schulter über die Brust. Eine schmutzige olivbraune Segeltuchtasche hängt an einem Lederschulterriemen an der rechten Hüfte; sie hat eine Klappe und zwei Riemen mit Schnallen. Ein zweiter Gürtel mit großer rostiger Schnalle verläuft über den unteren Rumpf.
+- Aufnäher am unteren vorderen Rumpf, grob mit dicken sichtbaren Stichen als echte Geometrie angenäht: ein cremefarbenes quadratisches Leinenstück mit schwarzem fünfzackigem Stern, ein rot-schwarz karierter Aufnäher und ein Jeansaufnäher mit einem daran befestigten gelben Smiley-Anstecker.
+
+- Modellierung: Jede harte Kante abschrägen. Nieten, Bolzen, Fugen, Schellen, Schnallen und Stiche als echte Geometrie anlegen. Leichte Dellen und verbogene Platten hinzufügen, damit nichts perfekt gerade ist. Die Rückseite mit derselben Detaildichte versehen (Luke, Lüftungsschlitze, Kabelverläufe vom Irokesen in den Kopf).
+
+MATERIALIEN (Priorität: dicht, körnig, geschichtet, niemals flach)
+- Gemeinsame Node-Gruppe „worn painted metal“ im Objektraum, von unten nach oben geschichtet:
+  1. Dunkler Gunmetal-Stahl.
+  2. Mehrfarbiger Rost (Schokolade, Rotbraun, Orange, blass-ockerfarbene Sprenkel), vollständig rau, körnig und narbig.
+  3. Verblasste ziegelrote Farbe mit fleckigen, sonnengebleichten Helligkeitsvariationen und halbglänzender Orangenhaut-Oberfläche.
+  4. Abplatzungen, die die Farbe auffressen: große ausgefranste Abplatzer an Kanten und Ecken sowie überall dichte feine Sprenkel und blasse Kratzer, mit harten Abplatzkanten und einem kleinen Höhensprung.
+  5. Rostspuren, die von Nieten, Fugen und Abplatzern nach unten laufen.
+  6. Dunkler Schmutz in Vertiefungen und um Nieten.
+  7. Ockerfarbener Staub auf nach oben gerichteten Flächen und dick auf dem unteren Drittel, passend zum Boden.
+- Eine gelbe Variante derselben Gruppe bedeckt die Warnstreifen, Unterarmbänder und die Braue. Die Streifen sind prozedural.
+- Masken: Eevee kann Pointiness- oder Bevel-Nodes nicht auswerten; daher Krümmung und AO einmalig in Cycles als 1–2K-Masken pro Teilegruppe backen. Im Shader mit Rauschen im Objektraum aufbrechen, damit die Abnutzung auch aus der Nähe scharf bleibt. Kein Screen-Space-AO verwenden.
+- Finale Maps: Nur für ein Teil backen, dessen Shader für flüssige Wiedergabe zu aufwendig ist, in Nahaufnahmeauflösung, und das prozedurale Original in der Datei behalten.
+- Weitere Materialien, alle gleichermaßen abgenutzt und staubig:
+  - Zerkratzte Stahlkolben mit Schmutz in den Vertiefungen.
+  - Dunkles Gussmetall für Einfassungen und Gelenke.
+  - Rostverkrustete Kettenglieder mit in den Zwischenräumen festgesetztem Staub.
+  - Rissiges dunkelbraunes Leder mit blassen abgenutzten Kanten.
+  - Fleckiges Segeltuch mit sichtbarer Webstruktur.
+  - Karostoff und Jeans mit Webstruktur-Bump und ausgefransten Kanten.
+  - Mattes Zinn an der Dose, größtenteils von orangem Rost überzogen und innen dunkler.
+  - Staubige Gummiisolierung der Kabel. Wenn sich die Kabel verformen, UV- oder Generated-Koordinaten verwenden, damit die Texturen nicht schwimmen.
+  - Augenglas mit prozeduralen Rissen, die von einem Einschlagspunkt ausgehen, und einem Staubfilm. Undurchsichtig halten, mit vorgetäuschter Tiefe, keine Brechung.
+- Decals: weißes, handgesprühtes Graffiti mit wackeligen Strichen, weichen Kanten und Tropfen. In die Farbschicht unterhalb von Abplatzungen und Rost mischen, damit die Abnutzung hindurch sichtbar wird, und nur von einer Seite projizieren.
+  - Anarchiezeichen im Kreis auf der rechten Seitenfläche des Kopfes.
+  - Umriss einer dreizackigen Krone im Gesicht neben dem linken Auge.
+  - Totenkopf mit X-Augen und tropfenden Zähnen auf der oberen Brust.
+  - Verblasstes gelbes Strahlendreieck auf der Taschenklappe.
+  - Smiley: ein zerkratzter gelber Emaille-Anstecker mit schwarzem Gesicht.
+
+SCENE
+- Boden: eine Scheibe mit 8–10 m Radius und der Textur für rissigen Schlamm, skaliert, sodass die Risszellen ungefähr 10–20 cm groß sind.
+- Kachelung: Zwei oder drei Samples mit unterschiedlichen Maßstäben und Versätzen über große Rauschmasken mischen und großmaßstäbliche Farb- und Rauheitsvariationen hinzufügen. Beim Drehen eines Samples dessen Normalen-XY entsprechend mitdrehen.
+- Dunst: Zum Rand hin den Boden als Emission in die Dunstfarbe überblenden, sodass keine Kante sichtbar ist. Die Welt ist im selben dunklen Braun-Amber gehalten, am Horizont etwas heller und wärmer und darüber dunkler. Beide über dieselbe gemeinsame Farbe steuern.
+- Bodenkontakt: Im Boden-Shader einen weichen, vorgetäuschten Kontaktschattenverlauf unter dem Roboter hinzufügen sowie etwas Staub, der sich an den Ketten sammelt.
+- Kiesel: Einige kleine Kiesel in der Nähe des Roboters, in den Farben des Bodens.
+- Licht: ein schwaches warmes Führungslicht von vorne rechts am Roboter, ein weiches warmes Amber-Randlicht von hinten, ein niedriges warmes Umgebungslicht und an jedem Auge ein schwaches oranges Punktlicht ohne Schatten.
+- Staub: 200–400 kleine, undurchsichtige warme Partikel, die mit Geometry Nodes um den Roboter instanziert werden.
+
+ANIMATION (nahtloser Loop, Frames 1–240 bei 24 fps)
+Jede Bewegung aus Sinusfunktionen mit ganzzahligen Zyklen pro Loop oder aus zyklischen Keyframes aufbauen.
+- Der Kopf mit allem, was daran befestigt ist, dreht sich langsam um etwa ±7° und neigt sich um etwa ±2°, mit Drehpunkt am Hals.
+- Augen: Die Emission flackert unregelmäßig innerhalb von etwa 85–100 %. Zwei Blinzelbewegungen hinzufügen, eine davon ein Doppelblinzeln, als schnelles Abdunkeln auf etwa 5 % und Zurückkehren über 4–5 Frames. Die Augenlichter folgen dabei.
+- Der Irokese schwingt an den Spitzen um einige Grad, mit Phasenversatz pro Bündel und leichter Verzögerung gegenüber dem Kopf. Keine Physiksimulation.
+- Die Staubpartikel treiben auf kleinen geschlossenen Bahnen mit zufälliger Phase.
+
+STABILITÄT DES VIEWPORTS
+Nichts verwenden, das zur Konvergenz eine zeitliche Akkumulation benötigt.
+- Raytracing- und Screen-Space-Reflexionen deaktivieren. Reflexionen kommen ausschließlich aus der Welt.
+- Jittered-/weiche Schatten deaktivieren. Nur Führungs- und Randlicht werfen Schatten, mit hoher Schattenauflösung.
+- Keine geditherten oder gehashten Alphawerte verwenden. Überblendungen sind Farbmischungen und der Staub ist undurchsichtig.
+- Keine Tiefenschärfe, Bewegungsunschärfe, Volumetrics oder Compositor.
+
+FINISH
+Lasse den Viewport im gerenderten Modus mit deaktivierten Overlays und erstelle einen Viewport-Screenshot aus einer frontalen Dreiviertelansicht wie im Bild. Berichte kurz, was erstellt wurde und was vom Bild abweicht.
+```
+
+[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/weathered-scavenger-robot-blender-model) · [Originalbeitrag](https://x.com/maxt3chno/status/2127841274908782941) · [Zurück zu den Beispielen](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Rot, grünes Licht: 3D-Survival-Game
@@ -4300,7 +4377,7 @@ Einen neuen Jelly-Villa-Prompt mit Credit für jared veröffentlichen, den urspr
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/de/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Alle 411 Beispiele auf der offiziellen Website ansehen →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/de/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Alle 412 Beispiele auf der offiziellen Website ansehen →</a></strong></p>
 <p><sub>Damit GitHub die README flüssig darstellen kann, zeigen wir hier nur die 100 neuesten Beispiele.</sub></p>
 <br>
 </td></tr>

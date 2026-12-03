@@ -28,7 +28,7 @@
 **Um ponto de partida para seu próximo jogo, cena ou mundo interativo.**
 
 
-**411 · Prompts mais recentes do Astra**
+**412 · Prompts mais recentes do Astra**
 
 ## Projetos em destaque
 
@@ -54,7 +54,6 @@
 - [Filme procedural em POV de beija-flor no Blender](#2125142421960815075) · GitHub
 - [Modelo 3D da Máquina do Tempo DeLorean no Blender](#2126381294569292123) · GitHub
 - [Boulevard GT retrofuturista infinito](#2127463406248534267) · GitHub
-- [Espaço 3D de uma casa para explorar a pé no navegador](#2106737391948235164)
 - [Crie um trailer cinematográfico para um jogo fictício](#2106824464092770455)
 - [Jogo 3D para coletar 10 fragmentos de estrelas em uma pequena ilha à noite](#2106944804756275690)
 - [Aranha de Pelúcia — Estudos de Materiais nº 015](#2107127712871505976)
@@ -147,6 +146,7 @@
 - [Claude: Protocolo da Extinção — Jogo de tiro cinematográfico 3D em terceira pessoa para navegador](#2127162049340055633)
 - [Pipeline cinematográfico para diorama de cidade em miniatura](#2127472934650314814)
 - [Cena interativa fotorrealista de um tornado nas planícies do Kansas](#2127534194242793591)
+- [Modelo de robô sucateiro desgastado no Blender](#2127841006355874227)
 - [Sinal vermelho, sinal verde: jogo de sobrevivência 3D](#red-light-green-light)
 - [Golden Miner: jogo de mineração 3D com 24 níveis](#golden-miner)
 - [Vila de Gelatina](#jelly-villa)
@@ -246,26 +246,6 @@ Crie um boulevard infinito atravessando uma metrópole-jardim ensolarada: um GT 
 ```
 
 [Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/retro-futurist-endless-boulevard-scene) · [Publicação original](https://github.com/josazar/skill-endless-scene) · [Código-fonte](https://github.com/josazar/skill-endless-scene) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2106737391948235164"></a>
-
-### Espaço 3D de uma casa para explorar a pé no navegador
-
-[けんすみ｜海外AI事例編集者](https://x.com/kensumi_ai) · 2026-10-04
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/3d-house-browser-walkthrough"><img src="../assets/previews/7832ff805e07d9d042bfa48b9d6befded51c8aa09f65c3685af345c95f2a378b.jpg" width="840" loading="lazy" alt="Espaço 3D de uma casa para explorar a pé no navegador"></a>
-
-Instrução para criar, em uma única página aberta no navegador, um espaço 3D de uma casa que possa ser explorado a pé.
-
-**Prompt**
-
-```text
-Crie, em uma única página aberta no navegador, um espaço 3D de uma casa que possa ser explorado a pé.
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/3d-house-browser-walkthrough) · [Publicação original](https://x.com/kensumi_ai/status/2106737391948235164) · [Voltar aos exemplos](#all-prompts)
 
 ---
 
@@ -4085,6 +4065,103 @@ GPT-6.2-Astra: crie um tornado cinematográfico e fotorrealista tocando o solo n
 
 ---
 
+<a id="2127841006355874227"></a>
+
+### Modelo de robô sucateiro desgastado no Blender
+
+[Max](https://x.com/maxt3chno) · 2026-12-01
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/weathered-scavenger-robot-blender-model"><img src="../assets/previews/360dd3a92ed4b54bdfa18c912868d529b755c8de66d78138b2c5f728f4dc24f7.jpg" width="840" loading="lazy" alt="Modelo de robô sucateiro desgastado no Blender"></a>
+
+Crie no Blender um robô sucateiro com esteiras a partir de uma imagem de referência, usando materiais procedurais com aparência desgastada, um cenário de lama rachada e uma animação em loop. O prompt também exige mapas de textura locais para o terreno e especifica restrições para a viewport do Eevee e para a geometria.
+
+**Prompt**
+
+```text
+Construa o robô e a cena a partir da imagem anexada no Blender usando o Blender MCP. A imagem é a referência definitiva para formas, proporções, cores e desgaste. Onde ela não mostrar nada (parte de trás, lado mais distante), invente detalhes no mesmo estilo. Trabalhe em pequenas etapas de script e salve o .blend como "FOLDER" à medida que avança (crie a pasta se ela não existir). Faça uma captura de tela do viewport após cada etapa (blockout, detalhes, materiais, cena, animação), compare-a com a imagem e corrija o que estiver diferente. Não faça outras etapas de verificação.
+
+REGRAS RÍGIDAS
+- Mude primeiro para Eevee e para o viewport no modo Renderizado e permaneça assim. Use Cycles apenas para bakes pontuais e volte direto para o Eevee em seguida.
+- Todos os materiais do robô são procedurais. O grafite, o smiley, o símbolo de radiação e a estrela devem ser criados dentro do Blender (com curvas/texto ou imagens geradas por Python e empacotadas no .blend). Não baixe nada.
+- A única textura externa é a do chão: E:\Textures\Robot\mud_cracked_dry_riverbed_002\ (liste a pasta para obter os nomes exatos dos arquivos diff / nor_gl / rough em 2K; nor e rough são Non-Color).
+- Sem câmera, sem configuração de renderização, sem volumetria real e sem luz azul.
+- Deve funcionar com fluidez no Eevee em um PC intermediário: use instâncias para as peças repetidas (rebites, elos das esteiras, rodas, espigões), mantenha-se abaixo de aproximadamente 500 mil triângulos, use um único node group compartilhado de metal desgastado e mantenha as imagens em 2K ou menos.
+
+ROBÔ (esquerda/direita são do próprio robô)
+Com cerca de 1 m de altura, atarracado e com o topo pesado: um pequeno catador improvisado e curioso, cativante em vez de ameaçador. Pose de repouso: cabeça levemente inclinada e virada um pouco na direção da lata que ele está examinando.
+- Esteiras, com cerca de 0,8 m de largura total e 0,28 m de altura: duas unidades robustas formadas por elos grossos e blocados, enferrujados, ao redor de três rodas de apoio de aço rebaixadas e aparafusadas em cada uma, com um chassi baixo entre elas e dois ganchos de reboque na frente. Sobre a parte frontal de cada esteira há uma proteção angular de chapa dobrada, com listras diagonais de advertência amarelas e pretas desbotadas e espigões cônicos de aço; há mais espigões nas laterais externas das esteiras.
+- Torso, com cerca de 0,42 m de largura e altura: uma caixa vertical, ligeiramente mais estreita que a cabeça, com bordas rebitadas, emendas de painéis e uma pequena abertura de ventilação com ranhuras na parte frontal inferior.
+- Pescoço: uma coluna escura curta com uma mola/fole e duas hastes finas.
+- Cabeça, com cerca de 0,50 x 0,30 x 0,34 m: uma caixa larga com bordas suavizadas, painéis rebitados, uma emenda vertical entre os olhos e uma pequena chapa de sobrancelha dobrada, com vestígios de tinta amarela no canto frontal superior esquerdo. A face lateral direita tem duas ranhuras de ventilação horizontais.
+- Olhos: dois olhos grandes e redondos ocupam a maior parte da altura do rosto. Cada um tem um aro grosso e escuro com parafusos, anéis internos escalonados e uma lente de vidro abaulada. A lente direita tem muitas rachaduras em teia de aranha; a esquerda tem apenas algumas. Atrás do vidro há um núcleo brilhante: centro branco-amarelado intenso, anel laranja e anel externo escuro.
+- Antena: um módulo de rádio quadrado no canto traseiro direito da cabeça sustenta uma haste fina de antena, com molas helicoidais na base e uma pequena ponta esférica vermelha. Uma mangueira corrugada preta faz uma curva do módulo até a parte inferior da cabeça.
+- Moicano: uma crista de cabos ao longo da linha central da cabeça, da frente para trás, com cerca de metade da altura da cabeça, abrindo-se para cima e para trás. As cores são vermelho, vinho e amarelo-mostarda, com alguns cabos cinza/pretos. Três ou quatro abraçadeiras de mangueira com engrenagem helicoidal, aparafusadas ao teto da cabeça, agrupam os cabos na base.
+- Braços: cubos de ombro redondos, braços superiores com pistões de aço expostos, cotovelos articulados, carcaças quadradas vermelhas nos antebraços com faixas amarelas desgastadas e dedos segmentados de pinça de aço. As duas mãos seguram uma lata aberta na altura do peito, à frente e à esquerda. A lata é canelada, e a tampa está aberta para cima, mas ainda presa, com uma argola de puxar.
+- Equipamento: uma tira de couro com grandes espigões cônicos e tachas atravessa o peito na diagonal, partindo do ombro esquerdo. Uma bolsa de lona verde-oliva amarronzada e suja pende do quadril direito, presa por uma alça de couro; ela tem uma aba e duas tiras com fivelas. Um segundo cinto com uma grande fivela enferrujada atravessa a parte inferior do torso.
+- Remendos na parte frontal inferior do torso, costurados de modo rudimentar com pontos grossos e bem visíveis, como geometria real: um quadrado de lona creme com uma estrela preta de cinco pontas, um remendo xadrez vermelho/preto e um remendo de jeans com um broche de botão amarelo sorridente preso nele.
+
+- Modelagem: aplique bevel em todas as bordas rígidas. Rebites, parafusos, emendas, abraçadeiras, fivelas e pontos de costura devem ser geometria real. Adicione pequenas amassaduras e chapas tortas para que nada fique perfeitamente reto. Dê à parte de trás a mesma densidade de detalhes (escotilha, aberturas de ventilação, trajetos de cabos do moicano para dentro da cabeça).
+
+MATERIAIS (a prioridade: densos, ásperos, em camadas, nunca planos)
+- Node group compartilhado de "metal pintado desgastado" em object space, em camadas de baixo para cima:
+  1. Aço gunmetal escuro.
+  2. Ferrugem em vários tons (chocolate, marrom-avermelhado, laranja e pontilhados de ocre claro), totalmente áspera, granulada e corroída.
+  3. Tinta vermelho-tijolo desbotada, com variações manchadas de valor causadas pelo sol e uma superfície semibrilhante com textura de casca de laranja.
+  4. Descascamento que corrói a tinta: lascas grandes e irregulares nas bordas e nos cantos, além de um pontilhado fino e denso e riscos claros por toda parte, com bordas rígidas nas lascas e um pequeno degrau de altura.
+  5. Escorridos de ferrugem descendo a partir de rebites, emendas e lascas.
+  6. Sujeira escura nas cavidades e ao redor dos rebites.
+  7. Poeira ocre nas faces voltadas para cima e em uma camada espessa no terço inferior, combinando com o chão.
+- Uma variante amarela do mesmo grupo cobre as listras de advertência, as faixas dos antebraços e a sobrancelha. As listras são procedurais.
+- Máscaras: o Eevee não consegue ler os nodes Pointiness ou Bevel, portanto faça bake de curvatura e AO uma vez no Cycles, criando máscaras de 1–2K para cada grupo de peças. Quebre-as com ruído em object space no shader para que o desgaste permaneça nítido em close. Não use AO em screen space.
+- Mapas finais: faça bake apenas para uma peça cujo shader seja pesado demais para uma reprodução fluida, na resolução de close-up, e mantenha o original procedural no arquivo.
+- Outros materiais, todos igualmente desgastados e empoeirados:
+  - Pistões de aço riscados, com sujeira nas reentrâncias.
+  - Metal fundido escuro nos aros e nas articulações.
+  - Elos das esteiras cobertos de ferrugem, com poeira compactada nas frestas.
+  - Couro marrom-escuro rachado, com bordas claras desgastadas.
+  - Lona manchada com trama visível.
+  - Xadrez e jeans com bump da trama e bordas desfiadas.
+  - Lata opaca, em grande parte tomada por ferrugem laranja, mais escura por dentro.
+  - Isolamento emborrachado empoeirado dos cabos. Se os cabos se deformarem, use coordenadas UV ou Generated para que as texturas não escorreguem.
+  - Vidro dos olhos com rachaduras procedurais irradiando a partir de um ponto de impacto e uma película de poeira. Mantenha-o opaco, com profundidade simulada, sem refração.
+- Decalques: grafite branco aplicado à mão, com traços trêmulos, bordas suaves e escorridos. Misture-os à camada de tinta abaixo do descascamento e da ferrugem para que o desgaste atravesse o grafite, e projete-os de apenas um lado.
+  - Símbolo anarquista A circulado na face lateral direita da cabeça.
+  - Contorno de uma coroa de três pontas no rosto, ao lado do olho esquerdo.
+  - Caveira com olhos em X e dentes escorrendo na parte superior do peito.
+  - Trifólio de radiação amarelo desbotado, impresso na aba da bolsa.
+  - Smiley: um broche de esmalte amarelo riscado, com um rosto preto.
+
+SCENE
+- Chão: um disco com raio de 8–10 m, usando a textura de lama rachada, escalada para que as células das rachaduras tenham aproximadamente 10–20 cm.
+- Mapeamento repetido: misture duas ou três amostras em diferentes escalas e deslocamentos usando máscaras de ruído em grande escala, e adicione variações de cor e aspereza em escala ampla. Se girar uma amostra, gire o XY da normal para acompanhá-la.
+- Névoa: em direção à borda, faça o chão desaparecer gradualmente na cor da névoa como emissão, para que nenhuma borda fique visível. O mundo tem o mesmo marrom-âmbar escuro, ligeiramente mais claro e quente no horizonte e mais escuro acima. Controle ambos com uma única cor compartilhada.
+- Integração com o chão: adicione um gradiente suave de sombra de contato falsa sob o robô no shader do chão e um pouco de poeira acumulada junto às esteiras.
+- Pedrinhas: algumas pequenas perto do robô, nas cores do chão.
+- Luz: uma luz principal quente e fraca vinda da frente direita do robô, uma contraluz âmbar quente e suave vinda de trás, uma luz ambiente quente e baixa e uma luz pontual laranja fraca em cada olho, sem sombras.
+- Poeira: 200–400 pequenos pontos opacos e quentes instanciados com Geometry Nodes ao redor do robô.
+
+ANIMAÇÃO (loop contínuo, frames 1–240 a 24 fps)
+Crie todo movimento usando senos com ciclos inteiros por loop ou keyframes cíclicos.
+- A cabeça, com tudo que estiver montado nela, gira cerca de ±7°, com aproximadamente ±2° de inclinação, lentamente, pivotando no pescoço.
+- Olhos: a emissão pisca de modo irregular entre aproximadamente 85–100%. Adicione duas piscadas, sendo uma delas dupla, escurecendo rapidamente até cerca de 5% e voltando ao longo de 4–5 frames. As luzes dos olhos acompanham o movimento.
+- O moicano balança alguns graus nas pontas, com defasagens de fase entre os grupos e um pequeno atraso em relação à cabeça. Sem simulação de física.
+- Os pontos de poeira flutuam em pequenos trajetos fechados, com fase aleatória.
+
+ESTABILIDADE DO VIEWPORT
+Não use nada que precise de acúmulo temporal para convergir.
+- Desative reflexos ray-traced e em screen space. Os reflexos devem vir apenas do mundo.
+- Desative sombras com jitter/suavizadas. Apenas as luzes principal e de recorte projetam sombras, em alta resolução de sombras.
+- Não use alpha ditherizado ou hashed em nenhum lugar. Os fades são misturas de cores e a poeira é opaca.
+- Sem profundidade de campo, motion blur, volumetria ou compositor.
+
+FINISH
+Deixe o viewport no modo Renderizado, com os overlays desativados, e faça uma captura de tela do viewport em uma vista frontal de três quartos, como na imagem. Relate brevemente o que foi construído e qualquer coisa que esteja diferente da imagem.
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/weathered-scavenger-robot-blender-model) · [Publicação original](https://x.com/maxt3chno/status/2127841274908782941) · [Voltar aos exemplos](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Sinal vermelho, sinal verde: jogo de sobrevivência 3D
@@ -4300,7 +4377,7 @@ Publique um novo prompt de jelly-villa creditado a jared, com o autor original e
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/pt/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver todos os 411 exemplos no site oficial →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/pt/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver todos os 412 exemplos no site oficial →</a></strong></p>
 <p><sub>Para manter a renderização do README do GitHub fluida, mostramos aqui apenas os 100 exemplos mais recentes.</sub></p>
 <br>
 </td></tr>
