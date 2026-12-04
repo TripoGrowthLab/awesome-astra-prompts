@@ -28,7 +28,7 @@
 **Un punto de partida para tu próximo juego, escena o mundo interactivo.**
 
 
-**412 · Últimos prompts de Astra**
+**414 · Últimos prompts de Astra**
 
 ## Proyectos destacados
 
@@ -54,8 +54,6 @@
 - [Película procedural en primera persona de un colibrí en Blender](#2125142421960815075) · GitHub
 - [Modelo 3D de la máquina del tiempo DeLorean en Blender](#2126381294569292123) · GitHub
 - [Boulevard GT retrofuturista infinito](#2127463406248534267) · GitHub
-- [Crea un tráiler cinematográfico para un juego ficticio](#2106824464092770455)
-- [Juego 3D para reunir 10 fragmentos de estrellas en una pequeña isla nocturna](#2106944804756275690)
 - [Araña de peluche — Estudios de materiales n.º 015](#2107127712871505976)
 - [Banana Jelly](#2107186979502776590)
 - [Enciclopedia interactiva de fauna Wild Atlas](#2107479802152472717)
@@ -147,6 +145,8 @@
 - [Flujo de trabajo cinematográfico para un diorama de ciudad en miniatura](#2127472934650314814)
 - [Escena interactiva fotorrealista de un tornado en las llanuras de Kansas](#2127534194242793591)
 - [Modelo de robot recolector desgastado en Blender](#2127841006355874227)
+- [Animación procedural de una aeronave ártica](#2128096000816689214)
+- [Escena 3D de Blender: el distrito de Dōtonbori, Osaka, en una noche lluviosa y fotorrealista](#2128466784365735960)
 - [Luz roja, luz verde: juego de supervivencia 3D](#red-light-green-light)
 - [Golden Miner: juego de minería 3D de 24 niveles](#golden-miner)
 - [Villa de gelatina](#jelly-villa)
@@ -246,106 +246,6 @@ Crea un boulevard infinito que atraviese una metrópolis ajardinada bañada por 
 ```
 
 [Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/retro-futurist-endless-boulevard-scene) · [Publicación original](https://github.com/josazar/skill-endless-scene) · [Código fuente](https://github.com/josazar/skill-endless-scene) · [Volver a los ejemplos](#all-prompts)
-
----
-
-<a id="2106824464092770455"></a>
-
-### Crea un tráiler cinematográfico para un juego ficticio
-
-[Paruchh](https://x.com/theparuchh) · 2026-10-04
-
-<a href="https://www.tripo3d.ai/es/3d-prompts/procedural-game-trailer-blender-animation"><img src="../assets/previews/9bf4e6da4a2aea738b61431a28bddccd01b9453d6ea43fdf077391d50aac5753.jpg" width="840" loading="lazy" alt="Crea un tráiler cinematográfico para un juego ficticio"></a>
-
-Un prompt completo, con comentarios del autor, para un tráiler cinematográfico de un juego ficticio de 35–40 segundos. Solicita un mundo 3D generado proceduralmente, animación de criaturas o personajes, iluminación atmosférica, audio sintetizado, ritmo estructurado en un storyboard, revisión de calidad y entregables reproducibles con Blender/Python. La publicación principal indica que GPT-6 Astra creó el tráiler mostrado a partir de este prompt.
-
-**Prompt**
-
-```text
-Crea un tráiler cinematográfico para un juego ficticio de 35–40 segundos, con la calidad de producción de una presentación en The Game Awards
-
-REGLA PRINCIPAL
-Todo lo que el espectador vea y escuche debe crearse mediante código: geometría, materiales, animación, iluminación, partículas, títulos, música y sonido
-No utilices modelos, texturas, HDRI, imágenes, vídeos, audio ni fuentes de logotipos prediseñados de Internet
-Se permiten las fuentes del sistema
-
-TOOLS
-
-- Blender (sin interfaz, Python/bpy): generación procedural mediante Geometry Nodes y nodos de sombreadores; animación mediante fotogramas clave y drivers
-- Renderizado: EEVEE Next (bloom, volumetría, desenfoque de movimiento y profundidad de campo); usa Cycles solo para 1–2 planos principales si el tiempo lo permite
-- Audio: síntesis en Python (numpy/scipy) o SuperCollider para la música, la ambientación, los impactos, los whooshes, el retumbo y un BRAAAM profundo en el clímax
-- Montaje: ffmpeg para la edición, la gradación de color, el grano, el letterboxing 2.39:1 y la mezcla de audio
-
-PASO 1: CONCEPTO
-Inventa un juego: su título, ambientación, conflicto y un elemento visual memorable, como un mundo con montañas flotantes o una criatura gigantesca bajo las nubes
-Escríbelo en CONCEPT.md
-
-PASO 2: STORYBOARD
-Planifica entre 8 y 12 planos con códigos de tiempo en STORYBOARD.md
-Para cada plano, describe qué aparece en el encuadre, el movimiento de cámara (travelling, grúa, órbita, recorrido FPV, acercamiento lento), la distancia focal, la iluminación y el sonido
-Estructura:
-
-- 0–8 s: calma y atmósfera, amanecer, planos generales lentos
-- 8–20 s: ritmo creciente, transición del día a la noche (cielo y sombras en time-lapse), primeros indicios de una amenaza
-- 20–32 s: clímax, cortes rápidos al ritmo de la música, escala épica, partículas, destellos de luz, una criatura o un acontecimiento
-- 32–35 s: impacto, pantalla negra, logotipo animado del juego
-- 35–40 s: «Próximamente, en 2027» y un sonido final sutil
-
-PASO 3: MUNDO Y ANIMACIÓN EN BLENDER
-
-- Terreno procedural (ruido + erosión), vegetación o ruinas procedurales mediante instanciación, agua o nubes volumétricas
-- Al menos una animación compleja de personaje o criatura: un rig de huesos creado mediante código, caminar o batir de alas de forma procedural, animación secundaria (cola, tela y partículas de polvo)
-- Cielo dinámico: cielo de Nishita o un sombreador personalizado, sol desplazándose en un arco y estrellas durante la noche
-- Atmósfera: niebla, rayos crepusculares, polvo en los haces de luz y partículas (chispas, ceniza y hojas)
-- Cámara: curvas de Bézier suaves, suavizado de animación, sutil movimiento de cámara en mano impulsado por ruido en los planos dinámicos; no utilices movimientos lineales
-- Logotipo: texto 3D o emblema procedural, con una animación de ensamblaje y un sombreador emisivo
-
-PASO 4: AUDIO
-Sincroniza la música con el montaje: el tempo y los impactos deben coincidir con los códigos de tiempo de los cortes
-Capas: pad ambiental, bajos pulsantes, percusión durante el clímax y diseño de sonido para acontecimientos específicos en pantalla
-Mezcla final: estéreo, normalizada a -14 LUFS
-
-PASO 5: CONTROL DE CALIDAD
-
-- Primero, renderiza una previsualización a baja resolución de cada plano y 3 fotogramas fijos por plano; inspecciónalos tú mismo y evalúa con honestidad la composición, la iluminación, la legibilidad y si el resultado parece una producción de alto presupuesto; vuelve a trabajar los planos más débiles
-- Solo después realiza el render final
-
-DELIVERABLES
-
-- trailer.mp4: 1920×1080, 24 fps, H.264, AAC
-- Carpeta de origen: archivo .blend, todos los scripts de generación, el script de audio y el script de montaje
-- https://t.co/vviyxTr1Yi / build.ps1: un comando que reconstruya todo desde cero
-- README.md: concepto, storyboard, descripción de las técnicas y tiempo de renderizado
-
-CRITERIO DE ÉXITO
-Alguien que lo vea sin ningún contexto debe creer que es un tráiler real de un juego y no una demostración técnica
-Prioridad: la atmósfera, la iluminación y el ritmo importan más que la cantidad de objetos
-
-Elige tú las tecnologías dentro de estas restricciones
-Trabaja de forma autónoma hasta que el resultado final esté listo
-```
-
-[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/procedural-game-trailer-blender-animation) · [Publicación original](https://x.com/theparuchh/status/2106825162209497583) · [Volver a los ejemplos](#all-prompts)
-
----
-
-<a id="2106944804756275690"></a>
-
-### Juego 3D para reunir 10 fragmentos de estrellas en una pequeña isla nocturna
-
-[けんすみ｜海外AI事例編集者](https://x.com/kensumi_ai) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/es/3d-prompts/night-island-star-collecting-3d-game"><img src="../assets/previews/e5832410399df5ceabb2b7feb01c0250a3c8b328ccb83df0a8b153b87dad0a63.jpg" width="840" loading="lazy" alt="Juego 3D para reunir 10 fragmentos de estrellas en una pequeña isla nocturna"></a>
-
-Prompt para crear un juego 3D para navegador en el que recorres una pequeña isla de noche y reúnes 10 fragmentos de estrellas, indicando explícitamente que el autor de la publicación dio las instrucciones a GPT-6 Astra.
-
-**Prompt**
-
-```text
-Crea un juego 3D en una sola página, jugable en el navegador, en el que recorras una pequeña isla de noche y reúnas 10 fragmentos de estrellas.
-```
-
-[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/night-island-star-collecting-3d-game) · [Publicación original](https://x.com/kensumi_ai/status/2106944821818720302) · [Volver a los ejemplos](#all-prompts)
 
 ---
 
@@ -4162,6 +4062,46 @@ Deja el viewport en modo Rendered, con las superposiciones desactivadas, y haz u
 
 ---
 
+<a id="2128096000816689214"></a>
+
+### Animación procedural de una aeronave ártica
+
+[teddyaisi](https://x.com/teddyaisi) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/es/3d-prompts/arctic-airship-procedural-animation"><img src="../assets/previews/c6b031414c5c4a9a277b75e176186e1e9566c89d74f60017f09121d244eb72c6.jpg" width="840" loading="lazy" alt="Animación procedural de una aeronave ártica"></a>
+
+Crea una animación procedural de 25 segundos en la que una aeronave ártica atraviesa un arco de cañón de basalto helado bajo un crepúsculo iluminado por auroras, sin modelos ni texturas externas. El creador enlazado la identifica como el prompt compartido para comparar modelos.
+
+**Prompt**
+
+```text
+crea una escena ártica de una aeronave volando durante 25 segundos, completamente procedural, a través de un arco de cañón de basalto helado bajo un crepúsculo con auroras, sin modelos ni texturas externas.
+```
+
+[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/arctic-airship-procedural-animation) · [Publicación original](https://x.com/teddyaisi/status/2128067494682468459) · [Volver a los ejemplos](#all-prompts)
+
+---
+
+<a id="2128466784365735960"></a>
+
+### Escena 3D de Blender: el distrito de Dōtonbori, Osaka, en una noche lluviosa y fotorrealista
+
+[MizuGame｜無駄にガチなAI使い](https://x.com/mizugame_22) · 2026-12-03
+
+<a href="https://www.tripo3d.ai/es/3d-prompts/rainy-dotonbori-neon-blender-scene"><img src="../assets/previews/fc72eb6f9ac631666a10fb50aef8cd678b9aa7110f765d6d36c28c2f05d5a8a5.jpg" width="840" loading="lazy" alt="Escena 3D de Blender: el distrito de Dōtonbori, Osaka, en una noche lluviosa y fotorrealista"></a>
+
+Un prompt para crear en Blender una escena de Dōtonbori, Osaka, en una noche lluviosa, con los neones reflejados en la superficie del río y un nivel de realismo que la hace parecer una fotografía. La publicación explica que se utilizó la misma línea en tres modelos, incluido GPT-6.2 Astra, para crear y renderizar escenas desde distintos puntos de vista.
+
+**Prompt**
+
+```text
+«Una noche lluviosa en Dōtonbori, Osaka, con los neones reflejados en la superficie del río, con un nivel de realismo que la haga parecer una fotografía.»
+```
+
+[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/rainy-dotonbori-neon-blender-scene) · [Publicación original](https://x.com/mizugame_22/status/2128466784365735960) · [Volver a los ejemplos](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Luz roja, luz verde: juego de supervivencia 3D
@@ -4377,7 +4317,7 @@ Publica un prompt nuevo de jelly-villa acreditado a jared, con el autor original
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/es/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver los 412 ejemplos en el sitio oficial →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/es/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver los 414 ejemplos en el sitio oficial →</a></strong></p>
 <p><sub>Para que el README de GitHub se renderice con fluidez, aquí solo se muestran los 100 ejemplos más recientes.</sub></p>
 <br>
 </td></tr>

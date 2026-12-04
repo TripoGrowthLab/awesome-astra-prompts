@@ -28,7 +28,7 @@
 **Khởi đầu cho trò chơi, cảnh 3D hoặc thế giới tương tác tiếp theo của bạn.**
 
 
-**412 · Prompt Astra mới nhất**
+**414 · Prompt Astra mới nhất**
 
 ## Dự án nổi bật
 
@@ -54,8 +54,6 @@
 - [Phim POV chim ruồi dựng quy trình trong Blender](#2125142421960815075) · GitHub
 - [Mô hình cỗ máy thời gian DeLorean trong Blender](#2126381294569292123) · GitHub
 - [Đại lộ GT viễn tưởng cổ điển bất tận](#2127463406248534267) · GitHub
-- [Tạo trailer điện ảnh cho một trò chơi hư cấu](#2106824464092770455)
-- [Game 3D thu thập 10 mảnh sao trên đảo nhỏ về đêm](#2106944804756275690)
 - [Nhện bông — Nghiên cứu vật liệu số 015](#2107127712871505976)
 - [Banana Jelly](#2107186979502776590)
 - [Bách khoa toàn thư tương tác về động vật hoang dã Wild Atlas](#2107479802152472717)
@@ -147,6 +145,8 @@
 - [Quy trình tạo diorama thành phố thu nhỏ mang phong cách điện ảnh](#2127472934650314814)
 - [Cảnh lốc xoáy chân thực tương tác trên đồng bằng Kansas](#2127534194242793591)
 - [Mô hình robot nhặt phế liệu cũ kỹ trong Blender](#2127841006355874227)
+- [Hoạt ảnh procedural: Khí cầu Bắc Cực](#2128096000816689214)
+- [Dựng cảnh 3D Blender chân thực về Dotonbori, Osaka trong đêm mưa](#2128466784365735960)
 - [Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D](#red-light-green-light)
 - [Golden Miner: Game khai thác vàng 3D 24 cấp độ](#golden-miner)
 - [Biệt thự Thạch rau câu](#jelly-villa)
@@ -246,106 +246,6 @@ Tạo một đại lộ bất tận xuyên qua đô thị vườn ngập nắng:
 ```
 
 [Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/retro-futurist-endless-boulevard-scene) · [Bài đăng gốc](https://github.com/josazar/skill-endless-scene) · [Mã nguồn](https://github.com/josazar/skill-endless-scene) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2106824464092770455"></a>
-
-### Tạo trailer điện ảnh cho một trò chơi hư cấu
-
-[Paruchh](https://x.com/theparuchh) · 2026-10-04
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/procedural-game-trailer-blender-animation"><img src="../assets/previews/9bf4e6da4a2aea738b61431a28bddccd01b9453d6ea43fdf077391d50aac5753.jpg" width="840" loading="lazy" alt="Tạo trailer điện ảnh cho một trò chơi hư cấu"></a>
-
-Prompt đầy đủ có chú thích của tác giả để tạo trailer điện ảnh dài 35–40 giây cho một trò chơi hư cấu. Prompt yêu cầu một thế giới 3D được tạo theo quy trình, hoạt ảnh sinh vật hoặc nhân vật, ánh sáng giàu không khí, âm thanh tổng hợp, nhịp dựng theo storyboard, kiểm tra chất lượng và các tệp nguồn Blender/Python có thể tái tạo. Bài đăng gốc cho biết GPT-6 Astra đã tạo trailer được giới thiệu từ prompt này.
-
-**Prompt**
-
-```text
-Tạo trailer điện ảnh dài 35–40 giây cho một trò chơi hư cấu, với chất lượng sản xuất như trailer giới thiệu tại The Game Awards
-
-QUY TẮC CHÍNH
-Mọi thứ người xem nhìn thấy và nghe thấy phải được tạo bằng code của bạn: hình học, vật liệu, hoạt ảnh, ánh sáng, hạt, tiêu đề, âm nhạc và âm thanh
-Không sử dụng mô hình, kết cấu bề mặt, HDRI, hình ảnh, video, âm thanh hoặc font logo có sẵn từ internet
-Được phép sử dụng font hệ thống
-
-TOOLS
-
-- Blender (headless, Python/bpy): tạo nội dung theo quy trình bằng Geometry Nodes và shader nodes; tạo hoạt ảnh bằng keyframe và driver
-- Kết xuất: EEVEE Next (bloom, volumetric, motion blur, depth of field); chỉ dùng Cycles cho 1–2 cảnh chủ đạo nếu còn thời gian
-- Âm thanh: tổng hợp bằng Python (numpy/scipy) hoặc SuperCollider cho âm nhạc, âm thanh môi trường, tiếng va chạm, tiếng vụt, tiếng rung trầm và một tiếng BRAAAM sâu ở cao trào
-- Dựng: dùng ffmpeg để biên tập, chỉnh màu, thêm hạt phim, letterbox 2.39:1 và trộn âm thanh
-
-BƯỚC 1: Ý TƯỞNG
-Sáng tạo một trò chơi: tên, bối cảnh, xung đột và một điểm nhấn hình ảnh đáng nhớ, chẳng hạn thế giới có những ngọn núi bay hoặc một sinh vật khổng lồ bên dưới tầng mây
-Viết nội dung vào CONCEPT.md
-
-BƯỚC 2: STORYBOARD
-Lập kế hoạch cho 8–12 cảnh quay kèm timecode trong STORYBOARD.md
-Với mỗi cảnh, mô tả những gì nằm trong khung hình, chuyển động máy quay (dolly, crane, orbit, bay xuyên cảnh theo góc nhìn thứ nhất, slow push-in), tiêu cự, ánh sáng và âm thanh
-Cấu trúc:
-
-- 0–8 giây: yên tĩnh và giàu không khí, bình minh, các cảnh toàn chậm
-- 8–20 giây: nhịp độ tăng dần, chuyển từ ngày sang đêm (bầu trời và bóng đổ time-lapse), những dấu hiệu đầu tiên của mối đe dọa
-- 20–32 giây: cao trào, cắt nhanh theo nhịp, quy mô hùng vĩ, hạt, những luồng sáng bùng nổ, một sinh vật hoặc một sự kiện
-- 32–35 giây: va chạm, màn hình đen, logo trò chơi có hoạt ảnh
-- 35–40 giây: “Coming 2027” và một âm thanh kết thúc nhẹ
-
-BƯỚC 3: THẾ GIỚI VÀ HOẠT ẢNH TRONG BLENDER
-
-- Địa hình theo quy trình (nhiễu + xói mòn), thảm thực vật hoặc tàn tích theo quy trình bằng instancing, nước hoặc mây volumetric
-- Ít nhất một hoạt ảnh nhân vật hoặc sinh vật phức tạp: rig xương tạo bằng code, chuyển động đi bộ hoặc vỗ cánh theo quy trình, hoạt ảnh phụ (đuôi, vải, hạt bụi)
-- Bầu trời động: Nishita sky hoặc shader tùy chỉnh, mặt trời di chuyển theo cung, các vì sao vào ban đêm
-- Không khí: sương mù, tia sáng xuyên mây, bụi trong các chùm sáng, hạt (tia lửa, tro, lá)
-- Máy quay: đường cong Bézier mượt, easing, rung máy cầm tay nhẹ do nhiễu điều khiển trong các cảnh động, không dùng chuyển động tuyến tính
-- Logo: chữ 3D hoặc biểu trưng theo quy trình với hoạt ảnh lắp ráp và shader phát sáng
-
-BƯỚC 4: ÂM THANH
-Đồng bộ âm nhạc với phần dựng: tempo và các điểm nhấn phải khớp với timecode cắt cảnh
-Các lớp âm thanh: lớp nền môi trường, bass nhịp, bộ gõ trong cao trào, thiết kế âm thanh cho những sự kiện cụ thể trên màn hình
-Bản trộn cuối: stereo, chuẩn hóa ở mức -14 LUFS
-
-BƯỚC 5: KIỂM SOÁT CHẤT LƯỢNG
-
-- Trước tiên, kết xuất bản xem trước độ phân giải thấp cho từng cảnh và 3 khung hình tĩnh mỗi cảnh; tự kiểm tra và đánh giá trung thực về bố cục, ánh sáng, khả năng đọc hiểu và mức độ cao cấp của hình ảnh; chỉnh sửa các cảnh yếu
-- Chỉ thực hiện kết xuất cuối sau đó
-
-DELIVERABLES
-
-- trailer.mp4: 1920×1080, 24 fps, H.264, AAC
-- Thư mục nguồn: tệp .blend, toàn bộ script tạo nội dung, script âm thanh, script dựng
-- https://t.co/vviyxTr1Yi / build.ps1: một lệnh để dựng lại mọi thứ từ đầu
-- README.md: ý tưởng, storyboard, mô tả kỹ thuật, thời gian kết xuất
-
-TIÊU CHÍ THÀNH CÔNG
-Người xem không có bất kỳ ngữ cảnh nào cũng phải tin đây là trailer của một trò chơi có thật, không phải bản demo kỹ thuật
-Ưu tiên: không khí, ánh sáng và nhịp điệu quan trọng hơn số lượng vật thể
-
-Tự chọn công nghệ trong phạm vi các ràng buộc này
-Tự chủ làm việc cho đến khi hoàn tất sản phẩm
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/procedural-game-trailer-blender-animation) · [Bài đăng gốc](https://x.com/theparuchh/status/2106825162209497583) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2106944804756275690"></a>
-
-### Game 3D thu thập 10 mảnh sao trên đảo nhỏ về đêm
-
-[けんすみ｜海外AI事例編集者](https://x.com/kensumi_ai) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/night-island-star-collecting-3d-game"><img src="../assets/previews/e5832410399df5ceabb2b7feb01c0250a3c8b328ccb83df0a8b153b87dad0a63.jpg" width="840" loading="lazy" alt="Game 3D thu thập 10 mảnh sao trên đảo nhỏ về đêm"></a>
-
-Prompt tạo game 3D dành cho trình duyệt, trong đó nêu rõ người đăng đã chỉ dẫn GPT-6 Astra tạo một game cho phép người chơi khám phá đảo nhỏ về đêm và thu thập 10 mảnh sao.
-
-**Prompt**
-
-```text
-Hãy tạo một game 3D có thể chơi trên trình duyệt dưới dạng một trang duy nhất, trong đó người chơi khám phá một hòn đảo nhỏ về đêm và thu thập 10 mảnh sao.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/night-island-star-collecting-3d-game) · [Bài đăng gốc](https://x.com/kensumi_ai/status/2106944821818720302) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
@@ -4172,6 +4072,46 @@ FINISH
 
 ---
 
+<a id="2128096000816689214"></a>
+
+### Hoạt ảnh procedural: Khí cầu Bắc Cực
+
+[teddyaisi](https://x.com/teddyaisi) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/arctic-airship-procedural-animation"><img src="../assets/previews/c6b031414c5c4a9a277b75e176186e1e9566c89d74f60017f09121d244eb72c6.jpg" width="840" loading="lazy" alt="Hoạt ảnh procedural: Khí cầu Bắc Cực"></a>
+
+Tạo một hoạt ảnh procedural dài 25 giây về một khí cầu Bắc Cực bay xuyên qua vòm hẻm núi bazan đóng băng dưới bầu trời chạng vạng rực ánh cực quang, không sử dụng mô hình hoặc kết cấu bề mặt bên ngoài. Người sáng tạo được liên kết xác định đây là prompt dùng chung để so sánh các mô hình.
+
+**Prompt**
+
+```text
+Dựng một cảnh khí cầu Bắc Cực hoàn toàn procedural dài 25 giây, bay xuyên qua vòm hẻm núi bazan đóng băng dưới bầu trời chạng vạng có cực quang, tuyệt đối không dùng mô hình hoặc kết cấu bề mặt bên ngoài.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/arctic-airship-procedural-animation) · [Bài đăng gốc](https://x.com/teddyaisi/status/2128067494682468459) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2128466784365735960"></a>
+
+### Dựng cảnh 3D Blender chân thực về Dotonbori, Osaka trong đêm mưa
+
+[MizuGame｜無駄にガチなAI使い](https://x.com/mizugame_22) · 2026-12-03
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/rainy-dotonbori-neon-blender-scene"><img src="../assets/previews/fc72eb6f9ac631666a10fb50aef8cd678b9aa7110f765d6d36c28c2f05d5a8a5.jpg" width="840" loading="lazy" alt="Dựng cảnh 3D Blender chân thực về Dotonbori, Osaka trong đêm mưa"></a>
+
+Prompt này hướng dẫn tạo bằng Blender cảnh Dotonbori, Osaka trong đêm mưa, với độ chân thực đến mức dễ nhầm là ảnh chụp và ánh neon phản chiếu trên mặt sông. Bài đăng cho biết cùng một câu lệnh một dòng được dùng cho ba mô hình, trong đó có GPT-6.2 Astra, để tạo và kết xuất các cảnh từ những góc nhìn khác nhau.
+
+**Prompt**
+
+```text
+“Dotonbori, Osaka trong đêm mưa, ánh neon phản chiếu trên mặt sông, chân thực đến mức dễ nhầm là ảnh chụp.”
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/rainy-dotonbori-neon-blender-scene) · [Bài đăng gốc](https://x.com/mizugame_22/status/2128466784365735960) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D
@@ -4387,7 +4327,7 @@ Xuất bản prompt jelly-villa mới, ghi công jared, ghi tác giả gốc tro
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 412 ví dụ trên trang chính thức →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 414 ví dụ trên trang chính thức →</a></strong></p>
 <p><sub>Để README trên GitHub hiển thị mượt mà, chỉ 100 ví dụ mới nhất được trình bày tại đây.</sub></p>
 <br>
 </td></tr>

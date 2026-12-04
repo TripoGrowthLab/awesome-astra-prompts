@@ -29,7 +29,7 @@
 
 探索 GPT-6 Astra 在 Blender、Three.js、Unreal Engine、Unity 和浏览器中的提示词与 3D 作品。
 
-**412 条案例 · 14 种语言 · 16 条附项目源码**
+**414 条案例 · 14 种语言 · 16 条附项目源码**
 
 ## 精选作品
 
@@ -55,8 +55,6 @@
 - [Blender 程序化蜂鸟第一人称视角影片](#2125142421960815075) · GitHub
 - [Blender 中的 DeLorean 时光机 3D 模型](#2126381294569292123) · GitHub
 - [无尽复古未来风 GT 大道](#2127463406248534267) · GitHub
-- [为虚构游戏制作电影感预告片](#2106824464092770455)
-- [在夜间小岛收集10个星星碎片的3D游戏](#2106944804756275690)
 - [毛绒蜘蛛——材质研究第 015 期](#2107127712871505976)
 - [香蕉果冻](#2107186979502776590)
 - [Wild Atlas 互动野生动物百科](#2107479802152472717)
@@ -148,6 +146,8 @@
 - [电影感微缩城市场景制作流程](#2127472934650314814)
 - [堪萨斯平原上的交互式龙卷风写实场景](#2127534194242793591)
 - [Blender 风化拾荒机器人模型](#2127841006355874227)
+- [程序化北极飞艇动画](#2128096000816689214)
+- [雨夜写实还原大阪道顿堀的 Blender 3D 场景](#2128466784365735960)
 - [一二三，木头人：3D 生存游戏](#red-light-green-light)
 - [黄金矿工：24 关 3D 挖矿游戏](#golden-miner)
 - [果冻别墅](#jelly-villa)
@@ -247,106 +247,6 @@
 ```
 
 [查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/retro-futurist-endless-boulevard-scene) · [查看原帖](https://github.com/josazar/skill-endless-scene) · [项目源码](https://github.com/josazar/skill-endless-scene) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2106824464092770455"></a>
-
-### 为虚构游戏制作电影感预告片
-
-[Paruchh](https://x.com/theparuchh) · 2026-10-04
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/procedural-game-trailer-blender-animation"><img src="../assets/previews/9bf4e6da4a2aea738b61431a28bddccd01b9453d6ea43fdf077391d50aac5753.jpg" width="840" loading="lazy" alt="为虚构游戏制作电影感预告片"></a>
-
-一份完整的作者注释提示词，用于制作一支时长 35–40 秒的电影感虚构游戏预告片。内容要求生成程序化 3D 世界、进行生物或角色动画、营造氛围光照、合成音频、按分镜控制节奏、进行质量检查，并交付可复现的 Blender/Python 源文件。根帖称 GPT-6 Astra 正是使用这份提示词制作了展示中的预告片。
-
-**提示词**
-
-```text
-为虚构游戏制作一支时长 35–40 秒、具备 The Game Awards 游戏揭晓环节制作水准的电影感预告片
-
-主要规则
-观众看到和听到的一切都必须由代码创建：几何体、材质、动画、灯光、粒子、标题、音乐和音效
-不得使用从互联网获取的预制模型、纹理、HDRI、图片、视频、音频或徽标字体
-允许使用系统字体
-
-TOOLS
-
-- Blender（无界面模式，Python/bpy）：使用几何节点和着色器节点进行程序化生成，使用关键帧和驱动器制作动画
-- 渲染：使用 EEVEE Next（泛光、体积效果、运动模糊、景深）；如时间允许，仅用 Cycles 渲染 1–2 个主镜头
-- 音频：使用 Python（numpy/scipy）或 SuperCollider 合成音乐、环境声、撞击声、呼啸声、轰鸣声，以及高潮处低沉的 BRAAAM 音效
-- 合成：使用 ffmpeg 完成剪辑、调色、颗粒、2.39:1 宽银幕遮幅和音频混音
-
-步骤 1：概念
-构思一款游戏：确定游戏名称、背景设定、冲突，以及一个令人印象深刻的视觉钩子，例如漂浮山脉组成的世界，或云层下潜伏着一只巨型生物
-将其写入 CONCEPT.md
-
-步骤 2：分镜
-在 STORYBOARD.md 中规划 8–12 个带时间码的镜头
-为每个镜头描述画面内容、镜头运动（推轨、升降、环绕、FPV 飞行穿越、缓慢推进）、焦距、灯光和声音
-结构：
-
-- 0–8 秒：安静而富有氛围感，以黎明和缓慢的广角镜头为主
-- 8–20 秒：节奏逐渐加快，在昼夜之间转换（天空和阴影延时变化），威胁初现
-- 20–32 秒：高潮，跟随节拍快速剪辑，展现史诗般的尺度、粒子、光芒爆发，以及一只生物或一场事件
-- 32–35 秒：冲击，黑屏，游戏徽标以动画形式出现
-- 35–40 秒：“2027 年发售”以及一声安静的结尾音效
-
-步骤 3：在 Blender 中制作世界与动画
-
-- 程序化地形（噪波 + 侵蚀）、使用实例化生成的程序化植被或遗迹、水体或体积云
-- 至少制作一个复杂的角色或生物动画：通过代码创建骨骼绑定、程序化行走或扇翼动画，以及次级动画（尾巴、布料、尘埃粒子）
-- 动态天空：使用 Nishita 天空或自定义着色器，太阳沿弧线移动，夜间显示星空
-- 氛围效果：雾、丁达尔光、光束中的尘埃、粒子（火花、灰烬、树叶）
-- 摄像机：使用平滑的贝塞尔曲线、缓动，以及动态镜头中由噪波驱动的细微手持抖动；不得使用线性运动
-- 徽标：使用 3D 文字或程序化徽章，配合组装动画和自发光着色器
-
-步骤 4：音频
-让音乐与剪辑同步：节奏和冲击点必须与剪辑时间码对齐
-分层：环境铺底、脉冲低音、高潮部分的打击乐，以及针对特定画面事件设计的音效
-最终混音：立体声，响度标准化为 -14 LUFS
-
-步骤 5：质量控制
-
-- 先以低分辨率渲染每个镜头的预览，并为每个镜头渲染 3 张静帧；自行检查并诚实评估构图、灯光、可读性，以及画面是否具有高规格质感，重做效果不佳的镜头
-- 仅在此之后进行最终渲染
-
-DELIVERABLES
-
-- trailer.mp4：1920×1080，24 fps，H.264，AAC
-- 源文件夹：.blend 文件、所有生成脚本、音频脚本、合成脚本
-- https://t.co/vviyxTr1Yi / build.ps1：一条命令即可从头重建全部内容
-- README.md：概念、分镜、技术说明、渲染时间
-
-成功标准
-没有任何背景信息的观众也应该相信这是一支真正的游戏预告片，而不是技术演示
-优先保证氛围、灯光和节奏，它们比物体数量更重要
-
-在这些约束范围内自行选择技术方案
-自主工作，直到成品准备就绪
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/procedural-game-trailer-blender-animation) · [查看原帖](https://x.com/theparuchh/status/2106825162209497583) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2106944804756275690"></a>
-
-### 在夜间小岛收集10个星星碎片的3D游戏
-
-[けんすみ｜海外AI事例編集者](https://x.com/kensumi_ai) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/night-island-star-collecting-3d-game"><img src="../assets/previews/e5832410399df5ceabb2b7feb01c0250a3c8b328ccb83df0a8b153b87dad0a63.jpg" width="840" loading="lazy" alt="在夜间小岛收集10个星星碎片的3D游戏"></a>
-
-这是一个用于创建浏览器3D游戏的提示词：玩家将在夜晚的小岛上四处探索，收集10个星星碎片，并明确说明由发布者向GPT-6 Astra发出指令。
-
-**提示词**
-
-```text
-请制作一个可在浏览器中游玩的单页3D游戏：玩家可以在夜晚的小岛上四处探索，收集10个星星碎片
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/night-island-star-collecting-3d-game) · [查看原帖](https://x.com/kensumi_ai/status/2106944821818720302) · [返回案例导航](#all-prompts)
 
 ---
 
@@ -4172,6 +4072,46 @@ FINISH
 
 ---
 
+<a id="2128096000816689214"></a>
+
+### 程序化北极飞艇动画
+
+[teddyaisi](https://x.com/teddyaisi) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/arctic-airship-procedural-animation"><img src="../assets/previews/c6b031414c5c4a9a277b75e176186e1e9566c89d74f60017f09121d244eb72c6.jpg" width="840" loading="lazy" alt="程序化北极飞艇动画"></a>
+
+创建一段 25 秒的程序化动画：一艘北极飞艇在极光映照的暮色中穿过冰封的玄武岩峡谷拱门，全程不使用外部模型或纹理。链接中的创作者将其标记为模型对比使用的共享提示词。
+
+**提示词**
+
+```text
+构建一个完全程序化的北极飞艇场景：飞艇在极光映照的暮色中穿过冰封的玄武岩峡谷拱门，时长 25 秒，不使用任何外部模型或纹理。
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/arctic-airship-procedural-animation) · [查看原帖](https://x.com/teddyaisi/status/2128067494682468459) · [返回案例导航](#all-prompts)
+
+---
+
+<a id="2128466784365735960"></a>
+
+### 雨夜写实还原大阪道顿堀的 Blender 3D 场景
+
+[MizuGame｜無駄にガチなAI使い](https://x.com/mizugame_22) · 2026-12-03
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/rainy-dotonbori-neon-blender-scene"><img src="../assets/previews/fc72eb6f9ac631666a10fb50aef8cd678b9aa7110f765d6d36c28c2f05d5a8a5.jpg" width="840" loading="lazy" alt="雨夜写实还原大阪道顿堀的 Blender 3D 场景"></a>
+
+这是一个用于在 Blender 中制作大阪道顿堀雨夜场景的提示词：霓虹灯映照在河面上，整体写实到几乎让人误以为是照片。帖子中说明，使用包括 GPT-6.2 Astra 在内的 3 个模型输入同一行提示词，分别制作并渲染出不同视角的场景。
+
+**提示词**
+
+```text
+“雨夜中，霓虹灯映照在河面上的大阪道顿堀，写实到几乎让人误以为是照片。”
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/rainy-dotonbori-neon-blender-scene) · [查看原帖](https://x.com/mizugame_22/status/2128466784365735960) · [返回案例导航](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 一二三，木头人：3D 生存游戏
@@ -4387,7 +4327,7 @@ FINISH
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/zh/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官网查看全部 412 条案例 →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/zh/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官网查看全部 414 条案例 →</a></strong></p>
 <p><sub>为保持 GitHub README 渲染流畅，这里仅展示最新 100 条案例。</sub></p>
 <br>
 </td></tr>

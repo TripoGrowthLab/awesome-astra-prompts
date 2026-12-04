@@ -28,7 +28,7 @@
 **Bir sonraki oyununuz, sahneniz veya etkileşimli dünyanız için bir başlangıç noktası.**
 
 
-**412 · En yeni Astra istemleri**
+**414 · En yeni Astra istemleri**
 
 ## Öne çıkan projeler
 
@@ -54,8 +54,6 @@
 - [Blender'da Prosedürel Sinek Kuşu POV Filmi](#2125142421960815075) · GitHub
 - [Blender’da DeLorean Zaman Makinesi 3B Modeli](#2126381294569292123) · GitHub
 - [Sonsuz Retro-Fütürist GT Bulvarı](#2127463406248534267) · GitHub
-- [Kurgusal bir oyun için sinematik fragman oluşturun](#2106824464092770455)
-- [Gece Adasında 10 Yıldız Parçası Toplama 3B Oyunu](#2106944804756275690)
 - [Plush Örümcek — Malzeme Çalışmaları No. 015](#2107127712871505976)
 - [Muz Jölesi](#2107186979502776590)
 - [Wild Atlas etkileşimli vahşi yaşam ansiklopedisi](#2107479802152472717)
@@ -147,6 +145,8 @@
 - [Sinematik Minyatür Şehir Dioraması İş Akışı](#2127472934650314814)
 - [Kansas Ovaları'nda Etkileşimli Fotogerçekçi Hortum Sahnesi](#2127534194242793591)
 - [Blender’da Eskitilmiş Paletli Hurda Toplayıcı Robot Modeli](#2127841006355874227)
+- [Prosedürel Arktik Hava Gemisi Animasyonu](#2128096000816689214)
+- [Yağmurlu Bir Gecede Osaka Dotonbori’yi Gerçekçi Biçimde Oluşturan Blender 3B Sahnesi](#2128466784365735960)
 - [Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu](#red-light-green-light)
 - [Golden Miner: 24 Seviyeli 3B Madencilik Oyunu](#golden-miner)
 - [Jöle Villa](#jelly-villa)
@@ -246,106 +246,6 @@ Güneşli, bahçelerle bezeli bir metropolün içinden geçen sonsuz bir bulvar 
 ```
 
 [Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/retro-futurist-endless-boulevard-scene) · [Orijinal gönderi](https://github.com/josazar/skill-endless-scene) · [Kaynak kodu](https://github.com/josazar/skill-endless-scene) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2106824464092770455"></a>
-
-### Kurgusal bir oyun için sinematik fragman oluşturun
-
-[Paruchh](https://x.com/theparuchh) · 2026-10-04
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/procedural-game-trailer-blender-animation"><img src="../assets/previews/9bf4e6da4a2aea738b61431a28bddccd01b9453d6ea43fdf077391d50aac5753.jpg" width="840" loading="lazy" alt="Kurgusal bir oyun için sinematik fragman oluşturun"></a>
-
-35–40 saniyelik, kurgusal bir oyun için hazırlanmış sinematik fragmana yönelik eksiksiz bir yazar yorumu promptu. Prosedürel olarak oluşturulmuş bir 3B dünya, yaratık veya karakter animasyonu, atmosferik aydınlatma, sentezlenmiş ses, storyboard'a dayalı tempo, kalite kontrolü ve yeniden üretilebilir Blender/Python kaynak çıktıları ister. Ana gönderide, GPT-6 Astra'nın sergilenen fragmanı bu prompttan oluşturduğu belirtiliyor.
-
-**İstem**
-
-```text
-Kurgusal bir oyun için, The Game Awards'taki tanıtım fragmanlarıyla aynı prodüksiyon kalitesine sahip, 35–40 saniyelik sinematik bir fragman oluşturun
-
-ANA KURAL
-İzleyicinin gördüğü ve duyduğu her şey kodunuz tarafından oluşturulmalıdır: geometri, materyaller, animasyon, ışıklandırma, parçacıklar, başlıklar, müzik ve ses
-İnternetten alınmış hazır model, doku, HDRI, görsel, video, ses veya logo yazı tipleri kullanmayın
-Sistem yazı tiplerinin kullanılmasına izin verilir
-
-TOOLS
-
-- Blender (headless, Python/bpy): Geometry Nodes ve shader node'larıyla prosedürel oluşturma; keyframe'ler ve driver'larla animasyon
-- Render: EEVEE Next (bloom, volumetrik efektler, motion blur, alan derinliği); zaman kalırsa yalnızca 1–2 ana plan için Cycles kullanın
-- Ses: müzik, ambiyans, darbeler, whoosh efektleri, uğultu ve doruk noktasındaki derin bir BRAAAM için Python (numpy/scipy) veya SuperCollider ile sentezleme
-- Kurgu: düzenleme, renk derecelendirme, gren, 2.39:1 letterbox ve ses miksajı için ffmpeg
-
-1. ADIM: KONSEPT
-Bir oyun icat edin: adı, geçtiği dünya, çatışması ve yüzen dağlarla kaplı bir dünya veya bulutların altında yaşayan devasa bir yaratık gibi akılda kalıcı bir görsel fikri olsun
-Bunu CONCEPT.md dosyasına yazın
-
-2. ADIM: STORYBOARD
-STORYBOARD.md dosyasında zaman kodlarıyla birlikte 8–12 planlık bir storyboard hazırlayın
-Her plan için kadrajda nelerin bulunduğunu, kamera hareketini (dolly, crane, orbit, FPV uçuşu, yavaş push-in), odak uzaklığını, ışıklandırmayı ve sesi açıklayın
-Yapı:
-
-- 0–8 sn: sakinlik ve atmosfer; şafak, yavaş geniş planlar
-- 8–20 sn: tempo giderek artsın; gün ile gece arasında geçiş (hızlandırılmış gökyüzü ve gölgeler), tehdidin ilk işaretleri
-- 20–32 sn: doruk noktası; ritme eşlik eden hızlı kesmeler, destansı ölçek, parçacıklar, ışık patlamaları, bir yaratık veya bir olay
-- 32–35 sn: çarpıcı etki, siyah ekran, animasyonlu oyun logosu
-- 35–40 sn: “Coming 2027” ve sessiz bir final sesi
-
-3. ADIM: BLENDER'DA DÜNYA VE ANİMASYON
-
-- Prosedürel arazi (gürültü + erozyon), instancing kullanılarak oluşturulmuş prosedürel bitki örtüsü veya harabeler, su ya da volumetrik bulutlar
-- En az bir karmaşık karakter veya yaratık animasyonu: kod aracılığıyla oluşturulmuş bir kemik rig'i, prosedürel yürüme veya kanat çırpma, ikincil animasyon (kuyruk, kumaş, toz parçacıkları)
-- Dinamik gökyüzü: Nishita gökyüzü veya özel bir shader, bir yay boyunca hareket eden güneş, gece yıldızları
-- Atmosfer: sis, god ray'ler, ışık huzmelerinde toz, parçacıklar (kıvılcımlar, kül, yapraklar)
-- Kamera: yumuşak Bézier eğrileri, easing, dinamik planlarda noise ile oluşturulmuş hafif elde çekim sarsıntısı; doğrusal hareket kullanmayın
-- Logo: montaj animasyonuna ve emissive shader'a sahip 3B metin veya prosedürel bir amblem
-
-4. ADIM: SES
-Müziği kurguyla senkronize edin: tempo ve darbeler, kesme zaman kodlarıyla tam olarak örtüşmelidir
-Katmanlar: ambiyans pedi, titreşen bas, doruk noktasında perküsyon ve ekrandaki belirli olaylara yönelik ses tasarımı
-Final miksajı: stereo, -14 LUFS değerine normalize edilmiş
-
-5. ADIM: KALİTE KONTROLÜ
-
-- Önce her planın düşük çözünürlüklü bir önizlemesini ve plan başına 3 sabit kare render edin; bunları kendiniz inceleyip kompozisyonu, ışıklandırmayı, okunabilirliği ve pahalı bir prodüksiyon izlenimi verip vermediğini dürüstçe değerlendirin, zayıf planları yeniden çalışın
-- Ancak bundan sonra final render'ını alın
-
-DELIVERABLES
-
-- trailer.mp4: 1920×1080, 24 fps, H.264, AAC
-- Kaynak klasörü: .blend dosyası, tüm oluşturma script'leri, ses script'i, kurgu script'i
-- https://t.co/vviyxTr1Yi / build.ps1: her şeyi sıfırdan yeniden oluşturan tek bir komut
-- README.md: konsept, storyboard, tekniklerin açıklaması, render süresi
-
-BAŞARI KRİTERİ
-Hiçbir bağlam olmadan izleyen biri, bunun teknik bir demodan ziyade gerçek bir oyun fragmanı olduğuna inanmalıdır
-Öncelik: atmosfer, ışıklandırma ve ritim; nesne sayısından daha önemlidir
-
-Bu kısıtlar dahilinde teknolojileri kendiniz seçin
-Bitmiş sonuç hazır olana kadar otonom olarak çalışın
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/procedural-game-trailer-blender-animation) · [Orijinal gönderi](https://x.com/theparuchh/status/2106825162209497583) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2106944804756275690"></a>
-
-### Gece Adasında 10 Yıldız Parçası Toplama 3B Oyunu
-
-[けんすみ｜海外AI事例編集者](https://x.com/kensumi_ai) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/night-island-star-collecting-3d-game"><img src="../assets/previews/e5832410399df5ceabb2b7feb01c0250a3c8b328ccb83df0a8b153b87dad0a63.jpg" width="840" loading="lazy" alt="Gece Adasında 10 Yıldız Parçası Toplama 3B Oyunu"></a>
-
-Göndericinin GPT-6 Astra'ya talimat verdiğini açıkça belirten, gece küçük bir adada dolaşıp 10 yıldız parçası toplamaya dayalı, tarayıcıda oynanabilen 3B oyun oluşturma promptudur.
-
-**İstem**
-
-```text
-Gece küçük bir adada dolaşıp 10 yıldız parçası toplayabileceğimiz, tarayıcıda oynanabilen tek sayfalık bir 3B oyun oluşturun
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/night-island-star-collecting-3d-game) · [Orijinal gönderi](https://x.com/kensumi_ai/status/2106944821818720302) · [Örneklere dön](#all-prompts)
 
 ---
 
@@ -4162,6 +4062,46 @@ Viewport'u overlays kapalı şekilde Rendered modunda bırak ve görsele benzer 
 
 ---
 
+<a id="2128096000816689214"></a>
+
+### Prosedürel Arktik Hava Gemisi Animasyonu
+
+[teddyaisi](https://x.com/teddyaisi) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/arctic-airship-procedural-animation"><img src="../assets/previews/c6b031414c5c4a9a277b75e176186e1e9566c89d74f60017f09121d244eb72c6.jpg" width="840" loading="lazy" alt="Prosedürel Arktik Hava Gemisi Animasyonu"></a>
+
+Kuzey ışıklarının aydınlattığı alacakaranlıkta, donmuş bazalt kanyonundaki bir kemerin içinden süzülen bir Arktik hava gemisinin 25 saniyelik prosedürel animasyonunu oluşturun. Harici model veya doku kullanmayın. Bağlantıdaki içerik üreticisi, bunun modelleri karşılaştırmak için kullanılan ortak istem olduğunu belirtiyor.
+
+**İstem**
+
+```text
+Harici model veya doku kullanmadan, kuzey ışıklarının aydınlattığı alacakaranlıkta donmuş bazalt kanyonundaki bir kemerin içinden süzülen bir Arktik hava gemisinin 25 saniyelik, tamamen prosedürel bir sahnesini oluştur.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/arctic-airship-procedural-animation) · [Orijinal gönderi](https://x.com/teddyaisi/status/2128067494682468459) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2128466784365735960"></a>
+
+### Yağmurlu Bir Gecede Osaka Dotonbori’yi Gerçekçi Biçimde Oluşturan Blender 3B Sahnesi
+
+[MizuGame｜無駄にガチなAI使い](https://x.com/mizugame_22) · 2026-12-03
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/rainy-dotonbori-neon-blender-scene"><img src="../assets/previews/fc72eb6f9ac631666a10fb50aef8cd678b9aa7110f765d6d36c28c2f05d5a8a5.jpg" width="840" loading="lazy" alt="Yağmurlu Bir Gecede Osaka Dotonbori’yi Gerçekçi Biçimde Oluşturan Blender 3B Sahnesi"></a>
+
+Bu prompt, neon ışıklarının nehir yüzeyine yansıdığı Osaka Dotonbori’sini fotoğraf gerçekçiliğinde Blender’da oluşturmak için hazırlanmıştır. Gönderide, GPT-6.2 Astra’nın da aralarında bulunduğu üç modele aynı tek satırın verildiği ve her biriyle farklı açılardan sahneler oluşturulup render alındığı açıklanmaktadır.
+
+**İstem**
+
+```text
+“Yağmurlu bir gecede, neon ışıklarının nehir yüzeyine yansıdığı Osaka Dotonbori’sini fotoğraf gerçekçiliğinde oluştur.”
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/rainy-dotonbori-neon-blender-scene) · [Orijinal gönderi](https://x.com/mizugame_22/status/2128466784365735960) · [Örneklere dön](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu
@@ -4377,7 +4317,7 @@ jared adına atıf yapılan yeni bir jelly-villa istemi yayımlayın; özgün ya
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 412 örneğin tümünü keşfet →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 414 örneğin tümünü keşfet →</a></strong></p>
 <p><sub>GitHub README sayfasının akıcı görüntülenmesi için burada yalnızca en yeni 100 örnek gösterilir.</sub></p>
 <br>
 </td></tr>

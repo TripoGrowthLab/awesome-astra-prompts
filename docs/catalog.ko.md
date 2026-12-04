@@ -28,7 +28,7 @@
 **다음 게임, 장면, 인터랙티브 세계를 위한 아이디어를 찾아보세요.**
 
 
-**412 · 최신 Astra 프롬프트**
+**414 · 최신 Astra 프롬프트**
 
 ## 추천 작품
 
@@ -54,8 +54,6 @@
 - [Blender로 제작하는 절차적 벌새 1인칭 시점 영화](#2125142421960815075) · GitHub
 - [Blender로 제작하는 드로리안 타임머신 3D 모델](#2126381294569292123) · GitHub
 - [끝없이 이어지는 레트로 퓨처리즘 GT 대로](#2127463406248534267) · GitHub
-- [가상의 게임을 위한 시네마틱 트레일러 제작](#2106824464092770455)
-- [밤의 작은 섬에서 별 조각 10개를 모으는 3D 게임](#2106944804756275690)
 - [플러시 거미 — 머티리얼 스터디 No. 015](#2107127712871505976)
 - [바나나 젤리](#2107186979502776590)
 - [Wild Atlas 인터랙티브 야생동물 백과사전](#2107479802152472717)
@@ -147,6 +145,8 @@
 - [시네마틱 미니어처 도시 디오라마 제작 파이프라인](#2127472934650314814)
 - [캔자스 평원의 인터랙티브 실사풍 토네이도 장면](#2127534194242793591)
 - [블렌더에서 제작한 낡은 스캐빈저 로봇 모델](#2127841006355874227)
+- [절차적 북극 비행선 애니메이션](#2128096000816689214)
+- [비 내리는 밤의 오사카 도톤보리를 사실적으로 구현한 Blender 3D 씬](#2128466784365735960)
 - [무궁화꽃이 피었습니다: 3D 서바이벌 게임](#red-light-green-light)
 - [Golden Miner: 24레벨 3D 채굴 게임](#golden-miner)
 - [젤리 빌라](#jelly-villa)
@@ -246,106 +246,6 @@ Python, 헤드리스 Blender의 Cycles 패스 트레이싱, NumPy, FFmpeg를 사
 ```
 
 [자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/retro-futurist-endless-boulevard-scene) · [원본 게시물](https://github.com/josazar/skill-endless-scene) · [소스 코드](https://github.com/josazar/skill-endless-scene) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2106824464092770455"></a>
-
-### 가상의 게임을 위한 시네마틱 트레일러 제작
-
-[Paruchh](https://x.com/theparuchh) · 2026-10-04
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/procedural-game-trailer-blender-animation"><img src="../assets/previews/9bf4e6da4a2aea738b61431a28bddccd01b9453d6ea43fdf077391d50aac5753.jpg" width="840" loading="lazy" alt="가상의 게임을 위한 시네마틱 트레일러 제작"></a>
-
-35~40초 분량의 가상 게임 시네마틱 트레일러를 제작하기 위한 작성자 주석용 프롬프트입니다. 절차적으로 생성되는 3D 월드, 크리처 또는 캐릭터 애니메이션, 분위기 있는 조명, 합성 오디오, 스토리보드 기반의 전개, 품질 검수, 재현 가능한 Blender/Python 소스 결과물을 요청합니다. 원 게시물에 따르면 GPT-6 Astra가 이 프롬프트로 소개된 트레일러를 제작했습니다.
-
-**프롬프트**
-
-```text
-가상의 게임을 위한 35~40초 분량의 시네마틱 트레일러를 제작하세요. The Game Awards에서 공개되는 게임 트레일러 수준의 완성도를 목표로 합니다
-
-메인 규칙
-시청자가 보고 듣는 모든 요소는 코드로 직접 만들어야 합니다. 지오메트리, 머티리얼, 애니메이션, 조명, 파티클, 타이틀, 음악, 사운드가 모두 포함됩니다
-인터넷에서 가져온 사전 제작 모델, 텍스처, HDRI, 이미지, 동영상, 오디오 또는 로고용 폰트는 사용할 수 없습니다
-시스템 폰트는 사용할 수 있습니다
-
-TOOLS
-
-- Blender(헤드리스, Python/bpy): Geometry Nodes와 셰이더 노드를 사용해 절차적으로 생성하고, 키프레임과 드라이버로 애니메이션을 제작하세요
-- 렌더링: EEVEE Next를 사용하세요(블룸, 볼류메트릭, 모션 블러, 피사계 심도 포함). 시간 여유가 있을 때만 히어로 샷 1~2개에 Cycles를 사용하세요
-- 오디오: Python(numpy/scipy) 또는 SuperCollider로 음악, 앰비언스, 임팩트, 휙 지나가는 효과음, 저음의 진동음, 클라이맥스의 깊은 BRAAAM을 합성하세요
-- 편집: ffmpeg로 편집, 색보정, 그레인, 2.39:1 레터박스, 오디오 믹싱을 처리하세요
-
-1단계: 콘셉트
-게임의 제목, 배경, 갈등, 기억에 남을 시각적 훅을 정하세요. 예를 들어 부유하는 산이 있는 세계나 구름 아래 잠든 거대한 크리처처럼 설정할 수 있습니다
-CONCEPT.md에 작성하세요
-
-2단계: 스토리보드
-STORYBOARD.md에 타임코드와 함께 8~12개의 샷을 계획하세요
-각 샷에 화면에 보이는 요소, 카메라 움직임(돌리, 크레인, 오빗, FPV 플라이스루, 느린 푸시인), 초점 거리, 조명, 사운드를 설명하세요
-구성:
-
-- 0~8초: 고요하고 분위기 있게, 새벽, 느린 와이드 샷
-- 8~20초: 점점 빨라지는 전개, 낮과 밤의 전환(타임랩스 하늘과 그림자), 위협의 첫 징후
-- 20~32초: 클라이맥스, 비트에 맞춘 빠른 컷, 압도적인 스케일, 파티클, 빛의 폭발, 크리처 또는 사건
-- 32~35초: 임팩트, 검은 화면, 애니메이션 게임 로고
-- 35~40초: “2027년 출시 예정”과 고요한 마지막 사운드
-
-3단계: Blender에서 월드와 애니메이션 제작
-
-- 절차적 지형(노이즈 + 침식), 인스턴싱을 활용한 절차적 식생 또는 폐허, 물 또는 볼류메트릭 구름
-- 복잡한 캐릭터 또는 크리처 애니메이션을 하나 이상 구현하세요. 코드로 생성한 본 리그, 절차적 보행 또는 날개 퍼덕임, 2차 애니메이션(꼬리, 천, 먼지 파티클)을 포함해야 합니다
-- 동적인 하늘: Nishita 하늘 또는 커스텀 셰이더, 호를 따라 이동하는 태양, 밤하늘의 별
-- 분위기: 안개, 갓 레이, 빛줄기 속 먼지, 파티클(불꽃, 재, 나뭇잎)
-- 카메라: 부드러운 베지어 커브와 이징을 사용하고, 역동적인 샷에는 노이즈 기반의 미세한 핸드헬드 흔들림을 적용하세요. 선형적인 움직임은 사용하지 마세요
-- 로고: 3D 텍스트 또는 절차적으로 생성한 엠블럼을 사용하고, 조립 애니메이션과 이미시브 셰이더를 적용하세요
-
-4단계: 오디오
-편집에 맞춰 음악을 동기화하세요. 템포와 임팩트가 컷 타임코드와 정확히 맞아야 합니다
-레이어: 앰비언트 패드, 펄스형 베이스, 클라이맥스의 퍼커션, 화면 속 특정 이벤트를 위한 사운드 디자인
-최종 믹스: 스테레오, -14 LUFS로 정규화
-
-5단계: 품질 관리
-
-- 먼저 각 샷을 저해상도 프리뷰로 렌더링하고, 샷마다 스틸 프레임 3장을 추출하세요. 직접 확인한 뒤 구도, 조명, 가독성, 고급스러운 완성도를 솔직하게 평가하고, 부족한 샷은 다시 작업하세요
-- 그 후에만 최종 렌더를 진행하세요
-
-DELIVERABLES
-
-- trailer.mp4: 1920×1080, 24fps, H.264, AAC
-- 소스 폴더: .blend 파일, 모든 생성 스크립트, 오디오 스크립트, 어셈블리 스크립트
-- https://t.co/vviyxTr1Yi / build.ps1: 처음부터 모든 항목을 다시 빌드하는 단일 명령어
-- README.md: 콘셉트, 스토리보드, 기법 설명, 렌더 시간
-
-성공 기준
-아무런 사전 지식 없이 본 사람도 이것을 기술 데모가 아니라 실제 게임 트레일러라고 믿을 수 있어야 합니다
-우선순위: 오브젝트 수보다 분위기, 조명, 리듬이 더 중요합니다
-
-이 제약 조건 안에서 사용할 기술은 직접 선택하세요
-완성된 결과물이 준비될 때까지 자율적으로 작업하세요
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/procedural-game-trailer-blender-animation) · [원본 게시물](https://x.com/theparuchh/status/2106825162209497583) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2106944804756275690"></a>
-
-### 밤의 작은 섬에서 별 조각 10개를 모으는 3D 게임
-
-[けんすみ｜海外AI事例編集者](https://x.com/kensumi_ai) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/night-island-star-collecting-3d-game"><img src="../assets/previews/e5832410399df5ceabb2b7feb01c0250a3c8b328ccb83df0a8b153b87dad0a63.jpg" width="840" loading="lazy" alt="밤의 작은 섬에서 별 조각 10개를 모으는 3D 게임"></a>
-
-게시자가 GPT-6 Astra에 지시한 것임을 명시하는, 밤의 작은 섬을 돌아다니며 별 조각 10개를 모으는 브라우저용 3D 게임 제작 프롬프트입니다.
-
-**프롬프트**
-
-```text
-밤의 작은 섬을 돌아다니며 별 조각 10개를 모으는 3D 게임을 브라우저에서 플레이할 수 있는 단일 페이지로 만들어 주세요.
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/night-island-star-collecting-3d-game) · [원본 게시물](https://x.com/kensumi_ai/status/2106944821818720302) · [사례 목록으로](#all-prompts)
 
 ---
 
@@ -4162,6 +4062,46 @@ FINISH
 
 ---
 
+<a id="2128096000816689214"></a>
+
+### 절차적 북극 비행선 애니메이션
+
+[teddyaisi](https://x.com/teddyaisi) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/arctic-airship-procedural-animation"><img src="../assets/previews/c6b031414c5c4a9a277b75e176186e1e9566c89d74f60017f09121d244eb72c6.jpg" width="840" loading="lazy" alt="절차적 북극 비행선 애니메이션"></a>
+
+외부 모델이나 텍스처 없이, 오로라가 비추는 황혼의 얼어붙은 현무암 협곡 아치 아래를 비행하는 북극 비행선의 25초 절차적 애니메이션을 제작합니다. 링크된 크리에이터는 이를 모델 비교를 위한 공통 프롬프트로 명시했습니다.
+
+**프롬프트**
+
+```text
+외부 모델이나 텍스처를 전혀 사용하지 않고, 오로라가 비추는 황혼의 얼어붙은 현무암 협곡 아치 아래를 비행하는 북극 비행선의 25초 순수 절차적 장면을 제작합니다.
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/arctic-airship-procedural-animation) · [원본 게시물](https://x.com/teddyaisi/status/2128067494682468459) · [사례 목록으로](#all-prompts)
+
+---
+
+<a id="2128466784365735960"></a>
+
+### 비 내리는 밤의 오사카 도톤보리를 사실적으로 구현한 Blender 3D 씬
+
+[MizuGame｜無駄にガチなAI使い](https://x.com/mizugame_22) · 2026-12-03
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/rainy-dotonbori-neon-blender-scene"><img src="../assets/previews/fc72eb6f9ac631666a10fb50aef8cd678b9aa7110f765d6d36c28c2f05d5a8a5.jpg" width="840" loading="lazy" alt="비 내리는 밤의 오사카 도톤보리를 사실적으로 구현한 Blender 3D 씬"></a>
+
+비 내리는 밤, 네온이 강물에 비치는 오사카 도톤보리를 사진처럼 사실적으로 Blender로 구현하는 프롬프트입니다. 게시물에서는 GPT-6.2 Astra를 포함한 3개 모델에 동일한 한 줄 프롬프트를 사용해 각기 다른 시점의 씬을 제작하고 렌더링했다고 설명합니다.
+
+**프롬프트**
+
+```text
+“비 내리는 밤, 네온이 강물에 비치는 오사카 도톤보리를 사진처럼 사실적으로.”
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/rainy-dotonbori-neon-blender-scene) · [원본 게시물](https://x.com/mizugame_22/status/2128466784365735960) · [사례 목록으로](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 무궁화꽃이 피었습니다: 3D 서바이벌 게임
@@ -4377,7 +4317,7 @@ jared를 크레딧으로 표시한 새 jelly-villa 프롬프트를 게시하고,
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/ko/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">공식 사이트에서 전체 사례 412개 보기 →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/ko/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">공식 사이트에서 전체 사례 414개 보기 →</a></strong></p>
 <p><sub>GitHub README가 원활하게 렌더링되도록 최신 사례 100개만 표시합니다.</sub></p>
 <br>
 </td></tr>

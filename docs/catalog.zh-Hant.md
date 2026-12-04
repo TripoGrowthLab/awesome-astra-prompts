@@ -28,7 +28,7 @@
 **為你的下一個遊戲、場景或互動世界尋找靈感。**
 
 
-**412 · 最新 Astra 提示詞**
+**414 · 最新 Astra 提示詞**
 
 ## 精選作品
 
@@ -54,8 +54,6 @@
 - [Blender 程序化蜂鳥第一人稱視角影片](#2125142421960815075) · GitHub
 - [Blender《回到未來》時光車 3D 模型](#2126381294569292123) · GitHub
 - [無盡復古未來風 GT 大道](#2127463406248534267) · GitHub
-- [打造一支虛構遊戲的電影感預告片](#2106824464092770455)
-- [在夜晚小島上收集 10 個星星碎片的 3D 遊戲](#2106944804756275690)
 - [毛絨蜘蛛 — 材質研究第 015 號](#2107127712871505976)
 - [香蕉果凍](#2107186979502776590)
 - [Wild Atlas 互動式野生動物百科](#2107479802152472717)
@@ -147,6 +145,8 @@
 - [電影感迷你城市場景製作流程](#2127472934650314814)
 - [堪薩斯平原上的互動式寫實龍捲風場景](#2127534194242793591)
 - [Blender 風化拾荒機器人模型](#2127841006355874227)
+- [程序生成的北極飛船動畫](#2128096000816689214)
+- [在雨夜打造寫實大阪道頓堀的 Blender 3D 場景](#2128466784365735960)
 - [紅燈綠燈：3D 生存遊戲](#red-light-green-light)
 - [Golden Miner：24 關 3D 採礦遊戲](#golden-miner)
 - [果凍別墅](#jelly-villa)
@@ -246,106 +246,6 @@
 ```
 
 [查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/retro-futurist-endless-boulevard-scene) · [查看原文](https://github.com/josazar/skill-endless-scene) · [專案原始碼](https://github.com/josazar/skill-endless-scene) · [返回案例導覽](#all-prompts)
-
----
-
-<a id="2106824464092770455"></a>
-
-### 打造一支虛構遊戲的電影感預告片
-
-[Paruchh](https://x.com/theparuchh) · 2026-10-04
-
-<a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/procedural-game-trailer-blender-animation"><img src="../assets/previews/9bf4e6da4a2aea738b61431a28bddccd01b9453d6ea43fdf077391d50aac5753.jpg" width="840" loading="lazy" alt="打造一支虛構遊戲的電影感預告片"></a>
-
-一份完整的作者留言提示詞，用於製作一支 35–40 秒的電影感虛構遊戲預告片。內容要求程序化生成 3D 世界、生物或角色動畫、氛圍光影、合成音訊、分鏡節奏規劃、品質檢查，以及可重現的 Blender／Python 原始碼交付物。根貼文表示，GPT-6 Astra 正是根據這份提示詞製作出展示中的預告片。
-
-**提示詞**
-
-```text
-打造一支 35–40 秒的虛構遊戲電影感預告片，製作品質要達到 The Game Awards 遊戲揭露預告的水準
-
-主要規則
-觀眾看見和聽見的一切都必須由你的程式碼建立：幾何體、材質、動畫、光影、粒子、標題、音樂與音效
-不得使用網路上的預製模型、貼圖、HDRI、圖片、影片、音訊或標誌字型
-允許使用系統字型
-
-TOOLS
-
-- Blender（無頭模式、Python／bpy）：使用 Geometry Nodes 與著色器節點進行程序化生成，使用關鍵影格與驅動器製作動畫
-- 渲染：使用 EEVEE Next（泛光、體積效果、動態模糊、景深）；若時間允許，僅在 1–2 個主角鏡頭使用 Cycles
-- 音訊：使用 Python（numpy／scipy）或 SuperCollider 合成音樂、環境音、撞擊聲、呼嘯聲、低沉轟鳴，以及高潮處深沉的 BRAAAM 聲
-- 組片：使用 ffmpeg 進行剪輯、調色、顆粒效果、2.39:1 上下黑邊，以及音訊混音
-
-步驟 1：概念
-創作一款遊戲：設定遊戲名稱、世界背景、衝突，以及一個令人難忘的視覺亮點，例如漂浮山脈的世界，或雲層下方潛伏著巨型生物
-將內容寫入 CONCEPT.md
-
-步驟 2：分鏡
-在 STORYBOARD.md 中規劃 8–12 個鏡頭並標註時間碼
-每個鏡頭都要描述畫面內容、攝影機運動（推軌、升降、環繞、FPV 飛越、緩慢推近）、焦段、光影與聲音
-結構：
-
-- 0–8 秒：安靜且著重氛圍，以黎明和緩慢的廣角鏡頭為主
-- 8–20 秒：節奏逐漸加快，從白天轉入夜晚（天空與陰影的縮時變化），首次出現威脅的徵兆
-- 20–32 秒：高潮，配合節拍快速剪接，呈現史詩般的尺度、粒子、光芒爆發，以及生物或事件
-- 32–35 秒：衝擊、黑畫面、動畫遊戲標誌
-- 35–40 秒：「2027 年推出」與一個安靜的收尾聲音
-
-步驟 3：在 Blender 中建立世界與動畫
-
-- 程序化地形（噪波＋侵蝕）、使用實例化建立程序化植被或遺跡，以及水體或體積雲
-- 至少一個複雜的角色或生物動畫：透過程式碼建立骨架綁定、程序化行走或拍翼，以及次級動畫（尾巴、布料、塵埃粒子）
-- 動態天空：Nishita 天空或自訂著色器，太陽沿弧線移動，夜間出現星星
-- 氛圍：霧氣、神光、光束中的塵埃、粒子（火花、灰燼、葉片）
-- 攝影機：使用平滑的 Bézier 曲線、緩動，以及動態鏡頭中由噪波驅動的細微手持晃動；不得使用線性運動
-- 標誌：3D 文字或程序化徽章，搭配組裝動畫與自發光著色器
-
-步驟 4：音訊
-讓音樂與剪輯同步：速度與衝擊點必須對齊剪接時間碼
-分層：環境音墊、脈動低音、高潮處的打擊樂，以及針對特定畫面事件設計的音效
-最終混音：立體聲，標準化至 -14 LUFS
-
-步驟 5：品質控管
-
-- 先為每個鏡頭渲染低解析度預覽，以及每個鏡頭 3 張靜幀；自行檢查並誠實評估構圖、光影、可讀性，以及整體是否呈現高成本製作質感，重新製作表現較弱的鏡頭
-- 僅在此之後進行最終渲染
-
-DELIVERABLES
-
-- trailer.mp4：1920×1080、24 fps、H.264、AAC
-- 原始檔資料夾：.blend 檔案、所有生成腳本、音訊腳本、組片腳本
-- https://t.co/vviyxTr1Yi／build.ps1：使用單一指令從頭重建全部內容
-- README.md：概念、分鏡、技術說明、渲染時間
-
-成功標準
-沒有任何背景資訊的觀眾，應該相信這是真正的遊戲預告片，而不是技術展示
-優先考量：氛圍、光影與節奏比物件數量更重要
-
-在這些限制範圍內自行選擇技術
-持續自主工作，直到完成結果就緒
-```
-
-[查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/procedural-game-trailer-blender-animation) · [查看原文](https://x.com/theparuchh/status/2106825162209497583) · [返回案例導覽](#all-prompts)
-
----
-
-<a id="2106944804756275690"></a>
-
-### 在夜晚小島上收集 10 個星星碎片的 3D 遊戲
-
-[けんすみ｜海外AI事例編集者](https://x.com/kensumi_ai) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/night-island-star-collecting-3d-game"><img src="../assets/previews/e5832410399df5ceabb2b7feb01c0250a3c8b328ccb83df0a8b153b87dad0a63.jpg" width="840" loading="lazy" alt="在夜晚小島上收集 10 個星星碎片的 3D 遊戲"></a>
-
-這是一段建立瀏覽器版 3D 遊戲的提示詞，明確說明這是投稿者向 GPT-6 Astra 下達的指示：玩家將在夜晚的小島上探索，收集 10 個星星碎片。
-
-**提示詞**
-
-```text
-請製作一款可在瀏覽器中遊玩的單頁 3D 遊戲，讓玩家在夜晚的小島上探索，收集 10 個星星碎片
-```
-
-[查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/night-island-star-collecting-3d-game) · [查看原文](https://x.com/kensumi_ai/status/2106944821818720302) · [返回案例導覽](#all-prompts)
 
 ---
 
@@ -4162,6 +4062,46 @@ FINISH
 
 ---
 
+<a id="2128096000816689214"></a>
+
+### 程序生成的北極飛船動畫
+
+[teddyaisi](https://x.com/teddyaisi) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/arctic-airship-procedural-animation"><img src="../assets/previews/c6b031414c5c4a9a277b75e176186e1e9566c89d74f60017f09121d244eb72c6.jpg" width="840" loading="lazy" alt="程序生成的北極飛船動畫"></a>
+
+製作一段 25 秒的程序生成動畫，呈現一艘北極飛船在極光映照的暮色中，穿越冰封的玄武岩峽谷拱門；不使用外部模型或貼圖。連結中的創作者指出，這是用於模型比較的共用提示詞。
+
+**提示詞**
+
+```text
+製作一段完全以程序生成的北極飛船場景動畫，長 25 秒。飛船在極光映照的暮色中穿越冰封的玄武岩峽谷拱門，不使用任何外部模型或貼圖。
+```
+
+[查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/arctic-airship-procedural-animation) · [查看原文](https://x.com/teddyaisi/status/2128067494682468459) · [返回案例導覽](#all-prompts)
+
+---
+
+<a id="2128466784365735960"></a>
+
+### 在雨夜打造寫實大阪道頓堀的 Blender 3D 場景
+
+[MizuGame｜無駄にガチなAI使い](https://x.com/mizugame_22) · 2026-12-03
+
+<a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/rainy-dotonbori-neon-blender-scene"><img src="../assets/previews/fc72eb6f9ac631666a10fb50aef8cd678b9aa7110f765d6d36c28c2f05d5a8a5.jpg" width="840" loading="lazy" alt="在雨夜打造寫實大阪道頓堀的 Blender 3D 場景"></a>
+
+這是一段用於在 Blender 中製作大阪道頓堀雨夜場景的提示詞，呈現霓虹燈倒映在河面上的景象，寫實程度宛如攝影作品。貼文說明，使用包含 GPT-6.2 Astra 在內的 3 個模型輸入同一行提示詞，分別製作並算繪出不同視角的場景。
+
+**提示詞**
+
+```text
+「雨夜中的大阪道頓堀，霓虹燈倒映在河面上，寫實程度宛如攝影作品。」
+```
+
+[查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/rainy-dotonbori-neon-blender-scene) · [查看原文](https://x.com/mizugame_22/status/2128466784365735960) · [返回案例導覽](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 紅燈綠燈：3D 生存遊戲
@@ -4377,7 +4317,7 @@ yacht 會沿著封閉路線自動前進，速度約為每秒 0.38–0.48 個場�
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官網查看全部 412 個案例 →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官網查看全部 414 個案例 →</a></strong></p>
 <p><sub>為保持 GitHub README 渲染流暢，這裡僅展示最新 100 個案例。</sub></p>
 <br>
 </td></tr>
