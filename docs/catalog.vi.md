@@ -28,7 +28,7 @@
 **Khởi đầu cho trò chơi, cảnh 3D hoặc thế giới tương tác tiếp theo của bạn.**
 
 
-**414 · Prompt Astra mới nhất**
+**417 · Prompt Astra mới nhất**
 
 ## Dự án nổi bật
 
@@ -54,9 +54,6 @@
 - [Phim POV chim ruồi dựng quy trình trong Blender](#2125142421960815075) · GitHub
 - [Mô hình cỗ máy thời gian DeLorean trong Blender](#2126381294569292123) · GitHub
 - [Đại lộ GT viễn tưởng cổ điển bất tận](#2127463406248534267) · GitHub
-- [Nhện bông — Nghiên cứu vật liệu số 015](#2107127712871505976)
-- [Banana Jelly](#2107186979502776590)
-- [Bách khoa toàn thư tương tác về động vật hoang dã Wild Atlas](#2107479802152472717)
 - [Mực ống nhồi bông.](#2107533363808485534)
 - [Villa Jelly](#2107617244301664483)
 - [Hình ảnh hóa Những thành phố vô hình bằng Three.js](#2107824019999535226)
@@ -146,6 +143,9 @@
 - [Cảnh lốc xoáy chân thực tương tác trên đồng bằng Kansas](#2127534194242793591)
 - [Mô hình robot nhặt phế liệu cũ kỹ trong Blender](#2127841006355874227)
 - [Hoạt ảnh procedural: Khí cầu Bắc Cực](#2128096000816689214)
+- [Trang web thiệp Giáng sinh 3D tương tác](#2128167498881409383)
+- [Ông già Noel trên xe trượt tuyết cùng đàn tuần lộc trong Three.js](#2128177364446122248)
+- [KITEWAKE: Trò chơi chạy 3D trên trình duyệt băng qua những cánh diều chuyển động](#2128439718513914203)
 - [Dựng cảnh 3D Blender chân thực về Dotonbori, Osaka trong đêm mưa](#2128466784365735960)
 - [Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D](#red-light-green-light)
 - [Golden Miner: Game khai thác vàng 3D 24 cấp độ](#golden-miner)
@@ -246,208 +246,6 @@ Tạo một đại lộ bất tận xuyên qua đô thị vườn ngập nắng:
 ```
 
 [Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/retro-futurist-endless-boulevard-scene) · [Bài đăng gốc](https://github.com/josazar/skill-endless-scene) · [Mã nguồn](https://github.com/josazar/skill-endless-scene) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2107127712871505976"></a>
-
-### Nhện bông — Nghiên cứu vật liệu số 015
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/webgpu-plush-spider-soft-body-physics"><img src="../assets/previews/8aea77310a81607281a11c92f850b52fa1ea1d0e6e349ba5fae31e0296ecb1c8.jpg" width="840" loading="lazy" alt="Nhện bông — Nghiên cứu vật liệu số 015"></a>
-
-Tạo một nghiên cứu tương tác về nhện bông, tự chứa và chạy nguyên bản trên WebGPU. Con nhện tạo theo quy trình có vật lý thân mềm và chân lõi dây, lớp lông vỏ có thể chải, cùng các hành vi đi bộ, cuộn mình, treo bằng tơ và vẫy chân; ngoài ra còn có các điều khiển trực tiếp Hand, Finger và Comb. Bài đăng gốc so sánh phiên bản ChatGPT-6 Astra với phiên bản Opus; tác giả đã cung cấp prompt này trong một bình luận đã xác minh.
-
-**Prompt**
-
-```text
-Xây dựng "Plush Spider" — Nghiên cứu vật liệu số 015.
-
-Định dạng và phong cách:
-- Một tệp HTML duy nhất, tự chứa, chạy trên WebGPU nguyên bản và tạo hoàn toàn theo quy trình (không asset, không thư viện).
-- Giữ cùng phong cách biên tập với loạt tác phẩm: tiêu đề serif, bảng mẫu vật bên cạnh, số liệu đọc trực tiếp và ghi chú "Bên trong thí nghiệm".
-
-Mẫu vật: một chú nhện bông đáng yêu ngồi trên bàn.
-- Thân là một trường khoảng cách có hướng duy nhất:
-  - phần bụng lớn, tròn với các sọc trông như hàng dệt kim;
-  - đầu và ngực nhỏ hơn, nép vào phần bụng, với hai má phủ lông mềm;
-  - mặt dưới sáng màu hơn.
-- Khuôn mặt:
-  - hai mắt hạt cườm lớn, bóng trên các đĩa nỉ trắng;
-  - một hàng bốn mắt hạt cườm nhỏ phía trên;
-  - má ửng hồng, nụ cười thêu và hai chiếc răng nanh nhỏ bằng nỉ.
-- Tám chân bông có thể tạo dáng, mỗi bên bốn chân, được khâu dọc theo phần ngực. Chân có sọc như tất, kết thúc bằng các bàn chân nhỏ màu nhạt và có dây lõi bên trong.
-
-Vật lý — thân:
-- Thân mềm XPBD trên lưới ô lục giác: khớp hình đồng quay kết hợp với thể tích tứ diện, 60 Hz, 6 bước phụ.
-- Trọng lực và ma sát sàn. Mẫu vật luôn giữ được điểm tựa.
-- Đồ chơi từ từ tự dựng lại theo hướng mà lần cuối nó đã đi (tư thế có góc yaw).
-- Phần bụng phập phồng: hình dạng nghỉ và thể tích nghỉ của các ô nở ra.
-
-Vật lý — chân:
-- Mỗi chân là một chuỗi thanh XPBD, kéo dài từ hông nằm trong lưới thân đến ngón chân.
-- Một dáng tổng hợp trong hệ tọa độ của thân (ngồi, đứng, treo, cuộn, vẫy) kéo từng điểm về mục tiêu: lực mạnh ở hông và giảm dần về phía ngón chân. Nhờ đó chân giữ được dáng nhưng vẫn chùng xuống và đung đưa.
-- Dây lõi bằng nhựa: khi tay bẻ chân vượt quá độ đàn hồi, chính dáng mới sẽ được giữ lại và chân tiếp tục cong cho đến khi bấm "Duỗi chân".
-- Các quả cầu chạy theo thân giúp chân không chạm vào thân. Ngón chân bám vào mặt bàn. Ngón tay đẩy chân sang một bên.
-- Kéo chân xa hơn tầm với sẽ kéo cả con nhện theo phần hông đó.
-
-Hành vi:
-- Đi bộ:
-  - thân nâng lên trên các chân nhờ bộ điều khiển độ cao;
-  - được dẫn về phía mục tiêu bằng lực kéo nhẹ và xoay mặt về phía mục tiêu;
-  - ngón chân được kéo về các điểm đặt chân trên mặt bàn;
-  - dáng đi xen kẽ bốn chân và bốn chân: nhóm tụt lại xa nhất sẽ được nâng lên, đặt xuống phía trước theo một cung nhỏ;
-  - thỉnh thoảng tự đi lang thang.
-- Cuộn mình (bằng nút hoặc chạm nhẹ bằng ngón tay): chân ôm qua lưng, nhện lăn tránh khỏi điểm chạm như một quả bóng (không có điểm tựa, không có lực cản lăn), rồi duỗi ra và tự dựng lại.
-- Treo bằng tơ:
-  - một sợi tơ đàn hồi chỉ có thể kéo, từ điểm neo cao phía trên đến một vùng trên lưng;
-  - nhện được cuộn lên khỏi mặt bàn, đung đưa khi bị đẩy và dùng chân quạt trong không khí;
-  - nhấn lần nữa để hạ nhện trở lại mặt bàn.
-- Vẫy: một chân trước được nâng lên và ngoe nguẩy.
-- Với công cụ Finger, nhện sẽ chạy lăng xăng đến chỗ ngón tay.
-
-Kết xuất:
-- Lông vỏ: lớp nền cộng với N lớp vỏ được tạo instancing, alpha-to-coverage dưới MSAA 4×.
-  - Hướng nằm của lông được truyền theo gradient biến dạng, với độ trễ đầu lông do lò xo giảm chấn.
-  - Highlight Kajiya–Kay, độ bóng nhung và công cụ chải lông.
-- Các vùng được tô trong không gian nghỉ: sọc bụng, mặt dưới sáng màu, lớp lông ngắn quanh các đĩa mắt bằng nỉ, má, rãnh nụ cười và đường may quanh hông.
-- Chân được vẽ lại ở mỗi khung hình dưới dạng ống bông:
-  - quét dọc theo đường cong Catmull–Rom đi qua từng thanh, với hệ khung truyền song song;
-  - đầu gối hơi phồng và bàn chân nhỏ bo tròn;
-  - màu phân dải và lớp lông ngắn hơn.
-- Một sợi tơ mảnh lấp lánh.
-- Bóng đổ mềm từ đèn chính PCSS, che khuất tiếp xúc trên sàn studio và ánh xạ tông màu Khronos PBR Neutral.
-- WGSL an toàn với NaN: pow và smoothstep được giới hạn, post được giới hạn.
-
-Giao diện:
-- Công cụ:
-  - Hand: nâng và ép thân, hoặc nắm rồi bẻ chân;
-  - Finger: nhện đi theo ngón tay và sẽ cuộn mình khi bị chạm;
-  - Comb: chải lớp lông.
-- Nút: Walk, Hang on silk, Curl up, Wave, Straighten legs, Smooth fur, Reset.
-- Thanh trượt: Stuffing, Pile, Wire (từ mềm rũ đến cứng).
-- Bảng màu: Midnight (màu mận sẫm với sọc tím nhạt), Tangerine (màu cam với sọc nâu), Moss (màu xanh lá với sọc vàng).
-- Số liệu: khối lượng, phần trăm thể tích so với trạng thái nghỉ, số bước đã đi và độ dài sợi tơ tính bằng cm.
-- Xoay quanh và thu phóng; bố cục xếp chồng thích ứng trên điện thoại; chất lượng thích ứng; hỗ trợ giảm chuyển động.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/webgpu-plush-spider-soft-body-physics) · [Bài đăng gốc](https://x.com/vib3coded/status/2107128017503830119) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2107186979502776590"></a>
-
-### Banana Jelly
-
-[NinjaCodex](https://x.com/N1njaCodex) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/webgpu-banana-jelly-physics-simulation"><img src="../assets/previews/e5e4ba8cec9a2f18f6368adf534fa93b9e573285f94ace926035f367ddb44c80.jpg" width="840" loading="lazy" alt="Banana Jelly"></a>
-
-Nghiên cứu tương tác về vật liệu WebGPU, tái hiện một bụi chuối sum suê bằng thạch trong mờ. Tác giả cung cấp prompt này trong một bình luận về màn so sánh giữa Claude Opus 5.5 và ChatGPT-6 Astra; prompt mô tả hình học cây được tạo theo quy trình, chuyển động dựa trên vật lý, chuối có thể tách rời, cơ chế bóc vỏ khi va chạm, điều khiển bảng màu và tương tác bằng cảm ứng/con trỏ.
-
-**Prompt**
-
-```text
-Tạo "Banana Jelly" — một tệp HTML độc lập duy nhất (không yêu cầu bên ngoài, không thư viện, không cần build khi chạy) bằng WebGPU thuần + WGSL. Đây là một tác phẩm trong chuỗi biên tập "MATERIAL STUDIES": một bụi chuối được mô phỏng vật lý, trong đó mọi bộ phận đều được dựng như thạch màu trong mờ. Mô phỏng bằng JS, render bằng WebGPU; trang phải luôn mượt (mô phỏng < 2 ms/khung hình).
-
-TRANG / BỐ CỤC (biên tập, giấy tông ấm)
-- Nền giấy #ece9e3 chuyển dần sang sàn tối hơn một chút; mực #241f1d; màu nhấn #c99a06 (vàng chuối); đường kẻ mảnh #d5d0c8.
-- Góc trên bên trái: dòng nhãn chữ hoa nhỏ "MATERIAL STUDIES", H1 serif in nghiêng thật lớn "Banana / Jelly." (xếp chồng Iowan Old Style / Palatino / Georgia), một đường kẻ ngắn, chú thích "Một chút đung đưa. Một chút trượt rơi. Cả một nải chuối."
-- Viên nhãn ở góc trên bên phải: chấm xanh + "WEBGPU · LIVE" (hoặc "WebGPU · Unavailable").
-- Bảng kính nổi bên phải (rgba giấy, viền 1px):
-  • "THE TREE": nút tối "Shake the tree" với thanh tiến trình vàng mảnh bên dưới; dòng đếm "On the bunch 31 · Fallen 0 · Peeled 0" (các số dùng font mono dạng bảng).
-  • "PALETTE": ba nút mẫu màu, mỗi nút có một quả cầu thạch bóng — Cavendish (vàng), Red Dacca (đỏ-tím), Blue Java (xanh phấn).
-  • Thanh trượt: Firmness 50, Internal damping 40, Breeze 30 (giá trị hiển thị bằng font mono nhỏ ở bên phải).
-  • Các nút: Reset · Pause · Reset view.
-- Góc dưới bên trái: "HOW TO HOLD IT", dòng in nghiêng "Lắc nải chuối. Đung đưa bắp chuối. Ném mạnh một quả." và một dòng xám nhỏ: "Kéo một lá hoặc cuống để bẻ cong · kéo một quả chuối ra rồi ném — tiếp đất mạnh sẽ làm vỏ bung ra · kéo bắp chuối màu tím để đung đưa · kéo vùng trống hoặc kéo chuột phải để xoay quanh · cuộn hoặc chụm để thu phóng".
-- Trên màn hình rộng, căn giữa cây trong dải trống giữa phần đầu trang và bảng điều khiển (dịch phép chiếu, điều chỉnh khoảng cách). Trên di động: bảng điều khiển trở thành bottom sheet (mặc định đóng, chạm để mở; khung nhìn 3D trượt lên để cây vẫn hiển thị), kéo cảm ứng để xoay, chụm để thu phóng. Tuyệt đối không cho cuộn trang.
-- Thẻ dự phòng nếu thiếu navigator.gpu hoặc adapter: "Banana Jelly." + phần giải thích, viên nhãn hiển thị "WebGPU · Unavailable". Không có lỗi/cảnh báo nào trong console.
-
-CÂY (phải SUM SUÊ — nhiều lá lớn, không bao giờ thưa hoặc trụi)
-- Một đế/đĩa thạch kem tròn, thấp và bóng; cây mọc từ chính giữa.
-- Thân giả: cao khoảng 1.42, 9 đoạn, bán kính 0.158→0.106, hơi nghiêng ra xa nải chuối.
-- Tán: 15 lá bản lớn xoắn theo góc vàng (2.39996 rad). Lá non gần như dựng thẳng; lá già vươn cong ra ngoài và rủ xuống (độ cao 1.22→0.02 rad theo tuổi). Dài 1.15–1.7, rộng ≈0.3·scale, đường viền phiến sin^0.38, hơi gấp hình chữ V/cúp qua gân giữa, có vài khe rách do gió dạng nêm thuôn (không quá nhiều), mép hơi gợn, đầu lá già ngả vàng nhẹ.
-- Hai cây con (chồi bên) ở gốc, mỗi cây có 4 lá nhỏ hơn.
-- Cuống nải: mọc từ đỉnh tán, hơi vươn lên, cong qua rồi rủ thẳng xuống (10 đoạn, dài 1.18), sau đó là một đoạn cổ mảnh và HEART — nụ hình giọt nước màu tím mận sẫm (hoa bắp chuối) tạo từ các lá bắc chồng lên nhau, với một hoặc hai lá bắc nâng lên/cuộn ngược.
-- 5 tầng chuối dọc theo cuống rủ, xòe về các phía khác nhau (bước phương vị 2.2 rad), số lượng 7,7,6,6,5 = 31 quả, phần gần đỉnh hơi lớn hơn. Mỗi quả chuối: cung cong giải tích, tiết diện có gờ (gần ngũ giác), đầu cuống thuôn tối màu và đầu quả sẫm màu, cong hướng lên phía ánh sáng; có vài đốm tàn nhang sẫm thưa.
-
-SIMULATION
-- Toàn bộ cây là một cây nút với động lực học dựa trên vị trí ở tần số cố định 240 Hz (4 vòng lặp bộ giải): ràng buộc độ dài + ràng buộc uốn hướng về hướng nghỉ được lưu tương đối so với frame cha (các frame quaternion vận chuyển song song). Độ cứng thay đổi theo cấp (thân cứng, gân giữa lá đàn hồi, cuống mềm dẻo, cổ mềm).
-- Trọng lực tác động: mỗi nút mang trọng lượng của lá/chuối gắn với nó. Bù trước tư thế nghỉ (lặp 3 lần: ổn định, đo độ rủ, uốn trước hướng nghỉ) để khi chịu đầy đủ tải, cây nằm chính xác theo hình dạng thiết kế; khi chuối rơi, nải nhẹ hơn sẽ nâng lên một chút. Thay đổi tải được làm mượt, không xảy ra tức thời.
-- Ổn định im lặng trong 2,5 giây khi tải lại/đặt lại (không rách trong lúc ổn định).
-- Gió: lực nhiễu mượt tác động lên các nút lá (luồng gió truyền qua tán), được điều chỉnh theo thanh trượt; Breeze 0 = hoàn toàn đứng yên.
-- Phiến lá và mọi mesh đều được skin trên GPU từ storage buffer chứa vị trí + frame của các nút (mỗi đỉnh: hai nút, một phân số và một offset trong frame).
-- Chuối trên nải treo từ nút tầng bằng lò xo lắc nhỏ có giảm chấn (tần số 3.2+2.2·firm Hz, độ giảm chấn lấy từ thanh trượt).
-- Tách quả: theo dõi gia tốc đã làm mượt của từng tầng; một quả chuối rời ra khi gia tốc vượt quá độ bền của nó (≈ 11+5·firm, thay đổi theo từng quả), với độ mỏi tích lũy sau nhiều lần lắc và thời gian hồi ngắn cho mỗi tầng — lắc phải làm chuối rơi dần (mỗi lần lắc vài quả), tuyệt đối không rơi cả nải cùng lúc.
-- "Shake the tree" áp dụng chuyển động lắc kéo dài vài giây lên thân, kèm thanh tiến trình.
-- Chuối rời là vật thể cứng (3 hình cầu dọc theo cung) với va chạm bằng xung lực và ma sát với đế, sàn, thân và các quả khác; ngủ khi đứng yên; giới hạn tốc độ.
-- Vỏ CHỈ bung khi va chạm: nếu chuối rời va vào bề mặt với tốc độ pháp tuyến trước va chạm lớn hơn khoảng 5.4+1.2·firm, vỏ sẽ bung. Rơi khỏi nải hoặc thả nhẹ không làm vỏ bung. Khi bung = vỏ tách thành 4 dải từ đầu quả, gập ngược quanh một bản lề gần cuống (gập theo cung rồi chuyển thành đoạn thẳng, rủ xuống dưới trọng lực, mỗi dải có sai khác nhẹ), để lộ phần ruột kem trong mờ. Tăng bộ đếm "Peeled".
-
-TƯƠNG TÁC (con trỏ + cảm ứng)
-- Chọn chuối trên nải: kéo quả sẽ làm giãn điểm gắn; khi độ giãn vượt khoảng 0.075 và được giữ trong chốc lát, quả sẽ bật khỏi nải vào tay bạn (chỉ quả đó); không cho phép kéo nải đi quá xa (giới hạn độ dịch chuyển khi giữ, quả đang giữ không kéo nải). Thả ra theo vận tốc của con trỏ để ném.
-- Kéo bắp chuối màu tím: làm cuống đung đưa như con lắc và tiếp tục đung đưa sau khi thả; chuyển động này không được làm chuối rơi.
-- Kéo lá hoặc thân: làm chúng cong, rồi bật trở lại khi thả.
-- Kéo vùng trống / kéo chuột phải: xoay quanh; bánh xe/chụm: thu phóng; Reset view khôi phục camera (az 0.55, el 0.2, FOV 36°).
-- Firmness thay đổi độ cứng, độ bền khi tách và ngưỡng bung vỏ; Internal damping thay đổi độ giảm chấn khi lắc/đung đưa; Pause đóng băng thời gian; Reset mọc lại toàn bộ nải.
-
-RENDER — diện mạo thạch
-- Mọi thứ đều là thạch: hấp thụ Beer–Lambert theo độ dày (sigma RGB theo từng vật liệu), tán xạ dưới bề mặt có wrap, khúc xạ môi trường studio mềm, viền Fresnel + phản xạ đặc sắc nét, phát sáng nhẹ bên trong; lá là thạch mỏng trong mờ với gân/gân giữa sáng khi ngược sáng và màu đậm hơn về phía mép.
-- Lá trong mờ qua OIT weighted-blended; chuối/thân/bắp chuối là thạch gần đục, có depth.
-- Bóng màu: render bản đồ truyền sáng từ nguồn sáng (lá nhuộm bóng xanh, chuối nhuộm bóng vàng), làm mờ rồi chiếu lên đế và sàn — một bóng màu dài, mềm đổ sang phải.
-- Bảng màu (thay trực tiếp mọi sắc màu):
-  • Cavendish — vỏ vàng sáng (tint 1.0,0.8,0.08), đầu xanh, ruột kem, lá xanh tươi (0.22,0.66,0.08), thân màu ô liu, bắp chuối tím mận sẫm, đế kem.
-  • Red Dacca — vỏ đỏ đỏ tía (0.82,0.1,0.16), ruột đào nhạt, lá xanh ấm hơn một chút, thân đỏ, đế phớt hồng.
-  • Blue Java — vỏ xanh lam phấn-xanh teal (0.56,0.8,0.86), ruột trắng như "kem", lá xanh lam-xanh lục, đế xanh xám lạnh.
-
-QA (Chromium chạy headless với SwiftShader WebGPU)
-- Cung cấp hook debug (window.__bj: advance, shake, pick, project, setPalette, reset, setPause, counts) và xác minh: lúc bắt đầu có đủ nải 31 quả; ≥20 lá; không có gì rơi khi ở trạng thái chờ; gió làm lá chuyển động và Breeze 0 thì đứng yên; lắc làm một số chuối rơi nhưng không bóc vỏ; quả rơi dừng lại; bộ đếm cập nhật; reset khôi phục; chuối bị kéo sẽ chỉ bật ra một mình; tiếp đất mạnh làm bong vỏ, thả nhẹ thì không; bắp chuối đung đưa như con lắc mà không làm quả rơi; lá cong và bật trở lại; bảng màu/thanh trượt/tạm dừng/xoay/thu phóng hoạt động; kiểm thử tải không có NaN; chi phí mô phỏng < 5 ms; không có yêu cầu mạng; không lỗi console; bottom sheet trên di động + cảm ứng; thẻ dự phòng.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/webgpu-banana-jelly-physics-simulation) · [Bài đăng gốc](https://x.com/N1njaCodex/status/2107187133173678156) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2107479802152472717"></a>
-
-### Bách khoa toàn thư tương tác về động vật hoang dã Wild Atlas
-
-[IamAlam](https://x.com/_IamAlam) · 2026-10-06
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/wildlife-encyclopedia-interactive-3d-animal-viewer"><img src="../assets/previews/58b1763f9947b348c6baf6e27de3c5a27097872757b52d78755d3313fb248342.jpg" width="840" loading="lazy" alt="Bách khoa toàn thư tương tác về động vật hoang dã Wild Atlas"></a>
-
-Tạo một bách khoa toàn thư tương tác cao cấp về động vật hoang dã, với năm góc nhìn động vật được kết xuất đồng bộ, các thẻ động vật có thể chọn, chuyển động xoay chậm, hỗ trợ kéo để xoay, tính năng xem cận cảnh và bảng thông tin động vật tự động cập nhật.
-
-**Prompt**
-
-```text
-Xây dựng một ứng dụng web bách khoa toàn thư tương tác cao cấp về động vật hoang dã có tên “Wild Atlas.”
-
-Thiết kế toàn bộ giao diện trước khi tạo bất kỳ loài động vật nào:
-- Nền màu kem dịu
-- Điểm nhấn xanh xô thơm
-- Tiêu đề serif thanh lịch
-- Thanh bên trái tối giản
-- Hàng thẻ “Sinh vật nổi bật” nằm ngang ở phía trên
-- Khu vực lớn ở trung tâm dành cho một sinh vật 3D xoay chậm
-- Bảng thông tin bên phải, cập nhật theo từng loài (tên, thẻ, đặc điểm chính, môi trường sống)
-- Một dòng chú thích ngắn bên dưới sinh vật
-- Ánh sáng studio dịu, bóng đổ nhẹ, chuyển động thư thái
-- Bố cục 16:9, chuyển cảnh mượt mà
-
-Sau đó, tạo năm loài động vật chủ đạo thành một bộ đồng nhất. Tạo từng loài một trong góc nhìn chính diện hoặc ba phần tư, sử dụng cùng hệ thống ánh sáng, nền và mức độ chi tiết để tạo cảm giác như một bộ sưu tập thống nhất. Bao gồm gấu trúc đỏ, tắc kè hoa và ba loài động vật đặc trưng khác do bạn lựa chọn.
-
-Để tạo trải nghiệm tương tác, hãy thêm:
-- Các thẻ động vật có thể nhấp để thay đổi sinh vật ở trung tâm
-- Chuyển động xoay 360° chậm cho loài vật đang được chọn
-- Bảng thông tin bên phải, cập nhật tên, thẻ, đặc điểm chính và môi trường sống
-- Một chú thích bên dưới mỗi sinh vật
-- Chuyển cảnh mượt mà giữa các lựa chọn
-
-Sử dụng các góc nhìn sinh vật kiểu turntable được kết xuất (chỉ cần hỗ trợ kéo để xoay và xem cận cảnh; không cần dựng thành một cảnh 3D hoàn chỉnh). Giữ phong cách cao cấp, tĩnh lặng và giống một bách khoa toàn thư. Khi hoàn tất, hãy xuất bản dưới dạng một trang web riêng tư có thể sử dụng được.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/wildlife-encyclopedia-interactive-3d-animal-viewer) · [Bài đăng gốc](https://x.com/_IamAlam/status/2107480596926939638) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
@@ -4092,6 +3890,94 @@ Dựng một cảnh khí cầu Bắc Cực hoàn toàn procedural dài 25 giây,
 
 ---
 
+<a id="2128167498881409383"></a>
+
+### Trang web thiệp Giáng sinh 3D tương tác
+
+[www.bilibili.com](https://www.bilibili.com/) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-3d-christmas-card-webpage"><img src="../assets/previews/f45e3505cd2d1034560f9e0f53ffa857288b7ffb8d2217c2b7523e9e291393e6.jpg" width="840" loading="lazy" alt="Trang web thiệp Giáng sinh 3D tương tác"></a>
+
+Tạo một trang web thiệp Giáng sinh 3D có thể chia sẻ, với phong bì niêm phong bằng sáp, thao tác mở và lật trang tương tác, dòng chữ ép kim vàng phản chiếu ánh sáng cùng nhạc nền. Prompt của nhà sáng tạo được liên kết yêu cầu một tệp HTML duy nhất có thể mở trong trình duyệt, với hình ảnh và âm thanh được tạo bằng mã.
+
+**Prompt**
+
+```text
+Tạo một trang web thiệp Giáng sinh 3D tương tác có thể gửi trực tiếp cho bạn bè: khi mở, trước tiên hiển thị một phong bì được niêm phong bằng sáp; người nhận phải tự tay phá niêm phong sáp, mở phong bì, lấy thiệp ra rồi lật trang. Dòng chữ ép kim vàng trên thiệp phải phản chiếu ánh sáng khi chuột hoặc ngón tay di chuyển, và nhạc phải phát sau khi mở thiệp. Chỉ tạo tệp index.html trong thư mục hiện tại, có thể mở trực tiếp bằng trình duyệt (có thể import thư viện qua CDN; toàn bộ hình ảnh và nhạc phải được tạo bằng mã, không tham chiếu đến tệp hình ảnh hoặc âm thanh bên ngoài; không đưa vào bất kỳ nhãn hiệu hoặc nhân vật anime/phim có sẵn nào). Hoàn tất thì dừng lại và không đặt câu hỏi cho tôi.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/interactive-3d-christmas-card-webpage) · [Bài đăng gốc](https://www.bilibili.com/video/BV12ckiziE7D) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2128177364446122248"></a>
+
+### Ông già Noel trên xe trượt tuyết cùng đàn tuần lộc trong Three.js
+
+[Spinzu](https://x.com/Spinzu) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/santa-sleigh-reindeer-threejs-scene"><img src="../assets/previews/c77a50628c474b22f0e994305850c76400e0c3d71ba06d0b4c7368225eb8f667.jpg" width="840" loading="lazy" alt="Ông già Noel trên xe trượt tuyết cùng đàn tuần lộc trong Three.js"></a>
+
+Một prompt ngắn do tác giả cung cấp để tạo cảnh Ông già Noel trong Three.js, với Ông già Noel, xe trượt tuyết và đàn tuần lộc. Nguồn này so sánh prompt tạo cảnh một dòng với một prompt dài hơn; prompt dài hơn không được cung cấp.
+
+**Prompt**
+
+```text
+Ông già Noel trên xe trượt tuyết cùng đàn tuần lộc
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/santa-sleigh-reindeer-threejs-scene) · [Bài đăng gốc](https://x.com/Spinzu/status/2128177449607274593) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2128439718513914203"></a>
+
+### KITEWAKE: Trò chơi chạy 3D trên trình duyệt băng qua những cánh diều chuyển động
+
+[Happycapy](https://x.com/happycapyai) · 2026-12-03
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/kitewake-kite-chase-3d-runner"><img src="../assets/previews/11df57b5c6036bb1f74379b796466c46e27b4083e824a45ff04d5d1e7063e661.jpg" width="840" loading="lazy" alt="KITEWAKE: Trò chơi chạy 3D trên trình duyệt băng qua những cánh diều chuyển động"></a>
+
+Prompt hoàn chỉnh của tác giả mô tả KITEWAKE, một trò chơi chạy 3D có thể chơi trên trình duyệt, trong đó một chú én đưa tin cơ khí băng qua ba cột diều khổng lồ đang trôi dạt để mang một đốm than hồng đến chiếc đèn lồng Phoenix. Prompt này quy định thao tác bằng bàn phím và màn hình cảm ứng, những chiếc chuông đồng có thể thu thập, chướng ngại vật, dây an toàn, cơ chế Catch the Wind, các tuyến đường thay thế, một lượt chơi kéo dài 45–60 giây, chuỗi kết thúc, yêu cầu kiểm thử, cùng việc bàn giao mã nguồn, hướng dẫn khởi chạy và bằng chứng gameplay.
+
+**Prompt**
+
+```text
+Xây dựng KITEWAKE từ đầu thành một trò chơi runner 3D nguyên bản, có thể chơi trực tiếp trên trình duyệt web. Triển khai trò chơi, chơi thử và bàn giao bản build hoàn thiện, có thể chơi được. Không giới hạn thời gian. Hãy tập trung công sức vào một tuyến đường hoàn chỉnh khiến người chơi muốn bay lại nhiều lần.
+1. Tạo ấn tượng đầu tiên đáng nhớ về thế giới
+Ngay trước hoàng hôn, những chiếc đèn lồng đang được thắp sáng ở hai bên hẻm núi. Ba cột diều khổng lồ cưỡi gió hướng về một con đèo xuyên núi, được những chiếc thuyền hoa tiêu kéo đi, chỉ thấp thoáng giữa những đám mây bên dưới. Người chơi điều khiển một chú chim én đưa tin cơ khí, mang một hòn than hồng phát sáng trước ngực. Khi cụp cánh, nó chạy trên lớp lụa bằng hai móng vuốt gắn lò xo. Nhiệm vụ của nó là mang ngọn lửa đầu tiên đến chiếc diều đèn lồng Phượng Hoàng ở đầu đoàn diễu hành.
+
+Mở màn ở cự ly gần, hướng vào lớp lụa đỏ son bán trong suốt của một chiếc diều hình chim én. Ánh nắng xuyên qua lớp vải, đổ bóng những thanh tre và đường may cạnh móng vuốt của chú chim. Khi camera nhìn qua vai nó, người chơi sẽ thấy một chiếc diều cá đuối màu xanh ngọc lam phía trước, một chiếc diều hình bướm màu ngà ở xa hơn, cùng bóng dáng chiếc Phượng Hoàng chưa được thắp sáng tại một khoảng hở xa xôi giữa những đám mây. Khi người chơi chọn Cất cánh, chuyển thẳng sang góc nhìn rượt đuổi và trao quyền điều khiển ngay lập tức.
+
+Hãy dành phần lớn công sức dựng hình cho những gì người chơi nhìn thấy ở cự ly gần. Lớp lụa phải võng xuống dưới sức căng, với các mép viền buộc chặt và những khớp nối rõ ràng trên khung tre. Khi một chiếc diều xoay, hai dải đuôi dài của nó phải quất theo nhau lệch một nhịp. Tạo cho chú chim én một chiếc đuôi chẻ đặc trưng, những lông bay bằng kim loại xanh thép và các khớp bằng đồng thau. Khi hạ cánh, móng vuốt phải chạm xuống trước, chân co lại, rồi các phiến lông mới cụp vào. Giữ vật liệu ở tiền cảnh sắc nét, làm rõ điểm đáp tiếp theo ở khoảng giữa, và để những ngọn núi xa có màu tím nhạt phía trên biển mây. Chừa đủ khoảng trống tĩnh phía sau đường bay để người chơi vẫn đọc được chuyển động ở tốc độ cao.
+2. Khiến mọi hành động đều mang lại cảm giác thỏa mãn
+Chú chim én tự động chạy về phía trước. Nhấn A / D hoặc phím Mũi tên Trái / Phải để nhảy ngang sang cột kế bên. Nhấn Space để nhảy, giữ Space để dang cánh và lượn trong thời gian ngắn, giữ Shift để tăng tốc. Trên màn hình cảm ứng, cung cấp các nút Trái, Phải, Nhảy và Tăng tốc, hỗ trợ đồng thời điều hướng và nhảy.
+
+Cho ba cột diều nâng lên, hạ xuống và trôi lệch pha nhẹ so với nhau. Chân của chú chim én phải bám theo đúng bề mặt đang chuyển động bên dưới. Giữ đường chân trời ổn định trong góc nhìn rượt đuổi. Mở rộng nhẹ trường nhìn khi tăng tốc, đồng thời dùng những dải đuôi quất trong gió và các nút dây lướt vụt qua để truyền tải cảm giác tốc độ.
+
+Đặt chuỗi chuông đồng thau thu thập được đầu tiên trong hai giây mở màn. Mỗi chiếc chuông biến mất khi chạm vào, phát ra một nốt nhạc và cộng điểm. Thu thập liên tiếp nhiều chuông phải phát một câu nhạc cao dần. Trên lớp lụa, các chuông đánh dấu tuyến đường đáng tin cậy đến điểm đáp tiếp theo. Bên trên khoảng trống, chúng vẽ nên quỹ đạo của một cú nhảy có thể vươn tới.
+
+Tạo cho mỗi chướng ngại vật một hình dáng cho biết người chơi cần làm gì. Nhảy qua những thanh ngang tre thấp. Khi một cuộn dây cao chắn đường, hãy nhảy ngang sang chiếc diều bên cạnh trước khi chạm tới nó. Vượt qua sạch sẽ sẽ duy trì combo. Va chạm làm giảm tốc độ và phá combo. Mỗi lượt chơi bắt đầu với hai dây an toàn. Sau khi rơi, một sợi dây sẽ kéo chú chim én trở lại chiếc diều an toàn gần nhất. Lần rơi thứ ba kết thúc lượt chơi. Mỗi chiếc chuông chỉ có thể cộng điểm một lần trong mỗi lượt chơi, kể cả sau khi được cứu.
+
+Xây dựng chiêu thức đặc trưng của trò chơi: Đón gió. Gần mép đuôi của những chiếc diều được chọn, đặt một mảng lụa đàn hồi có thêu ba dấu gió. Khi một cơn gió giật ập đến, lớp vải lỏng căng ra, các dấu gió sáng lần lượt và một tiếng huýt sáo ngắn vang lên. Cho người chơi khoảng nửa giây để nhấn nút nhảy thông thường. Nếu nhảy đúng thời điểm, lớp lụa võng xuống dưới móng vuốt rồi bật trở lại, phóng chú chim én theo một vòng cung cao xuyên qua chuỗi chuông. Người chơi bỏ lỡ cơn gió vẫn có thể đến chiếc diều tiếp theo bằng tuyến đường thông thường. Lần gặp đầu tiên phải dạy họ nhận ra cơ hội này. Đến lần tiếp theo, họ phải muốn tự mình chọn tuyến đường đó.
+3. Tạo cho chuyến bay một khởi đầu, một lựa chọn và một kết thúc
+Một lượt chơi thành công ở tốc độ bình thường nên kéo dài khoảng 45–60 giây. Dạy cú nhảy đầu tiên bằng một chuỗi chuông và một khoảng trống nhỏ. Sau đó dùng hai chiếc diều rộng bay song song để dạy cú nhảy ngang. Giới thiệu cuộn dây đầu tiên sau khi người chơi đã học cả hai động tác.
+
+Ở giữa chuyến bay, cho người chơi nhìn thấy hai tuyến đường cùng lúc. Một tuyến mang lại lối băng qua an toàn. Tuyến còn lại cho cơ hội đón gió và thu thập thêm chuông. Đưa hai tuyến nhập lại trước khi đến Phượng Hoàng.
+
+Khi hạ cánh lần cuối, hòn than hồng trước ngực chú chim én thắp sáng Phượng Hoàng. Ánh sáng ấm áp chạy dọc theo các thanh tre và lan ra hai cánh của nó. Một lát sau, những chiếc đèn lồng ở hai bên hẻm núi lần lượt sáng lên hồi đáp. Hiển thị điểm cuối, số chuông đã thu thập và combo cao nhất, cùng một nút Bay lại để khởi động lại lượt chơi chỉ với một thao tác.
+4. Chơi thử trước khi bàn giao
+Bố trí chướng ngại vật có tính đến thời gian phản ứng thông thường của con người. Ngay cả khi đang tăng tốc tối đa, người chơi vẫn phải nhìn thấy cả mối nguy và một điểm đáp có thể vươn tới khoảng một giây trước khi va chạm. Mỗi cuộn dây phải có một chiếc diều ở phía thoát mà người chơi có thể đến được bằng một lần nhấn hướng duy nhất.
+
+Dùng các điều khiển thông thường của người chơi để xác minh rằng tuyến đường an toàn có thể hoàn thành, tuyến đường mạo hiểm hơn cho phép người chơi thu thập các chuông trên không, một cú nhảy ngang sớm có thể vượt qua cuộn dây và va chạm trực diện sẽ phá combo. Cố ý rơi, hồi phục và xác nhận rằng những chuông đã thu thập trước đó không thể cộng điểm lần nữa. Kiểm thử điều khiển bằng bàn phím trên máy tính và điều khiển cảm ứng trong khung nhìn hẹp. Kiểm tra để đảm bảo khoảng cách nhảy và kết quả va chạm vẫn nhất quán ở 30 và 60 FPS.
+
+Tự chọn công nghệ sử dụng. Bàn giao trò chơi trên trình duyệt có thể chơi được, toàn bộ mã nguồn, hướng dẫn khởi chạy và một ảnh chụp màn hình được ghi lại trong lúc chơi thực tế. Cung cấp liên kết trực tiếp nếu có thể lưu trữ trực tuyến. Trong ghi chú bàn giao, báo cáo thời gian hoàn thành và số chuông từ một lượt chơi thử thực tế, cùng mọi nội dung bạn không thể xác minh.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/kitewake-kite-chase-3d-runner) · [Bài đăng gốc](https://x.com/happycapyai/status/2128439721936441595) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
 <a id="2128466784365735960"></a>
 
 ### Dựng cảnh 3D Blender chân thực về Dotonbori, Osaka trong đêm mưa
@@ -4327,7 +4213,7 @@ Xuất bản prompt jelly-villa mới, ghi công jared, ghi tác giả gốc tro
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 414 ví dụ trên trang chính thức →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 417 ví dụ trên trang chính thức →</a></strong></p>
 <p><sub>Để README trên GitHub hiển thị mượt mà, chỉ 100 ví dụ mới nhất được trình bày tại đây.</sub></p>
 <br>
 </td></tr>

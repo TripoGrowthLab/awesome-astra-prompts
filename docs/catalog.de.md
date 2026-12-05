@@ -28,7 +28,7 @@
 **Ideen für dein nächstes Spiel, deine nächste Szene oder interaktive Welt.**
 
 
-**414 · Neueste Astra-Prompts**
+**417 · Neueste Astra-Prompts**
 
 ## Ausgewählte Projekte
 
@@ -54,9 +54,6 @@
 - [Prozeduraler Kolibri-POV-Film in Blender](#2125142421960815075) · GitHub
 - [DeLorean-Zeitmaschine als 3D-Modell in Blender](#2126381294569292123) · GitHub
 - [Endloser Boulevard mit retrofuturistischem GT](#2127463406248534267) · GitHub
-- [Plush Spider — Materialstudien Nr. 015](#2107127712871505976)
-- [Banana Jelly](#2107186979502776590)
-- [Interaktive Wildtier-Enzyklopädie Wild Atlas](#2107479802152472717)
 - [Plüschkalmar.](#2107533363808485534)
 - [Villa Jelly](#2107617244301664483)
 - [Three.js-Visualisierung von „Die unsichtbaren Städte“](#2107824019999535226)
@@ -146,6 +143,9 @@
 - [Interaktive fotorealistische Tornado-Szene in der Prärie von Kansas](#2127534194242793591)
 - [Verwittertes Plünderer-Robotermodell in Blender](#2127841006355874227)
 - [Prozedurale Animation eines arktischen Luftschiffs](#2128096000816689214)
+- [Interaktive 3D-Weihnachtskarten-Webseite](#2128167498881409383)
+- [Weihnachtsmann auf einem Schlitten mit Rentieren in Three.js](#2128177364446122248)
+- [KITEWAKE: 3D-Browser-Runner über bewegliche Drachen](#2128439718513914203)
 - [Realistische Blender-3D-Szene von Osaka und Dōtonbori bei Nacht im Regen](#2128466784365735960)
 - [Rot, grünes Licht: 3D-Survival-Game](#red-light-green-light)
 - [Golden Miner: 3D-Bergbauspiel mit 24 Levels](#golden-miner)
@@ -246,208 +246,6 @@ Erstelle einen endlosen Boulevard durch eine sonnenbeschienene Gartenmetropole: 
 ```
 
 [Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/retro-futurist-endless-boulevard-scene) · [Originalbeitrag](https://github.com/josazar/skill-endless-scene) · [Quellcode](https://github.com/josazar/skill-endless-scene) · [Zurück zu den Beispielen](#all-prompts)
-
----
-
-<a id="2107127712871505976"></a>
-
-### Plush Spider — Materialstudien Nr. 015
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/de/3d-prompts/webgpu-plush-spider-soft-body-physics"><img src="../assets/previews/8aea77310a81607281a11c92f850b52fa1ea1d0e6e349ba5fae31e0296ecb1c8.jpg" width="840" loading="lazy" alt="Plush Spider — Materialstudien Nr. 015"></a>
-
-Erstelle eine eigenständige interaktive Plüschspinnen-Studie mit nativem WebGPU. Die prozedurale Spinne bietet Soft-Body- und Drahtbein-Physik, kämmbares Fell, Lauf-, Einroll-, Seidenhäng- und Winkverhalten sowie direkte Steuerung über Hand-, Finger- und Kammwerkzeuge. Der Hauptbeitrag vergleicht eine ChatGPT-6-Astra-Version mit einer Opus-Version; der Autor hat diesen Prompt in einem verifizierten Kommentar bereitgestellt.
-
-**Prompt**
-
-```text
-Erstelle „Plush Spider“ — Materialstudien Nr. 015.
-
-Format und Stil:
-- Eine einzelne, eigenständige HTML-Datei mit nativem WebGPU, vollständig prozedural (keine Assets, keine Bibliotheken).
-- Derselbe redaktionelle Stil wie in der Serie: Serif-Masthead, seitliches Spezimen-Panel, Live-Messwerte und Notizen „Inside the experiment“.
-
-Das Spezimen: eine niedliche Plüschspinne, die auf einem Tisch sitzt.
-- Der Körper ist ein einziges Signed-Distance-Field:
-  - ein großer, runder Hinterleib mit gestrickt wirkenden Streifen;
-  - ein kleinerer Kopf-Brust-Bereich, der darin eingebettet ist, mit zwei flauschigen Wangen;
-  - eine hellere Unterseite.
-- Das Gesicht:
-  - zwei große, glänzende Perlenaugen auf weißen Filzscheiben;
-  - eine Reihe aus vier winzigen Perlenaugen darüber;
-  - gerötete Wangen, ein aufgesticktes Lächeln und zwei kleine Filzzähne.
-- Acht bewegliche Plüschbeine, vier auf jeder Seite, die entlang der Brust angenäht sind. Sie sind wie Socken gestreift, enden in kleinen hellen Füßen und enthalten einen Draht.
-
-Physik — Körper:
-- XPBD-Soft-Body auf einem Hexzellengitter: korotative Shape-Matching- und tetraedrische Volumenbedingungen, 60 Hz, 6 Substeps.
-- Gravitation und Bodenreibung. Das Tier bleibt sicher stehen.
-- Das Spielzeug richtet sich langsam wieder in Richtung der zuletzt gelaufenen Ausrichtung auf (Körperhaltung mit Gierwinkel).
-- Der Hinterleib atmet: Die Ruhezustandsformen und -volumina seiner Zellen schwellen an.
-
-Physik — Beine:
-- Jedes Bein ist eine XPBD-Stabkette von einer in das Körpergitter eingebetteten Hüfte bis zur Zehenspitze.
-- Eine gemischte Pose im Koordinatensystem des Körpers (Sitzen, Stehen, Hängen, Einrollen, Winken) zieht jeden Punkt zu seinem Ziel: an der Hüfte stark, an der Zehe schwächer. So behalten die Beine ihre Form, hängen aber durch und schwingen.
-- Der Draht ist plastisch: Wenn die Hand ein Bein über seine Nachgiebigkeitsgrenze hinaus biegt, übernimmt die Pose selbst die neue Form, und das Bein bleibt gebogen, bis „Beine strecken“ aktiviert wird.
-- Am Körper entlanggleitende Kugeln halten die Beine vom Körper fern. Die Zehen greifen auf dem Tisch. Der Finger drückt die Beine zur Seite.
-- Wird ein Bein weiter gezogen, als es reicht, zieht es die Spinne an dieser Hüfte mit.
-
-Verhalten:
-- Laufen:
-  - Der Körper hebt sich mit einem Höhenregler auf die Beine;
-  - er wird mit einem schwachen Zug zu einem Ziel geführt und dreht sich dorthin;
-  - die Zehen werden zu Aufsetzpunkten auf dem Tisch gezogen;
-  - ein alternierender Vier-und-vier-Gang hebt jeweils die Gruppe an, die am weitesten zurückliegt, und setzt sie mit einem kleinen Bogen weiter vorn ab;
-  - gelegentlich wandert die Spinne selbstständig umher.
-- Einrollen (über eine Schaltfläche oder einen Fingerstups): Die Beine klappen über den Rücken, die Spinne rollt sich als Ball von der Berührung weg (ohne Bodenkontakt und Rollwiderstand), entrollt sich anschließend und richtet sich wieder auf.
-- An einem Seidenfaden hängen:
-  - ein federnder Faden, der nur Zugkräfte überträgt, von einem hoch gelegenen Ankerpunkt zu einer Stelle auf dem Rücken;
-  - die Spinne wird vom Tisch hochgezogen, schwingt bei einem Schubs und paddelt mit den Beinen durch die Luft;
-  - erneutes Drücken senkt sie zurück auf den Tisch.
-- Winken: Ein Vorderbein wird angehoben und wackelt.
-- Mit dem Fingerwerkzeug läuft die Spinne zum Finger hinüber.
-
-Rendering:
-- Körperfell: Basis plus N instanziierte Schalen, Alpha-to-Coverage bei 4× MSAA.
-  - Die Fellrichtung folgt dem Deformationsgradienten, mit einer gedämpften Federverzögerung an den Spitzen.
-  - Kajiya-Kay-Highlights, Samtglanz und ein Kammwerkzeug.
-- Im Ruhezustand aufgetragene Bereiche: Hinterleibsstreifen, helle Unterseite, kurzer Flor um die Filzscheiben der Augen, Wangen, Lächelrinne und aufgestickte Nähte um die Hüften.
-- Die Beine werden in jedem Frame als Plüschröhren gezeichnet:
-  - entlang einer Catmull-Rom-Kurve durch jeden Stab geführt, mit Parallel-Transport-Frame;
-  - eine leichte Kniewölbung und ein kleiner, abgerundeter Fuß;
-  - gebänderte Farben und ein kürzerer Flor.
-- Ein dünner, glitzernder Seidenfaden.
-- Weiche PCSS-Schatten des Key-Lights, Kontaktschatten auf dem Studioboden und Khronos-PBR-Neutral-Tonemapping.
-- NaN-sicheres WGSL: begrenztes pow und smoothstep, begrenztes Post-Processing.
-
-UI:
-- Werkzeuge:
-  - Hand: den Körper anheben und zusammendrücken oder ein Bein greifen und biegen;
-  - Finger: Die Spinne folgt ihm, und ein Stups rollt sie ein;
-  - Kamm: den Flor bürsten.
-- Schaltflächen: Laufen, An einem Seidenfaden hängen, Einrollen, Winken, Beine strecken, Fell glätten, Zurücksetzen.
-- Schieberegler: Füllung, Flor, Draht (weich bis steif).
-- Paletten: Midnight (dunkle Pflaume mit lilafarbenen Streifen), Tangerine (Orange mit braunen Streifen), Moss (Grün mit gelben Streifen).
-- Messwerte: Masse, Volumen in % des Ruhezustands, zurückgelegte Schritte, Seidenlänge in cm.
-- Orbit und Zoom, responsives Stapellayout auf Smartphones, adaptive Qualität und Unterstützung für reduzierte Bewegungen.
-```
-
-[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/webgpu-plush-spider-soft-body-physics) · [Originalbeitrag](https://x.com/vib3coded/status/2107128017503830119) · [Zurück zu den Beispielen](#all-prompts)
-
----
-
-<a id="2107186979502776590"></a>
-
-### Banana Jelly
-
-[NinjaCodex](https://x.com/N1njaCodex) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/de/3d-prompts/webgpu-banana-jelly-physics-simulation"><img src="../assets/previews/e5e4ba8cec9a2f18f6368adf534fa93b9e573285f94ace926035f367ddb44c80.jpg" width="840" loading="lazy" alt="Banana Jelly"></a>
-
-Eine interaktive WebGPU-Materialstudie einer üppigen Bananenpflanze aus durchscheinendem Jelly. Der Autor hat diesen Prompt als Kommentar zu einem Vergleich zwischen Claude Opus 5.5 und ChatGPT-6 Astra bereitgestellt. Er beschreibt prozedural erzeugte Pflanzengeometrie, physikbasierte Bewegung, abtrennbare Bananen, eine durch Aufprall ausgelöste Schälanimation, Palettensteuerung sowie Touch- und Pointer-Interaktion.
-
-**Prompt**
-
-```text
-Erstelle „Banana Jelly“ – eine einzelne, eigenständige HTML-Datei (keine externen Anfragen, keine Bibliotheken, kein Build-Schritt zur Laufzeit) mit nativem WebGPU und WGSL. Das Projekt ist Teil einer redaktionellen Reihe „MATERIAL STUDIES“: eine interaktive, physikalisch simulierte Bananenpflanze, deren sämtliche Bestandteile als durchscheinendes, farbiges Jelly gerendert werden. Simulation in JS, Rendering in WebGPU; die Seite muss flüssig laufen (Simulation < 2 ms/Frame).
-
-SEITE / LAYOUT (redaktionell, warmes Papier)
-- Papierhintergrund #ece9e3, der zu einem etwas dunkleren Boden ausblendet; Tinte #241f1d; Akzent #c99a06 (Bananengold); Haarlinien #d5d0c8.
-- Oben links: kleine Versalien „MATERIAL STUDIES“, eine sehr große kursive Serifenschrift als H1 „Banana / Jelly.“ (Iowan Old Style / Palatino / Georgia als Fallback-Stack), kurze Linie, Bildunterschrift „Ein bisschen Wiegen. Ein bisschen Rutschen. Ein ganzer Bund.“
-- Oben rechts ein pillenförmiges Label: grüner Punkt + „WEBGPU · LIVE“ (oder „WebGPU · Unavailable“).
-- Rechts ein schwebendes Glas-Panel (Papierfarbe mit rgba, 1-Pixel-Rand):
-  • „DER BAUM“: dunkler Button „Baum schütteln“ mit dünnem goldenen Fortschrittsbalken darunter; Zählzeile „Am Bund 31 · Gefallen 0 · Geschält 0“ (Zahlen in tabellarischer Monospace-Schrift).
-  • „PALETTE“: drei Farbfeld-Buttons, jeweils mit einer glänzenden Jelly-Kugel – Cavendish (gelb), Red Dacca (rotviolett), Blue Java (puderblau).
-  • Schieberegler: Festigkeit 50, Innere Dämpfung 40, Brise 30 (Wert rechts in kleiner Monospace-Schrift).
-  • Buttons: Zurücksetzen · Pause · Ansicht zurücksetzen.
-- Unten links: „SO HÄLTST DU SIE“, kursive Zeile „Schüttle den Bund. Schwinge das Herz. Wirf eine kräftig.“ sowie eine kleine graue Zeile: „Ziehe ein Blatt oder den Stiel, um es zu biegen · ziehe eine Banane ab und schleudere sie – bei harter Landung platzt die Schale · ziehe das violette Herz, um es schwingen zu lassen · ziehe im leeren Raum oder mit der rechten Maustaste, um die Ansicht zu drehen · scrolle oder ziehe zwei Finger auseinander, um zu zoomen“
-- Auf breiten Bildschirmen die Pflanze im freien Bereich zwischen Kopfzeile und Panel zentrieren (Projektion verschieben, Abstand passend wählen). Mobil wird das Panel zu einem Bottom Sheet (standardmäßig geschlossen, zum Öffnen antippen; die 3D-Ansicht fährt nach oben, damit die Pflanze sichtbar bleibt), Ziehen mit dem Touchscreen dreht die Ansicht, Pinch-Gesten zoomen. Nirgends darf die Seite scrollen.
-- Fallback-Karte, wenn navigator.gpu oder der Adapter fehlt: „Banana Jelly.“ + Erklärung; das Label zeigt „WebGPU · Unavailable“. Keine Fehler oder Warnungen in der Konsole.
-
-DIE PFLANZE (muss ÜPPIG sein – viele große Blätter, niemals karg oder kahler Baum)
-- Ein niedriges, rundes, glänzendes Podest bzw. eine Schale aus cremefarbenem Jelly; die Pflanze ist mittig eingewurzelt.
-- Scheinstamm: etwa 1,42 hoch, 9 Segmente, Radius 0,158→0,106, leicht vom Bund weg geneigt.
-- Krone: 15 große, paddelförmige Blätter, spiralförmig im Goldenen Winkel (2.39996 rad) angeordnet. Junge Blätter stehen fast aufrecht, ältere biegen sich nach außen und hängen herab (Elevation je nach Alter 1.22→0.02 rad). Länge 1,15–1,7, Breite ≈0,3·scale, Blattform mit sin^0.38-Kontur, leichte V-Falte bzw. Wölbung entlang der Mittelrippe, einige wenige ausgefranste Windriss-Schlitze (sich verjüngende Keile, nicht zu viele), leichte Wellen am Rand, ältere Blätter an den Spitzen etwas vergilbt.
-- Zwei Schösslinge (Ableger) am Fuß, jeweils mit 4 kleineren Blättern.
-- Fruchtstandstiel: Er steigt von der Oberseite der Krone leicht an, wölbt sich darüber und hängt gerade nach unten (10 Segmente, Länge 1,18), danach ein dünner Hals und das HERZ – eine dunkel purpurrote, maronifarbene, tropfenförmige Knospe (Herzblüte) aus überlappenden Hochblättern; ein oder zwei Hochblätter sind angehoben bzw. zurückgerollt.
-- 5 Bananenhände entlang des herabhängenden Stiels, fächerförmig auf verschiedenen Seiten angeordnet (Azimut-Schritt 2,2 rad), mit den Anzahlen 7,7,6,6,5 = 31 Bananen, nach oben hin etwas größer. Jede Banane: analytisch gekrümmter Bogen, gerippter (annähernd fünfeckiger) Querschnitt, verjüngtes dunkles Stielende und dunkle Spitze, zum Licht hin aufwärts gekrümmt; wenige dunkle Sommersprossen.
-
-SIMULATION
-- Die gesamte Pflanze ist ein Baum aus Knoten mit positionsabhängiger Dynamik bei konstanten 240 Hz (4 Solver-Iterationen): Längenbedingungen plus Biegebedingungen in Richtung einer Ruhelage, die relativ zum Eltern-Frame gespeichert und über parallel transportierte Quaternion-Frames übertragen wird. Die Steifigkeit richtet sich nach der Hierarchie (Stamm steif, Blattmittelrippen federnd, Fruchtstandstiel flexibel, Hals weich).
-- Die Schwerkraft belastet jeden Knoten mit dem Gewicht seiner Blätter und Bananen. Die Ruhelage wird vorab kompensiert (3 Durchläufe: setzen lassen, Durchhang messen, Ruhelagen vorbiegen), sodass die voll beladene Pflanze exakt ihre entworfene Form einnimmt; wenn Bananen fallen, hebt sich der leichtere Bund etwas an. Laständerungen werden weich überblendet, nicht sofort angewendet.
-- Beim Laden und Zurücksetzen 2,5 s lang lautlos setzen lassen (währenddessen kein Abreißen).
-- Brise: weich geglättete Rauschkräfte auf Blattknoten (Böen wandern durch die Krone), skaliert über den Regler; Brise 0 = vollkommen still.
-- Blätter und sämtliche Meshes werden auf der GPU aus einem Storage-Buffer mit Knotenpositionen und Frames geskinnt (jeder Vertex: zwei Knoten, ein Anteil, ein Offset im Frame).
-- Die Bananen am Bund hängen an ihrem Handknoten und besitzen eine kleine, gedämpfte Wobble-Feder (Frequenz 3,2+2,2·firm Hz, Dämpfung über den Regler).
-- Abtrennung: Die geglättete Beschleunigung jeder Hand wird verfolgt; eine Banane reißt ab, wenn die Beschleunigung ihre Festigkeit überschreitet (≈ 11+5·firm, je nach Frucht unterschiedlich). Bei wiederholtem Schütteln sammelt sich Ermüdung an, außerdem gibt es eine kurze Abklingzeit pro Hand – beim Schütteln sollen die Bananen nach und nach fallen (einige pro Schütteln), niemals der ganze Bund auf einmal.
-- „Baum schütteln“ versetzt den Stiel mehrere Sekunden lang in Schwingung und zeigt dabei einen Fortschrittsbalken.
-- Lose Bananen sind starre Körper (3 Kugeln entlang des Bogens) mit Impulskontakten und Reibung am Podest, Boden, Stiel und aneinander; sie gehen im Stillstand in den Schlafmodus; Geschwindigkeit begrenzen.
-- Die Schale platzt NUR durch Aufprall: Trifft eine lose Banane auf eine Oberfläche und liegt ihre normale Geschwindigkeit vor dem Kontakt über etwa 5,4+1,2·firm, platzt sie auf. Ein Fall vom Bund oder ein sanftes Ablegen lässt sie nicht platzen. Beim Aufplatzen teilt sich die Schale von der Spitze aus in 4 Streifen, die sich um ein Scharnier nahe dem Stiel zurückfalten (erst Bogenfaltung, dann gerades Segment, unter der Schwerkraft durchhängend, mit leichter Variation pro Streifen), sodass das cremig-durchscheinende Fruchtfleisch sichtbar wird. Unter „Geschält“ zählen.
-
-INTERAKTION (Pointer + Touch)
-- Bananen am Bund greifen: Beim Ziehen wird ihre Befestigung gedehnt; ab etwa 0,075 Dehnung und kurzem Halten reißt sie in deine Hand ab (nur diese eine). Verhindern, dass der Bund weit mitgerissen wird (begrenzte Halteverschiebung; die gehaltene Frucht zieht den Bund nicht). Beim Loslassen wird sie mit der Pointer-Geschwindigkeit geschleudert.
-- Das violette Herz ziehen: Es lässt den Stiel wie ein Pendel schwingen und schwingt nach dem Loslassen weiter; durch das Schwingen dürfen keine Bananen abfallen.
-- Ein Blatt oder den Stiel ziehen: Es biegt sich und federt beim Loslassen zurück.
-- Leeren Raum ziehen / mit der rechten Maustaste ziehen: Ansicht drehen; Mausrad/Pinch-Geste: zoomen; „Ansicht zurücksetzen“ stellt die Kamera wieder her (Azimut 0.55, Elevation 0.2, FOV 36°).
-- Festigkeit verändert Steifigkeit, Reißfestigkeit und Aufplatzschwelle; Innere Dämpfung verändert die Dämpfung von Wobble und Schwingung; Pause hält die Zeit an; Zurücksetzen lässt den vollständigen Bund nachwachsen.
-
-RENDERING – DER JELLY-LOOK
-- Alles ist Jelly: Beer-Lambert-Absorption abhängig von der Dicke (pro Material ein Sigma-RGB-Wert), umhüllendes Subsurface-Scattering, Brechung einer weichen Studio-Umgebung, Fresnel-Rand + scharfes Specular-Highlight, sanftes inneres Leuchten; Blätter sind dünne, durchscheinende Jelly-Flächen mit hellen, von hinten beleuchteten Adern und Mittelrippen sowie intensiverer Farbe zu den Rändern hin.
-- Durchscheinende Blätter über gewichtetes, geblendetes OIT; Bananen, Stiel und Herz als annähernd opakes Jelly mit Tiefenwirkung.
-- Farbiger Schatten: Eine Transmittance-Map wird vom Licht aus gerendert (Blätter färben den Schatten grün, Bananen golden), weichgezeichnet und auf Podest und Boden projiziert – ein langer, weicher Farbschatten nach rechts.
-- Paletten (alle Farbtöne live austauschen):
-  • Cavendish – Schale leuchtend gelb (tint 1.0,0.8,0.08), grüne Spitzen, cremiges Fruchtfleisch, frische grüne Blätter (0.22,0.66,0.08), olivfarbener Stiel, tief purpurrotes Herz, cremefarbenes Podest.
-  • Red Dacca – Schale rot-burgunderfarben (0.82,0.1,0.16), hellpfirsichfarbenes Fruchtfleisch, etwas wärmeres Grün der Blätter, rötlicher Stiel, rosafarbenes Podest.
-  • Blue Java – Schale puderblau-türkis (0.56,0.8,0.86), weißes „Eiscreme“-Fruchtfleisch, blaugrüne Blätter, kühl graublaues Podest.
-
-QA (Headless Chromium mit SwiftShader WebGPU)
-- Einen Debug-Hook bereitstellen (window.__bj: advance, shake, pick, project, setPalette, reset, setPause, counts) und überprüfen: vollständiger Bund mit 31 Bananen am Anfang; ≥20 Blätter; im Leerlauf fällt nichts; die Brise bewegt die Blätter und Brise 0 bleibt still; Schütteln lässt einige Bananen fallen, ohne sie zu schälen; gefallenes Obst kommt zur Ruhe; Zähler werden aktualisiert; Zurücksetzen stellt den Ausgangszustand wieder her; eine gezogene Banane reißt allein ab; bei harter Landung wird sie geschält, bei sanftem Fallen nicht; das Herz schwingt wie ein Pendel, ohne Früchte abzuwerfen; Blätter biegen sich und federn zurück; Paletten, Regler, Pause, Drehen und Zoomen funktionieren; der Stresstest erzeugt keine NaN-Werte; Simulationskosten < 5 ms; keine Netzwerkanfragen; keine Konsolenfehler; mobiles Sheet + Touch; Fallback-Karte.
-```
-
-[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/webgpu-banana-jelly-physics-simulation) · [Originalbeitrag](https://x.com/N1njaCodex/status/2107187133173678156) · [Zurück zu den Beispielen](#all-prompts)
-
----
-
-<a id="2107479802152472717"></a>
-
-### Interaktive Wildtier-Enzyklopädie Wild Atlas
-
-[IamAlam](https://x.com/_IamAlam) · 2026-10-06
-
-<a href="https://www.tripo3d.ai/de/3d-prompts/wildlife-encyclopedia-interactive-3d-animal-viewer"><img src="../assets/previews/58b1763f9947b348c6baf6e27de3c5a27097872757b52d78755d3313fb248342.jpg" width="840" loading="lazy" alt="Interaktive Wildtier-Enzyklopädie Wild Atlas"></a>
-
-Erstelle eine hochwertige interaktive Wildtier-Enzyklopädie mit fünf einheitlich gerenderten Tieransichten, auswählbaren Tierkarten, langsamer Rotation, Unterstützung zum Drehen per Ziehen, Nahaufnahmen und einem sich aktualisierenden Tierinformationsbereich.
-
-**Prompt**
-
-```text
-Erstelle eine hochwertige interaktive Wildtier-Enzyklopädie-Web-App namens „Wild Atlas“.
-
-Gestalte zuerst die vollständige Benutzeroberfläche, bevor du Tiere generierst:
-- Weicher cremefarbener Hintergrund
-- Akzente in Salbeigrün
-- Elegante Serifenschriften für Überschriften
-- Minimale linke Seitenleiste
-- Horizontale Kartenzeile „Vorgestellte Wesen“ am oberen Rand
-- Großer zentraler Bereich für ein sich langsam drehendes 3D-Tier
-- Informationsbereich rechts, der sich für jedes Tier aktualisiert (Name, Tags, wichtigste Merkmale, Lebensraum)
-- Eine kurze Bildunterschrift unter dem Tier
-- Weiches Studiolicht, sanfte Schatten, ruhige Bewegungen
-- 16:9-Layout, fließende Übergänge
-
-Erstelle anschließend fünf Tiersujets als zusammengehörige Serie. Generiere sie einzeln in einer klaren Frontal- oder Dreiviertelansicht und verwende für alle dasselbe Licht, denselben Hintergrund und denselben Detailgrad, damit sie wie eine einheitliche Sammlung wirken. Nimm einen Roten Panda, ein Chamäleon und drei weitere markante Tiere deiner Wahl auf.
-
-Füge für das interaktive Erlebnis Folgendes hinzu:
-- Anklickbare Tierkarten, die das zentrale Tier austauschen
-- Langsame 360°-Drehung des ausgewählten Tiers
-- Informationsbereich auf der rechten Seite, der Name, Tags, wichtigste Merkmale und Lebensraum aktualisiert
-- Eine Bildunterschrift unter jedem Tier
-- Fließende Übergänge zwischen den Auswahlen
-
-Verwende gerenderte Tieransichten im Turntable-Stil (Unterstützung zum Drehen per Ziehen und für Nahaufnahmen genügt; eine vollständig modellierte 3D-Szene ist nicht erforderlich). Halte den Look hochwertig, ruhig und enzyklopädisch. Veröffentliche das Ergebnis nach Fertigstellung als funktionierende private Website.
-```
-
-[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/wildlife-encyclopedia-interactive-3d-animal-viewer) · [Originalbeitrag](https://x.com/_IamAlam/status/2107480596926939638) · [Zurück zu den Beispielen](#all-prompts)
 
 ---
 
@@ -4082,6 +3880,94 @@ Erstelle eine vollständig prozedurale Szene mit einem arktischen Luftschiff, da
 
 ---
 
+<a id="2128167498881409383"></a>
+
+### Interaktive 3D-Weihnachtskarten-Webseite
+
+[www.bilibili.com](https://www.bilibili.com/) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/de/3d-prompts/interactive-3d-christmas-card-webpage"><img src="../assets/previews/f45e3505cd2d1034560f9e0f53ffa857288b7ffb8d2217c2b7523e9e291393e6.jpg" width="840" loading="lazy" alt="Interaktive 3D-Weihnachtskarten-Webseite"></a>
+
+Erstelle eine teilbare 3D-Weihnachtskarten-Webseite mit einem wachssiegelverschlossenen Umschlag, interaktivem Öffnen und Umblättern, reflektierendem goldgeprägtem Text und Musik. Der verknüpfte Prompt des Erstellers verlangt eine einzelne HTML-Datei, die im Browser geöffnet werden kann, mit per Code erzeugten Bildern und Audiodateien.
+
+**Prompt**
+
+```text
+Erstelle eine interaktive 3D-Weihnachtskarten-Webseite, die direkt an eine befreundete Person gesendet werden kann: Beim Öffnen soll zunächst ein mit Wachs versiegelter Umschlag zu sehen sein. Die Person muss das Wachssiegel selbst aufbrechen, den Umschlag öffnen, die Karte herausziehen und anschließend umblättern. Der goldgeprägte Text auf der Karte soll das Licht reflektieren, wenn sich die Maus oder der Finger bewegt, und nach dem Öffnen soll Musik abgespielt werden. Liefere ausschließlich eine index.html im aktuellen Verzeichnis, die direkt in einem Browser geöffnet werden kann (Bibliotheken dürfen per CDN eingebunden werden; Bilder und Musik müssen vollständig per Code erzeugt werden, externe Bild- oder Audiodateien dürfen nicht referenziert werden; Marken und bereits existierende Anime- oder Filmfiguren dürfen nicht enthalten sein). Beende die Arbeit, sobald alles fertig ist, und stelle mir keine Fragen.
+```
+
+[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/interactive-3d-christmas-card-webpage) · [Originalbeitrag](https://www.bilibili.com/video/BV12ckiziE7D) · [Zurück zu den Beispielen](#all-prompts)
+
+---
+
+<a id="2128177364446122248"></a>
+
+### Weihnachtsmann auf einem Schlitten mit Rentieren in Three.js
+
+[Spinzu](https://x.com/Spinzu) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/de/3d-prompts/santa-sleigh-reindeer-threejs-scene"><img src="../assets/previews/c77a50628c474b22f0e994305850c76400e0c3d71ba06d0b4c7368225eb8f667.jpg" width="840" loading="lazy" alt="Weihnachtsmann auf einem Schlitten mit Rentieren in Three.js"></a>
+
+Ein kurzer, vom Autor formulierter Prompt für eine Three.js-Weihnachtsszene mit Weihnachtsmann, Schlitten und Rentieren. Die Quelle vergleicht diesen einzeiligen Szenen-Prompt mit einem längeren Prompt; der längere Prompt ist nicht enthalten.
+
+**Prompt**
+
+```text
+Weihnachtsmann auf einem Schlitten mit Rentieren
+```
+
+[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/santa-sleigh-reindeer-threejs-scene) · [Originalbeitrag](https://x.com/Spinzu/status/2128177449607274593) · [Zurück zu den Beispielen](#all-prompts)
+
+---
+
+<a id="2128439718513914203"></a>
+
+### KITEWAKE: 3D-Browser-Runner über bewegliche Drachen
+
+[Happycapy](https://x.com/happycapyai) · 2026-12-03
+
+<a href="https://www.tripo3d.ai/de/3d-prompts/kitewake-kite-chase-3d-runner"><img src="../assets/previews/11df57b5c6036bb1f74379b796466c46e27b4083e824a45ff04d5d1e7063e661.jpg" width="840" loading="lazy" alt="KITEWAKE: 3D-Browser-Runner über bewegliche Drachen"></a>
+
+Der vollständige Prompt des Autors beschreibt KITEWAKE, einen spielbaren 3D-Runner im Browser, in dem eine mechanische Botin in Gestalt einer Schwalbe drei schwebende Säulen aus riesigen Drachen überquert, um eine Glut zu einer Phönixlaterne zu bringen. Festgelegt sind Tastatur- und Touchscreen-Steuerung, sammelbare Messingglocken, Hindernisse, Sicherungsleinen, die Catch-the-Wind-Mechanik, alternative Routen, ein 45–60-sekündiger Durchlauf, eine Abschlusssequenz, Anforderungen an das Playtesting sowie die Bereitstellung des Quellcodes, einer Startanleitung und von Gameplay-Nachweisen.
+
+**Prompt**
+
+```text
+Erstelle KITEWAKE von Grund auf als originellen 3D-Runner, der direkt im Webbrowser läuft. Implementiere das Spiel, teste es und liefere eine fertige, spielbare Version. Es gibt kein Zeitlimit. Konzentriere dich auf eine vollständige Route, die Spieler gerne erneut fliegen.
+1. Sorge für einen einprägsamen ersten Eindruck
+Kurz vor Sonnenuntergang werden zu beiden Seiten einer Schlucht Laternen entzündet. Drei Kolonnen riesiger Drachen gleiten mit dem Wind auf einen Gebirgspass zu, gezogen von Pilotenbooten, die unten in den Wolken halb verborgen sind. Der Spieler steuert eine mechanische Botenschwalbe, die eine glühende Glut an ihrer Brust trägt. Mit angelegten Flügeln läuft sie auf zwei federbelasteten Klauen über die Seide. Ihre Aufgabe ist es, die erste Flamme zum Phoenix-Laternendrachen an der Spitze des Zuges zu bringen.
+
+Beginne aus nächster Nähe an der durchscheinenden zinnoberroten Seide eines schwalbenförmigen Drachens. Sonnenlicht fällt durch den Stoff und wirft die Schatten der Bambusrippen und Nähte neben die Klauen des Vogels. Blickt die Kamera über seine Schulter, sieht der Spieler voraus einen pfauenblau-türkisen Mantarochendrachen, dahinter einen elfenbeinfarbenen Schmetterlingsdrachen und die Silhouette des unbeleuchteten Phoenix in einer fernen Wolkenlücke. Sobald der Spieler „Flug starten“ auswählt, wechsle direkt in die Verfolgerperspektive und gib ihm sofort die Kontrolle.
+
+Stecke den größten Modellierungsaufwand in das, was die Spieler aus der Nähe sehen. Die Seide sollte sich unter Spannung wölben, mit eingefassten Säumen und sichtbaren Verbindungen im Bambusgestell. Wenn sich ein Drache dreht, peitschen seine beiden langen Schweife mit einem kurzen Abstand nacheinander durch die Luft. Gib der Schwalbe einen markanten Gabelschwanz, Flugfedern aus blau angelaufenem Metall und Messinggelenke. Bei der Landung setzen zuerst die Klauen auf, dann federn die Beine ein, und erst danach klappen die Federplatten ein. Halte die Materialien im Vordergrund gestochen scharf, die nächste Landefläche in mittlerer Entfernung klar erkennbar und die fernen Berge blassviolett über einem Wolkenmeer. Lass hinter der Flugbahn genug ruhigen Raum, damit die Spieler sie auch bei hohem Tempo lesen können.
+2. Lass sich jede Aktion belohnend anfühlen
+Die Schwalbe läuft automatisch vorwärts. Drücke A / D oder den Pfeil nach links / rechts, um seitlich in eine benachbarte Kolonne zu springen. Tippe auf die Leertaste zum Springen, halte sie gedrückt, um die Flügel auszubreiten und kurz zu gleiten, und halte Shift gedrückt, um zu sprinten. Auf Touchscreens sollen die Tasten Links, Rechts, Springen und Sprinten eine gleichzeitige Steuerung und Sprünge ermöglichen.
+
+Lass die drei Drachensäulen steigen, absinken und leicht versetzt zueinander treiben. Die Füße der Schwalbe sollen der tatsächlich darunterliegenden beweglichen Oberfläche folgen. Halte den Horizont in der Verfolgerperspektive stabil. Vergrößere das Sichtfeld während eines Sprints leicht und vermittle die Geschwindigkeit durch vorbeipeitschende Schweife und an den Spielern vorbeirasende Seilknoten.
+
+Platziere die erste Reihe einsammelbarer Messingglocken innerhalb der ersten zwei Sekunden. Jede Glocke verschwindet bei Kontakt, spielt einen Ton und erhöht den Punktestand. Werden mehrere nacheinander gesammelt, sollte eine aufsteigende musikalische Phrase erklingen. Auf der Seide markieren die Glocken eine verlässliche Route zur nächsten Landefläche. Über einer Lücke zeichnen sie den Bogen eines erreichbaren Sprungs nach.
+
+Gib jedem Hindernis eine Silhouette, die dem Spieler zeigt, was zu tun ist. Springe über niedrige Bambusquerstreben. Wenn eine hohe Seilrolle den Weg versperrt, springe seitlich auf den benachbarten Drachen, bevor du sie erreichst. Eine sauber überstandene Passage hält die Combo am Leben. Eine Kollision kostet Geschwindigkeit und beendet die Combo. Jeder Lauf beginnt mit zwei Sicherheitsleinen. Nach einem Sturz zieht eine Leine die Schwalbe zum nächsten sicheren Drachen zurück. Der dritte Sturz beendet den Lauf. Jede Glocke kann pro Lauf nur einmal Punkte vergeben, auch nach einer Rettung.
+
+Baue den charakteristischen Move des Spiels ein: Catch the Wind. Platziere nahe der hinteren Kante ausgewählter Drachen einen federnden Seidenbereich, in den drei Windzeichen eingestickt sind. Wenn eine Böe aufkommt, spannt sich der lose Stoff, die Zeichen leuchten nacheinander auf und ein kurzes Pfeifen erklingt. Gib dem Spieler ungefähr eine halbe Sekunde Zeit, die normale Sprungtaste zu drücken. Bei einem gut getimten Sprung senkt sich die Seide unter den Klauen ab und schnellt zurück, wodurch die Schwalbe in einem hohen Bogen durch eine Reihe von Glocken geschleudert wird. Wer die Böe verpasst, kann den nächsten Drachen weiterhin über die normale Route erreichen. Die erste Begegnung sollte vermitteln, wie man diese Gelegenheit erkennt. Bei der nächsten sollten die Spieler diese Route bewusst selbst wählen wollen.
+3. Gib dem Flug einen Anfang, eine Entscheidung und ein Ende
+Ein erfolgreicher Lauf bei normaler Geschwindigkeit sollte etwa 45–60 Sekunden dauern. Führe den ersten Sprung mit einer Glockenreihe und einer kleinen Lücke ein. Verwende anschließend zwei breite Drachen, die nebeneinander fliegen, um einen Seitwärtssprung zu vermitteln. Führe die erste Seilrolle ein, nachdem der Spieler beide Bewegungen gelernt hat.
+
+Lass den Spieler auf halber Strecke gleichzeitig zwei Routen sehen. Eine bietet eine sichere Überquerung. Die andere bietet die Möglichkeit, den Wind zu fangen und mehr Glocken zu sammeln. Führe die Routen vor dem Phoenix wieder zusammen.
+
+Bei der letzten Landung entzündet die Glut an der Brust der Schwalbe den Phoenix. Warmes Licht wandert an seinen Bambusrippen entlang und tritt durch seine Flügel nach außen. Einen Moment später leuchten die Laternen auf beiden Seiten der Schlucht als Antwort auf. Zeige den finalen Punktestand, die gesammelten Glocken und die beste Combo an, mit einer Schaltfläche „Erneut fliegen“, die den Lauf mit einer Aktion neu startet.
+4. Vor der Auslieferung testen
+Platziere Hindernisse mit den üblichen menschlichen Reaktionszeiten im Blick. Selbst bei vollem Sprint sollte der Spieler das Hindernis und eine erreichbare Landefläche etwa eine Sekunde vor dem Aufprall sehen können. Hinter jeder Seilrolle muss sich auf der Ausweichseite ein Drache befinden, den der Spieler mit einer einzigen Richtungsbewegung erreichen kann.
+
+Verwende die normalen Spielersteuerungen, um zu prüfen, dass die sichere Route abgeschlossen werden kann, die riskantere Route das Sammeln der Luftglocken ermöglicht, ein früher Seitwärtssprung eine Seilrolle überwindet und eine frontale Kollision die Combo beendet. Stürze absichtlich, fange dich ab und bestätige, dass bereits gesammelte Glocken nicht erneut Punkte vergeben können. Teste die Tastatursteuerung auf dem Desktop und die Touch-Steuerung in einem schmalen Viewport. Prüfe, dass Sprungweiten und Kollisionsergebnisse bei 30 und 60 FPS konsistent bleiben.
+
+Wähle den Technologie-Stack selbst. Liefere das spielbare Browserspiel, den vollständigen Quellcode, Startanweisungen und einen Screenshot, der während des tatsächlichen Spielens aufgenommen wurde. Füge einen Live-Link hinzu, falls das Spiel gehostet werden kann. Vermerke in den Liefernotizen die Abschlusszeit und die Glockenanzahl aus einem tatsächlichen Playtest sowie alles, was du nicht überprüfen konntest.
+```
+
+[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/kitewake-kite-chase-3d-runner) · [Originalbeitrag](https://x.com/happycapyai/status/2128439721936441595) · [Zurück zu den Beispielen](#all-prompts)
+
+---
+
 <a id="2128466784365735960"></a>
 
 ### Realistische Blender-3D-Szene von Osaka und Dōtonbori bei Nacht im Regen
@@ -4317,7 +4203,7 @@ Einen neuen Jelly-Villa-Prompt mit Credit für jared veröffentlichen, den urspr
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/de/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Alle 414 Beispiele auf der offiziellen Website ansehen →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/de/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Alle 417 Beispiele auf der offiziellen Website ansehen →</a></strong></p>
 <p><sub>Damit GitHub die README flüssig darstellen kann, zeigen wir hier nur die 100 neuesten Beispiele.</sub></p>
 <br>
 </td></tr>

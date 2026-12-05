@@ -28,7 +28,7 @@
 **Un point de départ pour votre prochain jeu, scène ou monde interactif.**
 
 
-**414 · Derniers prompts Astra**
+**417 · Derniers prompts Astra**
 
 ## Projets à découvrir
 
@@ -54,9 +54,6 @@
 - [Film en vue subjective d’un colibri, entièrement procédural, dans Blender](#2125142421960815075) · GitHub
 - [Modèle 3D de la machine à voyager dans le temps DeLorean sous Blender](#2126381294569292123) · GitHub
 - [Boulevard GT rétrofuturiste sans fin](#2127463406248534267) · GitHub
-- [Araignée en peluche — Études de matériaux n° 015](#2107127712871505976)
-- [Banana Jelly](#2107186979502776590)
-- [Wild Atlas : encyclopédie interactive de la faune](#2107479802152472717)
 - [Calmar en peluche.](#2107533363808485534)
 - [Villa Jelly](#2107617244301664483)
 - [Visualisation Three.js des Villes invisibles](#2107824019999535226)
@@ -146,6 +143,9 @@
 - [Scène de tornade photoréaliste interactive dans les plaines du Kansas](#2127534194242793591)
 - [Modèle de robot récupérateur patiné dans Blender](#2127841006355874227)
 - [Animation procédurale d’un dirigeable arctique](#2128096000816689214)
+- [Page web de carte de Noël 3D interactive](#2128167498881409383)
+- [Le père Noël dans un traîneau avec des rennes sous Three.js](#2128177364446122248)
+- [KITEWAKE : runner 3D sur navigateur à travers des cerfs-volants en mouvement](#2128439718513914203)
 - [Scène 3D Blender photoréaliste d’Osaka, à Dōtonbori, sous la pluie nocturne](#2128466784365735960)
 - [1, 2, 3, soleil : jeu de survie en 3D](#red-light-green-light)
 - [Golden Miner : jeu de minage 3D en 24 niveaux](#golden-miner)
@@ -246,208 +246,6 @@ Créez un boulevard sans fin traversant une métropole-jardin baignée de soleil
 ```
 
 [Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/retro-futurist-endless-boulevard-scene) · [Publication originale](https://github.com/josazar/skill-endless-scene) · [Code source](https://github.com/josazar/skill-endless-scene) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2107127712871505976"></a>
-
-### Araignée en peluche — Études de matériaux n° 015
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/webgpu-plush-spider-soft-body-physics"><img src="../assets/previews/8aea77310a81607281a11c92f850b52fa1ea1d0e6e349ba5fae31e0296ecb1c8.jpg" width="840" loading="lazy" alt="Araignée en peluche — Études de matériaux n° 015"></a>
-
-Créez une étude interactive autonome d’une araignée en peluche, en WebGPU natif. Cette araignée procédurale propose une physique de corps mou et de pattes à armature métallique, une fourrure de surface que l’on peut peigner, ainsi que des comportements de marche, de recroquevillement, de suspension à un fil de soie et de salut de la patte. Elle dispose aussi de commandes directes Hand, Finger et Comb. Le post d’origine compare une version ChatGPT-6 Astra à une version Opus ; l’auteur a fourni ce prompt dans un commentaire vérifié.
-
-**Prompt**
-
-```text
-Créez « Plush Spider » — Études de matériaux n° 015.
-
-Format et style :
-- Un unique fichier HTML autonome utilisant WebGPU natif, entièrement procédural (aucun asset ni bibliothèque).
-- Le même style éditorial que la série : une manchette avec empattements, un panneau latéral de présentation, des valeurs affichées en direct et des notes « Inside the experiment ».
-
-Le sujet : une adorable araignée en peluche assise sur une table.
-- Le corps est un unique champ de distance signé :
-  - un gros abdomen rond aux rayures évoquant un tricot ;
-  - une tête et un thorax plus petits, rentrés dans l’abdomen, avec deux joues duveteuses ;
-  - un dessous plus clair.
-- Le visage :
-  - deux gros yeux brillants en forme de perles, posés sur des disques de feutrine blanche ;
-  - une rangée de quatre minuscules yeux-perles au-dessus ;
-  - des joues rosies, un sourire brodé et deux petites canines en feutrine.
-- Huit pattes de peluche articulables, quatre de chaque côté, cousues le long du thorax. Elles sont rayées comme des chaussettes, se terminent par de petits pieds clairs et contiennent une armature métallique.
-
-Physique — corps :
-- Corps mou XPBD sur un réseau de cellules hexagonales : appariement de formes corotationnel et volume tétraédrique, à 60 Hz, avec 6 sous-étapes.
-- Gravité et friction avec le sol. Le sujet reste bien stable.
-- Le jouet se redresse lentement vers la direction de sa dernière marche (posture avec rotation autour de l’axe vertical).
-- L’abdomen respire : les formes et les volumes au repos de ses cellules se gonflent.
-
-Physique — pattes :
-- Chaque patte est une chaîne de tiges XPBD allant d’une hanche intégrée au réseau du corps jusqu’à l’extrémité du pied.
-- Une pose interpolée dans le référentiel du corps (assise, debout, suspendue, recroquevillée, en train de saluer) attire chaque point vers sa cible : fermement au niveau de la hanche, plus faiblement vers l’extrémité. Les pattes conservent donc leur forme, tout en s’affaissant et en se balançant.
-- L’armature est en plastique : lorsque la main plie une patte au-delà de sa limite de flexion, la pose adopte elle-même cette nouvelle forme et la patte reste pliée jusqu’à l’activation de « Redresser les pattes ».
-- Des sphères qui suivent le corps empêchent les pattes de le traverser. Les orteils agrippent la table. Le doigt repousse les pattes sur le côté.
-- Tirer une patte au-delà de son extension entraîne l’araignée par la hanche correspondante.
-
-Comportements :
-- Marche :
-  - le corps se soulève sur ses pattes grâce à un contrôleur de hauteur ;
-  - il est guidé vers un objectif par une faible force d’attraction et pivote pour lui faire face ;
-  - les orteils sont attirés vers des points d’appui sur la table ;
-  - une démarche alternée quatre par quatre soulève le groupe qui a le plus de retard et le repose plus en avant, en suivant un petit arc ;
-  - il lui arrive aussi de déambuler seul.
-- Se recroqueviller (bouton ou pression du doigt) : les pattes se replient sur le dos, l’araignée roule à l’opposé du contact comme une boule (sans appui ni résistance au roulement), puis se déploie et se redresse.
-- Suspension à un fil de soie :
-  - un fil élastique qui ne travaille qu’en traction, allant d’un point d’ancrage situé très haut jusqu’à une zone du dos ;
-  - l’araignée est remontée hors de la table, se balance lorsqu’on la pousse et ses pattes brassent l’air ;
-  - une nouvelle pression la redescend sur la table.
-- Salut : une patte avant se lève et frétille.
-- Avec l’outil Finger, l’araignée trottine jusqu’au doigt.
-
-Rendu :
-- Fourrure de surface : une base et N couches instanciées, avec alpha-to-coverage sous MSAA 4×.
-  - L’orientation des poils suit le gradient de déformation, avec un retard amorti de leur extrémité, comme sur un ressort.
-  - Reflets Kajiya–Kay, éclat velours et outil de peigne.
-- Régions peintes dans l’espace au repos : rayures de l’abdomen, dessous clair, poil court autour des disques de feutrine des yeux, joues, sillon du sourire et coutures autour des hanches.
-- Les pattes sont dessinées à chaque image sous forme de tubes en peluche :
-  - interpolés le long d’une courbe de Catmull–Rom passant par chaque tige, avec un repère de transport parallèle ;
-  - un léger renflement au genou et un petit pied arrondi ;
-  - des bandes de couleur et un poil plus court.
-- Un fin fil de soie scintillant.
-- Ombres douces de la lumière principale en PCSS, occlusion de contact sur le sol du studio et tone mapping Khronos PBR Neutral.
-- WGSL robuste aux NaN : pow et smoothstep bornés, post-traitement borné.
-
-Interface :
-- Outils :
-  - Hand : soulever et écraser le corps, ou saisir et plier une patte ;
-  - Finger : l’araignée le suit, et une pression la fait se recroqueviller ;
-  - Comb : brosser le poil.
-- Boutons : Marcher, Se suspendre au fil de soie, Se recroqueviller, Saluer, Redresser les pattes, Lisser la fourrure, Réinitialiser.
-- Curseurs : Rembourrage, Poil, Armature (souple à rigide).
-- Palettes : Midnight (prune foncé avec rayures lilas), Tangerine (orange avec rayures brunes), Moss (vert avec rayures jaunes).
-- Valeurs affichées : masse, volume en % du volume au repos, nombre de pas effectués, longueur du fil de soie en cm.
-- Orbite et zoom ; mise en page empilée adaptative sur les téléphones ; qualité adaptative ; prise en charge de la réduction des animations.
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/webgpu-plush-spider-soft-body-physics) · [Publication originale](https://x.com/vib3coded/status/2107128017503830119) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2107186979502776590"></a>
-
-### Banana Jelly
-
-[NinjaCodex](https://x.com/N1njaCodex) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/webgpu-banana-jelly-physics-simulation"><img src="../assets/previews/e5e4ba8cec9a2f18f6368adf534fa93b9e573285f94ace926035f367ddb44c80.jpg" width="840" loading="lazy" alt="Banana Jelly"></a>
-
-Une étude interactive de matériaux WebGPU consacrée à un bananier luxuriant en gelée translucide. L’auteur a fourni ce prompt dans un commentaire comparant Claude Opus 5.5 et ChatGPT-6 Astra ; il décrit une géométrie végétale procédurale, des mouvements pilotés par la physique, des bananes détachables, un épluchage déclenché par les impacts, des réglages de palette et des interactions tactiles ou au pointeur.
-
-**Prompt**
-
-```text
-Créez « Banana Jelly », un fichier HTML autonome unique (aucune requête externe, aucune bibliothèque, aucune étape de build à l’exécution) avec WebGPU natif et WGSL. Il s’agit d’une entrée de la série éditoriale « MATERIAL STUDIES » : un bananier interactif simulé physiquement, dont chaque élément est rendu comme une gelée colorée translucide. Simulation en JS, rendu dans WebGPU ; la page doit rester fluide (simulation < 2 ms/image).
-
-PAGE / MISE EN PAGE (éditoriale, papier chaleureux)
-- Papier d’arrière-plan #ece9e3 s’estompant vers un sol légèrement plus sombre ; encre #241f1d ; accent #c99a06 (or banane) ; filets #d5d0c8.
-- En haut à gauche : petite mention en capitales « MATERIAL STUDIES », immense H1 en italique avec empattements « Banana / Jelly. » (pile Iowan Old Style / Palatino / Georgia), filet court, légende « Un peu de balancement. Un peu de glissement. Tout un régime. »
-- Pastille en haut à droite : point vert + « WEBGPU · LIVE » (ou « WebGPU · Unavailable »).
-- Panneau flottant vitré à droite (papier rgba, bordure de 1 px) :
-  • « THE TREE » : bouton sombre « Shake the tree » avec une fine barre de progression dorée dessous ; ligne de compteurs « On the bunch 31 · Fallen 0 · Peeled 0 » (chiffres en police mono tabulaire).
-  • « PALETTE » : trois boutons d’échantillon avec une bille de gelée brillante — Cavendish (jaune), Red Dacca (rouge-violet), Blue Java (bleu poudré).
-  • Curseurs : Firmness 50, Internal damping 40, Breeze 30 (valeur affichée en petite police mono à droite).
-  • Boutons : Reset · Pause · Reset view.
-- En bas à gauche : « HOW TO HOLD IT », ligne en italique « Shake the bunch. Swing the heart. Throw one hard. », et petite ligne grise : « Faites glisser une feuille ou la tige pour la courber · détachez une banane et lancez-la — un atterrissage brutal fait éclater la peau · faites glisser le cœur violet pour le balancer · faites glisser un espace vide ou utilisez le glissement droit pour orbiter · faites défiler ou pincez pour zoomer »
-- Sur les écrans larges, centrez la plante dans la bande libre entre l’en-tête et le panneau (décalez la projection, ajustez la distance). Sur mobile : le panneau devient une feuille inférieure (fermée par défaut, touchez pour l’ouvrir ; la vue 3D remonte afin que la plante reste visible), le glissement tactile fait orbiter et le pincement zoome. Aucun défilement de page.
-- Carte de repli si navigator.gpu ou l’adaptateur est absent : « Banana Jelly. » + explication ; la pastille affiche « WebGPU · Unavailable ». Zéro erreur ou avertissement dans la console.
-
-LA PLANTE (elle doit être LUXURIANTE — beaucoup de grandes feuilles, jamais clairsemée ou dégarnie)
-- Un socle ou plat rond bas, brillant, en gelée crème ; la plante est enracinée en son centre.
-- Pseudotronc : hauteur ~1,42, 9 segments, rayon de 0,158→0,106, légèrement incliné à l’opposé de la grappe.
-- Couronne : 15 grandes feuilles en forme de palette, disposées en spirale selon l’angle d’or (2,39996 rad). Les jeunes feuilles sont presque verticales ; les plus anciennes s’arquent vers l’extérieur et retombent (élévation de 1,22→0,02 rad selon l’âge). Longueur 1,15–1,7, largeur ≈0,3·échelle, contour de limbe sin^0,38, léger pli en V ou creux de part et d’autre de la nervure médiane, quelques fentes irrégulières dues au vent (coins effilés, peu nombreuses), légère ondulation du bord, pointes des vieilles feuilles un peu jaunies.
-- Deux rejets au pied, chacun avec 4 feuilles plus petites.
-- Pédoncule de la grappe : il part du sommet de la couronne, monte légèrement, décrit une arche puis pend droit vers le bas (10 segments, longueur 1,18), avant de former un col fin et le CŒUR — un bouton en forme de goutte, violet sombre lie-de-vin (fleur cardiaque), composé de bractées superposées, dont une ou deux sont relevées ou recourbées vers l’arrière.
-- 5 mains de bananes le long du pédoncule suspendu, déployées sur différents côtés (pas azimutal de 2,2 rad), avec respectivement 7, 7, 6, 6 et 5 fruits, soit 31 bananes, légèrement plus grandes vers le haut. Chaque banane : arc courbe analytique, section transversale nervurée (plutôt pentagonale), extrémité de pédoncule effilée et sombre, pointe sombre, courbée vers la lumière ; quelques rares taches sombres.
-
-SIMULATION
-- Toute la plante est un arbre de nœuds avec une dynamique dépendant de la position, à 240 Hz fixes (4 itérations du solveur) : contraintes de longueur + contraintes de courbure vers une orientation au repos stockée par rapport au repère parent (repères quaternion transportés parallèlement). Rigidité selon l’ordre hiérarchique (tige rigide, nervures médianes des feuilles élastiques, pédoncule flexible, col souple).
-- La gravité charge chaque nœud du poids de ses feuilles et de ses bananes. Précompensez la pose au repos (3 itérations : stabiliser, mesurer l’affaissement, précourber les orientations au repos) afin que, une fois entièrement chargée, la plante adopte exactement sa forme conçue ; lorsque les bananes tombent, la grappe allégée remonte légèrement. Les variations de charge sont amorties, jamais instantanées.
-- Stabilisation silencieuse de 2,5 s au chargement ou à la réinitialisation (aucune déchirure pendant cette phase).
-- Brise : force issue d’un bruit lissé sur les nœuds des feuilles (rafales se propageant dans la couronne), modulée par le curseur ; Breeze 0 = immobilité parfaite.
-- Les limbes et tous les maillages sont skinnés sur le GPU à partir d’un buffer de stockage contenant les positions et repères des nœuds (chaque sommet : deux nœuds, une fraction et un décalage dans le repère).
-- Les bananes de la grappe sont suspendues à leur nœud de main par un petit ressort oscillant amorti (fréquence 3,2+2,2·firm Hz, amortissement défini par le curseur).
-- Détachement : suivez l’accélération lissée de chaque main ; une banane se détache lorsque l’accélération dépasse sa résistance (≈ 11+5·firm, variable selon le fruit), avec une fatigue qui s’accumule lors de secousses répétées et un court délai propre à chaque main — les secousses doivent faire tomber progressivement les bananes (quelques-unes par secousse), jamais toute la grappe d’un coup.
-- « Shake the tree » applique une secousse de plusieurs secondes à la tige, avec une barre de progression.
-- Les bananes détachées sont des corps rigides (3 sphères le long de l’arc), avec contacts par impulsion et frottement contre le socle, le sol, la tige et les unes contre les autres ; elles se mettent en sommeil à l’arrêt ; vitesse plafonnée.
-- L’épluchage est déclenché UNIQUEMENT par un impact : si une banane détachée heurte une surface à une vitesse normale avant contact supérieure à ~5,4+1,2·firm, elle éclate. Une chute depuis la grappe ou une chute douce ne doit jamais la faire éclater. L’éclatement = la peau se sépare en 4 bandes depuis la pointe, qui se replient autour d’une charnière près du pédoncule (pli en arc puis segment droit, s’affaissant sous la gravité, avec une légère variation par bande), révélant une chair crémeuse translucide. Incrémentez « Peeled ».
-
-INTERACTION (pointeur + tactile)
-- Sélection des bananes sur la grappe : en tirer étire leur attache ; au-delà d’un étirement d’environ ~0,075 maintenu brièvement, elle se détache dans votre main (elle seule) ; empêchez la grappe d’être tirée trop loin (déplacement de maintien limité, le fruit tenu n’entraîne pas la grappe). Relâchez-la avec la vitesse du pointeur pour la lancer.
-- Faites glisser le cœur violet : il balance le pédoncule comme un pendule et continue à osciller après le relâchement ; le balancement ne doit pas faire tomber les bananes.
-- Faites glisser une feuille ou la tige : elle se courbe puis revient comme un ressort au relâchement.
-- Faites glisser un espace vide / utilisez le glissement droit : orbite ; molette/pincement : zoom ; Reset view rétablit la caméra (az 0,55, él 0,2, FOV 36°).
-- Firmness modifie la rigidité, la résistance à la déchirure et le seuil d’éclatement ; Internal damping modifie l’amortissement des oscillations et du balancement ; Pause fige le temps ; Reset fait repousser la grappe complète.
-
-RENDU — l’aspect gelée
-- Tout est en gelée : absorption de Beer–Lambert selon l’épaisseur (sigma RGB par matériau), diffusion subsurface enveloppée, réfraction d’un environnement de studio doux, liseré Fresnel + spéculaire net, légère lueur interne ; les feuilles sont une gelée mince et translucide, avec des nervures et une nervure médiane lumineuses en contre-jour et une couleur plus profonde vers les bords.
-- Feuilles translucides via OIT à mélange pondéré ; bananes, tige et cœur en gelée presque opaque avec profondeur.
-- Ombre colorée : une carte de transmittance est rendue depuis la lumière (les feuilles teintent l’ombre en vert, les bananes en or), floutée, puis projetée sur le socle et le sol — une longue ombre colorée douce vers la droite.
-- Palettes (remplacez toutes les teintes en direct) :
-  • Cavendish — peau jaune vif (teinte 1.0,0.8,0.08), pointes vertes, chair crémeuse, feuilles vert frais (0.22,0.66,0.08), tige olive, cœur violet sombre lie-de-vin, socle crème.
-  • Red Dacca — peau rouge bordeaux (0.82,0.1,0.16), chair pêche pâle, feuilles d’un vert légèrement plus chaud, tige rougeâtre, socle rosé.
-  • Blue Java — peau bleu poudré sarcelle (0.56,0.8,0.86), chair blanche « crème glacée », feuilles bleu-vert, socle gris-bleu froid.
-
-QA (Chromium headless avec WebGPU SwiftShader)
-- Exposez un hook de débogage (window.__bj: advance, shake, pick, project, setPalette, reset, setPause, counts) et vérifiez : grappe complète de 31 bananes au démarrage ; ≥20 feuilles ; rien ne tombe au repos ; la brise fait bouger les feuilles et Breeze 0 reste immobile ; les secousses font tomber quelques bananes sans les éplucher ; les fruits tombés s’immobilisent ; les compteurs se mettent à jour ; la réinitialisation restaure l’état initial ; une banane tirée se détache seule ; un atterrissage brutal l’épluche, une chute douce non ; le cœur oscille comme un pendule sans faire tomber de fruits ; les feuilles se courbent et reviennent ; palettes/curseurs/pause/orbite/zoom fonctionnent ; le test de charge ne produit aucun NaN ; coût de simulation < 5 ms ; aucune requête réseau ; aucune erreur console ; feuille mobile + tactile ; carte de repli.
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/webgpu-banana-jelly-physics-simulation) · [Publication originale](https://x.com/N1njaCodex/status/2107187133173678156) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2107479802152472717"></a>
-
-### Wild Atlas : encyclopédie interactive de la faune
-
-[IamAlam](https://x.com/_IamAlam) · 2026-10-06
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/wildlife-encyclopedia-interactive-3d-animal-viewer"><img src="../assets/previews/58b1763f9947b348c6baf6e27de3c5a27097872757b52d78755d3313fb248342.jpg" width="840" loading="lazy" alt="Wild Atlas : encyclopédie interactive de la faune"></a>
-
-Créez une encyclopédie interactive de la faune haut de gamme avec cinq vues rendues cohérentes d’animaux, des fiches animales sélectionnables, une rotation lente, la rotation par glisser, des gros plans et un panneau d’informations qui se met à jour pour chaque animal.
-
-**Prompt**
-
-```text
-Créez une application web interactive haut de gamme appelée « Wild Atlas ».
-
-Concevez d’abord l’interface complète, avant de générer le moindre animal :
-- Arrière-plan crème doux
-- Accents vert sauge
-- Titres élégants avec empattements
-- Barre latérale gauche minimaliste
-- Rangée horizontale de fiches « Créatures à la une » en haut
-- Grande zone centrale accueillant une créature 3D en rotation lente
-- Panneau d’informations à droite, mis à jour pour chaque animal (nom, tags, caractéristiques principales, habitat)
-- Une courte légende sous la créature
-- Éclairage studio doux, ombres légères, mouvements apaisés
-- Mise en page 16:9, transitions fluides
-
-Créez ensuite cinq animaux vedettes formant un ensemble cohérent. Générez-les un par un, de face ou en trois-quarts, en utilisant le même éclairage, le même arrière-plan et le même niveau de détail, afin qu’ils donnent l’impression d’appartenir à une seule collection. Incluez un panda roux, un caméléon et trois autres animaux distinctifs de votre choix.
-
-Pour l’expérience interactive, ajoutez :
-- Des fiches animales cliquables qui remplacent la créature centrale
-- Une rotation lente à 360° de l’animal sélectionné
-- Un panneau d’informations à droite, mis à jour avec le nom, les tags, les caractéristiques principales et l’habitat
-- Une légende sous chaque créature
-- Des transitions fluides entre les sélections
-
-Utilisez des vues rendues de créatures de type turntable (la rotation par glisser et la prise en charge des gros plans suffisent ; il n’est pas nécessaire de créer une scène 3D entièrement modélisée). Conservez une esthétique haut de gamme, sobre et digne d’une encyclopédie. Publiez le résultat sous forme de site privé fonctionnel une fois terminé.
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/wildlife-encyclopedia-interactive-3d-animal-viewer) · [Publication originale](https://x.com/_IamAlam/status/2107480596926939638) · [Retour aux exemples](#all-prompts)
 
 ---
 
@@ -4082,6 +3880,94 @@ Créez une scène de dirigeable arctique entièrement procédurale de 25 seconde
 
 ---
 
+<a id="2128167498881409383"></a>
+
+### Page web de carte de Noël 3D interactive
+
+[www.bilibili.com](https://www.bilibili.com/) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/interactive-3d-christmas-card-webpage"><img src="../assets/previews/f45e3505cd2d1034560f9e0f53ffa857288b7ffb8d2217c2b7523e9e291393e6.jpg" width="840" loading="lazy" alt="Page web de carte de Noël 3D interactive"></a>
+
+Créez une page web de carte de Noël 3D partageable avec une enveloppe scellée à la cire, une ouverture et un feuilletage interactifs, un texte doré estampé aux reflets lumineux et de la musique. Le prompt du créateur associé spécifie un fichier HTML unique, ouvrable dans un navigateur, avec des images et de l’audio générés par le code.
+
+**Prompt**
+
+```text
+Crée une page web de carte de Noël 3D interactive qui peut être envoyée directement à un proche : à l’ouverture, affiche d’abord une enveloppe scellée à la cire ; le destinataire doit briser lui-même le sceau, ouvrir l’enveloppe, en sortir la carte, puis tourner la page. Le texte doré estampé sur la carte doit refléter la lumière lorsque la souris ou le doigt se déplace, et la musique doit démarrer après l’ouverture. Fournis uniquement un fichier index.html dans le répertoire actuel, ouvrable directement dans un navigateur (les bibliothèques peuvent être importées via un CDN ; les images et la musique doivent toutes être générées par le code, sans référence à des fichiers image ou audio externes ; n’inclus aucune marque déposée ni aucun personnage d’anime ou de film existant). Arrête-toi une fois terminé et ne me pose pas de questions.
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/interactive-3d-christmas-card-webpage) · [Publication originale](https://www.bilibili.com/video/BV12ckiziE7D) · [Retour aux exemples](#all-prompts)
+
+---
+
+<a id="2128177364446122248"></a>
+
+### Le père Noël dans un traîneau avec des rennes sous Three.js
+
+[Spinzu](https://x.com/Spinzu) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/santa-sleigh-reindeer-threejs-scene"><img src="../assets/previews/c77a50628c474b22f0e994305850c76400e0c3d71ba06d0b4c7368225eb8f667.jpg" width="840" loading="lazy" alt="Le père Noël dans un traîneau avec des rennes sous Three.js"></a>
+
+Prompt concis fourni par l’auteur pour une scène de Noël sous Three.js mettant en scène le père Noël, un traîneau et des rennes. La source compare ce prompt de scène en une ligne à un prompt plus long, qui n’est pas inclus ici.
+
+**Prompt**
+
+```text
+Le père Noël dans un traîneau avec des rennes
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/santa-sleigh-reindeer-threejs-scene) · [Publication originale](https://x.com/Spinzu/status/2128177449607274593) · [Retour aux exemples](#all-prompts)
+
+---
+
+<a id="2128439718513914203"></a>
+
+### KITEWAKE : runner 3D sur navigateur à travers des cerfs-volants en mouvement
+
+[Happycapy](https://x.com/happycapyai) · 2026-12-03
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/kitewake-kite-chase-3d-runner"><img src="../assets/previews/11df57b5c6036bb1f74379b796466c46e27b4083e824a45ff04d5d1e7063e661.jpg" width="840" loading="lazy" alt="KITEWAKE : runner 3D sur navigateur à travers des cerfs-volants en mouvement"></a>
+
+Le prompt complet de l’auteur décrit KITEWAKE, un runner 3D jouable dans un navigateur, où une hirondelle messagère mécanique traverse trois colonnes de cerfs-volants géants dérivants pour livrer une braise à une lanterne Phoenix. Il définit les commandes au clavier et sur écran tactile, les clochettes en laiton à récupérer, les obstacles, les lignes de sécurité, la mécanique « Catch the Wind », les itinéraires alternatifs, une partie de 45 à 60 secondes, une séquence de fin, les exigences de test de jeu, ainsi que la livraison du code source, des instructions de lancement et de preuves de gameplay.
+
+**Prompt**
+
+```text
+Créez KITEWAKE de zéro, sous la forme d’un runner 3D original jouable directement dans un navigateur web. Implémentez le jeu, testez-le et livrez une version finale jouable. Il n’y a aucune limite de temps. Concentrez vos efforts sur un parcours complet que les joueurs auront envie de refaire.
+1. Offrez au monde une première impression mémorable
+Juste avant le coucher du soleil, des lanternes sont allumées de chaque côté d’une gorge. Trois colonnes de cerfs-volants géants dérivent avec le vent vers un col montagneux, tirées par des bateaux-pilotes à moitié dissimulés dans les nuages en contrebas. Le joueur contrôle une hirondelle messagère mécanique qui porte une braise incandescente contre sa poitrine. Les ailes repliées, elle court sur la soie avec deux serres montées sur ressorts. Sa mission consiste à apporter la première flamme au cerf-volant-lanterne Phénix, en tête de la procession.
+
+Commencez près de la soie vermillon translucide d’un cerf-volant en forme d’hirondelle. La lumière du soleil traverse le tissu et projette les ombres des nervures et des coutures en bambou à côté des serres de l’oiseau. Alors que la caméra regarde par-dessus son épaule, le joueur aperçoit devant lui une raie manta couleur sarcelle paon, puis un cerf-volant papillon ivoire, et enfin la silhouette du Phénix éteint dans une trouée lointaine entre les nuages. Lorsque le joueur sélectionne « Prendre son envol », passez directement à la vue de poursuite et donnez-lui immédiatement le contrôle.
+
+Consacrez l’essentiel de vos efforts de modélisation à ce que les joueurs voient de près. La soie doit se courber sous la tension, avec des ourlets reliés et des jonctions visibles dans l’armature en bambou. Lorsque le cerf-volant tourne, ses deux longues banderoles doivent fouetter l’air avec un léger décalage. Donnez à l’hirondelle une queue fourchue distinctive, des rémiges en métal bleui et des articulations en laiton. À l’atterrissage, ses serres touchent le sol en premier, ses pattes se compriment, puis seulement les plaques de plumes se replient. Gardez les matériaux du premier plan nets, rendez le prochain point d’atterrissage clairement visible à mi-distance et laissez les montagnes lointaines prendre une teinte violette pâle au-dessus d’une mer de nuages. Préservez suffisamment d’espace dégagé derrière la trajectoire de vol pour que les joueurs puissent la lire à grande vitesse.
+2. Rendez chaque action gratifiante
+L’hirondelle court automatiquement vers l’avant. Appuyez sur A / D ou sur les flèches gauche / droite pour bondir latéralement vers une colonne adjacente. Appuyez brièvement sur Espace pour sauter, maintenez la touche enfoncée pour déployer les ailes et planer brièvement, et maintenez Shift pour sprinter. Sur les écrans tactiles, proposez des boutons Gauche, Droite, Saut et Sprint permettant de diriger et de sauter simultanément.
+
+Faites monter, descendre et dériver légèrement les trois colonnes de cerfs-volants en décalant leurs mouvements les unes par rapport aux autres. Les pattes de l’hirondelle doivent suivre la surface réellement en mouvement sous ses pieds. Gardez l’horizon stable dans la vue de poursuite. Élargissez légèrement le champ de vision pendant un sprint, et laissez les banderoles qui fouettent l’air ainsi que les nœuds de corde qui défilent à toute vitesse près du joueur transmettre la sensation de vitesse.
+
+Placez la première série de clochettes en laiton à récupérer dans les deux premières secondes. Chaque clochette disparaît au contact, joue une note et augmente le score. En récupérer plusieurs à la suite doit jouer une phrase musicale ascendante. Sur la soie, les clochettes indiquent un itinéraire fiable vers le prochain point d’atterrissage. Au-dessus d’un vide, elles dessinent l’arc d’un saut accessible.
+
+Donnez à chaque obstacle une silhouette qui indique au joueur ce qu’il doit faire. Sautez par-dessus les traverses basses en bambou. Lorsqu’un dévidoir de ligne haut bloque le passage, bondissez latéralement sur le cerf-volant voisin avant de l’atteindre. Franchir proprement un obstacle conserve le combo. Une collision fait perdre de la vitesse et interrompt le combo. Chaque partie commence avec deux lignes de sécurité. Après une chute, une ligne ramène l’hirondelle vers le cerf-volant sûr le plus proche. La troisième chute met fin à la partie. Chaque clochette ne peut rapporter des points qu’une seule fois par partie, y compris après un sauvetage.
+
+Créez le mouvement emblématique « Attraper le vent ». Près du bord arrière de certains cerfs-volants, placez une zone de soie élastique brodée de trois marques de vent. Lorsqu’une rafale arrive, le tissu lâche se tend, les marques s’illuminent l’une après l’autre et un bref sifflement retentit. Donnez au joueur environ une demi-seconde pour appuyer sur le bouton de saut habituel. Si le saut est bien synchronisé, la soie s’affaisse sous les serres puis se retend brusquement, projetant l’hirondelle dans un grand arc au milieu d’une série de clochettes. Les joueurs qui manquent la rafale doivent tout de même pouvoir atteindre le cerf-volant suivant par l’itinéraire ordinaire. La première rencontre doit leur apprendre à reconnaître cette occasion. Lors de la suivante, ils doivent avoir envie de choisir eux-mêmes cet itinéraire.
+3. Donnez au vol un début, un choix et une conclusion
+Une partie réussie à vitesse normale doit durer environ 45 à 60 secondes. Apprenez le premier saut avec une série de clochettes et un petit écart. Utilisez ensuite deux grands cerfs-volants volant côte à côte pour enseigner le bond latéral. Introduisez le premier dévidoir de ligne après que le joueur a appris ces deux mouvements.
+
+À mi-parcours, permettez au joueur de voir deux itinéraires en même temps. L’un propose une traversée sûre. L’autre offre la possibilité d’attraper le vent et de récupérer davantage de clochettes. Faites converger les itinéraires avant le Phénix.
+
+Lors de l’atterrissage final, la braise contre la poitrine de l’hirondelle allume le Phénix. Une lumière chaleureuse parcourt ses nervures en bambou et se diffuse dans ses ailes. Un instant plus tard, les lanternes des deux côtés de la gorge s’allument à leur tour. Affichez le score final, le nombre de clochettes récupérées et le meilleur combo, avec un bouton « Reprendre son envol » qui redémarre la partie en une seule action.
+4. Testez le jeu avant la livraison
+Placez les obstacles en tenant compte des temps de réaction humains habituels. Même en plein sprint, le joueur doit pouvoir voir le danger et un point d’atterrissage accessible environ une seconde avant l’impact. Chaque dévidoir de ligne doit avoir un cerf-volant du côté de la sortie, que le joueur peut atteindre avec une seule action directionnelle.
+
+Utilisez les commandes normales du joueur pour vérifier que l’itinéraire sûr peut être terminé, que l’itinéraire plus risqué permet de récupérer les clochettes en vol, qu’un bond latéral précoce permet d’éviter un dévidoir et qu’une collision frontale interrompt le combo. Faites tomber volontairement le joueur, récupérez-le et confirmez que les clochettes déjà récupérées ne peuvent pas rapporter de points une seconde fois. Testez les commandes au clavier sur ordinateur et les commandes tactiles dans une fenêtre étroite. Vérifiez que les distances de saut et les résultats des collisions restent cohérents à 30 et 60 FPS.
+
+Choisissez vous-même la pile technologique. Livrez le jeu jouable dans le navigateur, l’intégralité du code source, les instructions de lancement et une capture d’écran prise pendant une session de jeu réelle. Ajoutez un lien accessible en ligne si l’hébergement est disponible. Dans les notes de livraison, indiquez le temps de complétion et le nombre de clochettes obtenus lors d’un test réel, ainsi que tout élément que vous n’avez pas pu vérifier.
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/kitewake-kite-chase-3d-runner) · [Publication originale](https://x.com/happycapyai/status/2128439721936441595) · [Retour aux exemples](#all-prompts)
+
+---
+
 <a id="2128466784365735960"></a>
 
 ### Scène 3D Blender photoréaliste d’Osaka, à Dōtonbori, sous la pluie nocturne
@@ -4317,7 +4203,7 @@ Publier un nouveau prompt jelly-villa attribué à jared, avec l’auteur origin
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/fr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Voir les 414 exemples sur le site officiel →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/fr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Voir les 417 exemples sur le site officiel →</a></strong></p>
 <p><sub>Pour préserver la fluidité du rendu du README sur GitHub, seuls les 100 exemples les plus récents sont affichés ici.</sub></p>
 <br>
 </td></tr>

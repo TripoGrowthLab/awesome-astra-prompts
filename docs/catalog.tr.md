@@ -28,7 +28,7 @@
 **Bir sonraki oyununuz, sahneniz veya etkileşimli dünyanız için bir başlangıç noktası.**
 
 
-**414 · En yeni Astra istemleri**
+**417 · En yeni Astra istemleri**
 
 ## Öne çıkan projeler
 
@@ -54,9 +54,6 @@
 - [Blender'da Prosedürel Sinek Kuşu POV Filmi](#2125142421960815075) · GitHub
 - [Blender’da DeLorean Zaman Makinesi 3B Modeli](#2126381294569292123) · GitHub
 - [Sonsuz Retro-Fütürist GT Bulvarı](#2127463406248534267) · GitHub
-- [Plush Örümcek — Malzeme Çalışmaları No. 015](#2107127712871505976)
-- [Muz Jölesi](#2107186979502776590)
-- [Wild Atlas etkileşimli vahşi yaşam ansiklopedisi](#2107479802152472717)
 - [Pelüş Kalamar.](#2107533363808485534)
 - [Villa Jelly](#2107617244301664483)
 - [Görünmez Kentler için Three.js görselleştirmesi](#2107824019999535226)
@@ -146,6 +143,9 @@
 - [Kansas Ovaları'nda Etkileşimli Fotogerçekçi Hortum Sahnesi](#2127534194242793591)
 - [Blender’da Eskitilmiş Paletli Hurda Toplayıcı Robot Modeli](#2127841006355874227)
 - [Prosedürel Arktik Hava Gemisi Animasyonu](#2128096000816689214)
+- [3B Etkileşimli Noel Kartı Web Sayfası](#2128167498881409383)
+- [Three.js'te Ren Geyikleriyle Kızak Üzerinde Noel Baba](#2128177364446122248)
+- [KITEWAKE: Hareketli Uçurtmalar Arasında 3B Tarayıcı Koşucusu](#2128439718513914203)
 - [Yağmurlu Bir Gecede Osaka Dotonbori’yi Gerçekçi Biçimde Oluşturan Blender 3B Sahnesi](#2128466784365735960)
 - [Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu](#red-light-green-light)
 - [Golden Miner: 24 Seviyeli 3B Madencilik Oyunu](#golden-miner)
@@ -246,208 +246,6 @@ Güneşli, bahçelerle bezeli bir metropolün içinden geçen sonsuz bir bulvar 
 ```
 
 [Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/retro-futurist-endless-boulevard-scene) · [Orijinal gönderi](https://github.com/josazar/skill-endless-scene) · [Kaynak kodu](https://github.com/josazar/skill-endless-scene) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2107127712871505976"></a>
-
-### Plush Örümcek — Malzeme Çalışmaları No. 015
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/webgpu-plush-spider-soft-body-physics"><img src="../assets/previews/8aea77310a81607281a11c92f850b52fa1ea1d0e6e349ba5fae31e0296ecb1c8.jpg" width="840" loading="lazy" alt="Plush Örümcek — Malzeme Çalışmaları No. 015"></a>
-
-Kendi içinde çalışan, native WebGPU tabanlı interaktif bir plush örümcek çalışması oluşturun. Prosedürel örümcek; yumuşak gövde ve telli bacak fiziğine, taranabilir dış kabuk tüylerine, yürüme, kıvrılma, ipe asılma ve el sallama davranışlarına sahip olmalı; ayrıca doğrudan El, Parmak ve Tarak kontrolleri sunmalıdır. Ana gönderi, ChatGPT-6 Astra sürümünü Opus sürümüyle karşılaştırıyor; yazar bu promptu doğrulanmış bir yorumda paylaştı.
-
-**İstem**
-
-```text
-"Plush Spider" — Malzeme Çalışmaları No. 015'i oluşturun.
-
-Biçim ve stil:
-- Native WebGPU kullanan, tamamen prosedürel, tek ve kendi içinde çalışan bir HTML dosyası (varlık veya kütüphane yok).
-- Serinin aynı editoryal stili: serif başlık, yan numune paneli, canlı veriler ve "Deneyin içinden" notları.
-
-Numune: masanın üzerinde oturan sevimli bir plush örümcek.
-- Gövde tek bir signed distance field olmalı:
-  - örgü görünümünde çizgilere sahip büyük, yuvarlak bir karın;
-  - gövdenin içine gömülmüş daha küçük bir baş-göğüs bölümü ve iki tüylü yanak;
-  - daha açık renkli bir alt bölüm.
-- Yüz:
-  - beyaz keçe disklerin üzerinde iki büyük, parlak boncuk göz;
-  - bunların üzerinde sıralanan dört küçük boncuk göz;
-  - kızarmış yanaklar, işlenmiş bir gülümseme ve iki küçük keçe diş.
-- Göğüs boyunca dikilmiş, her iki yanda dörder tane olmak üzere sekiz pozlanabilir plush bacak. Çorap gibi çizgili olmalı, uçları açık renkli küçük ayaklarla bitmeli ve içlerinde tel bulunmalı.
-
-Fizik — gövde:
-- Altıgen hücre kafesi üzerinde XPBD yumuşak gövde: ko-rotasyonlu şekil eşleme ve tetrahedral hacim; 60 Hz, 6 alt adım.
-- Yerçekimi ve zemin sürtünmesi. Örümcek ayağını sağlam basmalı.
-- Örümcek, en son yürüdüğü yöne doğru (yaw içeren bir duruşla) yavaşça kendini doğrultmalı.
-- Karın nefes almalı: hücrelerin dinlenim şekilleri ve dinlenim hacimleri şişmeli.
-
-Fizik — bacaklar:
-- Her bacak, gövde kafesine gömülü bir kalçadan ayak parmağına uzanan bir XPBD çubuk zinciri olmalı.
-- Gövde koordinat sistemindeki harmanlanmış poz (oturma, ayakta durma, asılma, kıvrılma, el sallama), her noktayı hedef konumuna doğru çekmeli: kalçada güçlü, ayak parmağına doğru gidildikçe daha zayıf. Böylece bacaklar şeklini korurken sarkıp salınmalı.
-- Tel plastik olmalı: el bir bacağı esneme sınırının ötesinde büktüğünde, pozun kendisi yeni şekli almalı ve bacak "Bacakları düzleştir" seçilene kadar bükülü kalmalı.
-- Gövde üzerinde hareket eden küreler bacakların gövdeye temas etmesini önlemeli. Ayak parmakları masayı kavramalı. Parmak, bacakları yana itmeli.
-- Bir bacağı erişebileceğinden daha uzağa çekmek, örümceği o kalçasından sürüklemeli.
-
-Davranış:
-- Yürüme:
-  - gövde, bir yükseklik denetleyicisiyle bacaklarının üzerine yükselmeli;
-  - zayıf bir çekimle hedefe yönelmeli ve hedefe dönük hâle gelmeli;
-  - ayak parmakları masadaki basma noktalarına çekilmeli;
-  - dönüşümlü dörderli yürüyüşte, en geride kalan grup kaldırılıp küçük bir kavis çizerek öne bırakılmalı;
-  - zaman zaman kendi kendine amaçsızca dolaşmalı.
-- Kıvrıl (düğmeyle veya parmak dokunuşuyla): bacaklar sırtının üzerine kapanmalı, örümcek bir top gibi temas noktasından uzağa yuvarlanmalı (ayağını yere basmadan ve yuvarlanma direnci olmadan), ardından açılıp kendini doğrultmalı.
-- İpe asılma:
-  - yukarıdaki bir ankrajdan sırtın bir bölgesine uzanan, yalnızca çekme kuvveti uygulayan yaylı bir iplik;
-  - örümcek masadan yukarı sarılarak kaldırılmalı, itildiğinde sallanmalı ve bacakları havada kürek çeker gibi hareket etmeli;
-  - düğmeye yeniden basıldığında masaya indirilmelidir.
-- El sallama: ön bacaklardan biri kaldırılıp oynatılmalı.
-- Parmak aracıyla örümcek parmağa doğru seğirtmeli.
-
-Render:
-- Dış kabuk tüyleri: temel katman ve 4× MSAA altında alpha-to-coverage kullanan N adet örneklenmiş kabuk.
-  - Tüylerin yatış yönü deformasyon gradyanı tarafından taşınmalı ve uçlarda sönümlü yay gecikmesi kullanılmalı.
-  - Kajiya–Kay parlaklıkları, kadifemsi ışıltı ve tarak aracı.
-- Dinlenim uzayında boyanmış bölgeler: karın çizgileri, açık renkli alt bölüm, keçe göz disklerinin çevresindeki kısa hav, yanaklar, gülümseme oluğu ve kalçaların çevresindeki dikiş izleri.
-- Bacaklar her karede plush tüpler olarak çizilmeli:
-  - her çubuk boyunca Catmull–Rom eğrisi üzerinde, paralel taşıma çerçevesiyle süpürülmeli;
-  - hafif bir diz çıkıntısına ve yuvarlak küçük bir ayağa sahip olmalı;
-  - bantlı renklere ve daha kısa bir hav tabakasına sahip olmalı.
-- İnce, ışıldayan bir ipek ipliği.
-- Yumuşak PCSS ana ışık gölgeleri, stüdyo zemini üzerinde temas gölgelemesi ve Khronos PBR Neutral ton eşleme.
-- NaN güvenli WGSL: sınırlandırılmış pow ve smoothstep, sınırlandırılmış post.
-
-Arayüz:
-- Araçlar:
-  - El: gövdeyi kaldırıp bastırın veya bir bacağı tutup bükün;
-  - Parmak: örümcek parmağı takip eder, dokunulduğunda kıvrılır;
-  - Tarak: hav tabakasını fırçalayın.
-- Düğmeler: Yürü, İpe asıl, Kıvrıl, El salla, Bacakları düzleştir, Tüyleri düzelt, Sıfırla.
-- Kaydırıcılar: Dolgu, Hav, Tel (gevşekten sertte).
-- Paletler: Midnight (lila çizgili koyu erik), Tangerine (kahverengi çizgili turuncu), Moss (sarı çizgili yeşil).
-- Göstergeler: kütle, dinlenim hacminin yüzdesi olarak hacim, atılan adım sayısı ve cm cinsinden ipek uzunluğu.
-- Yörünge ve yakınlaştırma; telefonlarda duyarlı dikey yerleşim; uyarlanabilir kalite; azaltılmış hareket desteği.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/webgpu-plush-spider-soft-body-physics) · [Orijinal gönderi](https://x.com/vib3coded/status/2107128017503830119) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2107186979502776590"></a>
-
-### Muz Jölesi
-
-[NinjaCodex](https://x.com/N1njaCodex) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/webgpu-banana-jelly-physics-simulation"><img src="../assets/previews/e5e4ba8cec9a2f18f6368adf534fa93b9e573285f94ace926035f367ddb44c80.jpg" width="840" loading="lazy" alt="Muz Jölesi"></a>
-
-Yemyeşil, yarı saydam jöle bir muz bitkisi üzerine etkileşimli bir WebGPU malzeme çalışması. Yazar bu istemi Claude Opus 5.5 ile ChatGPT-6 Astra karşılaştırmasına yapılan bir yorumda paylaştı; istemde prosedürel bitki geometrisi, fizik tabanlı hareket, kopabilen muzlar, darbeyle tetiklenen soyulma, palet kontrolleri ve dokunma/imleç etkileşimi tanımlanıyor.
-
-**İstem**
-
-```text
-"Muz Jölesi" oluşturun — native WebGPU + WGSL kullanarak tek başına çalışan bir HTML dosyası olsun (harici istek yok, kütüphane yok, çalışma zamanında derleme adımı yok). Bu çalışma, editoryal "MALZEME ÇALIŞMALARI" serisinin bir parçası: her bölümü yarı saydam, renkli jöle olarak oluşturulan, fiziksel simülasyonlu etkileşimli bir muz bitkisi. Simülasyon JS'te, oluşturma WebGPU'da yapılmalı; sayfa akıcı kalmalı (sim < 2 ms/kare).
-
-SAYFA / YERLEŞİM (editoryal, sıcak kâğıt)
-- Arka plan #ece9e3 kâğıt renginden biraz daha koyu bir zemine doğru solmalı; mürekkep #241f1d; vurgu #c99a06 (muz sarısı); ince çizgiler #d5d0c8.
-- Sol üstte: küçük büyük harflerle üst başlık "MALZEME ÇALIŞMALARI", dev italik serif H1 "Muz / Jöle." (Iowan Old Style / Palatino / Georgia yazı tipi yığını), kısa bir çizgi ve "Biraz sallanır. Biraz kayar. Kocaman bir salkım." başlığı.
-- Sağ üstte kapsül: yeşil nokta + "WEBGPU · CANLI" (veya "WebGPU · Kullanılamıyor").
-- Sağda yüzen cam panel (rgba kâğıt, 1 px kenarlık):
-  • "AĞAÇ": altında ince altın ilerleme çubuğu bulunan koyu renkli "Ağacı salla" düğmesi; sayaç satırı "Salkımda 31 · Düşen 0 · Soyulan 0" (tablo hizalı monospaced rakamlar).
-  • "PALET": her birinde parlak jöle topu bulunan üç renk örneği düğmesi — Cavendish (sarı), Red Dacca (kırmızı-mor), Blue Java (pudra mavisi).
-  • Kaydırıcılar: Sertlik 50, İç sönümleme 40, Esinti 30 (değer sağda küçük monospaced yazıyla gösterilir).
-  • Düğmeler: Sıfırla · Duraklat · Görünümü sıfırla.
-- Sol altta: "NASIL TUTULUR", italik satır "Salkımı salla. Kalbi savur. Bir tanesini sertçe fırlat." ve küçük gri satır: "Bükmek için bir yaprağı veya gövdeyi sürükleyin · bir muzu çekip koparın ve fırlatın — sert bir iniş kabuğu patlatır · sallamak için mor kalbi sürükleyin · yörüngede döndürmek için boş alanı sürükleyin veya sağ tuşla sürükleyin · yakınlaştırmak için kaydırın veya iki parmakla sıkıştırın".
-- Geniş ekranlarda bitkiyi, başlık ile panel arasındaki boş şeridin ortasına yerleştirin (projeksiyonu kaydırın, mesafeyi sığacak şekilde ayarlayın). Mobilde panel, varsayılan olarak kapalı bir alt sayfaya dönüşsün (açmak için dokunun; bitki görünür kalacak şekilde 3B görünüm yukarı kaysın), dokunarak sürükleme yörüngede döndürsün, iki parmakla sıkıştırma yakınlaştırsın. Hiçbir yerde sayfa kaydırma olmasın.
-- navigator.gpu veya adaptör yoksa yedek kart gösterin: "Muz Jölesi." + açıklama; kapsülde "WebGPU · Kullanılamıyor" yazsın. Konsolda sıfır hata/uyarı.
-
-BİTKİ (GÜR OLMALI — çok sayıda büyük yaprak; seyrek veya kel bir ağaç asla olmasın)
-- Alçak, yuvarlak, parlak krem renkli bir jöle kaide/tabak; bitki merkezine köklenmiş olsun.
-- Yalancı gövde: yaklaşık 1.42 yüksekliğinde, 9 segmentli, yarıçapı 0.158→0.106 arasında değişen ve salkımdan hafifçe uzağa eğilen bir yapı.
-- Tepe: altın açıyla (2.39996 rad) spiral dizilmiş 15 büyük kürek biçimli yaprak. Genç yapraklar neredeyse dik dursun, yaşlı yapraklar dışa doğru kavislenip sarksın (yaşa göre yükselti 1.22→0.02 rad). Uzunluk 1.15–1.7, genişlik ≈0.3·scale, sin^0.38 bıçak konturu, orta damarda hafif V katı/kupa biçimi, birkaç düzensiz rüzgâr yırtığı yarığı (çok sayıda değil, konik kamalar), hafif kenar dalgalanması ve uçları biraz sararan yaşlı yapraklar.
-- Dipte, her birinde 4 küçük yaprak bulunan iki yavru sürgün.
-- Salkım sapı: tepenin üstünden hafifçe yükselsin, üzerinden kavislenip dümdüz aşağı sarksın (10 segment, uzunluk 1.18); ardından ince bir boyun ve KALP — üst üste binen brahtlardan yapılmış, koyu mor-bordo damla biçimli bir tomurcuk (kalp çiçeği); brahtlardan biri veya ikisi kalkmış/içe kıvrılmış olsun.
-- Sarkık sap boyunca 5 sıra muz, farklı taraflara yelpaze gibi açılmış olsun (azimut adımı 2.2 rad); sayılar 7,7,6,6,5 = toplam 31 muz; üst kısma yakın olanlar biraz daha büyük. Her muz: analitik kavisli yay, çıkıntılı (beşgene yakın) kesit, sivriltilmiş koyu sap ucu ve koyu uç, ışığa doğru yukarı kıvrılsın; seyrek koyu benekler.
-
-SIMULATION
-- Tüm bitki, sabit 240 Hz'de (4 çözücü iterasyonu) konum tabanlı dinamiklere sahip bir düğüm ağacı olsun: uzunluk kısıtları + ana çerçeveye göre saklanan dinlenim yönelimine doğru bükülme kısıtları (paralel taşınan quaternion çerçeveleri). Sertlik sıraya göre değişsin (gövde sert, yaprak orta damarları yaylanabilir, salkım sapı esnek, boyun yumuşak).
-- Yerçekimi yükleri: her düğüm, yapraklarının/muzlarının ağırlığını taşısın. Dinlenim pozunu önceden telafi edin (3 kez yineleyin: dengele, sarkmayı ölç, dinlenim yönelimlerini önceden bük); böylece tamamen yüklüyken bitki tam olarak tasarlanan biçiminde dursun, muzlar düşünce hafifleyen salkım biraz yukarı kalksın. Yük değişimleri anlık değil, yumuşatılmış olsun.
-- Yükleme/sıfırlama sırasında 2,5 saniye sessizce dengeye gelsin (dengeye gelme sırasında yırtılma olmasın).
-- Esinti: yaprak düğümlerine uygulanan yumuşak gürültü kuvveti (tepe boyunca ilerleyen rüzgâr darbeleri), kaydırıcıya göre ölçeklensin; Esinti 0 = tamamen hareketsiz.
-- Bıçaklar ve tüm ağlar, düğüm konumları + çerçevelerinden oluşan bir storage buffer kullanılarak GPU'da skinlensin (her köşe: iki düğüm, bir oran ve çerçevede bir ofset).
-- Salkımdaki muzlar, kendi sıra düğümlerinden küçük, sönümlü bir yalpalama yayıyla asılsın (frekans 3.2+2.2·firm Hz, sönümleme kaydırıcıdan alınır).
-- Kopma: her sıranın yumuşatılmış ivmesini izleyin; ivme dayanımını aştığında bir muz kopmalı (≈ 11+5·firm, meyveye göre değişir); tekrarlanan sallamalarda yorulma birikmeli ve her sıra için kısa bir bekleme süresi olmalı — sallama, bir anda tüm salkımı değil, kademeli olarak birkaç muzu düşürmeli.
-- "Ağacı salla", gövdeye birkaç saniyelik bir sallama uygulasın ve ilerleme çubuğu göstersin.
-- Serbest muzlar rijit gövdeler olsun (yay boyunca 3 küre); kaide, zemin, gövde ve birbirleriyle itki temasları ve sürtünmeleri bulunsun; durduklarında uykuya geçsinler; hız sınırı uygulansın.
-- Soyulma YALNIZCA darbeyle gerçekleşsin: serbest bir muz, temas öncesi normal hızı yaklaşık 5.4+1.2·firm değerini aşan bir yüzeye çarparsa patlasın. Salkımdan düşmesi veya yumuşakça bırakılması patlamaya neden olmasın. Patlama = kabuğun uçtan başlayarak 4 şerit halinde ayrılması; bu şeritler sap yakınındaki bir menteşe etrafında geriye doğru katlansın (önce yay biçimli kat, sonra düz segment; yerçekimi altında sarksın; şeritler arasında hafif farklılıklar olsun) ve krem renkli yarı saydam iç kısmı açığa çıkarsın. Bunu "Soyulan" sayacına ekleyin.
-
-ETKİLEŞİM (işaretçi + dokunma)
-- Salkımdaki muzları seçin: çekildiğinde bağlantısı gerilsin; yaklaşık 0.075 gerilme değeri kısa süre tutulduğunda elinizde kopup ayrılsın (yalnızca o muz); salkımın uzağa çekilmesini önleyin (tutma yer değiştirmesi sınırlı olsun, tutulan meyve salkımı sürüklemesin). İşaretçinin hızıyla bırakıldığında fırlasın.
-- Mor kalbi sürükleyin: sapı sarkaç gibi sallandırsın ve bırakıldıktan sonra da sallanmaya devam etsin; sallama muzları koparmasın.
-- Bir yaprağı veya gövdeyi sürükleyin: büksün, bırakıldığında yaylanarak geri dönsün.
-- Boş alanı sürükleme / sağ tuşla sürükleme: yörüngede döndürme; tekerlek/iki parmakla sıkıştırma: yakınlaştırma; Görünümü sıfırla kamerayı geri yüklesin (az 0.55, el 0.2, FOV 36°).
-- Sertlik, sertliği, kopma dayanımını ve patlama eşiğini değiştirir; İç sönümleme, yalpalama/sallanma sönümlemesini değiştirir; Duraklat zamanı dondurur; Sıfırla, salkımın tamamını yeniden büyütür.
-
-OLUŞTURMA — jöle görünümü
-- Her şey jöle olsun: kalınlığa göre Beer–Lambert soğurması (malzeme başına sigma RGB), sarmalanmış yüzey altı saçılımı, yumuşak stüdyo ortamının kırılması, Fresnel kenar ışığı + keskin speküler yansıma ve yumuşak iç ışıma; yapraklar, parlak arkadan aydınlatmalı damarlara/orta damara ve kenarlara doğru koyulaşan renge sahip ince yarı saydam jöle olsun.
-- Yarı saydam yapraklarda ağırlıklı harmanlanmış OIT; muzlar/gövde/kalp derinlikli, opak görünümlü jöle olsun.
-- Renkli gölge: ışıktan bir geçirgenlik haritası oluşturun (yapraklar gölgeyi yeşile, muzlar altın rengine boyar), bulanıklaştırın ve kaideyle zemine yansıtın — sağa doğru uzanan uzun, yumuşak renkli bir gölge.
-- Paletler (tüm renk tonlarını canlı olarak değiştirin):
-  • Cavendish — kabuk parlak sarı (tint 1.0,0.8,0.08), yeşil uçlar, krem renkli iç, taze yeşil yapraklar (0.22,0.66,0.08), zeytin rengi gövde, koyu mor-bordo kalp, krem kaide.
-  • Red Dacca — kabuk kırmızı-bordo (0.82,0.1,0.16), açık şeftali rengi iç, biraz daha sıcak yeşil yapraklar, kırmızımsı gövde, pembemsi kaide.
-  • Blue Java — kabuk pudra mavisi-turkuaz (0.56,0.8,0.86), beyaz "dondurma" iç, mavi-yeşil yapraklar, soğuk gri-mavi kaide.
-
-QA (SwiftShader WebGPU kullanan başsız Chromium)
-- Bir hata ayıklama kancası sunun (window.__bj: advance, shake, pick, project, setPalette, reset, setPause, counts) ve doğrulayın: başlangıçta 31 muzdan oluşan tam salkım; ≥20 yaprak; boşta hiçbir şey düşmüyor; esinti yaprakları hareket ettiriyor ve Esinti 0 hareketsiz; sallama bazı muzları düşürüyor ama soymuyor; düşen meyve duruyor; sayaçlar güncelleniyor; sıfırlama durumu geri yüklüyor; çekilen bir muz tek başına kopuyor; sert iniş onu soyuyor, yumuşak bırakma soymuyor; kalp meyve düşürmeden sarkaç gibi sallanıyor; yapraklar bükülüp geri yaylanıyor; paletler/kaydırıcılar/duraklatma/yörüngede döndürme/yakınlaştırma çalışıyor; stres testinde NaN yok; simülasyon maliyeti < 5 ms; ağ isteği yok; konsol hatası yok; mobil alt sayfa + dokunma çalışıyor; yedek kart görüntüleniyor.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/webgpu-banana-jelly-physics-simulation) · [Orijinal gönderi](https://x.com/N1njaCodex/status/2107187133173678156) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2107479802152472717"></a>
-
-### Wild Atlas etkileşimli vahşi yaşam ansiklopedisi
-
-[IamAlam](https://x.com/_IamAlam) · 2026-10-06
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/wildlife-encyclopedia-interactive-3d-animal-viewer"><img src="../assets/previews/58b1763f9947b348c6baf6e27de3c5a27097872757b52d78755d3313fb248342.jpg" width="840" loading="lazy" alt="Wild Atlas etkileşimli vahşi yaşam ansiklopedisi"></a>
-
-Beş uyumlu render edilmiş hayvan görünümü, seçilebilir hayvan kartları, yavaş döndürme, sürükleyerek döndürme desteği, yakın planlar ve güncellenen hayvan bilgi paneliyle premium bir etkileşimli vahşi yaşam ansiklopedisi oluşturun.
-
-**İstem**
-
-```text
-“Wild Atlas” adlı premium bir etkileşimli vahşi yaşam ansiklopedisi web uygulaması oluşturun.
-
-Hayvanları oluşturmaya başlamadan önce arayüzün tamamını tasarlayın:
-- Yumuşak krem rengi arka plan
-- Adaçayı yeşili vurgular
-- Zarif serif başlıklar
-- Minimal sol kenar çubuğu
-- Üst kısım boyunca yatay “Öne Çıkan Canlılar” kart sırası
-- Yavaşça dönen 3B canlı için geniş bir merkezi alan
-- Hayvana göre güncellenen sağ bilgi paneli (ad, etiketler, temel özellikler, yaşam alanı)
-- Canlının altında tek satırlık kısa bir açıklama
-- Yumuşak stüdyo aydınlatması, hafif gölgeler, sakin hareketler
-- 16:9 düzen, akıcı geçişler
-
-Ardından birbiriyle uyumlu bir set olarak beş başrol hayvan oluşturun. Her birini aynı aydınlatma, arka plan ve ayrıntı düzeyini kullanarak temiz bir önden veya üç çeyrek görünümde, teker teker üretin; böylece hepsi tek bir koleksiyonun parçası gibi görünsün. Bir kızıl panda, bukalemun ve seçtiğiniz üç farklı hayvanı dahil edin.
-
-Etkileşimli deneyim için şunları ekleyin:
-- Merkezi canlıyı değiştiren tıklanabilir hayvan kartları
-- Seçili hayvanda yavaş 360° dönüş
-- Ad, etiketler, temel özellikler ve yaşam alanıyla güncellenen sağ bilgi paneli
-- Her canlının altında bir açıklama
-- Seçimler arasında akıcı geçişler
-
-Render edilmiş, turntable tarzı canlı görünümleri kullanın (sürükleyerek döndürme ve yakın plan desteği yeterlidir; tamamen modellenmiş bir 3B sahne olması gerekmez). Görünümü premium, sakin ve ansiklopedik tutun. Tamamlandığında çalışan, özel erişimli bir site olarak yayınlayın.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/wildlife-encyclopedia-interactive-3d-animal-viewer) · [Orijinal gönderi](https://x.com/_IamAlam/status/2107480596926939638) · [Örneklere dön](#all-prompts)
 
 ---
 
@@ -4082,6 +3880,94 @@ Harici model veya doku kullanmadan, kuzey ışıklarının aydınlattığı alac
 
 ---
 
+<a id="2128167498881409383"></a>
+
+### 3B Etkileşimli Noel Kartı Web Sayfası
+
+[www.bilibili.com](https://www.bilibili.com/) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/interactive-3d-christmas-card-webpage"><img src="../assets/previews/f45e3505cd2d1034560f9e0f53ffa857288b7ffb8d2217c2b7523e9e291393e6.jpg" width="840" loading="lazy" alt="3B Etkileşimli Noel Kartı Web Sayfası"></a>
+
+Mum mühürlü bir zarf, etkileşimli açılma ve sayfa çevirme, ışığı yansıtan altın yaldızlı yazılar ve müzik içeren, paylaşılabilir bir 3B Noel kartı web sayfası oluşturun. Bağlantıdaki içerik üreticisi istemi, görselleri ve sesi kodla oluşturulan, tarayıcıda doğrudan açılabilen tek bir HTML dosyası ister.
+
+**İstem**
+
+```text
+Bir arkadaşınıza doğrudan gönderebileceğiniz 3B etkileşimli bir Noel kartı web sayfası hazırlayın: Sayfa açıldığında önce mum mühürlü bir zarf görünsün. Arkadaşınız mührü kendisi kırmalı, zarfı açmalı, kartı içinden çıkarmalı ve ardından sayfayı çevirmeli. Karttaki altın yaldızlı yazılar, fare veya parmak hareket ettikçe ışığı yansıtmalı; kart açıldıktan sonra müzik çalmaya başlamalı. Yalnızca geçerli dizinde, tarayıcıda doğrudan açılabilen bir index.html dosyası teslim edin (kütüphaneler CDN üzerinden içe aktarılabilir; görsellerin ve müziğin tamamı kodla oluşturulmalı, harici görsel veya ses dosyalarına başvurulmamalı; herhangi bir marka ya da mevcut anime/film karakteri kullanılmamalı). İşiniz bitince durun ve bana soru sormayın.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/interactive-3d-christmas-card-webpage) · [Orijinal gönderi](https://www.bilibili.com/video/BV12ckiziE7D) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2128177364446122248"></a>
+
+### Three.js'te Ren Geyikleriyle Kızak Üzerinde Noel Baba
+
+[Spinzu](https://x.com/Spinzu) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/santa-sleigh-reindeer-threejs-scene"><img src="../assets/previews/c77a50628c474b22f0e994305850c76400e0c3d71ba06d0b4c7368225eb8f667.jpg" width="840" loading="lazy" alt="Three.js'te Ren Geyikleriyle Kızak Üzerinde Noel Baba"></a>
+
+Noel Baba, kızak ve ren geyiklerinin yer aldığı bir Three.js sahnesi için yazar tarafından sağlanan kısa bir prompt. Kaynak, bu tek satırlık sahne promptunu daha uzun bir promptla karşılaştırıyor; uzun prompt dahil edilmemiştir.
+
+**İstem**
+
+```text
+Ren geyikleriyle birlikte kızakta Noel Baba
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/santa-sleigh-reindeer-threejs-scene) · [Orijinal gönderi](https://x.com/Spinzu/status/2128177449607274593) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2128439718513914203"></a>
+
+### KITEWAKE: Hareketli Uçurtmalar Arasında 3B Tarayıcı Koşucusu
+
+[Happycapy](https://x.com/happycapyai) · 2026-12-03
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/kitewake-kite-chase-3d-runner"><img src="../assets/previews/11df57b5c6036bb1f74379b796466c46e27b4083e824a45ff04d5d1e7063e661.jpg" width="840" loading="lazy" alt="KITEWAKE: Hareketli Uçurtmalar Arasında 3B Tarayıcı Koşucusu"></a>
+
+Yazarın eksiksiz istemi; mekanik bir haberci kırlangıcın, Phoenix fenerine bir kor götürmek için süzülen dev uçurtmalardan oluşan üç sütunu aştığı, tarayıcı tabanlı ve oynanabilir bir 3B koşu oyunu olan KITEWAKE’i tanımlar. İstemde klavye ve dokunmatik ekran kontrolleri, toplanabilir pirinç çanlar, engeller, güvenlik halatları, Rüzgârı Yakala mekaniği, alternatif rotalar, 45–60 saniyelik bir koşu, bitiş sekansı, oyun testi gereksinimleri ve kaynak kodu, başlatma talimatları ile oynanış kanıtlarının teslimi yer alır.
+
+**İstem**
+
+```text
+KITEWAKE'i sıfırdan, doğrudan web tarayıcısında oynanabilen özgün bir 3B runner oyunu olarak geliştirin. Oyunu uygulayın, oynayarak test edin ve tamamlanmış, oynanabilir bir sürüm teslim edin. Zaman sınırı yok. Oyuncuların tekrar tekrar uçmak isteyeceği, baştan sona tamamlanmış tek bir rotaya odaklanın.
+1. Dünyanın akılda kalıcı bir ilk izlenim bırakmasını sağlayın
+Gün batımından hemen önce, bir geçidin iki yakasındaki fenerler yakılıyor. Dev uçurtmalardan oluşan üç sütun, aşağıdaki bulutların arasına yarı gizlenmiş pilot tekneleri tarafından çekilerek rüzgârla birlikte bir dağ geçidine doğru ilerliyor. Oyuncu, göğsüne parlayan bir kor taşıyan mekanik bir haberci kırlangıcı kontrol ediyor. Kanatları kapalıyken, yay mekanizmalı iki pençesi üzerinde ipeksi yüzey boyunca koşuyor. Görevi, alayın başındaki Anka feneri uçurtmasına ilk alevi taşımak.
+
+Kırlangıç şeklindeki bir uçurtmanın yarı saydam vermilyon ipeğine yakın bir noktadan başlayın. Güneş ışığı kumaşın içinden süzülerek bambu kaburgaların ve dikişlerin gölgelerini kuşun pençelerinin yanına düşürüyor. Kamera omzunun üzerinden bakarken oyuncu ileride tavus kuşu turkuazında bir manta uçurtması, onun ötesinde fildişi bir kelebek uçurtması ve uzaktaki bulutların arasındaki açıklıkta henüz yanmamış Anka'nın silüetini görür. Oyuncu Uçuşa geç seçeneğini belirlediğinde doğrudan takip kamerasına geçin ve kontrolü hemen oyuncuya verin.
+
+Modelleme emeğinin çoğunu oyuncuların yakından gördüğü unsurlara harcayın. İpek, gerilim altında içe doğru esnemeli; bağlanmış kenarlar ve bambu iskeletin görünür ek yerleri bulunmalı. Bir uçurtma döndüğünde, iki uzun şeridi aralarında kısa bir vuruşluk farkla savrulmalı. Kırlangıca ayırt edici çatallı bir kuyruk, mavileştirilmiş metalden uçuş tüyleri ve pirinç eklemler verin. Konarken önce pençeleri yere değmeli, bacakları sıkışmalı ve ancak bundan sonra tüy plakaları içe katlanmalı. Ön plandaki malzemeleri net tutun, bir sonraki iniş alanı orta mesafede açıkça görülsün ve uzaktaki dağlar bulut denizinin üzerinde soluk menekşe renginde kalsın. Oyuncuların yüksek hızda okuyabilmesi için uçuş rotasının arkasında yeterince sakin ve boş bir alan bırakın.
+2. Her eylemi ödüllendirici hissettirin
+Kırlangıç otomatik olarak ileri koşar. Yan sütuna sıçramak için A / D veya Sol / Sağ Ok tuşlarına basın. Zıplamak için Boşluk tuşuna dokunun; kanatları açıp kısa süre süzülmek için tuşu basılı tutun. Depar atmak için Shift tuşunu basılı tutun. Dokunmatik ekranlarda, yönlendirme ve zıplamanın aynı anda kullanılmasını destekleyen Sol, Sağ, Zıpla ve Depar düğmeleri sağlayın.
+
+Üç uçurtma sütununun yükselmesini, alçalmasını ve birbirlerinden hafifçe farklı zamanlarda sürüklenmesini sağlayın. Kırlangıcın ayakları, altındaki gerçek hareketli yüzeyi takip etmeli. Takip kamerasında ufuk sabit kalmalı. Depar sırasında görüş alanını biraz genişletin; hız hissini, yanlarından hızla geçen savrulan şeritler ve halat düğümleriyle verin.
+
+İlk toplanabilir pirinç çan dizisini açılışın ilk iki saniyesi içinde yerleştirin. Her çan temas edildiğinde kaybolmalı, bir nota çalmalı ve skora eklenmeli. Arka arkaya birkaç çan toplandığında yükselen bir müzik cümlesi çalınmalı. İpek yüzeyde çanlar bir sonraki iniş alanına giden güvenilir rotayı işaretlemeli. Bir boşluğun üzerinde ise ulaşılabilir bir zıplamanın yayını izlemeli.
+
+Her engele, oyuncuya ne yapması gerektiğini anlatan bir silüet verin. Alçak bambu traverslerin üzerinden zıplanmalı. Uzun bir halat makarası yolu kapattığında, ona ulaşmadan önce yan uçurtmaya yana doğru sıçranmalı. Engel temiz biçimde aşıldığında kombo devam etmeli. Çarpışma hızı düşürmeli ve komboyu bozmalı. Her koşu iki güvenlik ipiyle başlamalı. Düşüşten sonra iplerden biri kırlangıcı en yakın güvenli uçurtmaya geri çekmeli. Üçüncü düşüş koşuyu sona erdirmeli. Kurtarma sonrasında bile her çan, koşu başına yalnızca bir kez puan kazandırmalı.
+
+Oyunun imza hareketi olan Rüzgârı Yakala'yı geliştirin. Seçili uçurtmaların arka kenarına yakın bir yerde, üzerine üç rüzgâr işareti işlenmiş esnek bir ipek parçası yerleştirin. Bir esinti geldiğinde gevşek kumaş gerilmeli, işaretler sırayla parlamalı ve kısa bir ıslık sesi duyulmalı. Oyuncuya normal zıplama düğmesine basması için yaklaşık yarım saniye verin. Zamanlaması doğru bir zıplamada ipek, pençelerin altında aşağı doğru esneyip geri sıçramalı ve kırlangıcı yüksek bir çan yayının içinden fırlatmalı. Esintiyi kaçıran oyuncular, sıradan rotayı kullanarak yine de bir sonraki uçurtmaya ulaşabilmeli. İlk karşılaşma, fırsatı tanımayı öğretmeli. Bir sonrakinde ise oyuncular bu rotayı kendi istekleriyle seçmek istemeli.
+3. Uçuşa bir başlangıç, seçim ve bitiş verin
+Normal hızda başarılı bir koşu yaklaşık 45–60 saniye sürmeli. İlk zıplamayı bir çan dizisi ve küçük bir boşlukla öğretin. Ardından, yanal sıçramayı öğretmek için yan yana uçan iki geniş uçurtma kullanın. İlk halat makarasını, oyuncu her iki hareketi de öğrendikten sonra tanıtın.
+
+Uçuşun ortasında oyuncunun iki rotayı aynı anda görebilmesini sağlayın. Rotanın biri güvenli bir geçiş sunsun. Diğeri ise rüzgârı yakalama ve daha fazla çan toplama fırsatı versin. Anka'ya ulaşmadan önce rotaları yeniden birleştirin.
+
+Son inişte, kırlangıcın göğsündeki kor Anka'yı aydınlatsın. Sıcak ışık bambu kaburgaları boyunca ilerleyip kanatlarından dışarı yayılsın. Bir an sonra geçidin iki yanındaki fenerler de buna karşılık olarak yansın. Son skoru, toplanan çan sayısını ve en iyi komboyu gösterin; koşuyu tek bir eylemle yeniden başlatan Yeniden uç düğmesini ekleyin.
+4. Teslimden önce oynayarak test edin
+Engelleri, sıradan insan tepki sürelerini göz önünde bulundurarak yerleştirin. Tam depar hızında bile oyuncu, çarpışmadan yaklaşık bir saniye önce hem tehlikeyi hem de ulaşılabilir bir iniş alanını görebilmeli. Her halat makarasının kaçış tarafında, oyuncunun tek bir yön girdisiyle ulaşabileceği bir uçurtma bulunmalı.
+
+Güvenli rotanın tamamlanabildiğini, daha riskli rotada oyuncunun havadaki çanları toplayabildiğini, erken yapılan bir yanal sıçramanın makarayı aşabildiğini ve kafa kafaya çarpışmanın komboyu bozduğunu normal oyuncu kontrolleriyle doğrulayın. Bilerek düşün, kurtulun ve daha önce toplanan çanların yeniden puan kazandırmadığını doğrulayın. Masaüstü klavye kontrollerini ve dar bir görünüm alanındaki dokunmatik kontrolleri test edin. Zıplama mesafelerinin ve çarpışma sonuçlarının 30 ve 60 FPS'te tutarlı kaldığını kontrol edin.
+
+Teknoloji yığınını kendiniz seçin. Oynanabilir tarayıcı oyununu, eksiksiz kaynak kodunu, başlatma talimatlarını ve gerçek oynanış sırasında alınmış bir ekran görüntüsünü teslim edin. Barındırma mümkünse canlı bağlantı ekleyin. Teslim notlarında, gerçek bir oynayarak test etme sürecindeki tamamlanma süresini ve çan sayısını, ayrıca doğrulayamadığınız noktaları bildirin.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/kitewake-kite-chase-3d-runner) · [Orijinal gönderi](https://x.com/happycapyai/status/2128439721936441595) · [Örneklere dön](#all-prompts)
+
+---
+
 <a id="2128466784365735960"></a>
 
 ### Yağmurlu Bir Gecede Osaka Dotonbori’yi Gerçekçi Biçimde Oluşturan Blender 3B Sahnesi
@@ -4317,7 +4203,7 @@ jared adına atıf yapılan yeni bir jelly-villa istemi yayımlayın; özgün ya
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 414 örneğin tümünü keşfet →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 417 örneğin tümünü keşfet →</a></strong></p>
 <p><sub>GitHub README sayfasının akıcı görüntülenmesi için burada yalnızca en yeni 100 örnek gösterilir.</sub></p>
 <br>
 </td></tr>

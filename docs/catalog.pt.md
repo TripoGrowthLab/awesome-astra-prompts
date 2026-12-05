@@ -28,7 +28,7 @@
 **Um ponto de partida para seu próximo jogo, cena ou mundo interativo.**
 
 
-**414 · Prompts mais recentes do Astra**
+**417 · Prompts mais recentes do Astra**
 
 ## Projetos em destaque
 
@@ -54,9 +54,6 @@
 - [Filme procedural em POV de beija-flor no Blender](#2125142421960815075) · GitHub
 - [Modelo 3D da Máquina do Tempo DeLorean no Blender](#2126381294569292123) · GitHub
 - [Boulevard GT retrofuturista infinito](#2127463406248534267) · GitHub
-- [Aranha de Pelúcia — Estudos de Materiais nº 015](#2107127712871505976)
-- [Banana Jelly](#2107186979502776590)
-- [Enciclopédia interativa de vida selvagem Wild Atlas](#2107479802152472717)
 - [Lula de pelúcia.](#2107533363808485534)
 - [Villa Jelly](#2107617244301664483)
 - [Visualização das Cidades Invisíveis em Three.js](#2107824019999535226)
@@ -146,6 +143,9 @@
 - [Cena interativa fotorrealista de um tornado nas planícies do Kansas](#2127534194242793591)
 - [Modelo de robô sucateiro desgastado no Blender](#2127841006355874227)
 - [Animação procedural de dirigível no Ártico](#2128096000816689214)
+- [Cartão de Natal 3D interativo para web](#2128167498881409383)
+- [Papai Noel em um trenó com renas no Three.js](#2128177364446122248)
+- [KITEWAKE: Runner 3D no navegador entre pipas em movimento](#2128439718513914203)
 - [Cena 3D realista de Osaka — Dotonbori, no Blender](#2128466784365735960)
 - [Sinal vermelho, sinal verde: jogo de sobrevivência 3D](#red-light-green-light)
 - [Golden Miner: jogo de mineração 3D com 24 níveis](#golden-miner)
@@ -246,208 +246,6 @@ Crie um boulevard infinito atravessando uma metrópole-jardim ensolarada: um GT 
 ```
 
 [Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/retro-futurist-endless-boulevard-scene) · [Publicação original](https://github.com/josazar/skill-endless-scene) · [Código-fonte](https://github.com/josazar/skill-endless-scene) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2107127712871505976"></a>
-
-### Aranha de Pelúcia — Estudos de Materiais nº 015
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/webgpu-plush-spider-soft-body-physics"><img src="../assets/previews/8aea77310a81607281a11c92f850b52fa1ea1d0e6e349ba5fae31e0296ecb1c8.jpg" width="840" loading="lazy" alt="Aranha de Pelúcia — Estudos de Materiais nº 015"></a>
-
-Crie um estudo interativo autocontido de uma aranha de pelúcia nativa em WebGPU. A aranha procedural conta com física de corpo macio e pernas com arame, pelo da carapaça que pode ser penteado, comportamentos de caminhada, encolhimento, suspensão por fio de seda e aceno, além de controles diretos de Mão, Dedo e Pente. A publicação principal compara uma versão feita com ChatGPT-6 Astra a uma versão feita com Opus; o autor forneceu este prompt em um comentário verificado.
-
-**Prompt**
-
-```text
-Crie “Plush Spider” — Estudos de Materiais nº 015.
-
-Formato e estilo:
-- Um único arquivo HTML autocontido em WebGPU nativo, totalmente procedural (sem assets nem bibliotecas).
-- O mesmo estilo editorial da série: cabeçalho serifado, painel lateral de espécime, leituras em tempo real e notas “Por dentro do experimento”.
-
-O espécime: uma aranha de pelúcia fofa sentada sobre uma mesa.
-- O corpo é um único campo de distância assinado:
-  - um abdômen grande e redondo, com listras que lembram tricô;
-  - uma cabeça e um tórax menores, encaixados nele, com duas bochechas felpudas;
-  - uma parte inferior mais clara.
-- O rosto:
-  - dois olhos grandes e brilhantes, como contas, sobre discos de feltro branco;
-  - uma fileira de quatro olhinhos de conta acima deles;
-  - bochechas coradas, um sorriso bordado e duas presas pequenas de feltro.
-- Oito pernas de pelúcia articuláveis, quatro de cada lado, costuradas ao longo do tórax. Elas têm listras como meias, terminam em pezinhos claros e contêm um arame interno.
-
-Física — corpo:
-- Corpo macio XPBD em uma malha de células hexagonais: correspondência de formas co-rotacional mais volume tetraédrico, a 60 Hz, com 6 subpassos.
-- Gravidade e atrito com o chão. O corpo mantém o apoio.
-- O brinquedo se endireita lentamente em direção ao rumo em que caminhou por último (postura com guinada).
-- O abdômen respira: as formas de repouso e os volumes de repouso das células se expandem.
-
-Física — pernas:
-- Cada perna é uma cadeia de hastes XPBD que vai do quadril, embutido na malha do corpo, até o dedo do pé.
-- Uma pose interpolada no referencial do corpo (sentar, ficar em pé, pendurar, encolher, acenar) puxa cada ponto em direção ao seu alvo: com firmeza no quadril e menos força na ponta do pé. Assim, as pernas mantêm o formato, mas cedem e balançam.
-- O arame é plástico: quando a mão dobra uma perna além do seu limite de flexão, a própria pose assume o novo formato e a perna permanece dobrada até “Endireitar as pernas”.
-- Esferas que acompanham o corpo mantêm as pernas afastadas dele. Os dedos dos pés agarram a mesa. O dedo empurra as pernas para o lado.
-- Puxar uma perna além do seu alcance arrasta a aranha pelo quadril correspondente.
-
-Comportamento:
-- Caminhada:
-  - o corpo se eleva sobre as pernas com um controlador de altura;
-  - ele é conduzido até um objetivo por uma força de atração fraca e gira para ficar de frente para ele;
-  - os dedos dos pés são atraídos para pontos de apoio na mesa;
-  - uma marcha alternada de quatro e quatro pernas levanta o grupo que ficou mais para trás e o posiciona à frente, descrevendo um pequeno arco;
-  - de vez em quando, ele passeia por conta própria.
-- Encolher (pelo botão ou por um toque do dedo): as pernas se recolhem sobre as costas, a aranha rola para longe do toque como uma bola (sem apoio nem resistência ao rolamento), depois se desenrola e se endireita.
-- Pender por um fio de seda:
-  - um fio elástico que apenas puxa, de uma âncora bem acima até um ponto nas costas;
-  - ele é recolhido, tirando a aranha da mesa, balança quando empurrado e as pernas remam no ar;
-  - pressionar novamente a coloca de volta na mesa.
-- Aceno: uma das pernas dianteiras se levanta e se agita.
-- Com a ferramenta Dedo, a aranha se move rapidamente até o dedo.
-
-Renderização:
-- Pelo da carapaça: base mais N camadas instanciadas, com alpha-to-coverage sob MSAA 4×.
-  - A direção do pelo acompanha o gradiente de deformação, com atraso amortecido da ponta por mola.
-  - Highlights de Kajiya–Kay, brilho aveludado e uma ferramenta de pente.
-- Regiões pintadas no espaço de repouso: listras do abdômen, parte inferior clara, pelo curto ao redor dos discos de feltro dos olhos, bochechas, sulco do sorriso e costuras bordadas ao redor dos quadris.
-- As pernas são desenhadas a cada quadro como tubos de pelúcia:
-  - varridos ao longo de uma curva Catmull–Rom que passa por cada haste, com um referencial de transporte paralelo;
-  - uma leve protuberância no joelho e um pezinho arredondado;
-  - cores em faixas e pelo mais curto.
-- Um fio de seda fino e cintilante.
-- Sombras suaves da luz principal com PCSS, oclusão de contato no piso do estúdio e tone mapping Khronos PBR Neutral.
-- WGSL seguro contra NaN: pow e smoothstep limitados, pós-processamento limitado.
-
-UI:
-- Ferramentas:
-  - Mão: levante e comprima o corpo ou agarre e dobre uma perna;
-  - Dedo: a aranha o segue, e um toque faz com que ela se encolha;
-  - Pente: escove o pelo.
-- Botões: Caminhar, Pender por um fio de seda, Encolher, Acenar, Endireitar as pernas, Alisar o pelo, Redefinir.
-- Controles deslizantes: Enchimento, Pelo, Arame (flexível a rígido).
-- Paletas: Midnight (ameixa escuro com listras lilás), Tangerine (laranja com listras marrons), Moss (verde com listras amarelas).
-- Leituras: massa, volume em % do repouso, passos dados, comprimento do fio de seda em cm.
-- Orbitar e aplicar zoom; layout responsivo empilhado em celulares; qualidade adaptativa; suporte a movimento reduzido.
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/webgpu-plush-spider-soft-body-physics) · [Publicação original](https://x.com/vib3coded/status/2107128017503830119) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2107186979502776590"></a>
-
-### Banana Jelly
-
-[NinjaCodex](https://x.com/N1njaCodex) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/webgpu-banana-jelly-physics-simulation"><img src="../assets/previews/e5e4ba8cec9a2f18f6368adf534fa93b9e573285f94ace926035f367ddb44c80.jpg" width="840" loading="lazy" alt="Banana Jelly"></a>
-
-Um estudo interativo de materiais em WebGPU sobre uma bananeira exuberante, feita de uma gelatina translúcida. O autor forneceu este prompt em um comentário numa comparação entre Claude Opus 5.5 e ChatGPT-6 Astra; ele especifica geometria procedural da planta, movimento orientado por física, bananas destacáveis, descascamento acionado por impacto, controles de paleta e interação por toque/ponteiro.
-
-**Prompt**
-
-```text
-Crie "Banana Jelly" — um único arquivo HTML autocontido (sem requisições externas, sem bibliotecas e sem etapa de build em tempo de execução), usando WebGPU nativo + WGSL. Esta é uma entrada da série editorial "ESTUDOS DE MATERIAIS": uma bananeira com simulação física interativa, em que cada parte é renderizada como uma gelatina colorida translúcida. Simulação em JS, renderização em WebGPU; a página deve permanecer fluida (sim < 2 ms/quadro).
-
-PÁGINA / LAYOUT (editorial, papel acolhedor)
-- Papel de fundo #ece9e3, esmaecendo para um piso um pouco mais escuro; tinta #241f1d; destaque #c99a06 (dourado da banana); linhas finas #d5d0c8.
-- No canto superior esquerdo: antetítulo em versalete "ESTUDOS DE MATERIAIS", H1 enorme em serifa e itálico "Banana / Jelly." (pilha Iowan Old Style / Palatino / Georgia), linha curta, legenda "Um pouco de balanço. Um pouco de escorregão. Um cacho inteiro."
-- No canto superior direito, cápsula: ponto verde + "WEBGPU · AO VIVO" (ou "WebGPU · Indisponível").
-- Painel de vidro flutuante à direita (papel rgba, borda de 1 px):
-  • "A ÁRVORE": botão escuro "Sacudir a árvore" com uma barra de progresso dourada fina abaixo; linha de contagem "No cacho 31 · Caídas 0 · Descascadas 0" (números em fonte mono tabular).
-  • "PALETA": três botões de amostra, cada um com uma esfera de gelatina brilhante — Cavendish (amarela), Red Dacca (vermelho-arroxeada), Blue Java (azul-pó).
-  • Sliders: Firmeza 50, Amortecimento interno 40, Brisa 30 (valor exibido em fonte mono pequena à direita).
-  • Botões: Redefinir · Pausar · Redefinir vista.
-- No canto inferior esquerdo: "COMO SEGURAR", linha em itálico "Sacuda o cacho. Balance o coração. Arremesse uma com força.", e uma linha cinza pequena: "Arraste uma folha ou o caule para curvá-la · puxe uma banana e arremesse-a — uma aterrissagem forte rompe a casca · arraste o coração roxo para balançá-lo · arraste um espaço vazio ou use o botão direito para orbitar · role ou faça pinça para aplicar zoom".
-- Em telas largas, centralize a planta na faixa livre entre o cabeçalho e o painel (desloque a projeção e ajuste a distância). No celular: o painel vira uma folha inferior (fechada por padrão, toque para abrir; a vista 3D desliza para cima para manter a planta visível), arrastar com o toque orbita e a pinça aplica zoom. Não deve haver rolagem da página em nenhum lugar.
-- Cartão alternativo se navigator.gpu ou o adaptador estiver ausente: "Banana Jelly." + explicação; a cápsula exibe "WebGPU · Indisponível". Zero erros/avisos no console.
-
-A PLANTA (deve ser EXUBERANTE — muitas folhas grandes, nunca uma árvore esparsa ou pelada)
-- Um pedestal/prato baixo, redondo, brilhante e feito de gelatina creme; a planta fica enraizada no centro.
-- Pseudocaule: ~1.42 de altura, 9 segmentos, raio de 0.158→0.106, inclinado levemente para o lado oposto ao cacho.
-- Copa: 15 folhas grandes em forma de pá, dispostas em espiral pelo ângulo áureo (2.39996 rad). Folhas jovens quase verticais; as mais velhas se arqueiam para fora e pendem (elevação de 1.22→0.02 rad conforme a idade). Comprimento de 1.15–1.7, largura ≈0.3·escala, contorno da lâmina sin^0.38, leve dobra em V/cavidade ao longo da nervura central, algumas fendas irregulares causadas pelo vento (cunhas afuniladas, poucas), ondulação sutil nas bordas e folhas velhas ficando um pouco amareladas nas pontas.
-- Dois brotos (rebentos) na base, cada um com 4 folhas menores.
-- Haste do cacho: sai do topo da copa, sobe um pouco, arqueia por cima e pende reta para baixo (10 segmentos, comprimento 1.18); depois, um pescoço fino e o CORAÇÃO — um broto em forma de lágrima, roxo-escuro e vinho (flor cardíaca), feito de brácteas sobrepostas, com uma ou duas brácteas levantadas/curvadas para trás.
-- 5 pencas de bananas ao longo da haste pendente, abertas em leque em lados diferentes (passo azimutal de 2.2 rad), nas quantidades 7,7,6,6,5 = 31 bananas, ligeiramente maiores perto do topo. Cada banana: arco curvo analítico, seção transversal estriada (aproximadamente pentagonal), extremidade do talo afunilada e ponta escura, curvando-se para cima em direção à luz; poucas pintas escuras.
-
-SIMULATION
-- A planta inteira = uma árvore de nós com dinâmica baseada na posição a 240 Hz fixos (4 iterações do solver): restrições de comprimento + restrições de dobra em direção a uma orientação de repouso armazenada em relação ao frame pai (frames de quaternion transportados em paralelo). Rigidez por ordem (caule rígido, nervuras centrais das folhas elásticas, haste flexível, pescoço macio).
-- Cargas de gravidade: cada nó carrega o peso de suas folhas/bananas. Pré-compense a pose de repouso (itere 3×: estabilize, meça a curvatura e pré-dobre as orientações de repouso) para que, totalmente carregada, a planta fique exatamente no formato projetado; quando as bananas caírem, o cacho mais leve se eleva um pouco. As mudanças de carga devem ser suavizadas, não instantâneas.
-- Estabilize por 2,5 s silenciosamente ao carregar/redefinir (sem rasgos durante a estabilização).
-- Brisa: força de ruído suave nos nós das folhas (rajadas que percorrem a copa), escalada pelo slider; Brisa 0 = perfeitamente imóvel.
-- As lâminas e todas as malhas são deformadas por skinning na GPU a partir de um storage buffer com posições + frames dos nós (cada vértice: dois nós, uma fração e um deslocamento no frame).
-- As bananas do cacho pendem do nó de sua penca com uma pequena mola de oscilação amortecida (frequência 3.2+2.2·firme Hz, amortecimento definido pelo slider).
-- Destacamento: acompanhe a aceleração suavizada de cada penca; uma banana se solta quando a aceleração ultrapassa sua resistência (≈ 11+5·firme, variando conforme a fruta), com fadiga acumulada em sacudidas repetidas e um breve tempo de recarga por penca — sacudir deve derrubar bananas progressivamente (algumas por sacudida), nunca o cacho inteiro de uma vez.
-- "Sacudir a árvore" aplica uma sacudida de vários segundos ao caule com uma barra de progresso.
-- Bananas soltas são corpos rígidos (3 esferas ao longo do arco), com contatos por impulso e atrito contra o pedestal, o piso, o caule e umas contra as outras; entram em repouso quando paradas; limite de velocidade.
-- O descascamento acontece SOMENTE por impacto: se uma banana solta atingir uma superfície com velocidade normal pré-contato acima de ~5.4+1.2·firme, ela se rompe. Uma queda do cacho ou uma queda suave nunca a rompe. Ruptura = a casca se divide em 4 tiras a partir da ponta, que se dobram para trás ao redor de uma articulação próxima ao talo (dobra em arco seguida de segmento reto, pendendo sob a gravidade, com pequena variação entre as tiras), revelando a polpa cremosa translúcida. Conte-a em "Descascadas".
-
-INTERAÇÃO (ponteiro + toque)
-- Selecione bananas no cacho: puxá-la estica sua fixação; depois de ~0.075 de estiramento mantido brevemente, ela se solta na sua mão (somente aquela); impeça que o cacho seja puxado para longe (deslocamento limitado durante o toque; a fruta segurada não arrasta o cacho). Solte com a velocidade do ponteiro para arremessá-la.
-- Arraste o coração roxo: ele faz a haste balançar como um pêndulo e continua oscilando após ser solto; o balanço não deve derrubar bananas.
-- Arraste uma folha ou o caule: isso os curva, e eles voltam à posição com efeito de mola ao soltar.
-- Arraste um espaço vazio/use o botão direito: orbitar; roda/pinça: zoom; Redefinir vista restaura a câmera (az 0.55, el 0.2, FOV 36°).
-- Firmeza altera a rigidez, a resistência ao rasgo e o limiar de ruptura; Amortecimento interno altera o amortecimento da oscilação/balanço; Pausar congela o tempo; Redefinir faz o cacho completo crescer novamente.
-
-RENDERIZAÇÃO — o visual de gelatina
-- Tudo é gelatina: absorção de Beer–Lambert por espessura (sigma RGB por material), espalhamento subsuperficial envolvente, refração de um ambiente de estúdio suave, borda Fresnel + especular nítido, brilho interno suave; as folhas são gelatina fina translúcida, com nervuras/nervura central iluminadas por trás e cor mais intensa nas bordas.
-- Folhas translúcidas por OIT com mistura ponderada; bananas/caule/coração são gelatina quase opaca, com profundidade.
-- Sombra colorida: um mapa de transmitância é renderizado a partir da luz (as folhas tingem a sombra de verde, as bananas de dourado), desfocado e projetado no pedestal e no piso — uma sombra colorida, longa e suave à direita.
-- Paletas (troque todos os tons em tempo real):
-  • Cavendish — casca amarela vibrante (tint 1.0,0.8,0.08), pontas verdes, polpa cremosa, folhas verde-frescas (0.22,0.66,0.08), caule oliva, coração roxo-vinho profundo, pedestal creme.
-  • Red Dacca — casca vermelho-bordô (0.82,0.1,0.16), polpa pêssego-clara, folhas verdes um pouco mais quentes, caule avermelhado, pedestal rosado.
-  • Blue Java — casca azul-pó azul-esverdeada (0.56,0.8,0.86), polpa branca de "sorvete", folhas azul-esverdeadas, pedestal cinza-azulado frio.
-
-QA (Chromium headless com WebGPU SwiftShader)
-- Exponha um hook de depuração (window.__bj: advance, shake, pick, project, setPalette, reset, setPause, counts) e verifique: cacho completo com 31 bananas no início; ≥20 folhas; nada cai quando está ocioso; a brisa movimenta as folhas e Brisa 0 permanece imóvel; sacudir derruba algumas bananas sem descascá-las; as frutas caídas param; os contadores são atualizados; redefinir restaura o estado; uma banana puxada se solta sozinha; uma aterrissagem forte a descasca, uma queda suave não; o coração balança como um pêndulo sem derrubar frutas; as folhas se curvam e voltam; paletas/sliders/pausa/órbita/zoom funcionam; o teste de estresse não apresenta NaN; custo da simulação < 5 ms; nenhuma requisição de rede; nenhum erro no console; folha inferior + toque em dispositivos móveis; cartão alternativo.
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/webgpu-banana-jelly-physics-simulation) · [Publicação original](https://x.com/N1njaCodex/status/2107187133173678156) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2107479802152472717"></a>
-
-### Enciclopédia interativa de vida selvagem Wild Atlas
-
-[IamAlam](https://x.com/_IamAlam) · 2026-10-06
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/wildlife-encyclopedia-interactive-3d-animal-viewer"><img src="../assets/previews/58b1763f9947b348c6baf6e27de3c5a27097872757b52d78755d3313fb248342.jpg" width="840" loading="lazy" alt="Enciclopédia interativa de vida selvagem Wild Atlas"></a>
-
-Crie uma enciclopédia interativa premium de vida selvagem com cinco visualizações renderizadas de animais combinando entre si, cards de animais selecionáveis, rotação lenta, suporte para arrastar para girar, visualizações em close e um painel de informações dos animais que se atualiza.
-
-**Prompt**
-
-```text
-Crie um app web premium de enciclopédia de vida selvagem chamado “Wild Atlas.”
-
-Primeiro, crie toda a interface antes de gerar qualquer animal:
-- Fundo creme suave
-- Detalhes em verde-sálvia
-- Títulos elegantes com serifa
-- Barra lateral esquerda minimalista
-- Fileira horizontal de cards “Seres em destaque” na parte superior
-- Área central ampla para uma criatura 3D em rotação lenta
-- Painel de informações à direita que se atualiza para cada animal (nome, tags, características principais, habitat)
-- Uma legenda curta sob a criatura
-- Iluminação de estúdio suave, sombras delicadas, movimento tranquilo
-- Layout 16:9, transições suaves
-
-Depois, crie cinco animais principais como um conjunto consistente. Gere um de cada vez, em uma vista frontal ou de três quartos, usando a mesma iluminação, o mesmo fundo e o mesmo nível de detalhamento para que pareçam parte de uma única coleção. Inclua um panda-vermelho, um camaleão e três outros animais distintos à sua escolha.
-
-Para a experiência interativa, adicione:
-- Cards de animais clicáveis que trocam a criatura central
-- Rotação lenta de 360° do animal selecionado
-- Painel de informações à direita que se atualiza com nome, tags, características principais e habitat
-- Uma legenda sob cada criatura
-- Transições suaves entre as seleções
-
-Use visualizações renderizadas das criaturas em estilo turntable (é suficiente oferecer suporte para arrastar para girar e para close-ups; não é necessário criar uma cena 3D totalmente modelada). Mantenha o visual premium, discreto e semelhante ao de uma enciclopédia. Quando terminar, publique como um site privado funcional.
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/wildlife-encyclopedia-interactive-3d-animal-viewer) · [Publicação original](https://x.com/_IamAlam/status/2107480596926939638) · [Voltar aos exemplos](#all-prompts)
 
 ---
 
@@ -4082,6 +3880,94 @@ crie uma cena de dirigível ártico totalmente procedural, com 25 segundos de du
 
 ---
 
+<a id="2128167498881409383"></a>
+
+### Cartão de Natal 3D interativo para web
+
+[www.bilibili.com](https://www.bilibili.com/) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/interactive-3d-christmas-card-webpage"><img src="../assets/previews/f45e3505cd2d1034560f9e0f53ffa857288b7ffb8d2217c2b7523e9e291393e6.jpg" width="840" loading="lazy" alt="Cartão de Natal 3D interativo para web"></a>
+
+Crie uma página web compartilhável com um cartão de Natal 3D, envelope com selo de cera, abertura interativa e virada de páginas, texto com efeito de hot stamping dourado e música. O prompt vinculado do criador especifica um único arquivo HTML que possa ser aberto no navegador, com imagens e áudio gerados por código.
+
+**Prompt**
+
+```text
+Crie uma página web com um cartão de Natal 3D interativo que possa ser enviado diretamente a um amigo: ao abrir, mostre primeiro um envelope lacrado com cera. A pessoa precisa romper o selo de cera, abrir o envelope, tirar o cartão e virar a página. O texto com hot stamping dourado no cartão deve refletir a luz conforme o mouse ou o dedo se move, e a música deve tocar após a abertura. Entregue apenas um arquivo index.html no diretório atual, que possa ser aberto diretamente no navegador (as bibliotecas podem ser importadas por CDN; todas as imagens e músicas devem ser geradas por código, sem usar arquivos externos de imagem ou áudio; não inclua marcas registradas nem personagens existentes de animes ou filmes). Pare quando terminar e não faça perguntas.
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/interactive-3d-christmas-card-webpage) · [Publicação original](https://www.bilibili.com/video/BV12ckiziE7D) · [Voltar aos exemplos](#all-prompts)
+
+---
+
+<a id="2128177364446122248"></a>
+
+### Papai Noel em um trenó com renas no Three.js
+
+[Spinzu](https://x.com/Spinzu) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/santa-sleigh-reindeer-threejs-scene"><img src="../assets/previews/c77a50628c474b22f0e994305850c76400e0c3d71ba06d0b4c7368225eb8f667.jpg" width="840" loading="lazy" alt="Papai Noel em um trenó com renas no Three.js"></a>
+
+Um prompt conciso, fornecido pelo autor, para uma cena natalina no Three.js com Papai Noel, um trenó e renas. A fonte compara esse prompt de uma linha com um prompt mais longo; o prompt mais longo não está incluído.
+
+**Prompt**
+
+```text
+Papai Noel em um trenó com renas
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/santa-sleigh-reindeer-threejs-scene) · [Publicação original](https://x.com/Spinzu/status/2128177449607274593) · [Voltar aos exemplos](#all-prompts)
+
+---
+
+<a id="2128439718513914203"></a>
+
+### KITEWAKE: Runner 3D no navegador entre pipas em movimento
+
+[Happycapy](https://x.com/happycapyai) · 2026-12-03
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/kitewake-kite-chase-3d-runner"><img src="../assets/previews/11df57b5c6036bb1f74379b796466c46e27b4083e824a45ff04d5d1e7063e661.jpg" width="840" loading="lazy" alt="KITEWAKE: Runner 3D no navegador entre pipas em movimento"></a>
+
+O prompt completo do autor especifica KITEWAKE, um runner 3D jogável no navegador em que uma andorinha mensageira mecânica atravessa três colunas de pipas gigantes à deriva para entregar uma brasa a uma lanterna Fênix. Ele define controles por teclado e tela sensível ao toque, sinos de latão colecionáveis, obstáculos, linhas de segurança, a mecânica Capturar o Vento, rotas alternativas, uma sessão de 45–60 segundos, uma sequência final, requisitos de testes de jogabilidade e a entrega do código-fonte, instruções para iniciar o jogo e evidências de gameplay.
+
+**Prompt**
+
+```text
+Crie KITEWAKE do zero como um runner 3D original que rode diretamente em um navegador. Implemente o jogo, faça playtests e entregue uma versão final jogável. Não há limite de tempo. Concentre o esforço em uma única rota completa que dê vontade de voar novamente.
+1. Cause uma primeira impressão marcante
+Pouco antes do pôr do sol, lanternas começam a ser acesas dos dois lados de um desfiladeiro. Três colunas de pipas gigantes seguem o vento em direção a uma passagem montanhosa, puxadas por barcos-piloto quase ocultos nas nuvens abaixo. O jogador controla uma andorinha mensageira mecânica que carrega uma brasa brilhante contra o peito. Com as asas dobradas, ela corre sobre a seda usando duas garras acionadas por molas. Sua missão é levar a primeira chama até a pipa-lanterna Fênix, na frente da procissão.
+
+Comece próximo à seda translúcida, vermelho-escarlate, de uma pipa em forma de andorinha. A luz do sol atravessa o tecido, projetando as sombras das nervuras e das costuras de bambu ao lado das garras da ave. Enquanto a câmera observa por cima do ombro dela, o jogador vê à frente uma pipa-manta azul-pavão, além dela uma pipa-borboleta marfim e, ao longe, a silhueta da Fênix apagada em uma abertura entre as nuvens. Quando o jogador selecionar Decolar, passe diretamente para a visão de perseguição e dê o controle a ele imediatamente.
+
+Concentre o maior esforço de modelagem no que os jogadores veem de perto. A seda deve ceder sob tensão, com barras costuradas nas bordas e junções visíveis na estrutura de bambu. Quando uma pipa virar, suas duas longas fitas devem chicotear com um intervalo de um tempo entre si. Dê à andorinha uma cauda bifurcada marcante, penas de voo de metal azulado e junções de latão. Ao pousar, as garras tocam primeiro, as pernas se comprimem e só então as placas de penas se dobram. Mantenha os materiais do primeiro plano nítidos, o próximo ponto de pouso claramente visível à meia distância e as montanhas distantes em violeta pálido acima de um mar de nuvens. Deixe espaço livre suficiente atrás da trajetória de voo para que os jogadores consigam acompanhá-la em alta velocidade.
+2. Faça cada ação parecer recompensadora
+A andorinha corre para a frente automaticamente. Pressione A / D ou a Seta para a Esquerda / Direita para saltar lateralmente até uma coluna adjacente. Toque em Espaço para pular, segure-o para abrir as asas e planar brevemente e segure Shift para correr em velocidade máxima. Em telas sensíveis ao toque, ofereça botões de Esquerda, Direita, Pulo e Corrida que permitam controlar a direção e pular simultaneamente.
+
+Faça as três colunas de pipas subirem, descerem e se deslocarem levemente fora de sincronia. Os pés da andorinha devem acompanhar a superfície móvel real sob eles. Mantenha o horizonte estável na visão de perseguição. Amplie levemente o campo de visão durante uma corrida em velocidade máxima e deixe as fitas chicoteando e os nós das cordas passando rapidamente pelo jogador transmitirem a sensação de velocidade.
+
+Coloque a primeira sequência de sinos de latão coletáveis nos dois primeiros segundos. Cada sino desaparece ao ser tocado, emite uma nota e aumenta a pontuação. Coletar vários em sequência deve tocar uma frase musical ascendente. Sobre a seda, os sinos indicam uma rota confiável até o próximo pouso. Sobre um vão, eles traçam o arco de um salto alcançável.
+
+Dê a cada obstáculo uma silhueta que indique ao jogador o que fazer. Pule por cima das travessas baixas de bambu. Quando um carretel de linha alto bloquear o caminho, salte lateralmente para a pipa vizinha antes de alcançá-lo. Superar um obstáculo sem tocar nele mantém o combo. Uma colisão reduz a velocidade e interrompe o combo. Cada corrida começa com duas linhas de segurança. Depois de uma queda, uma linha puxa a andorinha de volta até a pipa segura mais próxima. A terceira queda encerra a corrida. Cada sino pode conceder pontos apenas uma vez por corrida, inclusive depois de um resgate.
+
+Crie o movimento característico do jogo, Catch the Wind. Perto da borda traseira de determinadas pipas, coloque um trecho elástico de seda bordado com três marcas de vento. Quando uma rajada chegar, o tecido solto fica esticado, as marcas se iluminam em sequência e um assobio curto é emitido. Dê ao jogador aproximadamente meio segundo para pressionar o botão normal de pulo. Em um salto bem sincronizado, a seda cede sob as garras e volta à posição, lançando a andorinha em um arco alto entre uma sequência de sinos. Quem perder a rajada ainda poderá alcançar a próxima pipa pela rota comum. O primeiro encontro deve ensinar a reconhecer a oportunidade. No seguinte, o jogador deve querer escolher essa rota por conta própria.
+3. Dê ao voo um começo, uma escolha e um final
+Uma corrida bem-sucedida em velocidade normal deve durar cerca de 45–60 segundos. Ensine o primeiro salto com uma sequência de sinos e um vão pequeno. Depois, use duas pipas largas voando lado a lado para ensinar um salto lateral. Apresente o primeiro carretel de linha depois que o jogador tiver aprendido os dois movimentos.
+
+No meio do voo, permita que o jogador veja duas rotas ao mesmo tempo. Uma oferece uma travessia segura. A outra oferece a chance de pegar o vento e coletar mais sinos. Faça as rotas se reunirem novamente antes da Fênix.
+
+No pouso final, a brasa no peito da andorinha acende a Fênix. Uma luz quente percorre suas nervuras de bambu e sai pelas asas. Um instante depois, as lanternas dos dois lados do desfiladeiro se acendem em resposta. Mostre a pontuação final, os sinos coletados e o melhor combo, com um botão Voar novamente que reinicie a corrida com uma única ação.
+4. Faça playtests antes da entrega
+Posicione os obstáculos levando em conta tempos de reação humanos comuns. Mesmo em velocidade máxima, o jogador deve conseguir ver tanto o perigo quanto um ponto de pouso alcançável cerca de um segundo antes do impacto. Cada carretel de linha deve ter uma pipa no lado de escape que o jogador consiga alcançar com um único comando direcional.
+
+Use os controles normais do jogador para verificar se a rota segura pode ser concluída, se a rota mais arriscada permite coletar os sinos no ar, se um salto lateral antecipado supera um carretel e se uma colisão frontal interrompe o combo. Caia de propósito, recupere-se e confirme que os sinos coletados anteriormente não podem conceder pontos novamente. Teste os controles de teclado no desktop e os controles de toque em uma janela estreita. Verifique se as distâncias dos saltos e os resultados das colisões permanecem consistentes a 30 e 60 FPS.
+
+Escolha a tecnologia que preferir. Entregue o jogo de navegador jogável, o código-fonte completo, as instruções de inicialização e uma captura de tela feita durante uma partida real. Inclua um link público se houver hospedagem disponível. Nas notas de entrega, informe o tempo de conclusão e a quantidade de sinos de um playtest real, além de qualquer coisa que você não tenha conseguido verificar.
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/kitewake-kite-chase-3d-runner) · [Publicação original](https://x.com/happycapyai/status/2128439721936441595) · [Voltar aos exemplos](#all-prompts)
+
+---
+
 <a id="2128466784365735960"></a>
 
 ### Cena 3D realista de Osaka — Dotonbori, no Blender
@@ -4317,7 +4203,7 @@ Publique um novo prompt de jelly-villa creditado a jared, com o autor original e
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/pt/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver todos os 414 exemplos no site oficial →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/pt/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver todos os 417 exemplos no site oficial →</a></strong></p>
 <p><sub>Para manter a renderização do README do GitHub fluida, mostramos aqui apenas os 100 exemplos mais recentes.</sub></p>
 <br>
 </td></tr>

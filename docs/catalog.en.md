@@ -29,7 +29,7 @@
 
 Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine, Unity and the browser.
 
-**414 examples · 14 languages · 16 examples with source code**
+**417 examples · 14 languages · 16 examples with source code**
 
 ## Featured projects
 
@@ -55,9 +55,6 @@ Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine
 - [Procedural Hummingbird POV Film in Blender](#2125142421960815075) · GitHub
 - [DeLorean Time Machine 3D Model in Blender](#2126381294569292123) · GitHub
 - [Endless Retro-Futurist GT Boulevard](#2127463406248534267) · GitHub
-- [Plush Spider — Material Studies No. 015](#2107127712871505976)
-- [Banana Jelly](#2107186979502776590)
-- [Wild Atlas interactive wildlife encyclopedia](#2107479802152472717)
 - [Plush Squid.](#2107533363808485534)
 - [Villa Jelly](#2107617244301664483)
 - [Three.js visualization of Invisible Cities](#2107824019999535226)
@@ -147,6 +144,9 @@ Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine
 - [Interactive Photorealistic Tornado Scene on the Kansas Plains](#2127534194242793591)
 - [Weathered scavenger robot model in Blender](#2127841006355874227)
 - [Procedural Arctic Airship Animation](#2128096000816689214)
+- [3D Interactive Christmas Card Webpage](#2128167498881409383)
+- [Santa on a Sleigh with Reindeer in Three.js](#2128177364446122248)
+- [KITEWAKE: 3D Browser Runner Across Moving Kites](#2128439718513914203)
 - [A Photorealistic Blender 3D Scene of Dotonbori, Osaka, on a Rainy Night](#2128466784365735960)
 - [Red Light, Green Light: 3D Survival Game](#red-light-green-light)
 - [Golden Miner: 24-Level 3D Mining Game](#golden-miner)
@@ -247,208 +247,6 @@ Build an endless boulevard through a sunlit garden metropolis: a low retro-futur
 ```
 
 [View detail ↗](https://www.tripo3d.ai/3d-prompts/retro-futurist-endless-boulevard-scene) · [Original post](https://github.com/josazar/skill-endless-scene) · [Source code](https://github.com/josazar/skill-endless-scene) · [Back to examples](#all-prompts)
-
----
-
-<a id="2107127712871505976"></a>
-
-### Plush Spider — Material Studies No. 015
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/3d-prompts/webgpu-plush-spider-soft-body-physics"><img src="../assets/previews/8aea77310a81607281a11c92f850b52fa1ea1d0e6e349ba5fae31e0296ecb1c8.jpg" width="840" loading="lazy" alt="Plush Spider — Material Studies No. 015"></a>
-
-Create a self-contained native-WebGPU interactive plush spider study. The procedural spider has soft-body and wire-leg physics, combable shell fur, walking, curling, silk-hanging and waving behaviors, plus direct Hand, Finger and Comb controls. The root post compares a ChatGPT-6 Astra version with an Opus version; the author supplied this prompt in a verified comment.
-
-**Prompt**
-
-```text
-Build "Plush Spider" — Material Studies No. 015.
-
-Format and style:
-- A single self-contained HTML file on native WebGPU, fully procedural (no assets, no libraries).
-- The same editorial style as the series: serif masthead, side specimen panel, live readouts, "Inside the experiment" notes.
-
-The specimen: a cute plush spider sitting on a table.
-- The body is one signed distance field:
-  - a big round abdomen with knitted-looking stripes;
-  - a smaller head-and-chest tucked into it, with two fuzzy cheeks;
-  - a paler underside.
-- The face:
-  - two big glossy bead eyes on white felt discs;
-  - a row of four tiny bead eyes above them;
-  - blushing cheeks, an embroidered smile and two little felt fangs.
-- Eight posable plush legs, four a side, sewn on along the chest. They are striped like socks, end in pale little feet, and have a wire inside.
-
-Physics — body:
-- XPBD soft body on a hex-cell lattice: co-rotational shape matching plus tetrahedral volume, 60 Hz, 6 substeps.
-- Gravity and floor friction. The seat keeps its footing.
-- The toy slowly rights itself toward the heading it last walked (posture with a yaw).
-- The abdomen breathes: its cells' rest shapes and rest volumes swell.
-
-Physics — legs:
-- Each leg is an XPBD rod chain from a hip embedded in the body lattice to the toe.
-- A blended pose in the body's frame (sit, stand, hang, curl, wave) pulls each point toward its target: firmly at the hip, less toward the toe. So the legs hold their shape but sag and swing.
-- The wire is plastic: when the hand bends a leg past its give, the pose itself takes the new shape and the leg stays bent until "Straighten legs".
-- Spheres riding the body keep the legs off it. Toes grip the table. The finger pushes the legs aside.
-- Pulling a leg further than it reaches tows the spider by that hip.
-
-Behaviour:
-- Walking:
-  - the body rises onto its legs with a height controller;
-  - it is led toward a goal with a weak pull and turns to face it;
-  - toes are drawn to footholds on the table;
-  - an alternating four-and-four gait lifts the set that has fallen furthest behind and sets it down ahead, with a little arc;
-  - it wanders on its own now and then.
-- Curl up (button or a finger poke): the legs hug up over its back, the spider rolls away from the touch as a ball (no footing, no rolling resistance), then unrolls and rights itself.
-- Hang on silk:
-  - a springy thread that only pulls, from an anchor high above to a patch of the back;
-  - it is reeled up off the table, swings when pushed, and its legs paddle the air;
-  - pressing again lowers it back to the table.
-- Wave: one front leg is raised and wiggles.
-- With the Finger tool, the spider scuttles over to the finger.
-
-Rendering:
-- Shell fur: base plus N instanced shells, alpha-to-coverage under 4× MSAA.
-  - The fur lie is carried by the deformation gradient, with a damped-spring tip lag.
-  - Kajiya–Kay highlights, velvet sheen, a comb tool.
-- Regions painted in rest space: abdomen stripes, pale underside, short pile around the felt eye discs, cheeks, smile groove, stitched seams round the hips.
-- Legs are drawn each frame as plush tubes:
-  - swept along a Catmull–Rom curve through each rod with a parallel-transport frame;
-  - a slight knee bulge and a rounded little foot;
-  - banded colour and a shorter pile.
-- A thin glinting silk thread.
-- Soft PCSS key-light shadows, contact occlusion on the studio floor, Khronos PBR Neutral tone mapping.
-- NaN-safe WGSL: clamped pow and smoothstep, clamped post.
-
-UI:
-- Tools:
-  - Hand: lift and squash the body, or grab and bend a leg;
-  - Finger: the spider follows it, and a poke curls it up;
-  - Comb: brush the pile.
-- Buttons: Walk, Hang on silk, Curl up, Wave, Straighten legs, Smooth fur, Reset.
-- Sliders: Stuffing, Pile, Wire (floppy to stiff).
-- Palettes: Midnight (dark plum with lilac stripes), Tangerine (orange with brown stripes), Moss (green with yellow stripes).
-- Readouts: mass, volume % of rest, steps taken, silk length in cm.
-- Orbit and zoom; responsive stacked layout on phones; adaptive quality; reduced-motion support.
-```
-
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/webgpu-plush-spider-soft-body-physics) · [Original post](https://x.com/vib3coded/status/2107128017503830119) · [Back to examples](#all-prompts)
-
----
-
-<a id="2107186979502776590"></a>
-
-### Banana Jelly
-
-[NinjaCodex](https://x.com/N1njaCodex) · 2026-10-05
-
-<a href="https://www.tripo3d.ai/3d-prompts/webgpu-banana-jelly-physics-simulation"><img src="../assets/previews/e5e4ba8cec9a2f18f6368adf534fa93b9e573285f94ace926035f367ddb44c80.jpg" width="840" loading="lazy" alt="Banana Jelly"></a>
-
-An interactive WebGPU material study of a lush, translucent-jelly banana plant. The author supplied this prompt in a comment on a comparison between Claude Opus 5.5 and ChatGPT-6 Astra; it specifies procedural plant geometry, physics-driven motion, detachable bananas, impact-triggered peeling, palette controls, and touch/pointer interaction.
-
-**Prompt**
-
-```text
-Build "Banana Jelly" — a single self-contained HTML file (no external requests, no libraries, no build step at runtime) using native WebGPU + WGSL. It is one entry in an editorial "MATERIAL STUDIES" series: an interactive, physically simulated banana plant whose every part is rendered as translucent coloured jelly. Simulation in JS, rendering in WebGPU; the page must stay smooth (sim < 2 ms/frame).
-
-PAGE / LAYOUT (editorial, warm paper)
-- Background paper #ece9e3 fading to a slightly darker floor; ink #241f1d; accent #c99a06 (banana gold); hairline rules #d5d0c8.
-- Top-left: small caps eyebrow "MATERIAL STUDIES", huge italic serif H1 "Banana / Jelly." (Iowan Old Style / Palatino / Georgia stack), short rule, caption "A little sway. A little slip. A whole bunch."
-- Top-right pill: green dot + "WEBGPU · LIVE" (or "WebGPU · Unavailable").
-- Right floating glass panel (rgba paper, 1px border):
-  • "THE TREE": dark button "Shake the tree" with a thin gold progress bar under it; tally row "On the bunch 31 · Fallen 0 · Peeled 0" (tabular mono numbers).
-  • "PALETTE": three swatch buttons with a glossy jelly ball each — Cavendish (yellow), Red Dacca (red-purple), Blue Java (powder blue).
-  • Sliders: Firmness 50, Internal damping 40, Breeze 30 (value shown in small mono at right).
-  • Buttons: Reset · Pause · Reset view.
-- Bottom-left: "HOW TO HOLD IT", italic line "Shake the bunch. Swing the heart. Throw one hard.", and a small grey line: "Drag a leaf or the stem to bend it · pull a banana off and fling it — a hard landing bursts the peel · drag the purple heart to swing it · drag empty space or right-drag to orbit · scroll or pinch to zoom".
-- On wide screens, centre the plant in the free band between the masthead and the panel (shift the projection, fit the distance). Mobile: panel becomes a bottom sheet (closed by default, tap to open; the 3D view slides up so the plant stays visible), touch drag orbits, pinch zooms. No page scroll anywhere.
-- Fallback card if navigator.gpu or the adapter is missing: "Banana Jelly." + explanation, pill shows "WebGPU · Unavailable". Zero console errors/warnings.
-
-THE PLANT (must be LUSH — many big leaves, never a sparse/bald tree)
-- A low round glossy cream jelly plinth/dish; plant rooted in its centre.
-- Pseudostem: ~1.42 tall, 9 segments, radius 0.158→0.106, leaning slightly away from the bunch.
-- Crown: 15 big paddle leaves spiralling by the golden angle (2.39996 rad). Young leaves stand almost upright, older ones arch out and droop (elevation 1.22→0.02 rad by age). Length 1.15–1.7, width ≈0.3·scale, sin^0.38 blade outline, slight V-fold/cup across the midrib, a few ragged wind-tear slits (tapered wedges, not many), slight edge ripple, old leaves yellowing a bit at the tips.
-- Two pups (suckers) at the foot, each with 4 smaller leaves.
-- Bunch stalk: from the top of the crown it rises slightly, arches over and hangs straight down (10 segments, length 1.18), then a thin neck and the HEART — a dark purple-maroon teardrop bud (cardiac flower) made of overlapping bracts, with one or two bracts lifted/curling back.
-- 5 hands of bananas along the hanging stalk, fanned out on different sides (azimuth step 2.2 rad), counts 7,7,6,6,5 = 31 bananas, slightly larger near the top. Each banana: analytic curved arc, ridged (pentagonal-ish) cross-section, tapered dark stem end and dark tip, curving up toward the light; sparse dark freckles.
-
-SIMULATION
-- Whole plant = tree of nodes with position-based dynamics at fixed 240 Hz (4 solver iterations): length constraints + bend constraints toward a rest orientation stored relative to the parent frame (parallel-transported quaternion frames). Stiffness by order (stem stiff, leaf midribs springy, stalk flexible, neck soft).
-- Gravity loads: every node carries the weight of its leaves/bananas. Pre-compensate the rest pose (iterate 3×: settle, measure sag, pre-bend rest orientations) so that, fully loaded, the plant sits exactly in its designed shape; when bananas fall, the lighter bunch lifts a little. Load changes are eased, not instantaneous.
-- Settle 2.5 s silently on load/reset (no tearing during settle).
-- Breeze: smooth noise forcing on leaf nodes (gusts travelling through the crown), scaled by the slider; Breeze 0 = perfectly still.
-- Blades and all meshes are skinned on the GPU from a storage buffer of node positions + frames (each vertex: two nodes, a fraction, an offset in the frame).
-- Bananas on the bunch hang from their hand node with a small damped wobble spring (freq 3.2+2.2·firm Hz, damping from slider).
-- Detachment: track each hand's smoothed acceleration; a banana tears off when the acceleration exceeds its strength (≈ 11+5·firm, varying per fruit), with fatigue accumulating on repeated shakes and a short per-hand cooldown — shaking should drop bananas progressively (a few per shake), never the whole bunch at once.
-- "Shake the tree" applies a multi-second shake to the stem with a progress bar.
-- Loose bananas are rigid bodies (3 spheres along the arc) with impulse contacts and friction against the plinth, floor, stem and each other; sleep when still; speed clamp.
-- Peel bursts ONLY from impact: if a loose banana hits a surface with pre-contact normal speed above ~5.4+1.2·firm, it bursts. A fall from the bunch or a gentle drop never bursts it. Burst = the skin splits into 4 strips from the tip, which fold back around a hinge near the stem (arc fold then straight segment, sagging under gravity, slight per-strip variation), revealing creamy translucent flesh. Count it in "Peeled".
-
-INTERACTION (pointer + touch)
-- Pick bananas on the bunch: pulling it stretches its attachment; past ~0.075 of stretch held briefly it snaps off into your hand (only that one); keep the bunch from being yanked far (limited hold displacement, held fruit doesn't drag the bunch). Release with the pointer velocity to fling it.
-- Drag the purple heart: it swings the stalk like a pendulum and keeps swinging after release; swinging must not shake bananas off.
-- Drag a leaf or the stem: bends it, springs back on release.
-- Drag empty space / right-drag: orbit; wheel/pinch: zoom; Reset view restores camera (az 0.55, el 0.2, FOV 36°).
-- Firmness changes stiffness, tear strength and burst threshold; Internal damping changes wobble/swing damping; Pause freezes time; Reset regrows the full bunch.
-
-RENDERING — the jelly look
-- Everything is jelly: Beer–Lambert absorption by thickness (per-material sigma RGB), wrapped subsurface scatter, refraction of a soft studio environment, Fresnel rim + sharp specular, soft inner glow; leaves are thin translucent jelly with bright backlit veins/midrib and deeper colour toward the edges.
-- Translucent leaves via weighted-blended OIT; bananas/stem/heart opaque-ish jelly with depth.
-- Coloured shadow: a transmittance map rendered from the light (leaves tint the shadow green, bananas gold), blurred, projected onto the plinth and floor — a long soft coloured shadow to the right.
-- Palettes (swap all tints live):
-  • Cavendish — skin bright yellow (tint 1.0,0.8,0.08), green tips, creamy flesh, leaves fresh green (0.22,0.66,0.08), stem olive, heart deep purple-maroon, cream plinth.
-  • Red Dacca — skin red-burgundy (0.82,0.1,0.16), pale peach flesh, leaves slightly warmer green, reddish stem, pinkish plinth.
-  • Blue Java — skin powder blue-teal (0.56,0.8,0.86), white "ice-cream" flesh, blue-green leaves, cool grey-blue plinth.
-
-QA (headless Chromium with SwiftShader WebGPU)
-- Expose a debug hook (window.__bj: advance, shake, pick, project, setPalette, reset, setPause, counts) and verify: full bunch of 31 at start; ≥20 leaves; nothing falls when idle; breeze moves leaves and Breeze 0 is still; shaking drops some bananas without peeling them; fallen fruit comes to rest; counters update; reset restores; a pulled banana snaps off alone; a hard landing peels it, a gentle drop doesn't; heart swings as a pendulum without dropping fruit; leaves bend and spring back; palettes/sliders/pause/orbit/zoom work; stress test has no NaN; sim cost < 5 ms; no network requests; no console errors; mobile sheet + touch; fallback card.
-```
-
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/webgpu-banana-jelly-physics-simulation) · [Original post](https://x.com/N1njaCodex/status/2107187133173678156) · [Back to examples](#all-prompts)
-
----
-
-<a id="2107479802152472717"></a>
-
-### Wild Atlas interactive wildlife encyclopedia
-
-[IamAlam](https://x.com/_IamAlam) · 2026-10-06
-
-<a href="https://www.tripo3d.ai/3d-prompts/wildlife-encyclopedia-interactive-3d-animal-viewer"><img src="../assets/previews/58b1763f9947b348c6baf6e27de3c5a27097872757b52d78755d3313fb248342.jpg" width="840" loading="lazy" alt="Wild Atlas interactive wildlife encyclopedia"></a>
-
-Create a premium interactive wildlife encyclopedia with five matching rendered animal views, selectable animal cards, slow rotation, drag-to-rotate support, close-ups, and an updating animal information panel.
-
-**Prompt**
-
-```text
-Build a premium interactive wildlife encyclopedia web app called “Wild Atlas.”
-
-Design the full interface first, before generating any animals:
-- Soft cream background
-- Sage-green accents
-- Elegant serif headings
-- Minimal left sidebar
-- Horizontal “Featured Beings” card row across the top
-- Large central area for a slowly rotating 3D creature
-- Info panel on the right that updates per animal (name, tags, key traits, habitat)
-- One short caption line under the creature
-- Soft studio lighting, gentle shadows, calm motion
-- 16:9 layout, smooth transitions
-
-Then create five hero animals as a matching set. Generate one at a time in a clean front or three-quarter view, using the same lighting, background, and detail level so they feel like one collection. Include a red panda, chameleon, and three other distinctive animals of your choice.
-
-For the interactive experience, add:
-- Clickable animal cards that swap the central creature
-- Slow 360° rotation on the selected animal
-- Right-side info panel that updates with name, tags, key traits, and habitat
-- One caption under each creature
-- Smooth transitions between selections
-
-Use rendered turntable-style creature views (drag-to-rotate and close-up support is enough; it does not need to be a fully modeled 3D scene). Keep the look premium, quiet, and encyclopedia-like. Publish it as a working private site when finished.
-```
-
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/wildlife-encyclopedia-interactive-3d-animal-viewer) · [Original post](https://x.com/_IamAlam/status/2107480596926939638) · [Back to examples](#all-prompts)
 
 ---
 
@@ -4083,6 +3881,94 @@ build a 25-second pure procedural Arctic airship scene flying through a frozen b
 
 ---
 
+<a id="2128167498881409383"></a>
+
+### 3D Interactive Christmas Card Webpage
+
+[www.bilibili.com](https://www.bilibili.com/) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/3d-prompts/interactive-3d-christmas-card-webpage"><img src="../assets/previews/f45e3505cd2d1034560f9e0f53ffa857288b7ffb8d2217c2b7523e9e291393e6.jpg" width="840" loading="lazy" alt="3D Interactive Christmas Card Webpage"></a>
+
+Create a shareable 3D Christmas card webpage with a wax-sealed envelope, interactive opening and page turning, reflective gold-stamped text, and music. The linked creator’s prompt specifies a single browser-openable HTML file with code-generated images and audio.
+
+**Prompt**
+
+```text
+Make a 3D interactive Christmas card webpage that can be sent directly to a friend: when opened, first show an envelope sealed with wax; the friend has to personally break the wax seal, open the envelope, pull out the card, and then turn the page. The gold-stamped text on the card should reflect light as the mouse or finger moves, and music should play after opening. Deliver only an index.html in the current directory that can be opened directly in a browser (libraries may be imported via CDN; images and music should all be generated by code, do not reference external image or audio files; do not include any trademarks or existing anime/film characters). Stop when done, and do not ask me questions.
+```
+
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/interactive-3d-christmas-card-webpage) · [Original post](https://www.bilibili.com/video/BV12ckiziE7D) · [Back to examples](#all-prompts)
+
+---
+
+<a id="2128177364446122248"></a>
+
+### Santa on a Sleigh with Reindeer in Three.js
+
+[Spinzu](https://x.com/Spinzu) · 2026-12-02
+
+<a href="https://www.tripo3d.ai/3d-prompts/santa-sleigh-reindeer-threejs-scene"><img src="../assets/previews/c77a50628c474b22f0e994305850c76400e0c3d71ba06d0b4c7368225eb8f667.jpg" width="840" loading="lazy" alt="Santa on a Sleigh with Reindeer in Three.js"></a>
+
+A concise author-supplied prompt for a Three.js Santa scene featuring Santa, a sleigh and reindeer. The source compares this one-line scene prompt with a longer prompt; the longer prompt itself is not included.
+
+**Prompt**
+
+```text
+Santa on a sleigh with reindeer
+```
+
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/santa-sleigh-reindeer-threejs-scene) · [Original post](https://x.com/Spinzu/status/2128177449607274593) · [Back to examples](#all-prompts)
+
+---
+
+<a id="2128439718513914203"></a>
+
+### KITEWAKE: 3D Browser Runner Across Moving Kites
+
+[Happycapy](https://x.com/happycapyai) · 2026-12-03
+
+<a href="https://www.tripo3d.ai/3d-prompts/kitewake-kite-chase-3d-runner"><img src="../assets/previews/11df57b5c6036bb1f74379b796466c46e27b4083e824a45ff04d5d1e7063e661.jpg" width="840" loading="lazy" alt="KITEWAKE: 3D Browser Runner Across Moving Kites"></a>
+
+The author’s complete prompt specifies KITEWAKE, a playable browser-based 3D runner in which a mechanical messenger swallow crosses three drifting columns of giant kites to deliver an ember to a Phoenix lantern. It defines keyboard and touchscreen controls, collectible brass bells, obstacles, safety lines, the Catch the Wind mechanic, alternate routes, a 45–60 second run, an ending sequence, playtesting requirements, and delivery of source code, launch instructions, and gameplay evidence.
+
+**Prompt**
+
+```text
+Build KITEWAKE from scratch as an original 3D runner that plays directly in a web browser. Implement the game, playtest it, and deliver a finished, playable build. There is no time limit. Put the effort into one complete route that players will want to fly again.
+1. Give the world a memorable first impression
+Just before sunset, lanterns are being lit on both sides of a gorge. Three columns of giant kites ride the wind toward a mountain pass, towed by pilot boats half-hidden in the clouds below. The player controls a mechanical messenger swallow carrying a glowing ember against its chest. With its wings folded, it runs across the silk on two spring-loaded talons. Its mission is to carry the first flame to the Phoenix lantern kite at the head of the procession.
+
+Open close to the translucent vermilion silk of a swallow-shaped kite. Sunlight shines through the fabric, casting the shadows of bamboo ribs and seams beside the bird’s talons. As the camera looks over its shoulder, the player sees a peacock-teal manta kite ahead, an ivory butterfly kite beyond it, and the silhouette of the unlit Phoenix in a distant break in the clouds. When the player selects Take flight, move straight into the chase view and give them control immediately.
+
+Spend the most modeling effort on what players see up close. The silk should bow under tension, with bound hems and visible joints in the bamboo frame. When a kite turns, its two long streamers whip around a beat apart. Give the swallow a distinctive forked tail, blued-metal flight feathers, and brass joints. On landing, its talons touch first, its legs compress, and only then do the feather plates fold in. Keep the foreground materials crisp, the next landing clearly visible in the middle distance, and the far mountains pale violet above a sea of clouds. Leave enough quiet space behind the flight path for players to read it at speed.
+2. Make every action feel rewarding
+The swallow runs forward automatically. Press A / D or the Left / Right Arrow to leap sideways into an adjacent column. Tap Space to jump, hold it to spread the wings and glide briefly, and hold Shift to sprint. On touchscreens, provide Left, Right, Jump, and Sprint buttons that support simultaneous steering and jumping.
+
+Let the three columns of kites rise, dip, and drift slightly out of step. The swallow’s feet should follow the actual moving surface beneath them. Keep the horizon steady in the chase view. Widen the field of view slightly during a sprint, and let whipping streamers and rope knots rushing past the player convey the speed.
+
+Place the first string of collectible brass bells within the opening two seconds. Each bell disappears on contact, sounds a note, and adds to the score. Collecting several in succession should play a rising musical phrase. On the silk, bells mark a reliable route to the next landing. Over a gap, they trace the arc of a reachable jump.
+
+Give each obstacle a silhouette that tells the player what to do. Jump over low bamboo crossbars. When a tall line reel blocks the way, leap sideways onto the neighboring kite before reaching it. A clean clearance keeps the combo alive. A collision costs speed and breaks the combo. Each run starts with two safety lines. After a fall, one line pulls the swallow back to the nearest safe kite. The third fall ends the run. Each bell can award points only once per run, including after a rescue.
+
+Build the game’s signature move, Catch the Wind. Near the trailing edge of selected kites, place a springy patch of silk embroidered with three wind marks. As a gust arrives, the loose fabric draws taut, the marks brighten in sequence, and a short whistle sounds. Give the player roughly half a second to press the normal jump button. On a well-timed jump, the silk dips beneath the talons and snaps back, launching the swallow through a high arc of bells. Players who miss the gust can still reach the next kite by the ordinary route. The first encounter should teach them to recognize the opportunity. On the next, they should want to choose that route for themselves.
+3. Give the flight a beginning, a choice, and a finish
+A successful run at normal speed should take about 45–60 seconds. Teach the first jump with a string of bells and a small gap. Then use two broad kites flying side by side to teach a lateral leap. Introduce the first line reel after the player has learned both moves.
+
+Midway through the flight, let the player see two routes at the same time. One offers a safe crossing. The other offers a chance to catch the wind and collect more bells. Bring the routes back together before the Phoenix.
+
+On the final landing, the ember at the swallow’s chest lights the Phoenix. Warm light travels along its bamboo ribs and out through its wings. A moment later, lanterns on both sides of the gorge light up in answer. Show the final score, bells collected, and best combo, with a Fly again button that restarts the run in one action.
+4. Playtest before delivery
+Place obstacles with ordinary human reaction times in mind. Even at full sprint, the player should be able to see both the hazard and a reachable landing about one second before impact. Every line reel must have a kite on its escape side that the player can reach with a single directional input.
+
+Use normal player controls to verify that the safe route can be completed, the riskier route lets the player collect the airborne bells, an early lateral leap clears a reel, and a head-on collision breaks the combo. Fall deliberately, recover, and confirm that previously collected bells cannot award points again. Test desktop keyboard controls and touch controls in a narrow viewport. Check that jump distances and collision outcomes remain consistent at 30 and 60 FPS.
+
+Choose the technology stack yourself. Deliver the playable browser game, complete source code, launch instructions, and one screenshot captured during actual gameplay. Include a live link if hosting is available. In the delivery notes, report the completion time and bell count from an actual playtest, along with anything you were unable to verify.
+```
+
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/kitewake-kite-chase-3d-runner) · [Original post](https://x.com/happycapyai/status/2128439721936441595) · [Back to examples](#all-prompts)
+
+---
+
 <a id="2128466784365735960"></a>
 
 ### A Photorealistic Blender 3D Scene of Dotonbori, Osaka, on a Rainy Night
@@ -4318,7 +4204,7 @@ Publish a new jelly-villa prompt credited to jared, with the original author in 
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Explore all 414 examples →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Explore all 417 examples →</a></strong></p>
 <p><sub>To keep GitHub README rendering smooth, only the latest 100 examples are shown here.</sub></p>
 <br>
 </td></tr>
