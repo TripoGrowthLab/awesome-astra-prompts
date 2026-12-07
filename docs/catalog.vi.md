@@ -28,7 +28,7 @@
 **Khởi đầu cho trò chơi, cảnh 3D hoặc thế giới tương tác tiếp theo của bạn.**
 
 
-**417 · Prompt Astra mới nhất**
+**419 · Prompt Astra mới nhất**
 
 ## Dự án nổi bật
 
@@ -54,8 +54,7 @@
 - [Phim POV chim ruồi dựng quy trình trong Blender](#2125142421960815075) · GitHub
 - [Mô hình cỗ máy thời gian DeLorean trong Blender](#2126381294569292123) · GitHub
 - [Đại lộ GT viễn tưởng cổ điển bất tận](#2127463406248534267) · GitHub
-- [Mực ống nhồi bông.](#2107533363808485534)
-- [Villa Jelly](#2107617244301664483)
+- [Túi tote bằng cotton có hai quai đeo vai](#2129242428494225561) · GitHub
 - [Hình ảnh hóa Những thành phố vô hình bằng Three.js](#2107824019999535226)
 - [Website 3D cuộn trang cho Lealand Tea](#2107872378218779067)
 - [Atoll Jelly: mô hình diorama đầm phá WebGPU tương tác](#2107977531726934288)
@@ -147,6 +146,7 @@
 - [Ông già Noel trên xe trượt tuyết cùng đàn tuần lộc trong Three.js](#2128177364446122248)
 - [KITEWAKE: Trò chơi chạy 3D trên trình duyệt băng qua những cánh diều chuyển động](#2128439718513914203)
 - [Dựng cảnh 3D Blender chân thực về Dotonbori, Osaka trong đêm mưa](#2128466784365735960)
+- [Mô phỏng tương tác 3D chân thực về lỗ đen Schwarzschild và đĩa bồi tụ trong một tệp HTML duy nhất](#2128891769538695247)
 - [Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D](#red-light-green-light)
 - [Golden Miner: Game khai thác vàng 3D 24 cấp độ](#golden-miner)
 - [Biệt thự Thạch rau câu](#jelly-villa)
@@ -249,108 +249,23 @@ Tạo một đại lộ bất tận xuyên qua đô thị vườn ngập nắng:
 
 ---
 
-<a id="2107533363808485534"></a>
+<a id="2129242428494225561"></a>
 
-### Mực ống nhồi bông.
+### Túi tote bằng cotton có hai quai đeo vai
 
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-06
+[NVlabs](https://github.com/NVlabs) · 2026-12-05
 
-<a href="https://www.tripo3d.ai/vi/3d-prompts/webgpu-plush-squid-soft-body-physics"><img src="../assets/previews/3577fb25c99300f512c1ab63e5296bee76c80d9936bc376664be8399fc6f6908.jpg" width="840" loading="lazy" alt="Mực ống nhồi bông."></a>
+<a href="https://www.tripo3d.ai/vi/3d-prompts/cotton-tote-bag-shoulder-straps"><img src="../assets/previews/e1c6132d8987dadd9d838c65f73dd762dff23c4dd5fe0357a50a17d755589109.jpg" width="840" loading="lazy" alt="Túi tote bằng cotton có hai quai đeo vai"></a>
 
-Tác giả bài đăng đã cung cấp một prompt cho nghiên cứu tương tác về mực ống đồ chơi nhồi bông bằng WebGPU, được triển khai trong một tệp HTML độc lập. Prompt mô tả một chú mực ống tạo theo quy trình, chuyển động dựa trên vật thể mềm và vải, các công cụ bàn tay, ngón tay và lược phản hồi tương tác, hành vi phun tia nước và giật mình, cùng giao diện bảng mẫu mang phong cách biên tập.
-
-**Prompt**
-
-```text
-Tạo "Mực ống nhồi bông." — một nghiên cứu WebGPU tương tác về mực ống đồ chơi nhồi bông dưới dạng MỘT tệp HTML độc lập (WebGPU/WGSL gốc, không thư viện, không kết cấu bề mặt, không mạng).
-
-SPECIMEN
-- Một trường khoảng cách có hướng: phần thân hình ngư lôi mềm, thuôn dần đến đầu tròn; hai vây tam giác dày, phồng tạo thành hình mũi tên ở chóp; đầu tròn có cổ áo và một chỏm tay nhỏ bên dưới.
-- Đôi mắt an toàn bằng thủy tinh bóng lớn ở hai bên đầu, nụ cười thêu, má ửng hồng; bụng nhạt màu hơn; các đốm sắc tố mềm trên thân và vây.
-- Tám tay mực nhồi bông và hai xúc tu dài rủ xuống từ chỏm: các dải vải XPBD (co giãn/cắt/trượt/uốn + liên kết uốn dài + dây neo) được vẽ thành các ống nhồi bông thuôn dần; xúc tu thu nhỏ thành cuống rồi phình thành chùy; các đĩa giác hút bằng nỉ xếp thành những hàng so le trên mọi mặt trong.
-- Lông minky ngắn dưới dạng các lớp vỏ (alpha-to-coverage, 4× MSAA) có độ trễ/đung đưa; ba lô màu nhuộm: San hô, Ngọc trai, Mực.
-
-VẬT LÝ & HÀNH VI
-- Thân = khớp hình dạng ô lục giác XPBD + thể tích tứ diện, nổi trung tính trong môi trường đặc sánh chuyển động chậm; các tay được khâu vào những điểm nằm trong mạng lưới và không xuyên vào thân nhờ SDF.
-- Cơ bắp không xương: phần thân hô hấp và co lại bằng cách thay đổi hình dạng nghỉ của các ô; vây vỗ bằng cách uốn các ô vây thành hình thang; một lực kéo tư thế yếu xoay thân về hướng đang nhắm.
-- Phun tia nước: xoay thân về một hướng, phồng lên (hút nước vào), siết mạnh một lần → lao đi với phần thân dẫn trước, các tay streaming ra phía sau, lướt trên những chiếc vây gợn sóng, xoay về tư thế thẳng đứng rồi trôi về vị trí ban đầu. "Lang thang" thỉnh thoảng tự thực hiện hành động này.
-- Đánh: cả hai xúc tu vung các chùy sang một bên, ra phía trước nó, giữ nguyên rồi kéo trở lại. Giật mình: các đốm sẫm màu nở ra và nó phun tia nước lao xa khỏi người xem.
-- Công cụ: Bàn tay (nắm và vung phần thân, kéo một tay hoặc xúc tu; xoắn bằng con lăn/cuộn hoặc ngón tay thứ hai), Ngón tay (đưa ra và giữ nguyên, rồi nhấn: các xúc tu đánh vào đó, còn các tay quấn quanh và bám chặt), Lược (vuốt lớp lông).
-
-GIAO DIỆN
-- Bố cục studio phong cách biên tập: "Nghiên cứu vật liệu / Số 017", dòng serif nghiêng lớn "Mực ống nhồi bông.", chú thích ngắn, nhãn trạng thái trực tiếp, bảng mẫu (công cụ, ô màu nhuộm, phần nhồi, lớp lông, nhịp thở; Phun tia, Đánh, Giật mình, Làm mượt lông, Đặt lại, Tạm dừng; Lang thang, tốc độ ¼, Lưới), các chỉ số (khối lượng, % thể tích, số lần phun tia, số tay đang bám), ghi chú; xoay quanh/thu phóng; bố cục xếp chồng cho thiết bị di động; thẻ dự phòng WebGPU.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/webgpu-plush-squid-soft-body-physics) · [Bài đăng gốc](https://x.com/vib3coded/status/2107533605945635233) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2107617244301664483"></a>
-
-### Villa Jelly
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-06
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/webgpu-tropical-villa-jelly-island-diorama"><img src="../assets/previews/862faa173b8996ddd2b3c6003d6c3c41adda9f8729b5bf936747605246e2bc9a.jpg" width="840" loading="lazy" alt="Villa Jelly"></a>
-
-Một diorama 3D tương tác WebGPU tự chứa về hòn đảo thạch rau câu: biệt thự nhiệt đới hiện đại, đầm phá, hàng cọ, đồ chơi nổi và một chiếc thuyền tự hành. Người dùng có thể khuấy và nghiêng biển thạch, đổi màu hương vị, ném đồ vật, bẻ cong cây cọ, kéo thuyền và xoay quanh cảnh.
+README USDCraft được liên kết cung cấp nội dung này dưới dạng prompt văn bản để tạo một asset 3D sẵn sàng cho mô phỏng. Prompt mô tả một túi tote bằng cotton có hai quai đeo vai. Prompt này xuất hiện trong tài liệu của kho mã được liên kết, không phải là prompt do tác giả bài đăng gốc trình bày.
 
 **Prompt**
 
 ```text
-Xây dựng "Villa Jelly" — một tệp HTML độc lập duy nhất (không yêu cầu bên ngoài, không thư viện), sử dụng WebGPU gốc + WGSL và mô phỏng bằng JS thuần. Tác phẩm thuộc series diorama thạch tương tác mang tính biên tập "NGHIÊN CỨU VẬT LIỆU". Cảnh: một khối thạch vuông được cắt lộ, bên trong là hòn đảo nhiệt đới với biệt thự trắng hiện đại ở phía sau và đầm phá màu ngọc lam ôm lấy hai cạnh phía trước, như một diorama bất động sản thu nhỏ — nhưng biển là một khối thạch rung lắc, với các lớp sọc kẹo nhìn thấy qua những mặt cắt. Phải chạy mượt (mô phỏng ≈3 ms/khung hình).
-
-TRANG / BỐ CỤC (biên tập trên nền giấy ấm)
-- Giấy #ece9e3, mực #241f1d, đường kẻ #d5d0c8, màu nhấn #17a39b (ngọc lam). Serif italic cho phần hiển thị (Iowan Old Style / Palatino / Georgia), sans cho UI, số dùng monospace.
-- Góc trên bên trái: dòng nhãn nhỏ "NGHIÊN CỨU VẬT LIỆU", H1 italic cỡ lớn "Villa / Jelly.", đường kẻ ngắn, chú thích "Một ngôi nhà trắng, mười cây cọ, một chiếc thuyền không bao giờ đứng yên và một mặt biển luôn rung lắc trở lại."
-- Viên trạng thái ở góc trên bên phải: chấm xanh lá + "WEBGPU · ĐANG CHẠY" (các trạng thái Tạm dừng / Không khả dụng).
-- Bảng kính bên phải:
-  • "BIỂN": ba nút tối nằm trên một hàng — "Bóng bãi biển", "Vịt cao su", "Sao biển" (mỗi nút thả một vật xuống đầm phá từ trên cao); thanh đo màu nhấn mảnh cho biết độ sôi động của biển; bộ đếm "Nổi · Chìm · Dạt bờ".
-  • "HƯƠNG VỊ": ba ô màu với những viên thạch bóng — Ngọc lam (mặc định), Curaçao (xanh lam rực), Raspberry (hồng).
-  • Thanh trượt: Độ cứng 50, Giảm chấn sóng 30, Thủy triều 0 (±10 cm).
-  • Đặt lại · Tạm dừng · Đặt lại góc nhìn.
-- Góc dưới bên trái "CÁCH CHƠI": dòng italic "Khuấy biển. Nghiêng khối. Ném một chú vịt." + dòng chữ xám nhỏ: "Kéo trên mặt nước để tạo sóng và xem thuyền lướt theo · kéo cạnh bên của khối để nghiêng và làm đầm phá sóng sánh · nắm thuyền để điều khiển, thả ra để thuyền tiếp tục chạy · nhặt một quả bóng, chú vịt hoặc sao biển rồi ném đi · kéo cây cọ để bẻ cong · kéo vùng trống hoặc kéo chuột phải để xoay quanh · cuộn hoặc chụm để thu phóng".
-- Đặt diorama ở giữa khoảng trống giữa tiêu đề đầu trang và bảng điều khiển. Trên di động: bảng chuyển thành sheet ở cuối màn hình (thanh "Điều khiển", mặc định đóng), xoay bằng cảm ứng, chụm để thu phóng, không cuộn trang. Thẻ dự phòng "Villa Jelly." nếu thiếu WebGPU/bộ điều hợp. Không có lỗi console.
-
-DIORAMA (khối 5.2 × 5.2, mực nước biển 1.3)
-- Địa hình dạng heightfield: đảo chiếm khoảng 60% phía sau của ô; đường bờ gợn sóng chạy dọc các cạnh +z và +x (góc trước bo tròn theo soft-max), tạo thành đầm phá hình chữ L dọc hai cạnh hướng về camera (camera từ góc trước, az ≈0.74, el ≈0.5, FOV 34°).
-- Mặt cắt từ biển vào đất liền: đáy đầm phá sâu khoảng ≈0.5 với gợn cát → dốc bãi ngắn → dải bãi cát hẹp → bờ cát dốc đứng → cao nguyên cỏ nâng cao (+0.455). Cỏ có vệt máy cắt, hơi bóng như thạch chanh; các phiến lát sáng màu cho sân trong, một dải sân hiên phía trước mảng kính và lối đi tới cầu thang.
-- Các mặt cắt của khối: lớp màu kẹo (đá gốc chocolate, đất sét caramel, dải vỏ bạc hà/xanh/hồng tùy hương vị, cát vanilla, cát ướt dưới biển; bên dưới bãi cỏ là đất tối rồi đến dải cỏ xanh trên cùng) với các hạt sỏi lấm tấm bị ép vào. Các mặt cắt của biển là những vách thạch trong mờ, có đường mực nước sáng và đường góc mềm; có thể nhìn thấy đáy biển và các lớp địa chất xuyên qua chúng.
-- Biệt thự (trắng, hiện đại, dạng khối): bệ đá; tầng trệt với mặt tiền kính tối toàn chiều cao, chia bởi các đố trắng; cánh gara với cửa nan tối; sàn tầng kéo về phía trước thành ban công trên bốn cột trắng thanh mảnh với lan can kim loại tối; tầng trên có dải kính dài; tường vây trắng ở đầu bên trái; mái trắng mỏng nhô ra với phần lõm màu xám, cùng một hộp mái nhỏ. Kính tối phản chiếu softbox của studio, phía sau là căn phòng ấm màu và thiếu sáng.
-- Pergola trên sân trong: bốn cột kim loại tối, dầm, mái vải canvas màu be võng xuống và phập phồng trong gió; sofa ngoài trời hình chữ L có đệm, bàn thấp và thảm.
-- Cầu thang trắng có tường chắn hai bên, đi từ bãi cỏ xuống theo bờ dốc tới bãi biển; hai đèn sân vườn ở phía trên.
-- Bãi biển: ô trắng (viền vỏ sò, phấp phới), hai ghế nằm trắng, kayak đỏ có mái chèo; bụi cỏ biển; đá trên bờ dốc, bãi biển và đáy đầm phá.
-- Thảm thực vật XANH TƯƠI (rất quan trọng — không có cây thưa, trơ trụi): 10 cây cọ cao với thân màu caramel-gummy có các vòng đốt (gốc phình, dáng cong nghiêng) và tán đầy đặn gồm 16 tàu lá kép cong vút mỗi cây (30 cặp lá chét, gập hình chữ V, vuốt về phía ngọn, lá non dựng đứng, lá già rủ xuống), cùng 2 tàu lá khô màu rơm rủ xuống; hàng chục bụi cây gummy gồ ghề dọc mép bãi cỏ và quanh nhà, một số có hoa hồng/đỏ/trắng.
-
-VẬT LÝ (giống "Island Jelly")
-- Biển: mô phỏng nước nông tuyến tính trên lưới so le 168² ở 120 Hz, tốc độ sóng √(g·depth), khiến sóng chậm lại và dốc hơn ở vùng nông, thêm một hạng sức căng bề mặt nhỏ để tạo gợn thạch đàn hồi, thanh trượt giảm chấn, hiệu chỉnh mực trung bình; thanh trượt thủy triều thay đổi mực nước và vùng bị ướt.
-- Khối: kéo cạnh bên để nghiêng (lò xo–giảm chấn, tối đa khoảng ~0.17 rad); trọng lực trong mặt phẳng khiến biển dồn về phía thấp và ổn định lại; mặt trên của thạch bị trượt và ép biến dạng theo quán tính; mọi thứ bên trong bị làm rung trong vertex shader.
-- Khuấy bằng ngón tay: kéo trên mặt nước để đẩy các hõm chuyển động tạo thành sóng.
-- Vật thể nổi (các hình cầu cứng trong hệ tọa độ khối, 240 Hz): lực nổi theo pháp tuyến bề mặt, lực cản thạch đặc kéo về phía dòng chảy, thể tích chiếm chỗ được trả lại cho biển ở mỗi khung hình (tự tạo gợn); khi rơi xuống tạo hõm nước kèm bong bóng và bọt, các bong bóng khí nhỏ lơ lửng trong thạch. Va chạm với địa hình, thân cọ, các khối của biệt thự, nhau và thuyền.
-  • Bóng bãi biển: r 0.085, rất nhẹ, nổi cao, nảy và lướt, có thể lăn; sáu múi màu (đỏ, xanh lam, vàng) với chỏm trắng, vinyl bóng.
-  • Vịt cao su: nổi nửa chìm, luôn tự lật đứng đầu hướng lên (căn theo pháp tuyến bề mặt hoặc mặt đất), thân vàng, mỏ cam, mắt đen.
-  • Sao biển: chìm chậm, lướt xuống xuyên qua thạch, nằm phẳng trên đáy; màu san hô/hồng/tím với các núm phủ đường.
-  Trạng thái ban đầu: một quả bóng trên bãi biển, một quả trên bãi cỏ, hai chú vịt đang nổi, hai sao biển nằm trên đáy đầm phá.
-- Cây cọ: mỗi tán có một lò xo bẻ cong 2D, chịu tác động của gió, độ nghiêng của khối và thao tác kéo của người dùng; vertex shader bẻ cong thân (∝t²) và làm đầu tàu lá rung phấp phới.
-
-THUYỀN (tự chạy)
-- Thuyền du lịch ban ngày nhỏ màu trắng (thân dài khoảng 0.62 theo tỷ lệ): thân chữ V sâu được dựng hình, đáy và sọc mạn màu xanh navy, boong trắng, sàn buồng lái bằng gỗ teak, ghế băng phía sau, ghế điều khiển, cabin thấp với kính chắn gió nghiêng tối màu và cửa sổ bên, mui cứng trắng trên các cột thanh mảnh, hai động cơ ngoài tối màu, lan can mũi bằng thép không gỉ.
-- Nổi trên mô phỏng: 8 điểm trên thân cho độ nhún/ngẩng/nghiêng theo bề mặt cục bộ (rãnh riêng được giới hạn để không thể chìm vào đó), mũi ngẩng khi tăng tốc, nghiêng khi vào cua; trong mặt phẳng: bị đẩy (có giới hạn) xuống các sườn sóng, bị dòng chảy kéo, lực cản dọc thấp và lực cản ngang cao (do sống thuyền), bị phạt địa hình nếu chạm cát, bật ra khỏi thành khối.
-- Tự lái: pure-pursuit quanh một vòng đường đua khép kín theo đầm phá hình chữ L (chạy ra theo làn ngoài, vòng qua góc, quay đầu chữ U, trở lại theo làn trong), giảm tốc khi vào cua, tốc độ hành trình ≈0.78 u/s, không bao giờ mắc cạn.
-- Thuyền đẩy nước khi di chuyển → tạo vệt sóng thực trong mô phỏng sóng, chạy ngược lên bãi biển; thêm trường bọt: vệt trắng dạng ren từ đuôi, đường bọt hai bên và tia bắn ở mũi, mờ dần trong vài giây.
-- Người dùng có thể nắm và kéo thuyền bằng mũi qua mặt nước; khi thả ra, thuyền tìm điểm gần nhất trên vòng đường đua rồi tiếp tục chạy. Thuyền gạt các chú vịt/quả bóng nổi sang bên.
-
-RENDERING
-- Các lượt render: shadow map của mặt trời (mọi vật), caustics (khúc xạ một lưới qua sóng xuống đáy, độ sáng theo mức thay đổi diện tích tam giác), cảnh opaque với bộ đệm khoảng cách, mặt sau của biển, sau đó là biển thạch trên một bản sao của cảnh: hấp thụ Beer–Lambert theo độ dài đường truyền (sigma theo hương vị), màu tán xạ, khúc xạ, các tia sáng caustics, phản xạ Fresnel kiểu studio, điểm lóe của mặt trời, bọt ren ven bờ tràn lên cát, trường bọt do vệt sóng/tia nước, điểm sáng viền. Mặt sàn dưới khối nhận bóng màu có các đốm caustics.
-- Ánh sáng studio mềm: phông giấy, softbox lớn phía trước-trái, dải sáng mát phía sau; ánh sáng môi trường bán cầu; tone shoulder + dither.
-- Vật liệu: bề mặt render sơn mờ và đá, kính tối phản chiếu, gel-coat/kim loại bóng, canvas trong mờ, bụi cây và tàu lá cọ gummy trong mờ (phát sáng khi ngược sáng), đá mờ lấm tấm.
-- Hương vị thay đổi sigma/màu tint của nước và màu các lớp địa chất: Turquoise (sigma ≈ 2.1/0.36/0.5, tint 0.07/0.46/0.42), Curaçao (2.7/1.05/0.26, tint 0.02/0.2/0.52), Raspberry (0.34/2.2/1.25, tint 0.44/0.05/0.17).
-
-KIỂM TRA QA (Chromium headless + SwiftShader)
-- Hook debug window.__vj (world, boat, bodies, water, block, advance, drop, pick, project, setPalette, reset, setPause, freeze flag). Xác minh: 6 vật thể ban đầu và bộ đếm 2/2/2; đã dựng biệt thự + 10 cây cọ; thuyền chạy ít nhất ≥6 đơn vị trong 14 giây mà không mắc cạn và để lại bọt + sóng; trạng thái chờ ổn định; bóng thả xuống nổi cao, vịt đứng thẳng, sao biển chìm phẳng; UI bộ đếm khớp; khuấy tạo sóng rồi lắng xuống; nghiêng khối khiến biển dồn về phía thấp rồi ổn định; có thể nắm, kéo thuyền và để thuyền tiếp tục hành trình; bóng ném xuống biển sẽ nhấp nhô, vịt đặt lên bãi biển vẫn ngồi thẳng; cây cọ bẻ cong; hương vị, thanh trượt, tạm dừng, xoay quanh, thu phóng; kiểm tra tải cao không có NaN; mô phỏng < 5 ms/khung hình; không có yêu cầu mạng; không có lỗi console; không cuộn trang; sheet trên di động + cảm ứng; dự phòng WebGPU.
+một túi tote bằng cotton có hai quai đeo vai
 ```
 
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/webgpu-tropical-villa-jelly-island-diorama) · [Bài đăng gốc](https://x.com/vib3coded/status/2107617476473164210) · [Về danh sách ví dụ](#all-prompts)
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/cotton-tote-bag-shoulder-straps) · [Bài đăng gốc](https://github.com/NVlabs/USDCraft) · [Mã nguồn](https://github.com/NVlabs/USDCraft) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
@@ -3998,6 +3913,31 @@ Prompt này hướng dẫn tạo bằng Blender cảnh Dotonbori, Osaka trong đ
 
 ---
 
+<a id="2128891769538695247"></a>
+
+### Mô phỏng tương tác 3D chân thực về lỗ đen Schwarzschild và đĩa bồi tụ trong một tệp HTML duy nhất
+
+[知识猫](https://x.com/GeekCatX) · 2026-12-04
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/schwarzschild-black-hole-accretion-disk-simulation"><img src="../assets/previews/4ea8bafe0d42f5f3d716cf4089c8325a704efd5fe04f2b2ed7696b29445d0593.jpg" width="840" loading="lazy" alt="Mô phỏng tương tác 3D chân thực về lỗ đen Schwarzschild và đĩa bồi tụ trong một tệp HTML duy nhất"></a>
+
+Prompt này yêu cầu sử dụng HTML thuần trong một tệp duy nhất, kết hợp Three.js hoặc WebGL Shader gốc để tạo chương trình mô phỏng tương tác 3D chân thực cao về lỗ đen Schwarzschild và đĩa bồi tụ. Nội dung bao gồm hiệu ứng thấu kính hấp dẫn dựa trên ray marching hoặc biến dạng không gian, vòng Einstein, các cầu sáng dạng vòm phía sau đĩa bồi tụ, kết cấu nhiễu loạn plasma xoay nhanh, cùng sự khác biệt màu xanh trắng và đỏ cam dựa trên hiệu ứng Doppler. Chương trình cũng cần hỗ trợ xoay góc nhìn bằng chuột, thu phóng bằng con lăn và điều chỉnh thông số bằng thanh trượt; đồng thời tạo kết cấu nhiễu bằng thuật toán mà không cần tài nguyên hình ảnh cục bộ bên ngoài.
+
+**Prompt**
+
+```text
+Hãy viết một chương trình mô phỏng tương tác 3D chân thực cao về lỗ đen Schwarzschild và đĩa bồi tụ bằng HTML thuần trong một tệp duy nhất (nhúng Three.js hoặc WebGL Shader gốc).
+Yêu cầu:
+1. Hiệu ứng thấu kính hấp dẫn: Sử dụng ray marching hoặc thuật toán biến dạng không gian để tạo hiệu ứng bẻ cong vòng Einstein của nền sao xung quanh lỗ đen, đồng thời mô phỏng các cầu sáng dạng vòm hình thành phía trên và bên dưới lỗ đen do phần sau của đĩa bồi tụ bị bẻ cong ánh sáng.
+2. Chuyển động của đĩa bồi tụ và hiệu ứng Doppler: Đĩa bồi tụ phải thể hiện kết cấu nhiễu loạn plasma xoay nhanh; phía gần người quan sát hơn phải có màu xanh trắng sáng hơn do dịch chuyển Doppler, còn phía xa hơn có màu đỏ cam tối hơn.
+3. Điều khiển tương tác: Hỗ trợ xoay góc nhìn bằng thao tác kéo chuột, thu phóng bằng con lăn và cung cấp bảng điều khiển thanh trượt gọn gàng ở góc trên bên phải để điều chỉnh theo thời gian thực các thông số “khối lượng lỗ đen (bán kính Schwarzschild)”, “tốc độ quay của đĩa bồi tụ” và “cường độ biến dạng thấu kính”.
+4. Hiệu năng và tính tự chứa: Không cần tài nguyên hình ảnh cục bộ bên ngoài; mọi kết cấu nhiễu đều được tạo bằng thuật toán, bảo đảm có thể sao chép vào trình duyệt và chạy mượt mà ngay lập tức.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/schwarzschild-black-hole-accretion-disk-simulation) · [Bài đăng gốc](https://x.com/GeekCatX/status/2128891769538695247) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D
@@ -4213,7 +4153,7 @@ Xuất bản prompt jelly-villa mới, ghi công jared, ghi tác giả gốc tro
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 417 ví dụ trên trang chính thức →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 419 ví dụ trên trang chính thức →</a></strong></p>
 <p><sub>Để README trên GitHub hiển thị mượt mà, chỉ 100 ví dụ mới nhất được trình bày tại đây.</sub></p>
 <br>
 </td></tr>

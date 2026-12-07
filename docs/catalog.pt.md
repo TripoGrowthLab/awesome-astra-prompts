@@ -28,7 +28,7 @@
 **Um ponto de partida para seu próximo jogo, cena ou mundo interativo.**
 
 
-**417 · Prompts mais recentes do Astra**
+**419 · Prompts mais recentes do Astra**
 
 ## Projetos em destaque
 
@@ -54,8 +54,7 @@
 - [Filme procedural em POV de beija-flor no Blender](#2125142421960815075) · GitHub
 - [Modelo 3D da Máquina do Tempo DeLorean no Blender](#2126381294569292123) · GitHub
 - [Boulevard GT retrofuturista infinito](#2127463406248534267) · GitHub
-- [Lula de pelúcia.](#2107533363808485534)
-- [Villa Jelly](#2107617244301664483)
+- [Sacola de algodão com duas alças de ombro](#2129242428494225561) · GitHub
 - [Visualização das Cidades Invisíveis em Three.js](#2107824019999535226)
 - [Site 3D da Lealand Tea guiado pela rolagem](#2107872378218779067)
 - [Diorama interativo de lagoa em WebGPU Atoll Jelly](#2107977531726934288)
@@ -147,6 +146,7 @@
 - [Papai Noel em um trenó com renas no Three.js](#2128177364446122248)
 - [KITEWAKE: Runner 3D no navegador entre pipas em movimento](#2128439718513914203)
 - [Cena 3D realista de Osaka — Dotonbori, no Blender](#2128466784365735960)
+- [Simulação interativa 3D fotorrealista de um buraco negro de Schwarzschild e seu disco de acreção em um único arquivo HTML](#2128891769538695247)
 - [Sinal vermelho, sinal verde: jogo de sobrevivência 3D](#red-light-green-light)
 - [Golden Miner: jogo de mineração 3D com 24 níveis](#golden-miner)
 - [Vila de Gelatina](#jelly-villa)
@@ -249,108 +249,23 @@ Crie um boulevard infinito atravessando uma metrópole-jardim ensolarada: um GT 
 
 ---
 
-<a id="2107533363808485534"></a>
+<a id="2129242428494225561"></a>
 
-### Lula de pelúcia.
+### Sacola de algodão com duas alças de ombro
 
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-06
+[NVlabs](https://github.com/NVlabs) · 2026-12-05
 
-<a href="https://www.tripo3d.ai/pt/3d-prompts/webgpu-plush-squid-soft-body-physics"><img src="../assets/previews/3577fb25c99300f512c1ab63e5296bee76c80d9936bc376664be8399fc6f6908.jpg" width="840" loading="lazy" alt="Lula de pelúcia."></a>
+<a href="https://www.tripo3d.ai/pt/3d-prompts/cotton-tote-bag-shoulder-straps"><img src="../assets/previews/e1c6132d8987dadd9d838c65f73dd762dff23c4dd5fe0357a50a17d755589109.jpg" width="840" loading="lazy" alt="Sacola de algodão com duas alças de ombro"></a>
 
-O autor da publicação forneceu um prompt para um estudo interativo de uma lula de pelúcia em WebGPU, contido em um único arquivo HTML independente. Ele especifica uma lula procedural, movimento baseado em corpo macio e tecido, ferramentas responsivas de mão, dedo e pente, comportamentos de jato e sobressalto e uma interface editorial de painel de espécime.
-
-**Prompt**
-
-```text
-Crie "Lula de pelúcia." — um estudo interativo em WebGPU de uma lula de brinquedo de pelúcia como UM ÚNICO arquivo HTML independente (WebGPU/WGSL nativo, sem bibliotecas, sem texturas, sem rede).
-
-SPECIMEN
-- Um campo de distância com sinal: um manto macio em formato de torpedo, afunilado até uma ponta arredondada, duas nadadeiras triangulares, grossas e fofas, formando uma ponta de flecha na extremidade, uma cabeça redonda com colarinho e uma pequena coroa de braços na parte inferior.
-- Grandes olhos de segurança de vidro brilhante nas laterais da cabeça, sorriso bordado, bochechas rosadas; barriga mais clara; manchas suaves de cromatóforos no manto e nas nadadeiras.
-- Oito braços de pelúcia e dois tentáculos longos pendendo da coroa: tiras de tecido XPBD (alongamento/cisalhamento/dobra + elos longos de dobra + tirantes), desenhadas como tubos de pelúcia afunilados; os tentáculos ficam finos como hastes e engrossam em clavas; discos de ventosas de feltro em fileiras alternadas em cada face interna.
-- Pelo curto de minky em camadas de revestimento (alpha-to-coverage, MSAA 4×), com atraso e balanço; três lotes de tingimento: Coral, Pearl, Ink.
-
-FÍSICA E COMPORTAMENTO
-- Corpo = correspondência de formas em células hexagonais XPBD + volume tetraédrico, flutuabilidade neutra em um meio espesso e lento; braços costurados em pontos incorporados à malha, mantidos fora do corpo pelo SDF.
-- Músculos sem ossos: o manto respira e se contrai alterando as formas de repouso das células; as nadadeiras batem ao dobrar as células em trapézios; uma fraca força de postura gira o corpo em direção a um rumo.
-- Jato: vire o manto para uma direção, infle-o (puxe água para dentro), dê um aperto forte → impulso com o manto à frente, braços se estendendo para trás, deslize sobre nadadeiras ondulantes, fique na vertical e volte à deriva para casa. "Vaguear" faz isso sozinho de vez em quando.
-- Ataque: os dois tentáculos lançam suas clavas para um dos lados, à frente, mantêm a posição e depois recuam. Sobressalto: as manchas escurecem e a lula dispara para longe do observador.
-- Ferramentas: Mão (agarre e balance o manto, puxe um braço ou tentáculo; gire com a rolagem/segundo dedo), Dedo (mantenha-o estendido e pressionado: os tentáculos atacam o dedo e os braços se enrolam e ficam presos nele), Pente (assente a felpa).
-
-INTERFACE
-- Layout de estúdio editorial: "Estudos de materiais / Nº 017", grande texto serifado em itálico "Lula de pelúcia.", legenda curta, indicador de status ao vivo, painel do espécime (ferramentas, amostras de cor, enchimento, felpa, respiração; Jato, Ataque, Sobressalto, Alisar a felpa, Redefinir, Pausar; Vaguear, velocidade ¼, Malha), leituras (massa, volume %, jatos, braços agarrados), notas; órbita/zoom; layout empilhado para dispositivos móveis; cartão de fallback do WebGPU.
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/webgpu-plush-squid-soft-body-physics) · [Publicação original](https://x.com/vib3coded/status/2107533605945635233) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2107617244301664483"></a>
-
-### Villa Jelly
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-06
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/webgpu-tropical-villa-jelly-island-diorama"><img src="../assets/previews/862faa173b8996ddd2b3c6003d6c3c41adda9f8729b5bf936747605246e2bc9a.jpg" width="840" loading="lazy" alt="Villa Jelly"></a>
-
-Um diorama 3D interativo de uma ilha de gelatina em WebGPU, totalmente autocontido: uma vila tropical moderna, lagoa, palmeiras, brinquedos flutuantes e um barco autônomo. Os usuários podem mexer e inclinar o mar de gelatina, alterar as cores dos sabores, jogar objetos, curvar palmeiras, rebocar o barco e orbitar pela cena.
+O README do USDCraft vinculado apresenta este texto como prompt para gerar um recurso 3D pronto para simulação. Ele especifica uma sacola de algodão com duas alças de ombro. O prompt aparece na documentação do repositório vinculado, não como um prompt demonstrado pelo autor da publicação original.
 
 **Prompt**
 
 ```text
-Crie “Villa Jelly” — um único arquivo HTML autocontido (sem requisições externas e sem bibliotecas), usando WebGPU nativo + WGSL, com a simulação em JS puro. O projeto faz parte da série editorial “MATERIAL STUDIES”, composta por dioramas interativos de gelatina. Cena: um bloco quadrado de gelatina recortado, mostrando uma ilha tropical com uma vila branca e moderna ao fundo e uma lagoa turquesa contornando as duas bordas frontais, como um diorama de maquete imobiliária — mas o mar é um bloco de gelatina que balança, com camadas listradas de doces visíveis pelas faces recortadas. Deve rodar com fluidez (simulação ≈ 3 ms/frame).
-
-PÁGINA / LAYOUT (editorial em papel quente)
-- Papel #ece9e3, tinta #241f1d, linhas #d5d0c8, destaque #17a39b (turquesa). Serifada itálica para títulos (Iowan Old Style / Palatino / Georgia), sans-serif na interface, números monoespaçados.
-- Canto superior esquerdo: antetítulo “MATERIAL STUDIES”, H1 enorme em itálico “Villa / Jelly.”, linha curta, legenda “Uma casa branca, dez palmeiras, um barco que nunca para quieto e um mar que balança de volta.”
-- Canto superior direito: indicador de status em formato de pílula: ponto verde + “WEBGPU · AO VIVO” (estados Pausado / Indisponível).
-- Painel de vidro à direita:
-  • “O MAR”: três botões escuros em uma linha — “Bola de praia”, “Pato de borracha”, “Estrela-do-mar” (cada um solta um objeto na lagoa vindo de cima); medidor fino de destaque mostrando o nível de agitação do mar; contagem “Flutuando · Afundados · Na areia”.
-  • “SABOR”: três amostras com bolas de gelatina brilhantes — Turquesa (padrão), Curaçao (azul vibrante), Framboesa (rosa).
-  • Controles deslizantes: Firmeza 50, Amortecimento das ondas 30, Maré 0 (±10 cm).
-  • Redefinir · Pausar · Redefinir vista.
-- Canto inferior esquerdo “COMO JOGAR”: itálico “Mexa o mar. Incline o bloco. Jogue um pato.” + linha pequena em cinza: “Arraste pela água para criar ondas e veja o barco surfar nelas · arraste a lateral do bloco para incliná-lo e fazer a lagoa se agitar · pegue o barco para guiá-lo, solte e ele continuará sozinho · pegue uma bola, um pato ou uma estrela-do-mar e jogue · arraste uma palmeira para curvá-la · arraste um espaço vazio ou use o botão direito do mouse para orbitar · role a roda do mouse ou use o gesto de pinça para ampliar”
-- Centralize o diorama no espaço livre entre o cabeçalho e o painel. No celular: o painel vira uma folha inferior (barra “Controles”, fechada por padrão), órbita por toque, zoom com pinça, sem rolagem da página. Cartão de fallback “Villa Jelly.” caso o WebGPU ou o adaptador não esteja disponível. Zero erros no console.
-
-O DIORAMA (bloco 5.2 × 5.2, nível do mar 1.3)
-- Campo de alturas do terreno: a ilha ocupa os ~60% posteriores do bloco; linhas de costa onduladas percorrem as bordas +z e +x (canto frontal suavemente arredondado por soft-max), formando uma lagoa em L ao longo das duas bordas voltadas para a câmera (câmera a partir do canto frontal, az ≈0.74, el ≈0.5, FOV 34°).
-- Perfil do mar em direção ao interior: fundo da lagoa com ≈0.5 de profundidade e ondulações na areia → pequeno declive de praia → faixa estreita de areia → barranco arenoso íngreme → platô elevado de gramado (+0.455). O gramado tem listras de cortador de grama e um leve brilho, como gelatina de limão; placas claras de pavimentação formam o pátio, uma faixa de terraço diante do vidro e um caminho até a escada.
-- Faces recortadas do bloco: camadas de doces (rocha matriz de chocolate, argila de caramelo, uma faixa de cobertura de menta/azul/rosa dependendo do sabor, areia de baunilha, areia molhada sob o mar; sob o gramado: solo escuro e, no topo, uma faixa de grama verde), com pequenas pedras incrustadas. As faces recortadas do mar são paredes translúcidas de gelatina, com uma linha de menisco brilhante e linhas suaves nos cantos; o fundo do mar e as camadas ficam visíveis através delas.
-- Vila (branca, moderna, geométrica): base de pedra; térreo com fachada frontal de vidro escuro do piso ao teto, dividida por montantes brancos; ala da garagem com porta de ripas escuras; laje do piso avançando como uma varanda sobre quatro colunas brancas finas, com guarda-corpo de metal escuro; andar superior com uma longa faixa de vidro; parede de aleta branca na extremidade esquerda; laje fina de cobertura branca em balanço, com rebaixo cinza e uma pequena caixa no telhado. O vidro escuro reflete o softbox do estúdio, com um cômodo quente e pouco iluminado ao fundo.
-- Pérgola sobre o pátio: quatro postes de metal escuro, vigas e uma lona bege frouxa que respira com a brisa; sofá externo em L com almofadas, mesa baixa e tapete.
-- Escada branca com paredes laterais, descendo do gramado pelo barranco até a praia, com duas luminárias de jardim no topo.
-- Praia: guarda-sol branco (com bordas recortadas, tremulando), duas espreguiçadeiras brancas, caiaque vermelho com remo; tufos de capim de praia; pedras no barranco, na praia e no fundo da lagoa.
-- Vegetação exuberante (importante — nada de árvores esparsas e peladas): 10 palmeiras altas com troncos de goma caramelizada anelados (base engrossada, curvatura inclinada) e copas cheias com 16 frondes pinadas arqueadas cada (30 pares de folíolos, dobrados em V, varridos até a ponta, frondes jovens eretas e antigas pendentes), além de 2 frondes secas cor de palha penduradas; dezenas de arbustos de goma irregulares ao longo da borda do gramado e ao redor da casa, alguns com flores rosas/vermelhas/brancas.
-
-FÍSICA (igual à de “Island Jelly”)
-- Mar: simulação linear de águas rasas em uma grade escalonada de 168² a 120 Hz, velocidade das ondas √(g·profundidade), fazendo as ondas desacelerarem e ficarem mais íngremes sobre as áreas rasas, com um pequeno termo de tensão superficial para ondulações elásticas de gelatina, controle de amortecimento, correção do nível médio e controle de maré que altera o nível e a área molhada.
-- Bloco: arraste a lateral para incliná-lo (mola-amortecedor, máx. ~0.17 rad); a gravidade no plano faz o mar se acumular no lado mais baixo e se acomodar; o topo de gelatina cisalha e se comprime com a inércia; tudo dentro do bloco oscila no vertex shader.
-- Mexer com o dedo: arrastar sobre a água empurra depressões móveis que geram ondas.
-- Corpos flutuantes (esferas rígidas no referencial do bloco, 240 Hz): flutuabilidade ao longo da normal da superfície, arrasto intenso da gelatina em direção ao fluxo, volume deslocado devolvido ao mar a cada frame (eles geram suas próprias ondulações), crateras de impacto com bolhas e espuma ao entrar, pequenas bolhas de ar suspensas na gelatina. Colisões com o terreno, troncos das palmeiras, caixas da vila, uns com os outros e com o barco.
-  • Bola de praia: r 0.085, muito leve, flutua alto, quica e pula, rola; seis gomos coloridos (vermelho, azul, amarelo) com calotas brancas, vinil brilhante.
-  • Pato de borracha: flutua pela metade, sempre se endireita com a cabeça para cima (alinha-se à normal da superfície ou do chão), corpo amarelo, bico laranja, olhos pretos.
-  • Estrela-do-mar: afunda lentamente, desce em ângulo pela gelatina e se acomoda deitada no fundo; coral/rosa/roxa, com protuberâncias açucaradas.
-  Estado inicial: uma bola na praia, uma no gramado, dois patos flutuando e duas estrelas-do-mar no fundo da lagoa.
-- Palmeiras: uma mola de curvatura 2D por copa, acionada pela brisa, pela inclinação do bloco e pelo arraste do usuário; o vertex shader curva o tronco (∝t²) e faz as pontas das frondes tremularem.
-
-O BARCO (funciona sozinho)
-- Pequena lancha branca (casco em escala com ~0.62 de comprimento): casco profundo em V modelado, com fundo e faixa de flutuação azul-marinho, convés branco, piso de teca no cockpit, banco traseiro, assentos de comando, cabine baixa com para-brisa escuro inclinado e janelas laterais, hardtop branco sobre postes finos, dois motores de popa escuros e guarda-mancebo de proa em aço inoxidável.
-- Flutua na simulação: 8 pontos do casco fornecem arfagem, inclinação longitudinal e inclinação lateral a partir da superfície local (o próprio sulco é limitado para impedir que o barco afunde nele), a proa se ergue com a velocidade, inclina-se nas curvas; no plano: é empurrado (com limite) pelas inclinações das ondas, arrastado pelo fluxo, com baixo arrasto no eixo longitudinal e alto arrasto lateral (quilha), penalidade de terreno se tocar na areia, ricocheteia nas paredes do bloco.
-- Piloto automático: perseguição pura ao redor de um circuito fechado, seguindo a lagoa em L (sai pela faixa externa, contorna o canto, faz o retorno e volta pela faixa interna), reduzindo a velocidade nas curvas, cruzeiro ≈0.78 u/s, sem nunca encalhar.
-- Ele desloca a água enquanto se move → uma esteira real na simulação de ondas, que avança pela praia; além disso, um campo de espuma: trilha branca rendada saindo da popa, linhas laterais e spray na proa, desaparecendo ao longo de alguns segundos.
-- O usuário pode pegá-lo pela proa e rebocá-lo pela água; quando solto, ele encontra o ponto mais próximo do circuito e continua. Ele empurra patos e bolas flutuantes para o lado.
-
-RENDERING
-- Passes: mapa de sombras do sol (tudo), cáusticas (refrata uma grade através das ondas sobre o fundo, com brilho determinado pela variação da área dos triângulos), cena opaca com buffer de distância, faces traseiras do mar e, depois, o mar de gelatina sobre uma cópia da cena: absorção de Beer–Lambert pelo comprimento do caminho (sigma do sabor), tonalidade espalhada, refração, feixes de luz cáustica, reflexão de estúdio Fresnel, brilhos do sol, espuma rendada da margem que lambe a areia, campo de espuma da esteira/respingo e realces nas bordas. O chão sob o bloco recebe uma sombra colorida salpicada de cáusticas.
-- Iluminação suave de estúdio: fundo de papel, softbox grande e suave na frente à esquerda, faixa fria atrás; luz ambiente hemisférica; shoulder de tons + dithering.
-- Materiais: render e pedra com pintura fosca, vidro escuro reflexivo, gel coat/metal brilhante, lona translúcida, arbustos e frondes de palmeira translúcidos e com aparência de goma (brilho em contraluz), pedras foscas salpicadas.
-- Os sabores trocam o sigma/a tonalidade da água e as cores das camadas: Turquesa (sigma ≈ 2.1/0.36/0.5, tonalidade 0.07/0.46/0.42), Curaçao (2.7/1.05/0.26, tonalidade 0.02/0.2/0.52), Framboesa (0.34/2.2/1.25, tonalidade 0.44/0.05/0.17).
-
-QA (Chromium headless + SwiftShader)
-- Hook de depuração window.__vj (world, boat, bodies, water, block, advance, drop, pick, project, setPalette, reset, setPause, freeze flag). Verifique: 6 corpos iniciais e contagem 2/2/2; vila + 10 palmeiras construídas; barco completa ≥6 unidades em 14 s sem encalhar e deixa espuma + ondas; estabilidade em repouso; bola solta flutua alto, pato fica ereto, estrela-do-mar afunda e repousa deitada; interface de contagem correspondente; mexer na água gera ondas que diminuem; inclinar o bloco faz o mar se acumular no lado baixo e voltar a se acomodar; o barco pode ser pego, rebocado e retoma seu curso; bola jogada no mar boia, pato colocado na praia fica ereto; palmeiras se curvam; sabores, controles deslizantes, pausa, órbita e zoom; teste de estresse sem NaN; simulação < 5 ms/frame; sem requisições de rede; sem erros no console; sem rolagem da página; folha inferior + toque no celular; fallback do WebGPU.
+uma sacola de algodão com duas alças de ombro
 ```
 
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/webgpu-tropical-villa-jelly-island-diorama) · [Publicação original](https://x.com/vib3coded/status/2107617476473164210) · [Voltar aos exemplos](#all-prompts)
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/cotton-tote-bag-shoulder-straps) · [Publicação original](https://github.com/NVlabs/USDCraft) · [Código-fonte](https://github.com/NVlabs/USDCraft) · [Voltar aos exemplos](#all-prompts)
 
 ---
 
@@ -3988,6 +3903,31 @@ Uma noite chuvosa em Dotonbori, Osaka, com néons refletidos na superfície do r
 
 ---
 
+<a id="2128891769538695247"></a>
+
+### Simulação interativa 3D fotorrealista de um buraco negro de Schwarzschild e seu disco de acreção em um único arquivo HTML
+
+[知识猫](https://x.com/GeekCatX) · 2026-12-04
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/schwarzschild-black-hole-accretion-disk-simulation"><img src="../assets/previews/4ea8bafe0d42f5f3d716cf4089c8325a704efd5fe04f2b2ed7696b29445d0593.jpg" width="840" loading="lazy" alt="Simulação interativa 3D fotorrealista de um buraco negro de Schwarzschild e seu disco de acreção em um único arquivo HTML"></a>
+
+Este prompt solicita um programa de simulação interativa 3D altamente realista de um buraco negro de Schwarzschild e seu disco de acreção, criado em um único arquivo HTML, usando Three.js ou shaders WebGL nativos. O conteúdo inclui efeitos de lente gravitacional baseados em raymarching ou distorção espacial, anel de Einstein, arcos luminosos atrás do disco de acreção, texturas de turbulência de plasma em alta rotação e diferenças de cores entre azul-branco e vermelho-alaranjado baseadas no efeito Doppler. O programa também deve permitir girar a câmera com o mouse, aplicar zoom com a roda de rolagem e ajustar parâmetros por meio de controles deslizantes, gerando texturas de ruído por algoritmos, sem depender de imagens locais externas.
+
+**Prompt**
+
+```text
+Escreva um programa de simulação interativa 3D altamente realista de um buraco negro de Schwarzschild e seu disco de acreção usando apenas um único arquivo HTML (com Three.js ou shaders WebGL nativos incorporados).
+Requisitos:
+1. Lente gravitacional: use raymarching ou um algoritmo de distorção espacial para criar a curvatura do campo estelar de fundo em um anel de Einstein ao redor do buraco negro, além dos arcos luminosos da parte traseira do disco de acreção formados acima e abaixo do buraco negro pela curvatura da luz.
+2. Dinâmica do disco de acreção e efeito Doppler: o disco de acreção deve exibir uma textura de turbulência de plasma em alta rotação. O lado mais próximo do observador deve aparecer em tons mais brilhantes de azul e branco devido ao deslocamento Doppler, enquanto o lado mais distante deve apresentar tons mais escuros de vermelho e laranja.
+3. Controles interativos: permita girar a câmera arrastando com o mouse e aplicar zoom com a roda de rolagem. No canto superior direito, disponibilize um painel simples de controles deslizantes para ajustar em tempo real a “massa do buraco negro (raio de Schwarzschild)”, a “velocidade de rotação do disco de acreção” e a “intensidade da distorção da lente”.
+4. Desempenho e autonomia: não use imagens locais externas. Gere todas as texturas de ruído por algoritmos para garantir uma execução fluida assim que o código for copiado para o navegador.
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/schwarzschild-black-hole-accretion-disk-simulation) · [Publicação original](https://x.com/GeekCatX/status/2128891769538695247) · [Voltar aos exemplos](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Sinal vermelho, sinal verde: jogo de sobrevivência 3D
@@ -4203,7 +4143,7 @@ Publique um novo prompt de jelly-villa creditado a jared, com o autor original e
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/pt/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver todos os 417 exemplos no site oficial →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/pt/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver todos os 419 exemplos no site oficial →</a></strong></p>
 <p><sub>Para manter a renderização do README do GitHub fluida, mostramos aqui apenas os 100 exemplos mais recentes.</sub></p>
 <br>
 </td></tr>

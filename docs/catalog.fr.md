@@ -28,7 +28,7 @@
 **Un point de départ pour votre prochain jeu, scène ou monde interactif.**
 
 
-**417 · Derniers prompts Astra**
+**419 · Derniers prompts Astra**
 
 ## Projets à découvrir
 
@@ -54,8 +54,7 @@
 - [Film en vue subjective d’un colibri, entièrement procédural, dans Blender](#2125142421960815075) · GitHub
 - [Modèle 3D de la machine à voyager dans le temps DeLorean sous Blender](#2126381294569292123) · GitHub
 - [Boulevard GT rétrofuturiste sans fin](#2127463406248534267) · GitHub
-- [Calmar en peluche.](#2107533363808485534)
-- [Villa Jelly](#2107617244301664483)
+- [Sac cabas en coton à deux anses](#2129242428494225561) · GitHub
 - [Visualisation Three.js des Villes invisibles](#2107824019999535226)
 - [Site web 3D de Lealand Tea animé au défilement](#2107872378218779067)
 - [Diorama interactif de lagon WebGPU Atoll Jelly](#2107977531726934288)
@@ -147,6 +146,7 @@
 - [Le père Noël dans un traîneau avec des rennes sous Three.js](#2128177364446122248)
 - [KITEWAKE : runner 3D sur navigateur à travers des cerfs-volants en mouvement](#2128439718513914203)
 - [Scène 3D Blender photoréaliste d’Osaka, à Dōtonbori, sous la pluie nocturne](#2128466784365735960)
+- [Simulation interactive 3D réaliste d’un trou noir de Schwarzschild et de son disque d’accrétion en HTML monofichier](#2128891769538695247)
 - [1, 2, 3, soleil : jeu de survie en 3D](#red-light-green-light)
 - [Golden Miner : jeu de minage 3D en 24 niveaux](#golden-miner)
 - [Villa en gelée](#jelly-villa)
@@ -249,108 +249,23 @@ Créez un boulevard sans fin traversant une métropole-jardin baignée de soleil
 
 ---
 
-<a id="2107533363808485534"></a>
+<a id="2129242428494225561"></a>
 
-### Calmar en peluche.
+### Sac cabas en coton à deux anses
 
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-06
+[NVlabs](https://github.com/NVlabs) · 2026-12-05
 
-<a href="https://www.tripo3d.ai/fr/3d-prompts/webgpu-plush-squid-soft-body-physics"><img src="../assets/previews/3577fb25c99300f512c1ab63e5296bee76c80d9936bc376664be8399fc6f6908.jpg" width="840" loading="lazy" alt="Calmar en peluche."></a>
+<a href="https://www.tripo3d.ai/fr/3d-prompts/cotton-tote-bag-shoulder-straps"><img src="../assets/previews/e1c6132d8987dadd9d838c65f73dd762dff23c4dd5fe0357a50a17d755589109.jpg" width="840" loading="lazy" alt="Sac cabas en coton à deux anses"></a>
 
-L’auteur de la publication a fourni une consigne pour une étude interactive WebGPU d’un calmar en peluche dans un fichier HTML autonome. Elle spécifie un calmar procédural, des mouvements basés sur un corps mou et du tissu, des outils réactifs de main, de doigt et de peigne, des comportements de propulsion et de sursaut, ainsi qu’une interface éditoriale en panneau de spécimen.
-
-**Prompt**
-
-```text
-Créez « Calmar en peluche. » — une étude WebGPU interactive d’un calmar en peluche dans UN SEUL fichier HTML autonome (WebGPU/WGSL natif, sans bibliothèques, sans textures ni réseau).
-
-SPECIMEN
-- Un seul champ de distance signé : un manteau souple en forme de torpille, effilé jusqu’à une pointe arrondie, deux nageoires triangulaires épaisses et gonflées formant une pointe de flèche à l’extrémité, une tête ronde avec collerette et une petite couronne de bras en dessous.
-- De grands yeux de sécurité brillants, en verre, sur les côtés de la tête, un sourire brodé, des joues rosées ; un ventre plus pâle ; des taches douces de chromatophores sur le manteau et les nageoires.
-- Huit bras rembourrés et deux longs tentacules suspendus à la couronne : des bandes de tissu XPBD (étirement/cisaillement/flexion + longues liaisons de flexion + attaches), rendues sous forme de tubes en peluche effilés ; les tentacules s’affinent en tiges puis s’élargissent en massues ; des disques de ventouses en feutre, disposés en rangées décalées sur chaque face intérieure.
-- Du duvet minky court en couches de surface (alpha-to-coverage, 4× MSAA), avec retardement et oscillation ; trois bains de teinture : Corail, Perle, Encre.
-
-PHYSIQUE ET COMPORTEMENT
-- Le corps utilise une correspondance de forme par cellules hexagonales XPBD et un volume tétraédrique, avec une flottabilité neutre dans un milieu épais et lent ; les bras sont cousus en des points intégrés au treillis et maintenus à l’extérieur du corps par son champ de distance signé.
-- Des muscles sans os : le manteau respire et se contracte en modifiant les formes au repos des cellules ; les nageoires battent en courbant leurs cellules pour former des trapèzes ; une faible force de maintien oriente le corps vers un cap.
-- Propulsion : orienter le manteau vers une direction, le gonfler (aspirer de l’eau), effectuer une compression sèche et unique → propulser le manteau en premier, les bras filant derrière, glisser sur des nageoires ondulantes, se redresser, puis dériver jusqu’au point de départ. « Errance » déclenche parfois ce comportement automatiquement.
-- Frappe : les deux tentacules projettent leurs massues d’un même côté, devant le corps, les maintiennent en position, puis les ramènent. Sursaut : les taches s’assombrissent en se diffusant et le calmar s’éloigne de l’observateur par propulsion.
-- Outils : Main (saisir et balancer le manteau, tirer un bras ou un tentacule ; le faire pivoter avec la molette ou un second doigt), Doigt (maintenu tendu et pressé : les tentacules le frappent et les bras s’enroulent autour de lui pour s’y agripper), Peigne (remettre le poil en place).
-
-INTERFACE
-- Mise en page de studio éditorial : « Material Studies / No. 017 », grand titre serif italique « Calmar en peluche. », courte légende, pastille d’état en direct, panneau de spécimen (outils, nuanciers de teinture, rembourrage, poil, respiration ; Propulsion, Frappe, Sursaut, Lisser le poil, Réinitialiser, Pause ; Errance, vitesse ¼, Maillage), relevés (masse, % de volume, propulsions, bras agrippés), notes ; orbite/zoom ; mise en page mobile empilée ; carte de secours WebGPU.
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/webgpu-plush-squid-soft-body-physics) · [Publication originale](https://x.com/vib3coded/status/2107533605945635233) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2107617244301664483"></a>
-
-### Villa Jelly
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-06
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/webgpu-tropical-villa-jelly-island-diorama"><img src="../assets/previews/862faa173b8996ddd2b3c6003d6c3c41adda9f8729b5bf936747605246e2bc9a.jpg" width="840" loading="lazy" alt="Villa Jelly"></a>
-
-Un diorama 3D interactif WebGPU autonome représentant une île en gelée : villa tropicale moderne, lagon, palmiers, jouets flottants et bateau autonome. Les utilisateurs peuvent brasser et incliner la mer en gelée, changer les couleurs des parfums, lancer des objets, courber les palmiers, remorquer le bateau et faire pivoter la scène.
+Le README USDCraft associé fournit ce prompt textuel pour générer un asset 3D prêt pour la simulation. Il décrit un sac cabas en coton à deux anses. Le prompt figure dans la documentation du dépôt associé, et non dans un prompt présenté par l’auteur du post d’origine.
 
 **Prompt**
 
 ```text
-Créez « Villa Jelly » — un fichier HTML unique et autonome (aucune requête externe, aucune bibliothèque), utilisant WebGPU natif + WGSL, avec une simulation en JavaScript standard. Le projet s’inscrit dans une série éditoriale intitulée « MATERIAL STUDIES », consacrée à des dioramas interactifs en gelée. Scène : un bloc carré de gelée découpé montrant une île tropicale, avec une villa blanche moderne à l’arrière et un lagon turquoise longeant les deux bords avant, comme un diorama miniature de présentation immobilière — mais la mer est un bloc de gelée qui vacille, dont les strates aux rayures de confiserie sont visibles à travers les faces découpées. L’exécution doit rester fluide (simulation ≈ 3 ms/image).
-
-PAGE / MISE EN PAGE (éditorial sur papier chaleureux)
-- Papier #ece9e3, encre #241f1d, filets #d5d0c8, accent #17a39b (turquoise). Police serif italique pour l’affichage (Iowan Old Style / Palatino / Georgia), sans-serif pour l’interface, chiffres en chasse fixe.
-- En haut à gauche : surtitre « MATERIAL STUDIES », immense H1 en italique « Villa / Jelly. », filet court, légende « Une maison blanche, dix palmiers, un bateau qui ne tient jamais en place et une mer qui vacille en retour. »
-- En haut à droite, pastille d’état : point vert + « WEBGPU · LIVE » (états En pause / Indisponible).
-- Panneau vitré à droite :
-  • « LA MER » : trois boutons sombres sur une même ligne — « Ballon de plage », « Canard en caoutchouc », « Étoile de mer » (chacun en fait tomber un dans le lagon depuis le haut) ; jauge d’accent fine indiquant l’activité de la mer ; compteur « À flot · Coulés · Sur le rivage ».
-  • « PARFUM » : trois pastilles avec des boules de gelée brillantes — Turquoise (par défaut), Curaçao (bleu vif), Framboise (rose).
-  • Curseurs : Fermeté 50, Amortissement des vagues 30, Marée 0 (±10 cm).
-  • Réinitialiser · Pause · Réinitialiser la vue.
-- En bas à gauche, « COMMENT JOUER » : en italique « Brassez la mer. Inclinez le bloc. Lancez un canard. » + petite ligne grise : « Faites glisser le doigt sur l’eau pour créer des vagues et regardez le bateau les chevaucher · faites glisser le côté du bloc pour l’incliner et faire clapoter le lagon · attrapez le bateau pour le diriger, relâchez-le et il poursuivra sa route · prenez un ballon, un canard ou une étoile de mer et lancez-le · faites glisser un palmier pour le courber · faites glisser un espace vide ou utilisez le bouton droit pour faire pivoter la scène · faites défiler ou pincez pour zoomer ».
-- Centrez le diorama dans l’espace libre entre le bandeau supérieur et le panneau. Sur mobile : le panneau devient une feuille inférieure (barre « Contrôles », fermée par défaut), rotation tactile, zoom par pincement, aucun défilement de la page. Carte de secours « Villa Jelly. » si WebGPU ou l’adaptateur est absent. Zéro erreur dans la console.
-
-LE DIORAMA (bloc 5.2 × 5.2, niveau de la mer 1.3)
-- Champ de hauteur du terrain : l’île occupe environ les 60 % arrière de la dalle ; des rivages ondulés longent les bords +z et +x (coin avant arrondi par un soft-max), de sorte que le lagon forme un L le long des deux bords tournés vers la caméra (caméra depuis le coin avant, az ≈0.74, él ≈0.5, FOV 34°).
-- Profil depuis la mer vers l’intérieur des terres : fond du lagon d’environ 0.5 de profondeur avec ondulations de sable → courte pente de plage → étroite plage de sable → talus sableux abrupt → plateau de pelouse surélevé (+0.455). La pelouse est striée par une tondeuse, légèrement brillante comme de la gelée citron vert ; dalles de pavage pâles pour le patio, bande de terrasse devant la façade vitrée et chemin menant aux escaliers.
-- Faces découpées du bloc : strates de confiserie (socle rocheux en chocolat, argile caramel, bande de coque menthe/bleue/rose selon le parfum, sable vanille, sable humide sous la mer ; sous la pelouse : terre sombre puis bande d’herbe verte en surface) avec des grains de galets incrustés. Les faces découpées de la mer sont des parois de gelée translucides, avec une ligne de ménisque brillante et de douces lignes dans les angles ; le fond marin et les strates sont visibles à travers.
-- Villa (blanche, moderne, aux volumes cubiques) : socle en pierre ; rez-de-chaussée avec façade vitrée sombre toute hauteur, divisée par des montants blancs ; aile de garage avec porte à lames sombres ; dalle d’étage prolongée vers l’avant en balcon sur quatre fins piliers blancs, avec garde-corps en métal sombre ; étage supérieur avec longue bande vitrée ; mur-écran blanc à l’extrémité gauche ; fine dalle de toiture blanche en débord, avec encastrement gris et petit volume technique. Le verre sombre reflète la softbox du studio, avec une pièce chaleureuse et tamisée en arrière-plan.
-- Pergola au-dessus du patio : quatre poteaux en métal sombre, poutres, toile beige affaissée qui respire dans la brise ; canapé d’extérieur en L avec coussins, table basse et tapis.
-- Escalier blanc bordé de murs latéraux, descendant de la pelouse le long du talus jusqu’à la plage, avec deux lampes de jardin en haut.
-- Plage : parasol blanc festonné qui flotte au vent, deux bains de soleil blancs, kayak rouge avec pagaie ; touffes d’herbe de plage ; rochers sur le talus, la plage et le fond du lagon.
-- Végétation LUXURIANTE (important — pas d’arbres clairsemés ou dégarnis) : 10 grands cocotiers aux troncs en gomme caramel annelés (pied renflé, courbure inclinée) et aux couronnes fournies de 16 palmes pennées arquées chacune (30 paires de folioles, pliées en V, orientées vers la pointe, jeunes palmes dressées, anciennes retombantes), plus 2 palmes sèches couleur paille suspendues ; des dizaines de buissons de gomme bosselés le long du bord de la pelouse et autour de la maison, certains portant des fleurs roses, rouges ou blanches.
-
-PHYSIQUE (identique à « Island Jelly »)
-- Mer : simulation linéaire en eau peu profonde sur une grille décalée de 168² à 120 Hz, vitesse des vagues √(g·profondeur) afin qu’elles ralentissent et se raidissent dans les hauts-fonds, petit terme de tension de surface pour des ondulations de gelée élastiques, curseur d’amortissement, correction du niveau moyen, curseur de marée modifiant le niveau et la zone mouillée.
-- Bloc : faites glisser son côté pour l’incliner (ressort-amortisseur, maximum ~0.17 rad) ; la gravité dans le plan fait clapoter la mer vers le côté bas, puis elle se stabilise ; le dessus de la gelée se cisaille et s’écrase avec l’inertie ; tout ce qui se trouve à l’intérieur est déformé dans le vertex shader.
-- Brassage au doigt : faire glisser le doigt sur l’eau pousse des creux mobiles qui créent des vagues.
-- Corps flottants (sphères rigides dans le repère du bloc, 240 Hz) : poussée selon la normale de la surface, traînée importante de la gelée vers le courant, volume déplacé rendu à la mer à chaque image (ils créent leurs propres ondulations), cratères d’éclaboussure avec bulles et écume à l’entrée, minuscules bulles d’air en suspension dans la gelée. Contacts avec le terrain, les troncs de palmier, les volumes de la villa, les autres corps et le bateau.
-  • Ballon de plage : r 0.085, très léger, flotte haut, rebondit, fait des ricochets et roule ; six panneaux colorés (rouge, bleu, jaune) avec calottes blanches, vinyle brillant.
-  • Canard en caoutchouc : flotte à moitié immergé, se redresse toujours tête en haut (s’aligne sur la normale de la surface ou du sol), corps jaune, bec orange, yeux noirs.
-  • Étoile de mer : coule lentement, descend à plat dans la gelée, puis se pose à plat contre le fond ; corail/rose/violet, avec des bosses sucrées.
-  État initial : un ballon sur la plage, un autre sur la pelouse, deux canards à flot, deux étoiles de mer sur le fond du lagon.
-- Palmiers : un ressort de flexion 2D par couronne, piloté par la brise, l’inclinaison du bloc et le glissement de l’utilisateur ; le vertex shader courbe le tronc (∝t²) et fait frémir les pointes des palmes.
-
-LE BATEAU (fonctionne tout seul)
-- Petit bateau de plaisance blanc (coque à l’échelle d’environ 0.62 de longueur) : coque à bouchain profond modélisée par loft, fond et ligne de flottaison bleu marine, pont blanc, plancher de cockpit en teck, banquette arrière, sièges de pilotage, cabine basse avec pare-brise incliné sombre et vitres latérales, toit rigide blanc sur de fins montants, deux moteurs hors-bord sombres, balcon avant en inox.
-- Flotte dans la simulation : 8 points de coque fournissent le pilonnement, le tangage et le roulis à partir de la surface locale (propre creux plafonné pour empêcher la coque d’y pénétrer), l’avant se soulève avec la vitesse, le bateau gîte dans les virages ; dans le plan : poussé (avec plafond) sur les pentes des vagues, entraîné par le courant, faible traînée longitudinale et forte traînée latérale (quille), pénalité liée au terrain en cas de contact avec le sable, rebond sur les parois du bloc.
-- Pilote automatique : poursuite pure autour d’une boucle fermée en forme de circuit, suivant le lagon en L (sortie par la voie extérieure, virage, demi-tour en U, retour par la voie intérieure), ralentissement dans les virages, vitesse de croisière ≈0.78 u/s, ne s’échoue jamais.
-- Il déplace l’eau en avançant → un véritable sillage dans la simulation des vagues, qui remonte sur la plage ; plus un champ d’écume : traînée blanche dentelée derrière la poupe, lignes latérales et embruns à la proue, qui s’estompent en quelques secondes.
-- L’utilisateur peut l’attraper par la proue et le remorquer sur l’eau ; une fois relâché, il rejoint le point le plus proche de sa boucle et poursuit sa route. Il repousse les canards et les ballons flottants.
-
-RENDERING
-- Passes de rendu : carte d’ombres du soleil (tout le décor), caustiques (réfraction d’une grille à travers les vagues sur le fond, luminosité déterminée par la variation de l’aire des triangles), scène opaque avec tampon de distance, faces arrière de la mer, puis mer en gelée par-dessus une copie de la scène : absorption de Beer–Lambert selon la longueur du trajet (sigma du parfum), teinte diffusée, réfraction, rais de lumière caustiques, réflexion de studio de Fresnel, reflets du soleil, écume dentelée du rivage qui lèche le sable, champ d’écume du sillage et des éclaboussures, rehauts de contour. Le sol sous le bloc reçoit une ombre teintée, mouchetée de caustiques.
-- Éclairage studio doux : fond papier, grande softbox à l’avant gauche, bandeau froid à l’arrière ; lumière ambiante hémisphérique ; compression des hautes lumières et tramage.
-- Matériaux : rendu peint mat et pierre, verre sombre réfléchissant, gel-coat/métal brillants, toile translucide, buissons et palmes en gomme translucide (halo en contre-jour), rochers mats mouchetés.
-- Les parfums remplacent le sigma et la teinte de l’eau ainsi que les couleurs des strates : Turquoise (sigma ≈ 2.1/0.36/0.5, teinte 0.07/0.46/0.42), Curaçao (2.7/1.05/0.26, teinte 0.02/0.2/0.52), Framboise (0.34/2.2/1.25, teinte 0.44/0.05/0.17).
-
-QA (Chromium sans interface + SwiftShader)
-- Hook de débogage window.__vj (world, boat, bodies, water, block, advance, drop, pick, project, setPalette, reset, setPause, indicateur freeze). Vérifier : 6 corps au démarrage et compteur 2/2/2 ; villa + 10 palmiers construits ; le bateau boucle ≥6 unités en 14 s sans s’échouer et laisse écume + vagues ; stabilité au repos ; ballon déposé flottant haut, canard droit, étoile de mer coulée à plat ; interface du compteur conforme ; le brassage crée des vagues qui s’apaisent ; l’inclinaison du bloc accumule la mer du côté bas, puis elle revient à l’équilibre ; le bateau peut être attrapé, remorqué et reprend sa route ; le ballon lancé dans la mer flotte en oscillant, le canard posé sur la plage reste droit ; les palmiers se courbent ; parfums, curseurs, pause, rotation, zoom ; test de charge sans NaN ; simulation < 5 ms/image ; aucune requête réseau ; aucune erreur dans la console ; aucun défilement de page ; feuille mobile + tactile ; solution de secours WebGPU.
+un sac cabas en coton à deux anses
 ```
 
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/webgpu-tropical-villa-jelly-island-diorama) · [Publication originale](https://x.com/vib3coded/status/2107617476473164210) · [Retour aux exemples](#all-prompts)
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/cotton-tote-bag-shoulder-straps) · [Publication originale](https://github.com/NVlabs/USDCraft) · [Code source](https://github.com/NVlabs/USDCraft) · [Retour aux exemples](#all-prompts)
 
 ---
 
@@ -3988,6 +3903,31 @@ Ce prompt permet de créer dans Blender une scène d’Osaka, à Dōtonbori, sou
 
 ---
 
+<a id="2128891769538695247"></a>
+
+### Simulation interactive 3D réaliste d’un trou noir de Schwarzschild et de son disque d’accrétion en HTML monofichier
+
+[知识猫](https://x.com/GeekCatX) · 2026-12-04
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/schwarzschild-black-hole-accretion-disk-simulation"><img src="../assets/previews/4ea8bafe0d42f5f3d716cf4089c8325a704efd5fe04f2b2ed7696b29445d0593.jpg" width="840" loading="lazy" alt="Simulation interactive 3D réaliste d’un trou noir de Schwarzschild et de son disque d’accrétion en HTML monofichier"></a>
+
+Ce prompt demande de créer, en pur HTML monofichier, une simulation interactive 3D très réaliste d’un trou noir de Schwarzschild et de son disque d’accrétion, avec Three.js ou des shaders WebGL natifs. Elle doit inclure un effet de lentille gravitationnelle fondé sur le ray marching ou la distorsion spatiale, un anneau d’Einstein, des arches lumineuses formées derrière le disque d’accrétion, des textures de turbulence de plasma en rotation rapide, ainsi que des variations de couleurs bleu-blanc et rouge-orange dues à l’effet Doppler. Le programme doit également prendre en charge la rotation de la vue à la souris, le zoom à la molette et le réglage des paramètres à l’aide de curseurs, tout en générant les textures de bruit par algorithme, sans ressources d’images locales externes.
+
+**Prompt**
+
+```text
+Utilisez un pur HTML monofichier (avec Three.js ou des shaders WebGL natifs intégrés) pour créer une simulation interactive 3D très réaliste d’un trou noir de Schwarzschild et de son disque d’accrétion.
+Exigences :
+1. Effet de lentille gravitationnelle : utilisez le ray marching ou un algorithme de distorsion spatiale pour simuler la courbure en anneau d’Einstein du ciel étoilé en arrière-plan autour du trou noir, ainsi que les arches lumineuses formées au-dessus et au-dessous du trou noir par la courbure des rayons lumineux derrière la partie arrière du disque d’accrétion.
+2. Dynamique du disque d’accrétion et effet Doppler : le disque d’accrétion doit présenter des textures de turbulence de plasma en rotation rapide. Le côté le plus proche de l’observateur doit apparaître en bleu-blanc plus lumineux sous l’effet du décalage Doppler, tandis que le côté opposé doit prendre des teintes rouge-orange plus sombres.
+3. Contrôles interactifs : prenez en charge la rotation de la vue par glisser-déposer à la souris et le zoom à la molette. Ajoutez dans l’angle supérieur droit un panneau compact de curseurs permettant de régler en temps réel la « masse du trou noir (rayon de Schwarzschild) », la « vitesse de rotation du disque d’accrétion » et l’« intensité de la distorsion gravitationnelle ».
+4. Performances et autonomie : aucune ressource d’image locale externe ne doit être nécessaire. Générez toutes les textures de bruit par algorithme afin que le fichier puisse être copié dans un navigateur et s’exécute de manière fluide.
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/schwarzschild-black-hole-accretion-disk-simulation) · [Publication originale](https://x.com/GeekCatX/status/2128891769538695247) · [Retour aux exemples](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 1, 2, 3, soleil : jeu de survie en 3D
@@ -4203,7 +4143,7 @@ Publier un nouveau prompt jelly-villa attribué à jared, avec l’auteur origin
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/fr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Voir les 417 exemples sur le site officiel →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/fr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Voir les 419 exemples sur le site officiel →</a></strong></p>
 <p><sub>Pour préserver la fluidité du rendu du README sur GitHub, seuls les 100 exemples les plus récents sont affichés ici.</sub></p>
 <br>
 </td></tr>

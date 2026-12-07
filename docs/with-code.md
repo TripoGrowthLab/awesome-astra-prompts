@@ -21,3 +21,7 @@ Explore the linked projects and check their own licenses before reuse.
 ## [josazar/skill-endless-scene](https://github.com/josazar/skill-endless-scene)
 
 - [Endless Retro-Futurist GT Boulevard](catalog.en.md#2127463406248534267) · [josazar](https://github.com/josazar)
+
+## [NVlabs/USDCraft](https://github.com/NVlabs/USDCraft)
+
+- [Cotton tote bag with two shoulder straps](catalog.en.md#2129242428494225561) · [NVlabs](https://github.com/NVlabs)
