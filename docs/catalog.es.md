@@ -28,7 +28,7 @@
 **Un punto de partida para tu próximo juego, escena o mundo interactivo.**
 
 
-**419 · Últimos prompts de Astra**
+**424 · Últimos prompts de Astra**
 
 ## Proyectos destacados
 
@@ -55,10 +55,6 @@
 - [Modelo 3D de la máquina del tiempo DeLorean en Blender](#2126381294569292123) · GitHub
 - [Boulevard GT retrofuturista infinito](#2127463406248534267) · GitHub
 - [Bolsa de algodón con dos asas para el hombro](#2129242428494225561) · GitHub
-- [Visualización en Three.js de Las ciudades invisibles](#2107824019999535226)
-- [Sitio web 3D de Lealand Tea con desplazamiento interactivo](#2107872378218779067)
-- [Diorama interactivo de laguna WebGPU Atoll Jelly](#2107977531726934288)
-- [Laboratorio interactivo de gelatina en Three.js con física de aplastamiento al arrastrar](#2108096737537929361)
 - [Mundo de vóxeles 3D con un pelícano montando en bicicleta](#2108203260058259830)
 - [Diorama interactivo WebGPU Pirate Jelly](#2108336208891801999)
 - [Presentación cinematográfica en 3D del smartwatch ORBIT](#2108438685184401904)
@@ -147,9 +143,13 @@
 - [KITEWAKE: runner 3D para navegador entre cometas en movimiento](#2128439718513914203)
 - [Escena 3D de Blender: el distrito de Dōtonbori, Osaka, en una noche lluviosa y fotorrealista](#2128466784365735960)
 - [Simulación interactiva 3D realista de un agujero negro de Schwarzschild y su disco de acreción en un único archivo HTML](#2128891769538695247)
+- [Animación de naufragio en primera persona con olas gigantes en el Atlántico Norte durante una tormenta](#2129245141965865316)
+- [Escena interactiva de Three.js: barco voxel en una botella](#2129311247438876872)
+- [Simulación autónoma de un diorama 3D de una colonia marciana en Three.js](#2129317599418761438)
+- [Cortometraje espacial en Blender con anillos planetarios plateados y azules y arcos eléctricos](#2129533323160727759)
+- [Juego 3D de carreras de mecas sobre trenes en una noche lluviosa de montaña](#2129594724462022978)
 - [Luz roja, luz verde: juego de supervivencia 3D](#red-light-green-light)
 - [Golden Miner: juego de minería 3D de 24 niveles](#golden-miner)
-- [Villa de gelatina](#jelly-villa)
 
 </details>
 
@@ -266,104 +266,6 @@ una bolsa de algodón con dos asas para el hombro
 ```
 
 [Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/cotton-tote-bag-shoulder-straps) · [Publicación original](https://github.com/NVlabs/USDCraft) · [Código fuente](https://github.com/NVlabs/USDCraft) · [Volver a los ejemplos](#all-prompts)
-
----
-
-<a id="2107824019999535226"></a>
-
-### Visualización en Three.js de Las ciudades invisibles
-
-[quesma.com](https://quesma.com/) · 2026-10-07
-
-<a href="https://www.tripo3d.ai/es/3d-prompts/invisible-cities-threejs-interactive-visualization"><img src="../assets/previews/5a1055902ebf648653a42e7ab254c5326c505a2bca9f96c7ed5ab8ed440ff0ab.jpg" width="840" loading="lazy" alt="Visualización en Three.js de Las ciudades invisibles"></a>
-
-El artículo enlazado de Piotr Migdał afirma que utilizó este prompt con GPT-6 Astra en Codex para crear una visualización interactiva en Three.js de Las ciudades invisibles de Italo Calvino.
-
-**Prompt**
-
-```text
-Crea una visualización en three.js (pnpm) de todas Las ciudades invisibles de Italo Calvino. No hagas preguntas: es una tarea de una sola ejecución. Tienes 6 h de trabajo; úsalas hasta convertirla en una obra maestra.
-```
-
-[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/invisible-cities-threejs-interactive-visualization) · [Publicación original](https://quesma.com/blog/invisible-cities-one-shot/) · [Volver a los ejemplos](#all-prompts)
-
----
-
-<a id="2107872378218779067"></a>
-
-### Sitio web 3D de Lealand Tea con desplazamiento interactivo
-
-[Baretto (tiny.host)⚡](https://x.com/_baretto) · 2026-10-07
-
-<a href="https://www.tripo3d.ai/es/3d-prompts/lealand-tea-scroll-driven-3d-website"><img src="../assets/previews/0bccb8d77caf05401201d19d77479d5909d848bbc774e48d82b9fd3b4a72253e.jpg" width="840" loading="lazy" alt="Sitio web 3D de Lealand Tea con desplazamiento interactivo"></a>
-
-Un prompt para crear un sitio web 3D premium e interactivo de té, controlado mediante el desplazamiento, con una taza de té flotante, una animación de vertido, una inmersión de cámara en un té ámbar, un menú interactivo de matcha, jazmín y hojicha, y el interior envolvente de una cafetería.
-
-**Prompt**
-
-```text
-Crea un sitio web 3D premium para Lealand Tea, controlado mediante el desplazamiento. Usa fondos de color crema luminoso, una identidad visual en verde bosque, luz solar cálida, tipografía elegante y textos mínimos.
-
-El elemento central es una taza de té flotante y realista. A medida que el usuario se desplaza, la tapa se levanta, el té se vierte en el interior y la cámara se mueve suavemente sobre el borde para sumergirse en la taza. El té ámbar y arremolinado llena la pantalla con reflejos, ondas y un vapor sutil y realistas. Continúa el desplazamiento para alejar la cámara y mostrar opciones de matcha, jazmín y hojicha en un menú 3D interactivo, seguido del interior envolvente de una cafetería.
-
-Haz que se perciba como una única animación cinematográfica continua de producto, no como secciones estáticas independientes. Mantén un diseño limpio, pulido y adaptable, visualmente rico, con movimientos fluidos y materiales realistas.
-```
-
-[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/lealand-tea-scroll-driven-3d-website) · [Publicación original](https://x.com/_baretto/status/2107872380047569238) · [Volver a los ejemplos](#all-prompts)
-
----
-
-<a id="2107977531726934288"></a>
-
-### Diorama interactivo de laguna WebGPU Atoll Jelly
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-07
-
-<a href="https://www.tripo3d.ai/es/3d-prompts/atoll-jelly-interactive-webgpu-lagoon"><img src="../assets/previews/53274a36cc666dc02abce477fc383ef95c5a0a2432d7b18987da6d45ba57d3f4.jpg" width="840" loading="lazy" alt="Diorama interactivo de laguna WebGPU Atoll Jelly"></a>
-
-Un prompt para crear un diorama interactivo y autónomo de una laguna de gelatina con WebGPU, ambientado en las Maldivas. Especifica un resort en un islote, bungalós sobre el agua, un hidroavión con un ciclo completo de vuelo y aterrizaje, peces y rayas de arrecife, flotadores circulares, una simulación de aguas poco profundas y controles táctiles de órbita.
-
-**Prompt**
-
-```text
-Crea «Atoll Jelly»: un único archivo HTML autónomo, con WebGPU nativo + WGSL, simulación en JavaScript puro y sin solicitudes externas. Una pieza de la serie editorial «MATERIAL STUDIES» de dioramas interactivos de gelatina: un bloque cuadrado recortado de laguna de gelatina turquesa en las Maldivas, con un islote de palmeras, un embarcadero de bungalós sobre el agua, un hidroavión con su propio ciclo diario y vida marina bajo la gelatina.
-
-PÁGINA: papel cálido (#ece9e3), tinta #241f1d, acento #12a2a6, H1 en serif cursiva «Atoll / Jelly.», antetítulo «MATERIAL STUDIES», leyenda «Seis bungalós sobre pilotes, un hidroavión que va y viene y rayas águila que se deslizan por la gelatina de abajo». Indicador de estado «WEBGPU · EN DIRECTO». Panel de vidrio a la derecha: «LA LAGUNA», con tres botones oscuros «Hidroavión», «Alimentar a los peces» y «Flotador», un medidor fino y el recuento «Aterrizajes · Alimentados · Flotando»; muestras de «SABOR»: Turquesa / Zafiro / Lima; deslizadores Firmeza, Amortiguación de olas y Marea (±10 cm); Restablecer · Pausar · Restablecer vista. Abajo a la izquierda, «CÓMO JUGAR»: «Remueve la laguna. Alimenta a los peces. Despide al hidroavión con un movimiento de la mano», más una línea gris con gestos. Hoja inferior para móvil, órbita y pellizco táctiles, tarjeta alternativa para WebGPU, sin desplazamiento y sin errores en la consola.
-
-ESCENA (bloque de 5.2², nivel del mar 1.3): laguna de arena blanca de ~0.3 de profundidad, con pendiente hacia un «agujero azul» profundo cerca de la esquina frontal; ocho cabezas de coral (relieves) cubiertas de corales cerebro, corales ramificados y gorgonias en rosa/morado/naranja/amarillo/verde azulado que se mecen ligeramente; un islote arenoso en la esquina posterior izquierda (anillo de playa, pequeña elevación boscosa, arbustos de aspecto gomoso y dos sombrillas de paja con tumbonas), con 8 exuberantes palmeras de coco (16 frondas pinnadas arqueadas cada una + frondas secas colgantes); un pabellón de recepción abierto bajo un gran tejado de paja a cuatro aguas. Un embarcadero de tablones sobre pilotes delgados parte del islote y cruza diagonalmente la laguna, con farolas bajas; cinco bungalós cuelgan de sus laterales alternos y hay uno más grande al final: plataformas de tablones sobre pilotes, cabañas de madera clara con puertas de cristal hacia el mar, tejados de paja a cuatro aguas (textura de paja en bandas), piscina de inmersión, dos tumbonas y una escalera de acero que baja al agua. Una plataforma flotante para el hidroavión con un pequeño toldo de paja, conectada a la playa sur del islote por una pasarela sobre pilotes. Las caras cortadas del bloque muestran estratos de caramelo (arena, banda de conchas, caramelo, chocolate) bajo paredes de gelatina translúcidas.
-
-AGUA (como «Island Jelly»): simulación lineal de aguas poco profundas (rejilla escalonada de 168², 120 Hz, velocidad de onda √(g·depth), pequeña tensión superficial y amortiguación), remoción con el dedo, inclinación del bloque con desplazamiento del agua, cuerpos flotantes que desplazan manualmente el volumen de vuelta al mar, cráteres de salpicaduras + burbujas, un campo de espuma (agua blanca que se desvanece y forma filamentos), caústicas, haces de luz, refracción, absorción del sabor según Beer-Lambert y filigrana de espuma en la orilla.
-
-HIDROAVIÓN (avión anfibio bimotor: blanco con línea decorativa verde azulado, ala alta con puntas verde azulado, soportes, dos flotadores y hélices de 3 palas que giran en el vertex shader): bucle diario fijo: esperar en la plataforma → girar 180° sobre los flotadores → iniciar el rodaje → carrera de despegue (salpicaduras) → ascender → circuito en forma de hipódromo alrededor del diorama a una altura aproximada de 3.1 con inclinación en los virajes → aproximarse → tocar el agua con cráter, espuma blanca y un traqueteo → carrera de aterrizaje → girar → volver por el agua hasta la plataforma. En el agua se desplaza sobre la gelatina: cuatro muestras de los flotadores determinan la altura, el cabeceo y el balanceo; los flotadores introducen volumen en la simulación (estela) y generan espuma. Botón «Hidroavión»: salir de inmediato si está esperando o acelerar el circuito para aterrizar antes. Cuenta los aterrizajes.
-
-VIDA DEL ARRECIFE: 42 peces boids de cuatro tipos de color (pez cirujano amarillo, azul con cola amarilla, bandas negras y blancas, naranja con franjas blancas), que forman bancos con los de su misma especie, deambulan y se mantienen dentro del agua (lejos del fondo, bajo la superficie, fuera de las zonas poco profundas y dentro del bloque); sus colas baten en el vertex shader. 3 rayas águila moteadas se deslizan cerca del fondo, con alas que baten al ritmo de las olas y colas látigo. Un dedo en el agua, cualquier salpicadura o el paso veloz de los flotadores del hidroavión las dispersa. «Alimentar a los peces» esparce 16 gránulos que flotan y luego se hunden; los peces y las rayas se acercan para comerlos (se cuentan como Alimentados).
-
-FLOTADORES CIRCULARES: flotadores hinchables con rayas de colores (rosa / naranja / azul con blanco): ligeros, con mucha flotabilidad, apoyados horizontalmente sobre las olas y amortiguados para que nunca salgan despedidos de la gelatina; el hidroavión los aparta. Se pueden recoger y lanzar; también pueden aterrizar en las plataformas y en la playa.
-
-CONTROL DE CALIDAD: conectar window.__aj; comprobar el ciclo completo del hidroavión y un aterrizaje, altitud > 2.8, flotadores sobre la superficie, espuma y ondas al tocar el agua, peces siempre dentro del agua, que darles de comer atraiga a los peces y estos se coman el alimento, que un dedo disperse un banco, que los flotadores permanezcan horizontales, que remover el agua genere ondas que se apaguen, que inclinar el bloque produzca desplazamiento y estabilización del agua, sabores/deslizadores/pausa/órbita/zoom, pruebas de carga, simulación < 5 ms, sin red, sin errores, móvil y alternativa de WebGPU.
-```
-
-[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/atoll-jelly-interactive-webgpu-lagoon) · [Publicación original](https://x.com/vib3coded/status/2107977713415864782) · [Volver a los ejemplos](#all-prompts)
-
----
-
-<a id="2108096737537929361"></a>
-
-### Laboratorio interactivo de gelatina en Three.js con física de aplastamiento al arrastrar
-
-[AIHubmix](https://x.com/AiHubMix) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/es/3d-prompts/interactive-threejs-jelly-lab-physics"><img src="../assets/previews/a32e7ceb1020088902336a8b96eda137725bced2c56b2ec267019f823d95fadf.jpg" width="840" loading="lazy" alt="Laboratorio interactivo de gelatina en Three.js con física de aplastamiento al arrastrar"></a>
-
-Una publicación de referencia indica que se utilizó el mismo prompt con Haiku 5.5, Haiku 4.5 y GPT‑6 Luna. El resultado solicitado es un laboratorio interactivo de gelatina en Three.js, con deformación local y física de aplastamiento al arrastrar.
-
-**Prompt**
-
-```text
-crea un laboratorio interactivo de gelatina en Three.js con deformación local y física de aplastamiento al arrastrar
-```
-
-[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/interactive-threejs-jelly-lab-physics) · [Publicación original](https://x.com/AiHubMix/status/2108096737537929361) · [Volver a los ejemplos](#all-prompts)
 
 ---
 
@@ -3928,6 +3830,166 @@ Requisitos:
 
 ---
 
+<a id="2129245141965865316"></a>
+
+### Animación de naufragio en primera persona con olas gigantes en el Atlántico Norte durante una tormenta
+
+[Yobert88ace（Y君）](https://x.com/Yobert88ace) · 2026-12-05
+
+<a href="https://www.tripo3d.ai/es/3d-prompts/stormy-atlantic-shipwreck-animation"><img src="../assets/previews/bb1efb1a9ecae617d6a444ea42f34a4037ceb21d7b3839aef91aa8cef418b511.jpg" width="840" loading="lazy" alt="Animación de naufragio en primera persona con olas gigantes en el Atlántico Norte durante una tormenta"></a>
+
+El comentario del autor incluye un prompt en chino para Three.js y un shader GLSL personalizado, con el que se solicita crear una animación de naufragio en primera persona, de 20 segundos y sin texto: la cámara se sitúa a la altura de los ojos en una embarcación de madera de tres metros de eslora, mostrando olas gigantes de 31 metros durante una tormenta en el Atlántico Norte, el movimiento del casco con el oleaje, la transición entre las vistas sobre el agua y bajo el agua, además de espuma, salpicaduras, nubes volumétricas, relámpagos, lluvia intensa y burbujas submarinas. El prompt busca una atmósfera de terror ante lo gigantesco y de miedo a las profundidades, con un aspecto cercano al de una filmación real.
+
+**Prompt**
+
+```text
+Usa Three.js y un shader GLSL personalizado para crear una animación de naufragio en primera persona, extremadamente opresiva.
+
+Estoy sentado a solas en una pequeña embarcación de madera de apenas tres metros de eslora, a la deriva en el Atlántico Norte durante una tormenta.
+
+La cámara se mantiene siempre a la altura de los ojos desde la embarcación.
+
+Un relámpago ilumina de repente toda la superficie del mar y descubro una ola gigantesca de 31 metros que se abalanza sobre mí.
+
+La ola se acerca sin cesar hasta cubrir poco a poco todo el cielo. La pequeña embarcación es arrastrada hacia el fondo de la ola y después asciende por una pared de agua casi vertical. La cámara se inclina hacia arriba, mostrando la espuma blanca que se arremolina en la cresta y la bruma marina que dispersa el viento huracanado.
+
+Finalmente, la ola rompe sobre nosotros y engulle la embarcación entera. La cámara se hunde en las profundidades; los relámpagos sobre la superficie se distinguen débilmente a través del agua, mientras una gran cantidad de burbujas y fragmentos de madera ascienden a la deriva.
+
+Elementos clave:
+
+Olas realistas a múltiples escalas, olas en voluta, rompientes, espuma y gotas de agua salpicadas.
+Nubes volumétricas dinámicas, iluminación de relámpagos, lluvia intensa y reflejos sobre la superficie del mar.
+El casco cabecea, se balancea y se eleva y desciende siguiendo la superficie real de las olas.
+Transición natural entre las vistas sobre el agua y bajo el agua.
+La cámara se ve afectada por la inercia, el viento, el oleaje y las gotas de agua.
+
+Busca un aspecto cercano al de una filmación real para provocar en el espectador una intensa sensación de terror ante lo gigantesco y de miedo a las profundidades.
+
+Duración: 20 segundos, en un único plano continuo y sin texto.
+```
+
+[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/stormy-atlantic-shipwreck-animation) · [Publicación original](https://x.com/Yobert88ace/status/2129245266482249818) · [Volver a los ejemplos](#all-prompts)
+
+---
+
+<a id="2129311247438876872"></a>
+
+### Escena interactiva de Three.js: barco voxel en una botella
+
+[Zyphor](https://x.com/Zyphorrl) · 2026-12-05
+
+<a href="https://www.tripo3d.ai/es/3d-prompts/voxel-ship-bottle-threejs-scene"><img src="../assets/previews/2f5736877622f98a1e2b469f33596d0a74fa274df5857b3140f7e2f045faaea6.jpg" width="840" loading="lazy" alt="Escena interactiva de Three.js: barco voxel en una botella"></a>
+
+Crea una escena interactiva de Three.js en un solo archivo que muestre un océano voxel dentro de una botella de cristal sobre un escritorio de madera. La escena incluye islas, un faro giratorio, un galeón pirata a vela, olas animadas, medusas, estados meteorológicos, iluminación de día y noche, modos de cámara, velas y un control de pausa.
+
+**Prompt**
+
+```text
+Crea un solo archivo HTML con Three.js: un barco voxel dentro de una botella sobre un escritorio de madera.
+
+Escena: una gran botella de cristal colocada de lado sobre un pequeño soporte de madera, con un corcho en el cuello y un aspecto de cristal realista (transmisión, grosor y reflejos suaves). Dentro de la botella, un océano voxel completo con olas animadas. Una pequeña isla rocosa con un faro rojo y blanco cuyo haz gira por la noche. Una segunda isla verde con un molino de viento y casitas. Un galeón pirata con velas navega lentamente en un circuito alrededor de las islas y se balancea sobre las olas. Medusas luminosas bajo el agua, nubes voxel y un globo aerostático que se desplaza por encima. Sobre el escritorio, fuera de la botella: dos velas con una cálida luz parpadeante y un pergamino enrollado.
+
+Controles:
+1. Control deslizante de la hora del día. El día tiene un sol y agua azul; la noche, estrellas, agua azul oscuro, ventanas y medusas luminosas.
+2. Botones del tiempo: Calma, Brisa y Tormenta. La tormenta hace que las olas sean más grandes, que el barco se incline más y añade lluvia dentro de la botella.
+3. Botones de cámara: Libre (arrastra para orbitar y desplázate para aplicar el zoom) y Seguir (la cámara sigue al barco). También incluye un botón de pausa.
+
+Título pequeño con tipografía serif en la esquina superior izquierda: "El viaje en una botella". Sombras suaves, iluminación cálida y una animación fluida a 60 fps.
+```
+
+[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/voxel-ship-bottle-threejs-scene) · [Publicación original](https://x.com/Zyphorrl/status/2129311314317087033) · [Volver a los ejemplos](#all-prompts)
+
+---
+
+<a id="2129317599418761438"></a>
+
+### Simulación autónoma de un diorama 3D de una colonia marciana en Three.js
+
+[fayz333](https://x.com/fayzonnn) · 2026-12-05
+
+<a href="https://www.tripo3d.ai/es/3d-prompts/mars-colony-diorama-simulation"><img src="../assets/previews/b86ff782a59df38e155efb19a8a3f46b709e7ef9823c56f3c13f5d497621d7f3.jpg" width="840" loading="lazy" alt="Simulación autónoma de un diorama 3D de una colonia marciana en Three.js"></a>
+
+El comentario verificado del autor incluye un prompt completo para crear un diorama 3D autónomo de una colonia marciana, construido íntegramente con HTML5 Canvas y Three.js WebGL. Especifica domos, invernaderos, paneles solares, turbinas, plataformas de lanzamiento, rovers, telemetría, iluminación orbital, tormentas de polvo, escape de cohetes y una simulación continua de varios soles, sin recursos externos.
+
+**Prompt**
+
+```text
+Estás creando una simulación autónoma en forma de diorama 3D de una colonia marciana, íntegramente mediante código (HTML5 Canvas / Three.js WebGL). El resultado se grabará en una prueba comparativa con pantalla dividida, por lo que el nivel de detalle arquitectónico, los efectos atmosféricos y la actividad de la colonia en tiempo real son fundamentales.
+
+La tarea
+Crea un diorama isométrico en 3D de una base marciana flotando sobre un fondo oscuro. Construye domos geodésicos habitables, invernaderos agrícolas, paneles solares, turbinas eólicas, plataformas de lanzamiento de cohetes con torres de servicio, rovers autónomos y un HUD de telemetría en tiempo real.
+
+Reglas estrictas
+
+Construye todo de forma procedural desde cero mediante código. No uses modelos 3D, texturas, HDRI ni recursos externos descargados de ningún tipo.
+Un único espacio de trabajo autocontenido. No realices llamadas a Internet durante la ejecución.
+Solo simulación autónoma: los rovers deben patrullar las carreteras entre los domos, los cohetes de suministro deben aterrizar y despegar periódicamente con escape de los propulsores, y las métricas de la colonia deben actualizarse de forma dinámica.
+Incluye un HUD de telemetría limpio en la esquina superior izquierda que muestre el Sol actual, el número de colonos, los domos activos y el porcentaje de oxígeno.
+
+Elementos visuales y atmósfera
+
+Edificios procedurales compuestos por varias partes, con siluetas diferenciadas, ventanas luminosas, redes de carreteras y rocas del terreno exterior
+Iluminación orbital dinámica con sombras suaves, turbinas eólicas giratorias y movimiento animado de las ruedas y los recorridos de los rovers
+Columnas de humo volumétrico durante los lanzamientos de cohetes y tormentas de polvo marcianas periódicas que atraviesen la base y reduzcan temporalmente la visibilidad
+Encuadre de cámara isométrico y fluido que abarque toda la isla del diorama, con profundidad y contraste nítidos
+
+Resultado final
+
+Ejecuta automáticamente un ciclo continuo de varios soles a 60 fps, con una progresión visual clara a medida que aumentan el número de colonos y los niveles de oxígeno.
+```
+
+[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/mars-colony-diorama-simulation) · [Publicación original](https://x.com/fayzonnn/status/2129317916411638154) · [Volver a los ejemplos](#all-prompts)
+
+---
+
+<a id="2129533323160727759"></a>
+
+### Cortometraje espacial en Blender con anillos planetarios plateados y azules y arcos eléctricos
+
+[沙龙 Cris](https://x.com/CrisSL0617) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/es/3d-prompts/space-ring-parallax-blender-animation"><img src="../assets/previews/684017e8bc4d68a383ca18738c860ae242aa036fb1d066d58e4b3730646f73ad.jpg" width="840" loading="lazy" alt="Cortometraje espacial en Blender con anillos planetarios plateados y azules y arcos eléctricos"></a>
+
+El autor de la publicación original proporciona explícitamente un prompt completo para Blender y solicita crear un cortometraje espacial apaisado de 8,8 segundos a 30 fotogramas por segundo. La escena incluye anillos planetarios plateados y azules, un gigante gaseoso azul hielo, una estrella naranja dorada y nubes oscuras en primer plano. También especifica una previsualización en gris, un corte directo al color, movimiento de paralaje, efectos de arco eléctrico, separación por capas y fotogramas clave de cámara, además de la entrega de un proyecto de Blender editable.
+
+**Prompt**
+
+```text
+Usa Blender para crear un cortometraje espacial apaisado de 8,8 segundos a 30 fotogramas por segundo. Haz que la cámara vuele rozando unos anillos planetarios plateados y azules, que ascienden en diagonal desde la esquina inferior izquierda hasta la superior derecha, con pequeños reflejos dorados que se filtran entre las vetas de hielo. Coloca un gigante gaseoso azul hielo a la izquierda y, a lo lejos, en la esquina superior derecha, una estrella naranja dorada tres veces más pequeña. Sitúa las nubes oscuras de la esquina inferior derecha lo más cerca posible de la cámara. Durante los primeros 85 fotogramas, muestra únicamente el modelo en gris y haz que dos grupos de finos arcos eléctricos blancos recorran fugazmente la superficie del planeta gigante. En el fotograma 86, haz un corte directo al color y repite un desplazamiento horizontal desde una posición de cámara similar. Haz que las nubes cercanas se desplacen claramente hacia la izquierda, mientras que el sistema estelar lejano se deslice lentamente hacia la derecha. Añade al hemisferio inferior derecho del planeta azul un anillo de corrientes eléctricas irregulares de color blanco azulado y dorado pálido, que ocasionalmente lancen relámpagos ramificados hacia el exterior. Conserva las capas y los fotogramas clave de cámara, y entrega un proyecto de Blender editable.
+```
+
+[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/space-ring-parallax-blender-animation) · [Publicación original](https://x.com/CrisSL0617/status/2129533323160727759) · [Volver a los ejemplos](#all-prompts)
+
+---
+
+<a id="2129594724462022978"></a>
+
+### Juego 3D de carreras de mecas sobre trenes en una noche lluviosa de montaña
+
+[Max](https://x.com/Maxq5xs) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/es/3d-prompts/mech-train-rooftop-racing-game"><img src="../assets/previews/96516ab11bf02d3fbff433ecaaf66bac4ad958515ffea0afcdedc927c814fdbe.jpg" width="840" loading="lazy" alt="Juego 3D de carreras de mecas sobre trenes en una noche lluviosa de montaña"></a>
+
+El autor proporciona en los comentarios un prompt completo en chino para crear un juego 3D jugable con Three.js: dos caminantes bípedos tripulados compiten sobre los techos de trenes de carga paralelos en un cañón montañoso empapado por la lluvia. El prompt especifica mecas azules y cobrizos, movimiento de las piernas y fijación de los pies al aterrizar, saltos entre trenes, controles A/D, W, S, barra espaciadora, E y F, persianas metálicas destructibles, láseres y efectos de sonido, además de una demostración cinematográfica reproducible de 18 segundos. La entrega final debe ser un archivo HTML independiente con los recursos integrados, probado en un navegador de escritorio.
+
+**Prompt**
+
+```text
+Crea una escena jugable y cinematográfica con Three.js en la que dos caminantes bípedos tripulados compiten sobre los techos de trenes de carga paralelos en un valle montañoso empapado por la lluvia. Pinta al caminante que va en cabeza con una armadura azul descascarillada y al rival con un revestimiento de cobre desgastado. Construye cada caminante alrededor de un asiento expuesto, con un chasis blindado bajo, piernas con articulaciones invertidas, pistones hidráulicos y grandes pies mecánicos. Mantén unas siluetas claras y reconocibles, incluso cuando ambos caminantes se superpongan en una vista lateral.
+
+ Haz que la velocidad se perciba mediante el movimiento. Durante el contacto, fija cada pie que aterrice al techo móvil del tren y haz que el cuerpo avance hacia el siguiente paso impulsándose con los dedos. Da a cada piloto un ritmo de carrera distinto. Cuando el jugador salte entre trenes, comprime las piernas antes del despegue, conserva el impulso hacia delante al atravesar el hueco y absorbe el impacto del aterrizaje mediante los tobillos, las rodillas y el asiento. Mantén la cámara suficientemente estable para poder ver el contacto entre los pies y los techos.
+
+ Haz que el jugador use las teclas A/D para girar, W para esprintar, S para agacharse, la barra espaciadora para cargar el salto, E para desplazarse al tren adyacente y F para disparar un pulso láser. Coloca delante del jugador una persiana metálica destructible. Cada impacto debe parpadear en el punto de colisión y aflojar un panel, abriendo un paso visible en el obstáculo. Utiliza chispas contenidas, fragmentos que caigan y efectos de sonido distintivos para las pisadas metálicas, las colisiones con los raíles y los impactos del láser.
+
+ Incluye una demostración cinematográfica reproducible de 18 segundos, impulsada por una simulación en tiempo real. Empieza con un plano bajo junto a los trenes, con ambos caminantes en pantalla. Sigue al caminante azul mientras acelera y dispara a través de la persiana. Antes del despegue, abre el plano para que el espectador pueda calcular el hueco entre los trenes; captura todo el salto y el aterrizaje en un único plano y termina cuando ambos caminantes corran codo con codo hacia el valle. Integra los movimientos de cámara con suavidad y mantén estable el horizonte.
+
+ Entrega un archivo HTML independiente con los recursos integrados y controles con iconos sencillos. Utiliza una geometría detallada para los techos de los trenes, materiales coherentes, reflejos húmedos sutiles y profundidad atmosférica. Prueba los controles, las animaciones, la reproducción de la demostración y la consola del navegador en un navegador de escritorio.
+```
+
+[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/mech-train-rooftop-racing-game) · [Publicación original](https://x.com/Maxq5xs/status/2129594933963313603) · [Volver a los ejemplos](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Luz roja, luz verde: juego de supervivencia 3D
@@ -4073,77 +4135,10 @@ Compara visualmente el título, la partida normal, cada región, el mapa, las me
 
 ---
 
-<a id="jelly-villa"></a>
-
-### Villa de gelatina
-
-[jared](https://x.com/jaredliu_bravo) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/es/3d-prompts/jelly-villa"><img src="../assets/previews/1e141aa60aaedc2e655f2a8240ca9559a6f42b3deec491818aa0d77363cc175f.png" width="840" loading="lazy" alt="Villa de gelatina"></a>
-
-<a href="https://www.tripo3d.ai/es/3d-prompts/jelly-villa"><img src="../assets/previews/49b4d5a6e6ea8dc12784b5ef9c36c2c15cf29643fe451526e5d48befe1b7b2f2.png" width="840" loading="lazy" alt="Villa de gelatina"></a>
-
-<a href="https://www.tripo3d.ai/es/3d-prompts/jelly-villa"><img src="../assets/previews/7d9dc2c3a075894a82a022de3bd8dab925c534e7b3c53afe341d4df6ab70662e.png" width="840" loading="lazy" alt="Villa de gelatina"></a>
-
-<a href="https://www.tripo3d.ai/es/3d-prompts/jelly-villa"><img src="../assets/previews/9037183297fa632c5ed5d653f2350baeac3fe1d448187b5741986c14b9b6a4d2.png" width="840" loading="lazy" alt="Villa de gelatina"></a>
-
-<a href="https://www.tripo3d.ai/es/3d-prompts/jelly-villa"><img src="../assets/previews/57a43e896b3aea5a46d993d9d46de50447a8c54905b683f4b44bc1b21f6550eb.png" width="840" loading="lazy" alt="Villa de gelatina"></a>
-
-Remueve un mar de gelatina en tonos de joya, arrastra un yate en miniatura y curva las palmeras alrededor de una villa tropical. Desplázate entre un paisaje creado con código y modelos reales de villa y yate de Tripo P2 en la misma isla viviente.
-
-**Prompt**
-
-```text
-1. Objetivo del proyecto
-Crear «Jelly Villa», un paraíso tropical en miniatura e interactivo sobre un bloque de gelatina translúcida seccionado. El visitante remueve la laguna, remolca un yate en miniatura, deja juguetes de playa, dobla las palmeras e inclina la isla. El entorno debe parecer una elegante maqueta arquitectónica que, inesperadamente, ha cobrado vida. Este es el remix independiente de jared de la referencia Villa Jelly de Vib3Coded, con modelos reales de villa y yate de Tripo P2. Acredita a jared con https://x.com/jaredliu_bravo y conserva un enlace independiente «Inspired by Vib3Coded» a la obra original. No presentes el vídeo del autor de la referencia como una grabación de este remix.
-
-2. Estilo visual y comparación
-Usa el vídeo de referencia para establecer el bloque cuadrado, la cámara elevada en diagonal, la laguna en forma de L, la meseta plantada del fondo, la casa moderna blanca, las palmeras frondosas, las caras seccionadas en capas y el barco que se mueve suavemente. Recrea estas relaciones en lugar de crear una isla genérica. El remix final utiliza Three.js/WebGL2, no la implementación nativa original con WebGPU, para poder cargar modelos GLB reales mediante el flujo estándar del navegador.
-Usa un fondo de papel cálido alrededor de #edeae3, tipografía en carbón oliva oscuro, separadores de grosor mínimo y acentos verde bosque discretos. Coloca en la esquina superior izquierda un encabezado grande, con serifas al estilo Georgia, que diga «Jelly / Villa», con una segunda línea en cursiva. Mantén el diorama central como elemento dominante, con espacio alrededor de sus bordes, un pequeño panel de controles a la derecha e instrucciones discretas en la parte inferior. La interfaz está en inglés. La cámara principal mira desde x positivo y z positivo, con un campo de visión en perspectiva de 34 grados. Usa luz solar cálida y suave, luz de relleno fría, iluminación ambiental de estudio, sombras proyectadas realistas, objetos asentados y mapeado de tonos fílmico. Mantén diferenciadas las superficies de vidrio, yeso pintado, teca, arena, gelcoat, metal y hojas. Evita la vegetación deslavada y el agua opaca y plana.
-Coloca un control destacado «Before / Compare / After» sobre el modelo. «Before» utiliza una villa procedural totalmente decorada y un yate procedural. «After» sustituye únicamente esas dos familias de objetos por los modelos reales de Tripo. «Compare» renderiza ambos en una pantalla dividida y arrastrable, usando exactamente la misma cámara, el mismo tiempo de animación, terreno, palmeras, agua, iluminación y estado de los juguetes. Etiqueta ambos lados de forma honesta: «Before · Code-built» y «After · Tripo 3D». Mover el separador no debe reiniciar la escena. Usa «After» por defecto cuando se carguen los modelos; conserva un fallback visible y un estado de carga/error honesto si un recurso no está disponible.
-
-3. Mundo y entorno
-El bloque mide 5.2 por 5.2 unidades de escena. La parte superior es un campo de alturas continuo: suelo de la laguna cerca de 0.35, nivel de agua predeterminado de 1.04 y meseta plantada cerca de 1.50. Mantén la isla en la zona posterior; la laguna conectada sigue los dos bordes orientados hacia el frente. Da forma a orillas arenosas suavemente irregulares y a una ribera lisa, con escaleras que bajen del césped a la playa. Las caras seccionadas cuadradas dejan ver estratos finos de chocolate, caramelo, vainilla y menta, con diminutas inclusiones de guijarros. Las caras verticales transparentes del agua se sitúan sobre las capas, con un delicado borde de menisco. La superficie del agua y sus caras seccionadas responden a la misma paleta.
-Coloca la villa detrás de una terraza de piedra clara, con lámparas de jardín, arbustos florales bajos, césped con rayas sutiles, rocas dispersas y hierbas de playa. Distribuye exactamente diez palmeras de coco que puedan doblarse individualmente alrededor de la villa, conservando arquitectura visible entre sus copas. Cada una debe tener un tronco curvado y anillado, cocos y una copa completa de frondas pinnadas arqueadas, no unas pocas hojas triangulares planas. Añade una sombrilla crema festoneada, dos tumbonas, un kayak rojo terracota y su remo cerca de la orilla. Su escala debe seguir siendo secundaria respecto a la casa.
-Usa una ruta continua por la laguna para el yate: un carril exterior, una curva redondeada, el regreso por un carril interior y giros en U suaves. Mantén el casco alejado de la orilla y de las paredes cuadradas. El terreno y el agua deben seguir siendo procedurales para poder deformarse y reaccionar; no sustituyas toda la isla por una única malla estática generada.
-
-4. Inventario de recursos y ranuras estables
-- villa: una residencia moderna blanca de complejo tropical, con cubiertas planas escalonadas, fachada acristalada oscura, marcos finos, balcones, base de piedra y una terraza protegida amueblada. Ocupa la terraza posterior y es el recurso de sustitución principal. Conserva el diseño importado real y todos los mapas de materiales. Ajusta y asienta el modelo en la ranura de villa indicada, comprobando su fachada frontal respecto a la cámara y las escaleras. El modelo de Tripo entregado tiene tres niveles de fachada; no afirmes que es un duplicado exacto de la casa de referencia.
-- yate: un crucero de día compacto, blanco y azul marino, con casco puntiagudo, asientos de bañera color crema, cubierta de teca, parabrisas, techo rígido fino, barandilla de proa y dos motores fueraborda. Se carga de forma independiente y se desplaza por la laguna. Normaliza la longitud, verifica la dirección de la proa, alinea la línea de flotación y conserva el detalle de las texturas. «Before» y «After» comparten la misma transformación de movimiento y el mismo muestreo de flotación.
-- palmeras: diez palmeras creadas mediante código, con resortes de flexión seleccionables individualmente y familias compartidas de geometría/materiales. Reutiliza las partes estáticas combinadas para mejorar la eficiencia del renderizado.
-- elementos de playa: sombrilla, tumbonas, kayak, remo, rocas, hierba, lámparas, pavimento y arbustos procedurales. Su geometría y detalle de materiales deben permanecer idénticos en ambos modos de comparación.
-- juguetes: familias reutilizables de pelotas de playa a rayas, patos de goma amarillos y estrellas de mar coral. Empieza con dos pelotas en la orilla, dos patos flotando y dos estrellas de mar en el fondo de la laguna.
-- agua, terreno, espuma, estratos, iluminación e interfaz: deben seguir generándose mediante código. Trata los proxies de colisión e interacción de forma independiente del detalle visible del modelo generado.
-La villa y el yate son recursos reales de texto a modelo creados con Tripo P2, cargados desde archivos GLB del mismo origen. Conserva sus prompts reales de generación y su procedencia con el proyecto, separados de esta especificación de reproducción. No sustituyas las mallas detalladas por imágenes o vallas publicitarias, y no afirmes que el paisaje procedural fue generado por Tripo.
-
-5. Interacción y respuesta
-Arrastra sobre el agua para crear hundimientos y ondas en movimiento; suelta para que se dispersen. Implementa un campo de ondas acotado de diferencias finitas, amortiguado en la orilla, con rigidez y amortiguación dependientes de los parámetros. Añade pequeñas ondas animadas en la superficie, un tinte de profundidad de aspecto refractivo, reflejos especulares suaves, color dependiente de la profundidad y pequeñas salpicaduras de estela; no derives nunca las normales del agua de derivadas de pantalla por triángulo ni superpongas patrones de líneas repetidos. Describe esto como una simulación artística de agua en tiempo real, no como una afirmación de precisión de fluidos.
-Tira de la isla o de su cara seccionada para deformar por cizallamiento y aplastar toda la escena. Ancla la base y utiliza un campo elástico no lineal compartido para el terreno, el agua, las caras seccionadas, la arquitectura, la vegetación y las sombras. Al soltar, produce un sobreimpulso amortiguado. Un botón visible «Give the island a wobble» ofrece el mismo efecto. Mantén la geometría lateral del agua por encima del suelo local del terreno para que no parpadeen las caras coplanares superpuestas. El muestreo del agua y las coordenadas del puntero deben usar la misma cuadrícula sin espejo, con alturas y normales interpoladas suavemente. Arrastra una palmera para doblarla y suéltala para que recupere su posición con un resorte y una brisa sutil en reposo.
-El yate avanza automáticamente por su ruta cerrada a aproximadamente 0.38–0.48 unidades de escena por segundo. Muestrea la superficie de las ondas para controlar el cabeceo vertical y longitudinal, añade un balanceo moderado y genera impulsos de agua, además de espuma que se desvanece detrás de la popa. Permite que el visitante lo agarre y remolque por el agua navegable; conserva el desplazamiento del punto agarrado y sigue un objetivo inercial amortiguado. Al soltarlo, conserva la posición y velocidad reales y después gira suavemente hacia la ruta. No lo teletransportes nunca a un punto de la trayectoria. Usa un proxy independiente de despeje del casco, deslizamiento por la orilla, velocidad acotada, orientación suave y flotación con resortes en cuatro puntos para que los arrastres lentos, rápidos y en reversa sigan siendo estables. El yate aparta los juguetes flotantes cercanos.
-Los botones de objetos añaden desde arriba una pelota de playa, un pato o una estrella de mar. Las pelotas flotan a gran altura, los patos permanecen erguidos y las estrellas de mar se hunden hasta el fondo. Los juguetes producen una salpicadura y ondas al entrar. Admite arrastrar y soltar juguetes, gravedad, movimiento flotante amortiguado, contacto con el terreno y límites de las paredes. Calcula «Afloat», «Sunk» y «Ashore» a partir del estado real de cada cuerpo. Limita el total de juguetes a 40 retirando el más antiguo para que el uso repetido siga respondiendo con fluidez.
-Proporciona las paletas Turquoise, Curaçao y Raspberry; firmeza de la gelatina de 10–100, con valor predeterminado 50; amortiguación de 5–90, con valor predeterminado 30; marea de -10 a +10 cm, con valor predeterminado cero. Restablecer recupera los juguetes, la física y los valores predeterminados. Pausar congela el mundo simulado y Reanudar continúa. Restablecer vista recupera el encuadre. Orbita arrastrando un espacio vacío o arrastrando con el botón derecho; haz scroll o pellizca para ampliar. En pantallas estrechas, mantén la isla utilizable y agrupa los controles detrás de una barra inferior «Make some waves». Evita el desplazamiento horizontal o de la página.
-El ambiente oceánico se sintetiza localmente y comienza solo después de un gesto del usuario. Incluye un control explícito de sonido apagado/encendido. Proporciona pantalla completa cuando esté permitido y exportación de una postal PNG en escritorio. Mantén un enlace claro «Make this paradise yours» al espacio de creación de Tripo, con parámetros de atribución de jelly-villa, que se abra en una pestaña nueva.
-
-6. Implementación técnica
-Usa un proyecto independiente de Vite + JavaScript + Three.js, con su propio archivo de bloqueo de paquetes y sin necesidad de servidor ni secretos por parte del navegador. Empaqueta JavaScript, estilos, archivos GLB y todos los recursos de ejecución en el mismo origen. Usa GLTFLoader para las ranuras de modelo individuales, OrbitControls para la entrada de cámara y un renderizador basado físicamente con un entorno de estudio y un mapa de sombras. Mantén la interfaz como HTML accesible sobre un canvas a pantalla completa. No dependas de scripts de CDN de terceros, código ejecutable incrustado, solicitudes de texturas externas ni URL de modelos firmadas durante la ejecución.
-Normaliza los límites de los GLB sin mutar los originales privados; conserva mapas, normales y UV. Registra cualquier rotación, escala o compresión aplicada durante la ejecución. Combina el paisaje estático, cada palmera, cada modelo procedural y los juguetes en lotes de materiales adecuados para limitar las llamadas de dibujo; evita pases de transmisión costosos y un drawing buffer conservado permanentemente; limita la densidad de píxeles, la cuadrícula de ondas y las partículas de espuma, y comprueba la velocidad de fotogramas real en lugar de prometer 60 fps universales. Usa requestAnimationFrame con un delta de tiempo acotado, subpasos de simulación fijos, entrada amortiguada y comprobaciones de números finitos. Congela la animación durante Pausar; cambiar el modo de comparación no debe recrear ni volver a simular la escena.
-Expón una pequeña interfaz de depuración para el estado actual, la disponibilidad de los recursos, la proyección de la cámara, la energía del agua, los juguetes, la posición del barco, la pausa, la paleta y el modo de comparación. Sirve para la validación, no sustituye las pruebas reales con puntero y pantalla táctil. Mantén privados los archivos originales de recursos y su procedencia para descargas controladas del catálogo; incluye en la compilación estática solo las copias necesarias para la ejecución.
-
-7. Criterios de finalización
-Entrega un proyecto fuente editable con comandos de instalación, compilación e inicio, una compilación estática de producción y una demo pública funcional. Verifica la composición inspirada en la referencia, las palmeras frondosas, los estratos seccionados claramente visibles, la villa correctamente asentada y el yate correctamente alineado desde la cámara real. Prueba «Before», «After» y un separador de comparación desplazado, con el mismo estado compartido de la escena. Confirma que ambos GLB cargan con su geometría real y sus texturas incrustadas.
-Prueba remover, inclinar la isla, arrastrar palmeras, remolcar el barco y reanudar su navegación, soltar y arrastrar juguetes, el recuento, todas las paletas y controles deslizantes, Restablecer, Pausar/Reanudar, orbitar/ampliar, la hoja de controles móvil, el sonido opcional, la pantalla completa, la postal y el enlace de creación. Realiza una comprobación del barco durante varias vueltas, arrastres continuos lentos, rápidos y en reversa, tirones desde la orilla y los límites, continuidad al soltar, deformación mantenida de la isla, sobreimpulso, ajustes extremos de ondas y lanzamientos repetidos de juguetes. Inspecciona de cerca el agua, los cuatro lados y las vistas posteriores en busca de reflejos triangulares, z-fighting, agujeros, inestabilidad o crecimiento sin límites. Prueba la entrada real de puntero/pantalla táctil, además de las pruebas de regresión de física. Revisa capturas de escritorio y de pantalla estrecha, así como errores de consola/red. Valida las mismas interacciones después del despliegue y dentro del iframe público de la página de prompts. Informa con honestidad de los resultados medidos y las limitaciones del dispositivo.
-Publica un prompt nuevo de jelly-villa acreditado a jared, con el autor original en «Remix from», enlaza la página web publicada, usa capturas actuales del remix y cualquier grabación actual, y conserva el vídeo de referencia únicamente como evidencia de origen. Completa los títulos, descripciones, metadatos Meta y metadatos de recursos localizados en el CMS. La mejora visible de Tripo debe ser la villa y el yate detallados, manteniendo constante el mundo circundante.
-
-```
-
-[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/jelly-villa) · [Demo en línea](https://jelly-villa.tripo.page/) · [Volver a los ejemplos](#all-prompts)
-
----
-
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/es/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver los 419 ejemplos en el sitio oficial →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/es/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver los 424 ejemplos en el sitio oficial →</a></strong></p>
 <p><sub>Para que el README de GitHub se renderice con fluidez, aquí solo se muestran los 100 ejemplos más recientes.</sub></p>
 <br>
 </td></tr>

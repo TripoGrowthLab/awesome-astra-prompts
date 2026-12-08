@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "model": "gpt-6-astra",
   "count": 100,
-  "totalCount": 419,
+  "totalCount": 424,
   "sourceCodeCount": 17,
   "limit": 100,
   "locales": [
@@ -27,10 +27,6 @@
     "2126381294569292123",
     "2127463406248534267",
     "2129242428494225561",
-    "2107824019999535226",
-    "2107872378218779067",
-    "2107977531726934288",
-    "2108096737537929361",
     "2108203260058259830",
     "2108336208891801999",
     "2108438685184401904",
@@ -119,9 +115,13 @@
     "2128439718513914203",
     "2128466784365735960",
     "2128891769538695247",
+    "2129245141965865316",
+    "2129311247438876872",
+    "2129317599418761438",
+    "2129533323160727759",
+    "2129594724462022978",
     "red-light-green-light",
-    "golden-miner",
-    "jelly-villa"
+    "golden-miner"
   ],
   "featuredPromptIds": [
     "golden-miner",
@@ -135,10 +135,6 @@
     "2126381294569292123",
     "2127463406248534267",
     "2129242428494225561",
-    "2107824019999535226",
-    "2107872378218779067",
-    "2107977531726934288",
-    "2108096737537929361",
     "2108203260058259830",
     "2108336208891801999",
     "2108438685184401904",
@@ -227,9 +223,13 @@
     "2128439718513914203",
     "2128466784365735960",
     "2128891769538695247",
+    "2129245141965865316",
+    "2129311247438876872",
+    "2129317599418761438",
+    "2129533323160727759",
+    "2129594724462022978",
     "red-light-green-light",
     "golden-miner",
-    "jelly-villa",
     "crazy-tanks-3d-island-artillery",
     "battle-city-3d",
     "titanic-the-last-light"
@@ -237,78 +237,78 @@
   "files": [
     {
       "path": "assets/manifest.json",
-      "sha256": "7b93517ede7ea3ca3fcffe0f92d1ae0c7b378344cdc12e05d8009ac326e1505d",
-      "bytes": 58646
+      "sha256": "c6857fad997b363a877eaac58d64e2cd17e0d2c8c3233504b9c8dd26888057e6",
+      "bytes": 57055
     },
     {
       "path": "docs/catalog.de.md",
-      "sha256": "b1f98b3d2e55e5e474e76243607754c4e473dc4563aff9582d1d7003c6a2aa47",
-      "bytes": 370480
+      "sha256": "056874a60e830d4cd80bddbc028e81cfe49700b8cb889baddc266fb4549a618f",
+      "bytes": 358128
     },
     {
       "path": "docs/catalog.en.md",
-      "sha256": "f3629f3fe7c3b463a7218e2889116a0a35854e22a820c2568b868b71a93e461f",
-      "bytes": 311908
+      "sha256": "ca5deda346c93c45e604e975e068a36eb8967063e56c5f3dd7e30f6939d20ad2",
+      "bytes": 301999
     },
     {
       "path": "docs/catalog.es.md",
-      "sha256": "fc4aeae6cc12d0a7a13c3f0c2f90a035f3f740e2818662ecb8b26826ad3eaab8",
-      "bytes": 374877
+      "sha256": "714c9aa1ea564d27b222636d77454815d9c4e73fb0cd3464887007dcd8ebcd52",
+      "bytes": 362397
     },
     {
       "path": "docs/catalog.fr.md",
-      "sha256": "c2d7e39577f1bfa03021890d79d46e72d54a07a827ac4622ded6748729a29745",
-      "bytes": 393320
+      "sha256": "3fe4a84fe012faab4f3ff1972c3a95451b59fcc64c71fbef5633042b463b5367",
+      "bytes": 380433
     },
     {
       "path": "docs/catalog.it.md",
-      "sha256": "f3dbd157ab30fdd65efcc0c93b0889a11af92822368b12be57e60aaf6b1fdcb2",
-      "bytes": 366915
+      "sha256": "115c527b275e50fd060317247acc29ae75c00ea18e1d7731b353cbcaf5559cb7",
+      "bytes": 354427
     },
     {
       "path": "docs/catalog.ja.md",
-      "sha256": "4efc6ad0de4699088b3b3ca941ba7900cac0b011d508aeb4639f8407488807f1",
-      "bytes": 425042
+      "sha256": "fdd818bd261db700d429f2bef6cc1fa50172a7328dde797b0efaad9c9d9cde83",
+      "bytes": 409580
     },
     {
       "path": "docs/catalog.ko.md",
-      "sha256": "6e239dd672ba5d5b7415ff172997fb1ac88953235659be892272fc0bf6a88d50",
-      "bytes": 394207
+      "sha256": "b793fda6580343f699584c7a316266aec4fb7b0c480dc1db5b841b5bf55fbeaf",
+      "bytes": 380476
     },
     {
       "path": "docs/catalog.pt.md",
-      "sha256": "33f04b0e9fafedf4ab02afd573d66e539a6c849aff65a2999b6e0f5de487be79",
-      "bytes": 363144
+      "sha256": "f484c957a0e40a47dc02ec10fd4b13d244d683c5f994704a3ea4410018e35a5a",
+      "bytes": 351416
     },
     {
       "path": "docs/catalog.ru.md",
-      "sha256": "83c377cbaf4a76b2f56e464da75e7a8ce88bc32592ae51cad90eb6d664093870",
-      "bytes": 590233
+      "sha256": "9fd3ee901bdf1ae84eb7616feff307a71493d9da2b2477c3a65034bd19661ae1",
+      "bytes": 569592
     },
     {
       "path": "docs/catalog.tr.md",
-      "sha256": "5ef1cad760eff5f1b73aa036efbf15f0d58d3db61e20ed9f58db4ba72999f44b",
-      "bytes": 371477
+      "sha256": "0438385af4b904be87f279092648740ff9f851a0766b326ee9289f3a6cd68a0e",
+      "bytes": 358616
     },
     {
       "path": "docs/catalog.uk.md",
-      "sha256": "28fdcdaa16f4722f46bc3e0da47c490ddd001473d293e0c02a61cc4f0aba1686",
-      "bytes": 571971
+      "sha256": "2d60c02b75ec94655ba32d650580be051b29f31159d2c61d7f5dfafb6ee99f58",
+      "bytes": 552148
     },
     {
       "path": "docs/catalog.vi.md",
-      "sha256": "20c465432c345d331f7484116534170ad788df931d3a3d0d3a3a21679a8bf7d7",
-      "bytes": 410931
+      "sha256": "23cd26c2029cf864e31ffb977d08ef4698b1523c4964ee2f3a0b8209d36ade8c",
+      "bytes": 397802
     },
     {
       "path": "docs/catalog.zh-Hant.md",
-      "sha256": "58422da4462d588a5f30ae0093b06a04467f86e373438c974bbbe3d4268df8a6",
-      "bytes": 312307
+      "sha256": "2bf3735607b3f69f0545bb1666baabc09a4401759617a260c9009bfc4be915c4",
+      "bytes": 301292
     },
     {
       "path": "docs/catalog.zh.md",
-      "sha256": "539da41ba1fc07c46e745c81b7e78dd14120039aebc5668736774d9b6a910d7d",
-      "bytes": 312232
+      "sha256": "b2270587ccaa37b3673f3de9a25318258e887d0aa0c7f9468e4d2a5112057f95",
+      "bytes": 300843
     },
     {
       "path": "docs/with-code.md",
@@ -317,13 +317,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "66932416f370bcca4a986dd69063932a0048553faa38d26ede8eb5b8cef3c8ce",
-      "bytes": 311479
+      "sha256": "13dd2073619f650fc0716c270335f04173b35d9a1e249fbd260dfc9df98ff631",
+      "bytes": 301582
     },
     {
       "path": "README.zh-CN.md",
-      "sha256": "cd4c906dae8d2bd2c80cd902839c4930e1b7e1ee4ec79fb245531ab9c987e671",
-      "bytes": 311803
+      "sha256": "42e5b51dc839f673feb70a3dc6798fbd1d3c93ee9aa1c0c47960d8d7bcf91c4b",
+      "bytes": 300426
     }
   ]
 }

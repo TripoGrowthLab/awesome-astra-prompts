@@ -28,7 +28,7 @@
 **Bir sonraki oyununuz, sahneniz veya etkileşimli dünyanız için bir başlangıç noktası.**
 
 
-**419 · En yeni Astra istemleri**
+**424 · En yeni Astra istemleri**
 
 ## Öne çıkan projeler
 
@@ -55,10 +55,6 @@
 - [Blender’da DeLorean Zaman Makinesi 3B Modeli](#2126381294569292123) · GitHub
 - [Sonsuz Retro-Fütürist GT Bulvarı](#2127463406248534267) · GitHub
 - [İki omuz askılı pamuklu bez çanta](#2129242428494225561) · GitHub
-- [Görünmez Kentler için Three.js görselleştirmesi](#2107824019999535226)
-- [Lealand Tea için Kaydırma Kontrollü 3B Web Sitesi](#2107872378218779067)
-- [Atoll Jelly etkileşimli WebGPU lagün dioraması](#2107977531726934288)
-- [Sürükleyerek Ezme Fiziğiyle Etkileşimli Three.js Jöle Laboratuvarı](#2108096737537929361)
 - [Bisiklete binen pelikanın 3B voksel dünyası](#2108203260058259830)
 - [Pirate Jelly etkileşimli WebGPU diyoraması](#2108336208891801999)
 - [Sinematik 3B ORBIT akıllı saat ürün tanıtımı](#2108438685184401904)
@@ -147,9 +143,13 @@
 - [KITEWAKE: Hareketli Uçurtmalar Arasında 3B Tarayıcı Koşucusu](#2128439718513914203)
 - [Yağmurlu Bir Gecede Osaka Dotonbori’yi Gerçekçi Biçimde Oluşturan Blender 3B Sahnesi](#2128466784365735960)
 - [Tek dosyalı HTML'de gerçekçi 3B Schwarzschild kara deliği ve akresyon diski etkileşimli simülasyonu](#2128891769538695247)
+- [Fırtınalı Kuzey Atlantik’te Dev Dalgalar: Birinci Şahıs Gemi Kazası Animasyonu](#2129245141965865316)
+- [Şişede Voksel Gemi — Three.js Etkileşimli Sahne](#2129311247438876872)
+- [Three.js’te Otonom 3B Mars Kolonisi Diorama Simülasyonu](#2129317599418761438)
+- [Gümüş mavisi gezegen halkaları ve elektrik arklarıyla Blender uzay kısa filmi](#2129533323160727759)
+- [Yağmurlu Gecede Dağ Treni Çatısında Mecha Yarışı: 3B Oyun](#2129594724462022978)
 - [Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu](#red-light-green-light)
 - [Golden Miner: 24 Seviyeli 3B Madencilik Oyunu](#golden-miner)
-- [Jöle Villa](#jelly-villa)
 
 </details>
 
@@ -266,104 +266,6 @@ iki omuz askılı pamuklu bez çanta
 ```
 
 [Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/cotton-tote-bag-shoulder-straps) · [Orijinal gönderi](https://github.com/NVlabs/USDCraft) · [Kaynak kodu](https://github.com/NVlabs/USDCraft) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2107824019999535226"></a>
-
-### Görünmez Kentler için Three.js görselleştirmesi
-
-[quesma.com](https://quesma.com/) · 2026-10-07
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/invisible-cities-threejs-interactive-visualization"><img src="../assets/previews/5a1055902ebf648653a42e7ab254c5326c505a2bca9f96c7ed5ab8ed440ff0ab.jpg" width="840" loading="lazy" alt="Görünmez Kentler için Three.js görselleştirmesi"></a>
-
-Piotr Migdał’ın bağlantı verdiği makalede, Italo Calvino’nun Görünmez Kentler eseri için etkileşimli bir Three.js görselleştirmesi oluşturmak üzere Codex’te GPT-6 Astra’ya bu istemi verdiği belirtiliyor.
-
-**İstem**
-
-```text
-Italo Calvino’nun Görünmez Kentler kitabındaki tüm kentlerin three.js (pnpm) görselleştirmesini oluştur. Soru sorma; bu tek seferlik bir görev. 6 saatlik çalışma süren var; bunu eser bir başyapıt olana kadar kullan.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/invisible-cities-threejs-interactive-visualization) · [Orijinal gönderi](https://quesma.com/blog/invisible-cities-one-shot/) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2107872378218779067"></a>
-
-### Lealand Tea için Kaydırma Kontrollü 3B Web Sitesi
-
-[Baretto (tiny.host)⚡](https://x.com/_baretto) · 2026-10-07
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/lealand-tea-scroll-driven-3d-website"><img src="../assets/previews/0bccb8d77caf05401201d19d77479d5909d848bbc774e48d82b9fd3b4a72253e.jpg" width="840" loading="lazy" alt="Lealand Tea için Kaydırma Kontrollü 3B Web Sitesi"></a>
-
-Yüzen bir çay fincanı, çay doldurma animasyonu, kameranın kehribar renkli çayın içine dalması, matcha, yasemin ve hojicha için etkileşimli bir menü ve sürükleyici bir kafe iç mekânı içeren, premium bir kaydırma kontrollü etkileşimli 3B çay web sitesi için prompt.
-
-**İstem**
-
-```text
-Lealand Tea için premium, kaydırma kontrollü bir 3B web sitesi oluşturun. Açık krem arka planlar, orman yeşili marka kimliği, sıcak güneş ışığı, zarif tipografi ve minimal metin kullanın.
-
-Merkezde gerçekçi, havada duran bir çay fincanı olsun. Kullanıcı sayfayı kaydırdıkça fincanın kapağı kalksın, içine çay doldurulsun ve kamera pürüzsüz bir hareketle fincanın kenarının üzerinden geçerek fincanın içine dalsın. Girdap oluşturan kehribar renkli çay; gerçekçi yansımalar, dalgalanmalar ve hafif buharla ekranı doldursun. Kaydırmaya devam edildiğinde kamera geri çekilsin ve ardından sürükleyici bir kafe iç mekânıyla birlikte matcha, yasemin ve hojicha seçeneklerini etkileşimli bir 3B menüde ortaya çıkarsın.
-
-Deneyim, birbirinden ayrı statik bölümlerden oluşmak yerine kesintisiz, sinematik bir ürün animasyonu hissi versin. Tasarımı temiz, özenli, duyarlı ve görsel açıdan zengin tutun; akıcı hareketler ve gerçekçi malzemeler kullanın.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/lealand-tea-scroll-driven-3d-website) · [Orijinal gönderi](https://x.com/_baretto/status/2107872380047569238) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2107977531726934288"></a>
-
-### Atoll Jelly etkileşimli WebGPU lagün dioraması
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-07
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/atoll-jelly-interactive-webgpu-lagoon"><img src="../assets/previews/53274a36cc666dc02abce477fc383ef95c5a0a2432d7b18987da6d45ba57d3f4.jpg" width="840" loading="lazy" alt="Atoll Jelly etkileşimli WebGPU lagün dioraması"></a>
-
-Maldivler'de geçen, kendi içinde çalışan etkileşimli bir WebGPU jöle-lagün dioraması için prompt. Bir adacık tatil köyü, su üzerindeki bungalovlar, tam bir uçuş ve iniş döngüsüne sahip deniz uçağı, resif balıkları ve vatozlar, yüzen halkalar, sığ su simülasyonu ve dokunmatik yörünge kontrolleri tanımlar.
-
-**İstem**
-
-```text
-"Atoll Jelly"yi oluştur — tek bir bağımsız HTML dosyası, yerel WebGPU + WGSL, düz JS ile simülasyon, harici istek yok. Etkileşimli jöle dioramalarından oluşan "MATERIAL STUDIES" editoryal serisine ait bir çalışma: Maldivler'de palmiyeli bir adacık, su üzerindeki bungalovlardan oluşan bir iskele, kendi günlük rotasını tamamlayan bir deniz uçağı ve jölenin altında yaşayan resif canlıları içeren, kare biçiminde kesilmiş turkuaz bir jöle lagünü.
-
-SAYFA: sıcak kâğıt (#ece9e3), mürekkep #241f1d, vurgu #12a2a6, italik serif H1 "Atoll / Jelly.", üst başlık "MATERIAL STUDIES", açıklama "Kazıklar üzerindeki altı bungalov, gidip gelen bir deniz uçağı ve aşağıdaki jölenin içinde süzülen kartal vatozları." Durum rozeti "WEBGPU · LIVE". Sağ cam panel: "THE LAGOON" başlığı ve üç koyu düğme: "Seaplane", "Feed the fish", "Float ring"; ince bir gösterge, "Landings · Fed · Afloat" sayacı; "FLAVOUR" renk örnekleri Turquoise / Sapphire / Lime; Firmness, Wave damping, Tide (±10 cm) kaydırıcıları; Reset · Pause · Reset view. Sol altta "HOW TO PLAY": "Lagünü dalgalandır. Balıkları besle. Deniz uçağına el salla." + hareketleri açıklayan tek gri satır. Mobil alt panel, dokunmatik yörünge/sıkıştırma hareketi, WebGPU geri dönüş kartı, kaydırma yok, konsol hatası yok.
-
-SAHNE (5.2² boyutunda blok, deniz seviyesi 1.3): önde, köşeye yakın derin bir "blue hole"a doğru eğimli, yaklaşık 0.3 derinliğinde beyaz kumlu lagün; hafifçe sallanan, pembe/mor/turuncu/sarı/teal renklerde beyin mercanları, dallanan mercanlar ve deniz yelpazeleriyle kaplı sekiz mercan başı (tümsek); arka sol köşede kumlu bir adacık (plaj halkası, alçak ağaçlık tepe, jölemsi çalılar, şezlonglu iki saz şemsiyesi) ve her birinde 16 kemerli teleksi yaprak ile kuru sarkan yapraklar bulunan 8 gür hindistan cevizi palmiyesi; büyük kırma saz çatının altında açık bir lobi pavyonu. İnce kazıklar üzerindeki ahşap bir iskele, adacıktan lagünü çapraz geçecek şekilde uzanır ve alçak lamba direkleri taşır; beş bungalov dönüşümlü olarak iki yana asılır, uçta ise daha büyük bir bungalov bulunur: kazıklar üzerindeki ahşap döşemeler, denize açılan cam kapılı açık renkli ahşap kulübeler, kırma saz çatılar (şeritli saman dokusu), dalma havuzu, iki şezlong ve suya inen çelik merdiven. Küçük saz gölgelikli yüzer bir deniz uçağı pontonu, adacığın güney plajına kazıklar üzerindeki bir yürüyüş yoluyla bağlanır. Blokun kesilmiş yüzeyleri, yarı saydam jöle duvarların altında şekerleme katmanlarını (kum, kabuk şeridi, karamel, çikolata) gösterir.
-
-SU ("Island Jelly" olarak): doğrusal sığ su simülasyonu (168² şaşırtmalı ızgara, 120 Hz, √(g·depth) dalga hızı, düşük yüzey gerilimi, sönümleme), parmakla karıştırma, blok eğildiğinde çalkalanma, yüzen cisimlerin elle hesaplanan yer değiştiren hacimle denize geri itilmesi, sıçrama kraterleri + kabarcıklar, köpük alanı (solup ipliksi izler bırakan beyaz su), katakaustikler, ışık huzmeleri, kırılma, Beer–Lambert aroma soğurması, kıyı danteli.
-
-DENİZ UÇAĞI (çift motorlu deniz uçağı: teal şeritli beyaz gövde, teal uçlu yüksek kanat, payandalar, çift şamandıra, vertex shader'da dönen 3 kanatlı pervaneler): sabit bir günlük döngü — pontonda bekle → şamandıralar üzerinde 180° dön → taksi yaparak açıl → kalkış koşusu (su püskürtüsü) → tırman → yaklaşık 3.1 yükseklikte, yatışlar içeren bir yarış pisti rotasıyla dioramanın çevresinde dolaş → yaklaş → krater, beyaz su ve sarsıntıyla suya teker koy → iniş koşusu → dön → taksi yaparak pontona geri dön. Su üzerindeyken jöle üzerinde hareket eder: dört şamandıra örneği yüksekliği, yunuslamayı ve yatışı belirler; şamandıraları simülasyona hacim (uyan su) ve köpük iterek aktarır. "Seaplane" düğmesi: bekliyorsa hemen ayrılmasını sağlar; aksi hâlde erken inmesi için rotayı hızlandırır. İnişleri sayar.
-
-RESİF CANLILARI: dört renk türünden 42 boid balık (sarı tang, sarı kuyruklu mavi balık, siyah-beyaz bantlı balık, beyaz çizgili turuncu balık); kendi türleriyle sürü oluşturur, gezinir ve suyun içinde tutulur (tabandan uzakta, yüzeyin altında, sığlıklardan uzakta, bloğun içinde); kuyrukları vertex shader'da hareket eder. Üç benekli kartal vatozu, dalga gibi çırpan kanatları ve kamçı kuyruklarıyla tabana yakın süzülür. Sudaki bir parmak, herhangi bir sıçrama veya hızla yanlarından geçen deniz uçağı şamandıraları balıkları dağıtır. "Feed the fish", önce su üzerinde süzülüp sonra dibe çöken 16 peleti dağıtır; balıklar ve vatozlar peletlere yönelip onları yer (Fed olarak sayılır).
-
-YÜZEN HALKALAR: şekerleme çizgili şişme halkalar (beyazlı pembe / turuncu / mavi) — hafif, yüksekten yüzer, dalgaların üzerinde düz durur, jöleden dışarı fırlamamaları için sönümlenir ve deniz uçağı tarafından yana itilir; alınıp fırlatılabilir; döşemelere ve plaja da konabilir.
-
-KALİTE KONTROLÜ: window.__aj kancasını kullan; deniz uçağının tam döngüsünü ve bir inişi, 2.8'den yüksek irtifayı, yüzeyde hareket eden şamandıraları, suya konma köpüğünü + dalgaları, balıkların her zaman suyun içinde olmasını, beslemenin balıkları getirip yedirilmesini, bir parmağın sürüyü dağıtmasını, halkaların düz yüzmesini, karıştırmanın sönümlenen dalgalar oluşturmasını, eğmenin çalkalanıp durulmasını, renk seçeneklerini/kaydırıcıları/duraklatmayı/yörüngeyi/yakınlaştırmayı, stres testini, simülasyonun < 5 ms sürmesini, ağ bağlantısı olmamasını, hata olmamasını, mobil görünümü ve geri dönüşü kontrol et.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/atoll-jelly-interactive-webgpu-lagoon) · [Orijinal gönderi](https://x.com/vib3coded/status/2107977713415864782) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2108096737537929361"></a>
-
-### Sürükleyerek Ezme Fiziğiyle Etkileşimli Three.js Jöle Laboratuvarı
-
-[AIHubmix](https://x.com/AiHubMix) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/interactive-threejs-jelly-lab-physics"><img src="../assets/previews/a32e7ceb1020088902336a8b96eda137725bced2c56b2ec267019f823d95fadf.jpg" width="840" loading="lazy" alt="Sürükleyerek Ezme Fiziğiyle Etkileşimli Three.js Jöle Laboratuvarı"></a>
-
-Bir karşılaştırma gönderisinde, aynı istemin Haiku 5.5, Haiku 4.5 ve GPT‑6 Luna üzerinde çalıştırıldığı belirtiliyor. İstenen sonuç, yerel deformasyon ve sürükleyerek ezme fiziğine sahip etkileşimli bir Three.js jöle laboratuvarı.
-
-**İstem**
-
-```text
-yerel deformasyon ve sürükleyerek ezme fiziğine sahip etkileşimli bir Three.js jöle laboratuvarı oluştur
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/interactive-threejs-jelly-lab-physics) · [Orijinal gönderi](https://x.com/AiHubMix/status/2108096737537929361) · [Örneklere dön](#all-prompts)
 
 ---
 
@@ -3928,6 +3830,166 @@ Gereksinimler:
 
 ---
 
+<a id="2129245141965865316"></a>
+
+### Fırtınalı Kuzey Atlantik’te Dev Dalgalar: Birinci Şahıs Gemi Kazası Animasyonu
+
+[Yobert88ace（Y君）](https://x.com/Yobert88ace) · 2026-12-05
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/stormy-atlantic-shipwreck-animation"><img src="../assets/previews/bb1efb1a9ecae617d6a444ea42f34a4037ceb21d7b3839aef91aa8cef418b511.jpg" width="840" loading="lazy" alt="Fırtınalı Kuzey Atlantik’te Dev Dalgalar: Birinci Şahıs Gemi Kazası Animasyonu"></a>
+
+Yazarın yorumu, Three.js ve özel GLSL Shader kullanarak 20 saniyelik, yazısız birinci şahıs gemi kazası animasyonu oluşturmayı amaçlayan Çince bir prompt sunuyor. Kamera, üç metre uzunluğundaki ahşap teknenin üzerindeki göz hizasında konumlanıyor; fırtınalı Kuzey Atlantik’teki 31 metrelik dev dalgaları, teknenin dalgalarla birlikte hareketini, su üstü ve su altı görüşleri arasındaki geçişi, ayrıca köpük, sıçrayan su damlaları, hacimsel bulutlar, şimşek, sağanak yağmur ve su altı kabarcıkları gibi efektleri gösteriyor. Prompt, gerçeğe yakın sinematografik bir görünümle megalofobi ve talasofobi atmosferini vurguluyor.
+
+**İstem**
+
+```text
+Three.js ve özel GLSL Shader kullanarak son derece klostrofobik birinci şahıs gemi kazası animasyonu oluştur.
+
+ Yalnızca üç metre uzunluğundaki küçük bir ahşap teknede, fırtınalı Kuzey Atlantik’te tek başıma sürükleniyorum.
+
+ Kamera her zaman teknedeki göz hizasında kalsın.
+
+ Bir şimşek aniden tüm deniz yüzeyini aydınlatsın ve önümde 31 metre yüksekliğinde dev bir dalganın üzerime doğru geldiğini göreyim.
+
+ Dalga durmaksızın yaklaşarak gökyüzünün tamamını yavaş yavaş kapatsın. Küçük tekne dalganın dibine doğru çekilsin, ardından neredeyse dikey dalga duvarı boyunca yukarı tırmansın. Kamera yukarı baksın; dev dalganın tepesinde kıvrılan beyaz köpük ve şiddetli rüzgârla dağılan su püskürtüsü görülebilsin.
+
+ Sonunda dev dalga başımızın üzerinde kırılsın ve teknenin tamamı sular altında kalsın. Kamera derin denize batsın; su yüzeyindeki şimşekler suyun içinden belirsiz biçimde görünsün, çok sayıda kabarcık ve ahşap tekne parçası yukarı doğru süzülsün.
+
+ Odaklanılacak unsurlar:
+
+ Gerçekçi, çok ölçekli dalgalar; kırılan dalgalar, köpük ve sıçrayan su damlaları.
+ Dinamik hacimsel bulutlar, şimşek aydınlatması, sağanak yağmur ve deniz yüzeyi yansımaları.
+ Tekne gövdesi, gerçek dalga yüzeyine göre baş-kıç vurma, yalpa ve düşey hareket yapsın.
+ Su üstü ve su altı görüşleri arasında doğal bir geçiş olsun.
+ Kamera atalet, rüzgâr, dalgalar ve su damlalarından etkilensin.
+
+ Gerçeğe yakın sinematografik bir görsel dil hedefle; izleyicide güçlü bir megalofobi ve talasofobi hissi uyandır.
+
+ Süre 20 saniye olsun; baştan sona kesintisiz tek plan kullanılsın ve hiçbir yazı görünmesin.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/stormy-atlantic-shipwreck-animation) · [Orijinal gönderi](https://x.com/Yobert88ace/status/2129245266482249818) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2129311247438876872"></a>
+
+### Şişede Voksel Gemi — Three.js Etkileşimli Sahne
+
+[Zyphor](https://x.com/Zyphorrl) · 2026-12-05
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/voxel-ship-bottle-threejs-scene"><img src="../assets/previews/2f5736877622f98a1e2b469f33596d0a74fa274df5857b3140f7e2f045faaea6.jpg" width="840" loading="lazy" alt="Şişede Voksel Gemi — Three.js Etkileşimli Sahne"></a>
+
+Ahşap bir masa üzerinde duran cam şişenin içinde bir voksel okyanusu gösteren, tek dosyalı etkileşimli bir Three.js sahnesi oluşturun. Sahnede adalar, dönen bir deniz feneri, yelken açan bir korsan kalyonu, hareketli dalgalar, denizanaları, hava durumu durumları, gece-gündüz aydınlatması, kamera modları, mumlar ve duraklatma kontrolü bulunur.
+
+**İstem**
+
+```text
+Three.js ile tek bir HTML dosyası oluşturun: ahşap bir masanın üzerinde duran, şişe içinde bir voksel gemi.
+
+Sahne: Küçük bir ahşap standın üzerinde yan yatırılmış büyük bir cam şişe; boyunda mantar tıpa, gerçekçi cam görünümü (transmission, kalınlık, yumuşak yansımalar). Şişenin içinde hareketli dalgalara sahip eksiksiz bir voksel okyanusu. Kırmızı-beyaz bir deniz fenerinin bulunduğu küçük, kayalık bir ada; fenerin ışığı gece döner. Rüzgâr değirmeni ve küçük evlerin bulunduğu ikinci, yeşil bir ada. Yelkenleri olan bir korsan kalyonu, adaların ve kayaların çevresinde dalgaların üzerinde yavaşça döngü çizerek ilerler. Suyun altında parlayan denizanaları, voksel bulutlar ve yukarıda süzülen bir sıcak hava balonu. Şişenin dışındaki masanın üzerinde: titreşen sıcak ışık yayan iki mum ve rulo hâlinde bir kâğıt tomar.
+
+Kontroller:
+1. Günün saati kaydırıcısı. Gündüz güneş ve mavi su; gece yıldızlar, koyu mavi su, parlayan pencereler ve denizanaları bulunur.
+2. Hava durumu düğmeleri: Sakin, Esinti, Fırtına. Fırtına dalgaları büyütür, geminin daha sert yana yatmasına neden olur ve şişenin içine yağmur ekler.
+3. Kamera düğmeleri: Serbest (yörüngede döndürmek için sürükleyin, yakınlaştırmak için kaydırın) ve Takip (kamera gemiyi takip eder). Ayrıca bir Duraklat düğmesi.
+
+Sol üstte küçük serif başlık: "Şişedeki Yolculuk". Yumuşak gölgeler, sıcak aydınlatma ve akıcı 60 fps.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/voxel-ship-bottle-threejs-scene) · [Orijinal gönderi](https://x.com/Zyphorrl/status/2129311314317087033) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2129317599418761438"></a>
+
+### Three.js’te Otonom 3B Mars Kolonisi Diorama Simülasyonu
+
+[fayz333](https://x.com/fayzonnn) · 2026-12-05
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/mars-colony-diorama-simulation"><img src="../assets/previews/b86ff782a59df38e155efb19a8a3f46b709e7ef9823c56f3c13f5d497621d7f3.jpg" width="840" loading="lazy" alt="Three.js’te Otonom 3B Mars Kolonisi Diorama Simülasyonu"></a>
+
+Doğrulanmış yazar yorumu, tamamen HTML5 Canvas ve Three.js WebGL ile oluşturulan otonom bir 3B Mars kolonisi dioraması için eksiksiz bir istem sunuyor. İstem; prosedürel kubbeleri, seraları, güneş paneli dizilerini, türbinleri, fırlatma rampalarını, gezgin araçları, telemetriyi, yörünge aydınlatmasını, toz fırtınalarını, roket egzozunu ve harici varlıklar olmadan kesintisiz, birden fazla Sol süren bir simülasyonu tanımlıyor.
+
+**İstem**
+
+```text
+Tamamen kodla (HTML5 Canvas / Three.js WebGL) otonom bir 3B Mars kolonisi dioraması simülasyonu oluşturuyorsun. Sonuç, bölünmüş ekranlı bir kıyaslama kaydında kullanılacak; bu nedenle mimari ayrıntılar, atmosferik efektler ve koloninin canlı etkinliği büyük önem taşıyor.
+
+Görev
+Koyu bir arka plan üzerinde süzülen izometrik bir 3B Mars üssü dioraması oluştur. Jeodezik yaşam kubbaları, tarım seraları, güneş paneli dizileri, rüzgâr türbinleri, portal vinç kuleli roket fırlatma rampaları, otonom gezgin araçlar ve canlı bir telemetri HUD’ı oluştur.
+
+Kesin kurallar
+
+Her şeyi kodla, sıfırdan ve prosedürel olarak oluştur. İndirilen 3B modeller, dokular, HDRI’lar veya herhangi bir harici varlık kullanma.
+Tek ve kendi kendine yeten bir çalışma alanı kullan. Çalışma zamanında internet çağrısı yapma.
+Yalnızca otonom simülasyon: Gezgin araçlar kubbeler arasındaki yollarda devriye gezmeli, ikmal roketleri belirli aralıklarla itici egzozuyla iniş yapıp fırlatılmalı ve koloni ölçümleri dinamik olarak güncellenmeli.
+Sol değerini, kolonist sayısını, etkin kubbeleri ve oksijen yüzdesini gösteren temiz bir sol üst telemetri HUD’ı ekle.
+
+Görseller ve atmosfer
+
+Belirgin silüetlere, ışıklı pencerelere, yol ağlarına ve dış arazide kayalara sahip prosedürel, çok parçalı yapılar
+Yumuşak gölgeli dinamik yörünge aydınlatması, dönen rüzgâr türbinleri ve animasyonlu gezgin araç tekerleği/yol hareketi
+Roket fırlatmaları sırasında hacimsel duman sütunları ve üs boyunca ilerleyerek görüşü geçici olarak azaltan, belirli aralıklarla gerçekleşen Mars toz fırtınaları
+Tüm diorama adasını net derinlik ve kontrastla kadraja alan akıcı izometrik kamera
+
+Son çıktı
+
+Kolonist ve oksijen seviyeleri yükselirken görsel ilerlemenin net biçimde izlenebildiği, 60 fps hızında kesintisiz ve birden fazla Sol süren bir döngüyü otomatik olarak çalıştır.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/mars-colony-diorama-simulation) · [Orijinal gönderi](https://x.com/fayzonnn/status/2129317916411638154) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2129533323160727759"></a>
+
+### Gümüş mavisi gezegen halkaları ve elektrik arklarıyla Blender uzay kısa filmi
+
+[沙龙 Cris](https://x.com/CrisSL0617) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/space-ring-parallax-blender-animation"><img src="../assets/previews/684017e8bc4d68a383ca18738c860ae242aa036fb1d066d58e4b3730646f73ad.jpg" width="840" loading="lazy" alt="Gümüş mavisi gezegen halkaları ve elektrik arklarıyla Blender uzay kısa filmi"></a>
+
+Gönderinin yazarı, Blender için hazırlanmış eksiksiz bir istem sunarak saniyede 30 kare hızında, 8,8 saniyelik yatay bir uzay kısa filmi oluşturulmasını istiyor. Sahne; gümüş mavisi gezegen halkaları, buz mavisi bir gaz devi, turuncu-altın renkli bir yıldız ve ön planda karanlık bulutlar içeriyor. Ayrıca gri model önizlemesi, renkli sert kesme, paralaks hareketi, elektrik arkı efektleri, katmanlama ve kamera anahtar kareleri ile düzenlenebilir bir Blender proje dosyası çıktısı talep ediliyor.
+
+**İstem**
+
+```text
+Blender kullanarak saniyede 30 kare hızında, 8,8 saniyelik yatay bir uzay kısa filmi oluştur. Kamerayı gümüş mavisi gezegen halkalarının hemen üzerinden uçur; halka düzlemi sol alttan sağ üste doğru çapraz şekilde yükselsin ve buz dokusunun arasından ince altın yansımalar görünsün. Sol tarafa buz mavisi bir gaz devi, sağ üstte uzağa ise onun üçte biri büyüklüğünde turuncu-altın renkli küçük bir yıldız yerleştir. Sağ alt köşedeki karanlık bulutu kameraya en yakın konuma koy. İlk 85 karede yalnızca gri model görünsün; büyük gezegenin yüzeyinde iki küme ince beyaz elektrik arkı çaksın. 86. karede renkli görüntüye sert bir kesme yap ve benzer bir kamera konumundan yatay hareketi yeniden gerçekleştir. Ön plandaki bulut belirgin biçimde sola doğru süzülürken uzaktaki ikili yıldız sistemi yavaşça sağa doğru kaymalı. Mavi gezegenin sağ alt yarım küresine düzensiz, camgöbeği-beyaz ve açık altın renkli bir elektrik akımı halkası ekle; bu akım zaman zaman dışa doğru çatallanan yıldırımlar oluştursun. Katmanları ve kamera anahtar karelerini koru; düzenlenebilir bir Blender proje dosyası çıktısı al.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/space-ring-parallax-blender-animation) · [Orijinal gönderi](https://x.com/CrisSL0617/status/2129533323160727759) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2129594724462022978"></a>
+
+### Yağmurlu Gecede Dağ Treni Çatısında Mecha Yarışı: 3B Oyun
+
+[Max](https://x.com/Maxq5xs) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/mech-train-rooftop-racing-game"><img src="../assets/previews/96516ab11bf02d3fbff433ecaaf66bac4ad958515ffea0afcdedc927c814fdbe.jpg" width="840" loading="lazy" alt="Yağmurlu Gecede Dağ Treni Çatısında Mecha Yarışı: 3B Oyun"></a>
+
+Yazar, yorumlarda oynanabilir bir Three.js 3B oyunu oluşturmak için eksiksiz bir Çince istem sunuyor: Yağmurla ıslanmış bir dağ geçidinde, paralel ilerleyen yük trenlerinin çatısında iki pilotlu iki ayaklı yürüyüş robotu yarışıyor. İstem; mavi ve bakır renkli mecha tasarımlarını, bacak hareketlerini ve ayak basışını sabitlemeyi, trenler arasında atlamayı, A/D, W, S, Boşluk, E ve F kontrollerini, yok edilebilir panjurları, lazerleri ve ses efektlerini, ayrıca tekrar oynatılabilir 18 saniyelik sinematik bir demoyu tanımlıyor. Nihai çıktı, gömülü kaynaklara sahip bağımsız bir HTML dosyası olmalı ve masaüstü tarayıcısında test edilmelidir.
+
+**İstem**
+
+```text
+Oynanabilir, sinematik bir Three.js sahnesi oluştur: Yağmurla ıslanmış bir dağ vadisinde, paralel ilerleyen yük trenlerinin çatıları üzerinde yarışan, pilotlu iki ayaklı iki yürüyüş robotu göster. Öndeki yürüyüş robotunu boyası dökülmüş mavi zırhla, rakibini ise hava koşullarından yıpranmış bakır kaplamayla kapla. Her yürüyüş robotunu, açıkta duran bir eyer yuvası etrafında; alçak zırhlı bir gövde, eklemleri ters bağlantılı bacaklar, hidrolik pistonlar ve geniş mekanik ayaklardan oluşacak şekilde tasarla. Yandan çekimde iki yürüyüş robotu üst üste bindiğinde bile silüetleri net ve ayırt edilebilir kalsın.
+
+ Hareketlerle hız hissini güçlendir. Temas sırasında, yere basan her ayağı hareket hâlindeki tren çatısına sabitle; ayak parmaklarıyla itiş sağlayarak gövdeyi bir sonraki adıma taşı. İki pilota farklı koşu ritimleri ver. Oyuncu trenler arasında atlarken, kalkıştan önce bacakları sıkıştır; ileri yönlü momentumu boşluğun üzerinden taşı ve ardından iniş darbesini ayak bilekleri, dizler ve eyer yuvası aracılığıyla em. Ayak basışını ve çatıyla temasını görebilmek için kamerayı yeterince sabit tut.
+
+ Oyuncunun A/D tuşlarıyla yön değiştirmesini, W tuşuyla depar atmasını, S tuşuyla çömelmesini, Boşluk tuşuyla zıplama gücü biriktirmesini, E tuşuyla bitişik trene geçmesini ve F tuşuyla lazer darbesi ateşlemesini sağla. Oyuncunun önüne yok edilebilir bir metal panjur yerleştir. Her isabet çarpma noktasında parlasın ve bir paneli gevşeterek engelin üzerinde görülebilir bir geçit açsın. Ölçülü kıvılcımlar ve düşen parçalar kullan; metal ayak sesleri, ray çarpışmaları ve lazer isabetleri için birbirinden ayırt edilebilir ses efektleri ekle.
+
+ Gerçek zamanlı simülasyonla çalışan, tekrar oynatılabilir 18 saniyelik sinematik bir demo ekle. Trenlerin yanında alçak açıyla başla; iki yürüyüş robotu da kadrajda olsun. Mavi yürüyüş robotunun hızlanmasını ve panjuru ateş ederek delmesini takip et. Kalkıştan önce görüntüyü genişleterek izleyicinin trenler arasındaki boşluğu değerlendirmesine olanak tanı; tüm atlayışı ve inişi tek bir çekimde eksiksiz yakala, ardından iki yürüyüş robotu vadide yan yana yarışırken bitir. Kamera hareketlerini yumuşak biçimde birleştir ve ufuk çizgisini sabit tut.
+
+ Gömülü kaynaklara ve sade simge tabanlı kontrollere sahip bağımsız bir HTML dosyası teslim et. Ayrıntılı tren çatısı geometrisi, tutarlı malzemeler, ince ıslaklık yansımaları ve atmosferik derinlik kullan. Kontrolleri, animasyonları, demonun tekrar oynatılmasını ve tarayıcı konsolunu masaüstü tarayıcısında test et.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/mech-train-rooftop-racing-game) · [Orijinal gönderi](https://x.com/Maxq5xs/status/2129594933963313603) · [Örneklere dön](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu
@@ -4073,77 +4135,10 @@ Başlık, normal oynanış, her bölge, harita, geliştirmeler, başarısızlık
 
 ---
 
-<a id="jelly-villa"></a>
-
-### Jöle Villa
-
-[jared](https://x.com/jaredliu_bravo) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/jelly-villa"><img src="../assets/previews/1e141aa60aaedc2e655f2a8240ca9559a6f42b3deec491818aa0d77363cc175f.png" width="840" loading="lazy" alt="Jöle Villa"></a>
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/jelly-villa"><img src="../assets/previews/49b4d5a6e6ea8dc12784b5ef9c36c2c15cf29643fe451526e5d48befe1b7b2f2.png" width="840" loading="lazy" alt="Jöle Villa"></a>
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/jelly-villa"><img src="../assets/previews/7d9dc2c3a075894a82a022de3bd8dab925c534e7b3c53afe341d4df6ab70662e.png" width="840" loading="lazy" alt="Jöle Villa"></a>
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/jelly-villa"><img src="../assets/previews/9037183297fa632c5ed5d653f2350baeac3fe1d448187b5741986c14b9b6a4d2.png" width="840" loading="lazy" alt="Jöle Villa"></a>
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/jelly-villa"><img src="../assets/previews/57a43e896b3aea5a46d993d9d46de50447a8c54905b683f4b44bc1b21f6550eb.png" width="840" loading="lazy" alt="Jöle Villa"></a>
-
-Değerli taş renklerinde bir jöle denizini karıştırın, minyatür bir yatı çekin ve tropik bir villanın çevresindeki palmiyeleri bükün. Aynı canlı adada kodla oluşturulmuş manzara ile gerçek Tripo P2 villa ve yat modelleri arasında geçiş yapın.
-
-**İstem**
-
-```text
-1. Proje amacı
-Kesilmiş, yarı saydam bir jöle bloğu üzerinde etkileşimli minyatür tropik cennet “Jelly Villa”yı oluşturun. Ziyaretçi lagünü karıştırabilmeli, minyatür yatı çekebilmeli, plaj oyuncakları bırakabilmeli, palmiye ağaçlarını bükebilmeli ve adayı eğebilmelidir. Ortam, beklenmedik şekilde canlanmış zarif bir mimari maket hissi vermelidir. Bu çalışma, jared'in Vib3Coded'in Villa Jelly referansından bağımsız remiksidir ve gerçek Tripo P2 villa ile yat varlıklarını kullanır. jared'e https://x.com/jaredliu_bravo ile atıf yapın ve özgün çalışmaya ayrı bir “Vib3Coded'den esinlenilmiştir” bağlantısı ekleyin. Referans sahibinin videosunu bu remiksin kaydı gibi sunmayın.
-
-2. Görsel stil ve karşılaştırma
-Kare bloğu, çapraz yükseltilmiş kamera açısını, L biçimli lagünü, bitkilerle düzenlenmiş arka platosunu, beyaz modern evi, yemyeşil palmiyeleri, katmanlı kesit yüzeylerini ve yavaşça hareket eden tekneyi oluşturmak için referans videoyu kullanın. Genel bir ada yapmak yerine bu ilişkileri yeniden kurun. Son remiks, gerçek GLB varlıklarını standart tarayıcı işlem hattı üzerinden yükleyebilmek için özgün yerel WebGPU uygulaması yerine Three.js/WebGL2 kullanır.
-#edeae3 çevresinde sıcak kâğıt rengi bir arka plan, koyu zeytin-antrasit metin, ince ayraç çizgileri ve ölçülü çam yeşili vurgular kullanın. Sol üstte, ikinci satırı italik olan büyük Georgia tarzı serif “Jelly / Villa.” başlığını yerleştirin. Ortadaki diyorama baskın olsun; kenarlarında nefes alacak boşluk bırakın, sağda küçük bir kontrol paneli, altta ise sade talimatlar bulunsun. Arayüz İngilizce olmalıdır. Ana kamera pozitif x ve pozitif z yönünden bakmalı, perspektif görüş alanı 34 derece olmalıdır. Yumuşak sıcak güneş ışığı, soğuk dolgu ışığı, stüdyo ortam aydınlatması, gerçekçi gölgeler, zemine oturan nesneler ve filmik ton eşleme kullanın. Cam, boyalı sıva, tik ağacı, kum, jel kaplama, metal ve yaprak yüzeylerini birbirinden ayırt edilebilir tutun. Solmuş bitki örtüsünden ve düz, opak sudan kaçının.
-Modelin üstüne belirgin bir Önce / Karşılaştır / Sonra kontrolü yerleştirin. Önce görünümünde tamamen dekore edilmiş prosedürel bir villa ve prosedürel bir yat kullanın. Sonra görünümünde yalnızca bu iki nesne ailesini gerçek Tripo varlıklarıyla değiştirin. Karşılaştır görünümünde, tamamen aynı kamera, animasyon zamanı, arazi, palmiyeler, su, aydınlatma ve oyuncak durumunu kullanarak ikisini sürüklenebilir bir bölünmüş ekranda oluşturun. Her iki tarafı da dürüstçe şu şekilde etiketleyin: “Önce · Kodla oluşturuldu” ve “Sonra · Tripo 3D”. Ayırıcıyı hareket ettirmek sahneyi sıfırlamamalıdır. Modeller yüklendikten sonra varsayılan olarak Sonra görünümünü kullanın; bir varlık kullanılamıyorsa görünür bir yedek ve doğru bir yükleme/hata durumu gösterin.
-
-3. Dünya ve çevre
-Blok, sahne birimleriyle 5,2 × 5,2 ölçüsündedir. Üst yüzey sürekli bir yükseklik alanıdır: lagün tabanı yaklaşık 0,35, varsayılan su seviyesi 1,04 ve bitkili plato yaklaşık 1,50 olmalıdır. Adayı arka bölümde tutun; bağlantılı lagün, öne bakan iki kenarı izlesin. Hafif düzensiz kumlu kıyılar ve yumuşak bir kıyı eğimi oluşturun; çim alandan plaja inen merdivenler ekleyin. Kare kesit yüzeyleri, içinde küçük çakıl parçaları bulunan ince çikolata, karamel, vanilya ve nane katmanlarını açığa çıkarsın. Katmanların üzerinde, narin bir menisküs kenarına sahip saydam dikey su yüzeyleri bulunsun. Su yüzeyi ve kesit yüzeyleri aynı renk paletine tepki versin.
-Villayı açık renkli taş bir terasın arkasına yerleştirin; bahçe lambaları, alçak çiçekli çalılar, hafif çizgili çim, dağınık kayalar ve plaj otları ekleyin. Villa çevresine, taçları arasındaki mimarinin görünürlüğünü koruyacak şekilde, ayrı ayrı bükülebilen tam on adet Hindistan cevizi palmiyesi yerleştirin. Her birinde kıvrımlı halkalı gövde, Hindistan cevizleri ve birkaç düz üçgen yaprak yerine, kemer oluşturan teleksi yapraklardan oluşan dolgun bir taç bulunmalıdır. Krem renkli, dilimli bir güneş şemsiyesi, iki şezlong, pişmiş toprak kırmızısı bir kano ve küreğini kıyının yakınına ekleyin. Bunların ölçeği evin gerisinde kalmalıdır.
-Yat için lagün boyunca kesintisiz bir rota kullanın: dış şerit, yuvarlatılmış köşe, iç şerit boyunca dönüş ve yumuşak U dönüşleri. Gövdeyi kıyıdan ve kare duvarlardan uzak tutun. Arazi ve su, deforme olup tepki verebilmeleri için prosedürel kalmalıdır; tüm adayı tek bir statik oluşturulmuş mesh ile değiştirmeyin.
-
-4. Varlık envanteri ve sabit yuvalar
-- villa: katmanlı düz çatılara, koyu camlı cepheye, ince çerçevelere, balkonlara, taş kaideye ve mobilyalı korunaklı terasa sahip tek bir modern beyaz tropik tatil konutu. Arka terasta yer alır ve birincil değiştirme varlığıdır. Gerçek içe aktarılan tasarımı ve tüm malzeme haritalarını koruyun. Modeli adı verilen villa yuvasına sığdırıp zemine oturtun; ön cephesini kamera ve merdivenlere göre kontrol edin. Teslim edilen Tripo modelinin üç cephe seviyesi vardır; bunun referans evin birebir kopyası olduğunu iddia etmeyin.
-- yat: sivri gövdeli, krem kokpit koltuklu, tik güverteli, ön camlı, ince sert tavanlı, baş korkuluklu ve çift dıştan takma motorlu kompakt beyaz-lacivert bir gezi yatı. Bağımsız olarak yüklenir ve lagün çevresinde hareket eder. Uzunluğunu normalize edin, baş yönünü doğrulayın, su hattını hizalayın ve doku ayrıntılarını koruyun. Önce ve Sonra görünümleri aynı hareket dönüşümünü ve yüzdürme örneklemesini paylaşmalıdır.
-- palmiyeler: ayrı ayrı seçilebilen bükülme yaylarına ve ortak geometri/malzeme ailelerine sahip, kodla oluşturulmuş on palmiye. İşleme verimliliği için birleştirilmiş statik parçaları yeniden kullanın.
-- plaj dekorları: prosedürel şemsiye, şezlonglar, kano, kürek, kayalar, otlar, lambalar, taş döşemeler ve çalılar. Geometrileri ve malzeme ayrıntıları her iki karşılaştırma modunda da aynı kalmalıdır.
-- oyuncaklar: yeniden kullanılabilir çizgili plaj topu, sarı lastik ördek ve mercan denizyıldızı aileleri. Başlangıçta kıyıda iki top, suda iki ördek ve lagün tabanında iki denizyıldızı bulunsun.
-- su, arazi, köpük, katmanlar, aydınlatma ve arayüz: kodla oluşturulmaya devam etmelidir. Çarpışma ve etkileşim proxy'lerini, görünür oluşturulmuş model ayrıntısından bağımsız ele alın.
-Villa ve yat, aynı origin'den GLB dosyaları olarak yüklenen gerçek Tripo P2 metinden modele varlıklarıdır. Gerçek üretim istemlerini ve kaynak bilgilerini bu yeniden üretim spesifikasyonundan ayrı olarak projeyle birlikte saklayın. Ayrıntılı mesh'leri görsellerle veya billboard'larla değiştirmeyin ve prosedürel manzaranın Tripo tarafından oluşturulduğunu iddia etmeyin.
-
-5. Etkileşim ve geri bildirim
-Hareket eden çöküntüler ve dalgacıklar oluşturmak için suyun üzerinde sürükleyin; serbest bıraktığınızda dağılmalarına izin verin. Kıyıda sönümlenen, parametrelere bağlı sertlik ve sönümleme değerlerine sahip, sınırlandırılmış sonlu farklar dalga alanı uygulayın. Küçük animasyonlu yüzey dalgacıkları, kırılma hissi veren derinlik tonu, yumuşak speküler yansımalar, derinliğe bağlı renk ve yumuşak dümen suyu parçacıkları ekleyin; su normallerini üçgen başına ekran türevlerinden türetmeyin ve tekrarlanan çizgi desenlerini üst üste bindirmeyin. Bunları akışkan doğruluğu iddiası olarak değil, sanatsal bir gerçek zamanlı su simülasyonu olarak tanımlayın.
-Tüm sahneyi kesmek ve sıkıştırmak için adayı veya kesit yüzeyini çekin. Tabanı sabitleyin ve arazi, su, kesit yüzeyleri, mimari, bitki örtüsü ve gölgeler için ortak doğrusal olmayan bir elastik alan kullanın. Bırakıldığında sönümlü bir aşım uygulayın. Görünür “Adayı sallayın” düğmesi aynı etkiyi sağlamalıdır. Su kenarı geometrisini yerel arazi tabanının üzerinde tutarak aynı düzlemde çakışan yüzeylerin titreşmesini önleyin. Su örneklemesi ve işaretçi koordinatları, aynalanmamış aynı ızgarayı kullanmalı; yükseklikler ve normaller yumuşak biçimde enterpole edilmelidir. Bir palmiyeyi sürükleyerek bükün, ardından yay mekanizması ve hafif dinlenme esintisiyle eski hâline dönmesini sağlayın.
-Yat, kapalı rotası boyunca saniyede yaklaşık 0,38–0,48 sahne birimi hızla otomatik ilerlemelidir. Yükselme ve baş-kıç yunuslamasını yönlendirmek için dalga yüzeyini örnekleyin, ölçülü bir yana yatma ekleyin ve kıçın arkasında su darbeleri ile giderek kaybolan köpük oluşturun. Ziyaretçinin yatı gezilebilir suda yakalayıp çekmesine izin verin; yakalama ofsetini koruyun ve sönümlü eylemsiz bir hedefi takip edin. Serbest bırakıldığında gerçek konumu ve hızı koruyun, ardından yumuşak biçimde rotaya yönelin. Bir rota noktasına asla ışınlamayın. Yavaş, hızlı ve geri yönlü sürüklemelerin kararlı kalması için bağımsız bir gövde açıklığı proxy'si, kıyıda kayma, sınırlandırılmış hız, yumuşak yön değişimi ve dört noktalı yay yüzdürmesi kullanın. Yakındaki yüzen oyuncakları kenara iter.
-Düğmeler yukarıdan bir plaj topu, ördek veya denizyıldızı bırakır. Toplar yüksekte yüzer, ördekler dik durur ve denizyıldızları deniz tabanına batar. Oyuncaklar suya girdiğinde sıçrama ve dalgacık oluşturur. Oyuncakların sürüklenmesini ve bırakılmasını, yerçekimini, sönümlü yüzme hareketini, arazi temasını ve duvar sınırlarını destekleyin. Yüzen, batan ve kıyıda bulunan oyuncak sayılarını gerçek gövde durumundan hesaplayın. Toplam oyuncak sayısını 40 ile sınırlandırın; tekrarlı kullanımın akıcı kalması için en eskileri kaldırın.
-Turkuaz, Curaçao ve Ahududu paletlerini sağlayın; jöle sertliği 10–100, varsayılan 50; sönümleme 5–90, varsayılan 30; gelgit -10 ile +10 cm arasında, varsayılan sıfır. Sıfırla komutu oyuncakları, fiziği ve varsayılanları geri yüklemelidir. Duraklat, simüle edilen dünyayı dondurur; Devam Et sürdürür. Görünümü sıfırla, kadrajı geri yükler. Boş alanda sürükleyerek veya sağ tuşla sürükleyerek yörünge hareketi yapın; yakınlaştırmak için kaydırın veya iki parmağınızı sıkıştırın. Dar ekranlarda adayı kullanılabilir tutun ve kontrolleri alttaki “Biraz dalga oluştur” çubuğunun arkasında daraltın. Yatay kaydırmadan ve sayfa kaydırmasından kaçının.
-Okyanus ambiyansı yerel olarak sentezlenmeli ve yalnızca kullanıcı etkileşiminden sonra başlamalıdır. Açık bir Sesi kapat/aç anahtarı ekleyin. İzin verilen yerlerde tam ekranı ve masaüstünde PNG kartpostal dışa aktarımını sağlayın. Tripo oluşturma çalışma alanına giden, jöle-villa atıf parametrelerini içeren ve yeni sekmede açılan net bir “Bu cenneti kendinize göre düzenleyin” bağlantısı bulundurun.
-
-6. Teknik uygulama
-Kendi package lock dosyasına sahip, tarayıcı için sunucu veya gizli anahtar gerektirmeyen bağımsız bir Vite + JavaScript + Three.js projesi kullanın. JavaScript'i, stilleri, GLB dosyalarını ve tüm çalışma zamanı kaynaklarını aynı origin üzerinde paketleyin. Tek tek model yuvaları için GLTFLoader, kamera girdisi için OrbitControls, stüdyo ortamı ve gölge haritasına sahip fizik tabanlı bir renderer kullanın. Arayüzü tam ekran canvas'ın üzerinde erişilebilir HTML olarak tutun. Çalışma zamanında üçüncü taraf CDN komut dosyalarına, satır içi çalıştırılabilir koda, harici doku isteklerine veya imzalı model URL'lerine güvenmeyin.
-Özel orijinalleri değiştirmeden GLB sınırlarını normalize edin; haritaları, normalleri ve UV'leri koruyun. Çalışma zamanında uygulanan dönüş, ölçek veya sıkıştırmayı kaydedin. Draw call sayısını sınırlamak için statik manzarayı, her palmiyeyi, prosedürel modeli ve oyuncağı uygun malzeme gruplarıyla birleştirin; maliyetli transmission geçişlerinden ve sürekli korunan drawing buffer'dan kaçının; piksel oranını, dalga ızgarasını ve köpük parçacıklarını sınırlandırın ve evrensel 60 fps vaat etmek yerine gerçek kare hızını kontrol edin. Sınırlandırılmış delta time, sabit simülasyon alt adımları, sönümlü girdi ve sonlu sayı kontrolleriyle requestAnimationFrame kullanın. Duraklatma sırasında animasyonu dondurun; karşılaştırma modunu değiştirmek sahneyi yeniden oluşturmamalı veya yeniden simüle etmemelidir.
-Geçerli durum, varlık hazırlığı, kamera projeksiyonu, su enerjisi, oyuncaklar, tekne konumu, duraklatma, palet ve karşılaştırma modu için küçük bir hata ayıklama arayüzü sunun. Bu arayüz doğrulama içindir; gerçek işaretçi ve dokunmatik testlerin yerine geçmez. Kontrollü katalog indirmeleri için orijinal varlık dosyalarını ve kaynak bilgilerini gizli tutun; statik derlemeye yalnızca çalışma zamanı için gerekli kopyaları dahil edin.
-
-7. Tamamlanma ölçütleri
-Kurulum/derleme/başlatma komutlarını içeren düzenlenebilir kaynak projeyi, üretime hazır statik derlemeyi ve çalışan herkese açık demoyu teslim edin. Referanstan esinlenen kompozisyonu, gür palmiyeleri, belirgin kesit katmanlarını, doğru şekilde zemine oturtulmuş villayı ve gerçek kameradan doğru hizalanmış yatı doğrulayın. Önce, Sonra ve hareket ettirilmiş karşılaştırma ayırıcısını, ortak sahne durumu eşleşecek şekilde test edin. Her iki GLB'nin gerçek geometrileri ve gömülü dokularıyla yüklendiğini doğrulayın.
-Karıştırma, eğme, palmiye sürükleme, tekne çekme ve seyir hâline dönme, bırakılan/sürüklenecek oyuncaklar, sayaç, tüm paletler ve kaydırıcılar, Sıfırla, Duraklat/Devam Et, yörünge/yakınlaştırma, mobil kontrol paneli, isteğe bağlı ses, tam ekran, kartpostal ve oluşturma bağlantısını uygulamalı olarak test edin. Çok turlu tekne kontrolü, sürekli yavaş/hızlı/geri yönlü tekne sürüklemeleri, kıyı ve sınır çekişleri, bırakma sürekliliği, adanın tutulduğu sıradaki deformasyon, aşım, aşırı dalga ayarları ve tekrarlı oyuncak bırakmaları test edin. Yakın su görünümünü, dört kenarın tamamını ve arka görünümleri inceleyerek üçgen yansımaları, z-fighting, delikler, kararsızlık veya sınırsız büyüme olup olmadığını kontrol edin. Fizik regresyon testlerinin yanı sıra gerçek işaretçi/dokunmatik girdiyi de test edin. Masaüstü ve dar ekran ekran görüntülerini, konsol/ağ hatalarını inceleyin. Yayınlandıktan sonra ve herkese açık istem sayfası iframe'i içinde aynı etkileşimleri doğrulayın. Ölçülen sonuçları ve cihaz sınırlamalarını dürüstçe raporlayın.
-jared adına atıf yapılan yeni bir jelly-villa istemi yayımlayın; özgün yazarı “Remiks kaynağı” bölümünde gösterin, yayımlanmış Web Page bağlantısını kullanın, güncel remiks ekran görüntülerini ve mevcutsa güncel kaydı ekleyin; referans videosunu yalnızca kaynak kanıtı olarak koruyun. Yerelleştirilmiş CMS başlıklarını, açıklamalarını, Meta ve varlık meta verilerini tamamlayın. Görünür Tripo iyileştirmesi ayrıntılı villa ve yat olmalıdır; çevredeki dünya sabit tutulmalıdır.
-
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/jelly-villa) · [Canlı demo](https://jelly-villa.tripo.page/) · [Örneklere dön](#all-prompts)
-
----
-
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 419 örneğin tümünü keşfet →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 424 örneğin tümünü keşfet →</a></strong></p>
 <p><sub>GitHub README sayfasının akıcı görüntülenmesi için burada yalnızca en yeni 100 örnek gösterilir.</sub></p>
 <br>
 </td></tr>

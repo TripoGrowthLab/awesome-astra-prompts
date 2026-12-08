@@ -28,7 +28,7 @@
 **Khởi đầu cho trò chơi, cảnh 3D hoặc thế giới tương tác tiếp theo của bạn.**
 
 
-**419 · Prompt Astra mới nhất**
+**424 · Prompt Astra mới nhất**
 
 ## Dự án nổi bật
 
@@ -55,10 +55,6 @@
 - [Mô hình cỗ máy thời gian DeLorean trong Blender](#2126381294569292123) · GitHub
 - [Đại lộ GT viễn tưởng cổ điển bất tận](#2127463406248534267) · GitHub
 - [Túi tote bằng cotton có hai quai đeo vai](#2129242428494225561) · GitHub
-- [Hình ảnh hóa Những thành phố vô hình bằng Three.js](#2107824019999535226)
-- [Website 3D cuộn trang cho Lealand Tea](#2107872378218779067)
-- [Atoll Jelly: mô hình diorama đầm phá WebGPU tương tác](#2107977531726934288)
-- [Phòng thí nghiệm thạch tương tác Three.js với vật lý kéo để bóp méo](#2108096737537929361)
 - [Thế giới voxel 3D với một chú bồ nông đang đạp xe](#2108203260058259830)
 - [Diorama WebGPU tương tác Pirate Jelly](#2108336208891801999)
 - [Màn ra mắt đồng hồ thông minh ORBIT 3D đậm chất điện ảnh](#2108438685184401904)
@@ -147,9 +143,13 @@
 - [KITEWAKE: Trò chơi chạy 3D trên trình duyệt băng qua những cánh diều chuyển động](#2128439718513914203)
 - [Dựng cảnh 3D Blender chân thực về Dotonbori, Osaka trong đêm mưa](#2128466784365735960)
 - [Mô phỏng tương tác 3D chân thực về lỗ đen Schwarzschild và đĩa bồi tụ trong một tệp HTML duy nhất](#2128891769538695247)
+- [Hoạt hình đắm tàu góc nhìn thứ nhất giữa những con sóng khổng lồ ở Bắc Đại Tây Dương trong bão](#2129245141965865316)
+- [Cảnh tương tác Three.js: Tàu voxel trong chai](#2129311247438876872)
+- [Mô phỏng diorama thuộc địa Sao Hỏa 3D tự vận hành bằng Three.js](#2129317599418761438)
+- [Phim ngắn không gian Blender với vành đai hành tinh màu bạc lam và hồ quang điện](#2129533323160727759)
+- [Game 3D đua mech trên nóc tàu giữa đêm mưa vùng núi](#2129594724462022978)
 - [Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D](#red-light-green-light)
 - [Golden Miner: Game khai thác vàng 3D 24 cấp độ](#golden-miner)
-- [Biệt thự Thạch rau câu](#jelly-villa)
 
 </details>
 
@@ -266,104 +266,6 @@ một túi tote bằng cotton có hai quai đeo vai
 ```
 
 [Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/cotton-tote-bag-shoulder-straps) · [Bài đăng gốc](https://github.com/NVlabs/USDCraft) · [Mã nguồn](https://github.com/NVlabs/USDCraft) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2107824019999535226"></a>
-
-### Hình ảnh hóa Những thành phố vô hình bằng Three.js
-
-[quesma.com](https://quesma.com/) · 2026-10-07
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/invisible-cities-threejs-interactive-visualization"><img src="../assets/previews/5a1055902ebf648653a42e7ab254c5326c505a2bca9f96c7ed5ab8ed440ff0ab.jpg" width="840" loading="lazy" alt="Hình ảnh hóa Những thành phố vô hình bằng Three.js"></a>
-
-Bài viết được liên kết của Piotr Migdał cho biết ông đã đưa prompt này cho GPT-6 Astra trong Codex để tạo một hình ảnh hóa Three.js tương tác về Những thành phố vô hình của Italo Calvino.
-
-**Prompt**
-
-```text
-Tạo một hình ảnh hóa bằng three.js (pnpm) cho toàn bộ Những thành phố vô hình của Italo Calvino. Đừng đặt câu hỏi; đây là nhiệm vụ thực hiện một lần. Bạn có 6 giờ làm việc, hãy tận dụng khoảng thời gian đó cho đến khi sản phẩm trở thành một kiệt tác.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/invisible-cities-threejs-interactive-visualization) · [Bài đăng gốc](https://quesma.com/blog/invisible-cities-one-shot/) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2107872378218779067"></a>
-
-### Website 3D cuộn trang cho Lealand Tea
-
-[Baretto (tiny.host)⚡](https://x.com/_baretto) · 2026-10-07
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/lealand-tea-scroll-driven-3d-website"><img src="../assets/previews/0bccb8d77caf05401201d19d77479d5909d848bbc774e48d82b9fd3b4a72253e.jpg" width="840" loading="lazy" alt="Website 3D cuộn trang cho Lealand Tea"></a>
-
-Prompt xây dựng website trà 3D tương tác cao cấp, điều khiển bằng thao tác cuộn, với tách trà lơ lửng, hoạt ảnh rót trà, góc máy lao xuống phần trà màu hổ phách, menu tương tác cho matcha, trà jasmine và hojicha, cùng không gian quán cà phê sống động.
-
-**Prompt**
-
-```text
-Tạo một website 3D cao cấp cho Lealand Tea, với trải nghiệm điều khiển bằng thao tác cuộn. Sử dụng nền kem sáng, nhận diện màu xanh lá rừng, ánh nắng ấm, kiểu chữ thanh lịch và nội dung tối giản.
-
-Tâm điểm là một tách trà 3D chân thực đang lơ lửng. Khi người dùng cuộn trang, nắp tách nâng lên, trà được rót vào bên trong, rồi camera mượt mà di chuyển qua miệng tách và lao xuống lòng tách. Dòng trà màu hổ phách xoáy chuyển, phủ kín màn hình với phản chiếu chân thực, gợn sóng và làn hơi nước nhẹ. Tiếp tục cuộn để camera lùi ra, hé lộ các lựa chọn matcha, trà jasmine và hojicha trong menu 3D tương tác, sau đó chuyển sang không gian nội thất quán cà phê sống động.
-
-Hãy tạo cảm giác như một hoạt ảnh sản phẩm điện ảnh liền mạch, không phải các phần tĩnh tách rời. Giữ thiết kế gọn gàng, trau chuốt, thích ứng tốt trên mọi thiết bị và giàu chiều sâu hình ảnh, với chuyển động mượt mà cùng vật liệu chân thực.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/lealand-tea-scroll-driven-3d-website) · [Bài đăng gốc](https://x.com/_baretto/status/2107872380047569238) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2107977531726934288"></a>
-
-### Atoll Jelly: mô hình diorama đầm phá WebGPU tương tác
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-07
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/atoll-jelly-interactive-webgpu-lagoon"><img src="../assets/previews/53274a36cc666dc02abce477fc383ef95c5a0a2432d7b18987da6d45ba57d3f4.jpg" width="840" loading="lazy" alt="Atoll Jelly: mô hình diorama đầm phá WebGPU tương tác"></a>
-
-Prompt tạo một mô hình diorama đầm phá thạch rau câu WebGPU tương tác, tự chứa, lấy bối cảnh tại Maldives. Mô hình gồm khu nghỉ dưỡng trên đảo nhỏ, các bungalow trên mặt nước, thủy phi cơ với chu trình bay và hạ cánh hoàn chỉnh, cá rạn san hô và cá đuối, phao vòng nổi, mô phỏng vùng nước nông cùng điều khiển xoay cảnh bằng cảm ứng.
-
-**Prompt**
-
-```text
-Tạo "Atoll Jelly" — một tệp HTML tự chứa duy nhất, dùng WebGPU gốc + WGSL, mô phỏng bằng JS thuần, không gọi tài nguyên bên ngoài. Đây là một tác phẩm trong series diorama thạch rau câu tương tác "MATERIAL STUDIES": một khối cắt vuông của đầm phá màu ngọc lam ở Maldives, với đảo nhỏ có hàng cọ, cầu tàu bungalow trên mặt nước, một thủy phi cơ tự vận hành theo chu kỳ ngày, và sinh vật rạn san hô bên dưới lớp thạch.
-
-TRANG: nền giấy ấm (#ece9e3), mực #241f1d, màu nhấn #12a2a6, H1 serif nghiêng "Atoll / Jelly.", dòng nhãn nhỏ "MATERIAL STUDIES", chú thích "Sáu bungalow trên cọc, một thủy phi cơ đến rồi đi, cùng những cá đuối đại bàng lướt qua lớp thạch bên dưới." Nhãn trạng thái "WEBGPU · LIVE". Bảng kính bên phải: "THE LAGOON" với ba nút tối "Seaplane", "Feed the fish", "Float ring", một thanh đo mảnh, bộ đếm "Landings · Fed · Afloat"; các ô màu "FLAVOUR" Turquoise / Sapphire / Lime; thanh trượt Firmness, Wave damping, Tide (±10 cm); Reset · Pause · Reset view. Góc dưới bên trái "HOW TO PLAY": "Khuấy đầm phá. Cho cá ăn. Tiễn thủy phi cơ lên đường." + một dòng màu xám hướng dẫn thao tác. Bảng điều khiển dưới trên di động, xoay cảnh/chụm bằng cảm ứng, thẻ dự phòng WebGPU, không cuộn, không có lỗi console.
-
-CẢNH (khối 5.2², mực nước biển 1.3): đầm phá cát trắng sâu khoảng 0.3, dốc xuống một "hố xanh" sâu gần góc trước; tám cụm san hô (dạng gò) phủ san hô não, san hô cành và quạt biển màu hồng/tím/cam/vàng/xanh teal, đung đưa nhẹ; một đảo cát ở góc sau bên trái (vành bãi biển, mô đất thấp có cây, bụi cây như kẹo dẻo, hai ô che nắng lợp lá với ghế nằm) cùng 8 cây dừa sum suê (mỗi cây 16 tàu lá kép cong + các tàu lá khô rủ xuống); một sảnh mở dưới mái tranh lớn kiểu mái bốn dốc. Cầu tàu ván trên các cọc mảnh chạy chéo từ đảo qua đầm phá, có các cột đèn thấp; năm bungalow nhô ra ở hai bên xen kẽ, thêm một bungalow lớn hơn ở cuối cầu: sàn ván trên cọc, chòi gỗ sáng màu với cửa kính hướng ra biển, mái tranh bốn dốc (kết cấu rơm theo dải), hồ ngâm, hai ghế nằm, thang thép xuống nước. Một phao cầu tàu thủy phi cơ nổi với mái che tranh nhỏ, nối với bãi biển phía nam của đảo bằng lối đi trên cọc. Các mặt cắt của khối hiển thị các lớp màu như kẹo (cát, dải vỏ sò, caramel, chocolate) bên dưới những vách thạch trong mờ.
-
-NƯỚC (theo kiểu "Island Jelly"): mô phỏng vùng nước nông tuyến tính (lưới so le 168², 120 Hz, vận tốc sóng √(g·depth), sức căng bề mặt nhỏ, giảm chấn), khuấy bằng ngón tay, nghiêng khối làm nước sóng sánh, các vật thể nổi đẩy thể tích bị chiếm chỗ trở lại biển, tạo hố nước bắn + bong bóng, trường bọt (nước trắng nhạt dần và tạo vân), caustics, tia sáng, khúc xạ, hấp thụ màu theo Beer–Lambert, viền bọt dọc bờ.
-
-THỦY PHI CƠ (máy bay phao hai động cơ: thân trắng với đường trang trí teal, cánh cao có đầu cánh teal, thanh chống, hai phao, cánh quạt 3 lá quay trong vertex shader): một chu kỳ ngày cố định — chờ tại phao cầu tàu → xoay 180° trên phao → chạy ra → chạy đà cất cánh (tung nước) → leo cao → bay theo đường đua vòng quanh diorama ở độ cao khoảng 3.1 và nghiêng cánh → tiếp cận → chạm nước tạo hố, bọt trắng và cú giật → chạy đà hạ cánh → quay đầu → chạy về phao cầu tàu. Trên mặt nước, máy bay lướt trên lớp thạch: bốn điểm lấy mẫu phao xác định độ cao, góc chúi và góc nghiêng; các phao đẩy thể tích vào mô phỏng (tạo vệt sóng) và bọt. Nút "Seaplane": nếu đang chờ thì khởi hành ngay, hoặc rút ngắn vòng bay để hạ cánh sớm. Đếm số lần hạ cánh.
-
-SINH VẬT RẠN SAN HÔ: 42 cá thể boid thuộc bốn nhóm màu (cá đuôi gai vàng, thân xanh đuôi vàng, sọc đen-trắng, cam với các vạch trắng), bơi theo đàn cùng loài, lang thang, luôn ở trong vùng nước (không chạm đáy, dưới mặt nước, tránh vùng quá nông, bên trong khối), đuôi vẫy trong vertex shader; 3 cá đuối đại bàng có đốm lướt gần đáy, vây đập theo sóng và đuôi roi. Ngón tay chạm nước, bất kỳ tia nước bắn nào hoặc phao của thủy phi cơ lướt qua đều làm chúng tản ra. "Feed the fish" rải 16 viên thức ăn nổi rồi chìm; cá và cá đuối tìm đến ăn (được tính vào mục Fed).
-
-PHAO VÒNG: phao vòng bơm hơi sọc màu như kẹo (hồng / cam / xanh dương với trắng) — nhẹ, nổi cao, nằm phẳng trên sóng, được giảm chấn để không bao giờ bật khỏi lớp thạch, bị thủy phi cơ đẩy sang bên; có thể nhặt và ném; cũng có thể đáp xuống sàn bungalow và bãi biển.
-
-KIỂM TRA: móc window.__aj; kiểm tra toàn bộ chu kỳ thủy phi cơ và một lần hạ cánh, độ cao > 2.8, phao bám theo mặt nước, bọt + sóng khi chạm nước, cá luôn ở trong nước, thao tác cho ăn thu hút cá và thức ăn được ăn hết, ngón tay làm tản đàn cá, phao vòng nổi phẳng, khuấy tạo sóng rồi tắt dần, nghiêng khối làm nước sánh rồi ổn định, các tuỳ chọn màu/thanh trượt/tạm dừng/xoay/thu phóng, kiểm thử tải cao, mô phỏng < 5 ms, không có kết nối mạng, không lỗi, trên di động, thẻ dự phòng.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/atoll-jelly-interactive-webgpu-lagoon) · [Bài đăng gốc](https://x.com/vib3coded/status/2107977713415864782) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2108096737537929361"></a>
-
-### Phòng thí nghiệm thạch tương tác Three.js với vật lý kéo để bóp méo
-
-[AIHubmix](https://x.com/AiHubMix) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-threejs-jelly-lab-physics"><img src="../assets/previews/a32e7ceb1020088902336a8b96eda137725bced2c56b2ec267019f823d95fadf.jpg" width="840" loading="lazy" alt="Phòng thí nghiệm thạch tương tác Three.js với vật lý kéo để bóp méo"></a>
-
-Một bài đăng benchmark cho biết cùng một prompt đã được chạy trên Haiku 5.5, Haiku 4.5 và GPT‑6 Luna. Kết quả được yêu cầu là một phòng thí nghiệm thạch tương tác Three.js với biến dạng cục bộ và vật lý kéo để bóp méo.
-
-**Prompt**
-
-```text
-xây dựng một phòng thí nghiệm thạch tương tác Three.js với biến dạng cục bộ &amp; vật lý kéo để bóp méo
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/interactive-threejs-jelly-lab-physics) · [Bài đăng gốc](https://x.com/AiHubMix/status/2108096737537929361) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
@@ -3938,6 +3840,166 @@ Yêu cầu:
 
 ---
 
+<a id="2129245141965865316"></a>
+
+### Hoạt hình đắm tàu góc nhìn thứ nhất giữa những con sóng khổng lồ ở Bắc Đại Tây Dương trong bão
+
+[Yobert88ace（Y君）](https://x.com/Yobert88ace) · 2026-12-05
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/stormy-atlantic-shipwreck-animation"><img src="../assets/previews/bb1efb1a9ecae617d6a444ea42f34a4037ceb21d7b3839aef91aa8cef418b511.jpg" width="840" loading="lazy" alt="Hoạt hình đắm tàu góc nhìn thứ nhất giữa những con sóng khổng lồ ở Bắc Đại Tây Dương trong bão"></a>
+
+Phần bình luận của tác giả cung cấp một prompt bằng tiếng Trung cho Three.js và shader GLSL tùy chỉnh, yêu cầu tạo hoạt hình đắm tàu góc nhìn thứ nhất dài 20 giây, không có chữ: camera đặt ngang tầm mắt trên một chiếc thuyền gỗ dài 3 mét, mô tả con sóng khổng lồ cao 31 mét giữa cơn bão ở Bắc Đại Tây Dương, thân thuyền chuyển động theo sóng, chuyển cảnh giữa góc nhìn trên mặt nước và dưới nước, cùng các hiệu ứng bọt biển, nước bắn, mây thể tích, sét, mưa lớn và bong bóng dưới nước. Prompt nhấn mạnh bầu không khí kinh hãi trước những vật thể khổng lồ và nỗi sợ biển sâu, với hình ảnh gần với quay phim chân thực.
+
+**Prompt**
+
+```text
+Sử dụng Three.js và shader GLSL tùy chỉnh để tạo một hoạt hình đắm tàu góc nhìn thứ nhất đầy áp lực.
+
+Tôi đang ngồi một mình trên một chiếc thuyền gỗ nhỏ chỉ dài 3 mét, lênh đênh giữa cơn bão ở Bắc Đại Tây Dương.
+
+Camera luôn giữ ở ngang tầm mắt trên thuyền.
+
+Một tia sét bất ngờ soi sáng toàn bộ mặt biển, và tôi nhận ra trước mặt là một con sóng khổng lồ cao tới 31 mét đang ập xuống.
+
+Con sóng không ngừng tiến lại gần, dần che khuất cả bầu trời. Chiếc thuyền nhỏ bị hút xuống chân sóng, rồi trườn lên theo vách sóng gần như thẳng đứng. Camera ngẩng lên, cho thấy lớp bọt trắng cuộn ở đỉnh sóng khổng lồ và màn sương nước bị gió dữ thổi tan.
+
+Cuối cùng, con sóng khổng lồ vỡ tung ngay trên đầu, nuốt chửng cả chiếc thuyền. Camera chìm xuống biển sâu; ánh chớp trên mặt nước chỉ còn thấp thoáng xuyên qua làn nước, trong khi vô số bong bóng và mảnh vỡ của thuyền gỗ nổi dần lên trên.
+
+Tập trung thực hiện:
+
+Sóng biển đa quy mô chân thực, sóng cuộn, sóng vỡ, bọt biển và giọt nước bắn tung tóe.
+Mây thể tích động, ánh sáng từ tia sét, mưa lớn và phản chiếu trên mặt biển.
+Thân thuyền chuyển động chúi-ngóc, lắc ngang và nhấp nhô theo mặt sóng thực tế.
+Chuyển tiếp tự nhiên giữa góc nhìn trên mặt nước và dưới nước.
+Camera chịu ảnh hưởng của quán tính, gió sóng và các giọt nước.
+
+Hướng đến hình ảnh gần với quay phim chân thực, tạo cho người xem cảm giác kinh hãi mãnh liệt trước những vật thể khổng lồ và nỗi sợ biển sâu.
+
+Thời lượng 20 giây, một cú máy liên tục từ đầu đến cuối, không xuất hiện chữ.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/stormy-atlantic-shipwreck-animation) · [Bài đăng gốc](https://x.com/Yobert88ace/status/2129245266482249818) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2129311247438876872"></a>
+
+### Cảnh tương tác Three.js: Tàu voxel trong chai
+
+[Zyphor](https://x.com/Zyphorrl) · 2026-12-05
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/voxel-ship-bottle-threejs-scene"><img src="../assets/previews/2f5736877622f98a1e2b469f33596d0a74fa274df5857b3140f7e2f045faaea6.jpg" width="840" loading="lazy" alt="Cảnh tương tác Three.js: Tàu voxel trong chai"></a>
+
+Tạo một cảnh tương tác Three.js trong một tệp duy nhất, mô phỏng đại dương voxel bên trong chai thủy tinh đặt trên bàn gỗ. Cảnh gồm các hòn đảo, ngọn hải đăng xoay, tàu buồm cướp biển, những con sóng chuyển động, sứa, các trạng thái thời tiết, ánh sáng ngày và đêm, các chế độ camera, nến và nút tạm dừng.
+
+**Prompt**
+
+```text
+Tạo một tệp HTML duy nhất sử dụng Three.js: một con tàu voxel trong chai đặt trên bàn gỗ.
+
+Cảnh: một chai thủy tinh lớn nằm ngang trên giá gỗ nhỏ, có nút bấc ở cổ chai và vẻ ngoài thủy tinh chân thực (độ truyền sáng, độ dày, phản xạ mềm). Bên trong chai là một đại dương voxel hoàn chỉnh với những con sóng chuyển động. Một hòn đảo đá nhỏ có ngọn hải đăng đỏ trắng, với luồng sáng xoay vào ban đêm. Một hòn đảo xanh thứ hai có cối xay gió và những ngôi nhà nhỏ. Một tàu buồm cướp biển từ từ đi theo một vòng quanh các đảo, đá và nhấp nhô theo sóng. Những con sứa phát sáng dưới nước, mây voxel và một khinh khí cầu trôi phía trên. Trên bàn, bên ngoài chai: hai cây nến tỏa ánh sáng ấm lung linh và một cuộn giấy da.
+
+Điều khiển:
+1. Thanh trượt thời gian trong ngày. Ban ngày có mặt trời và nước xanh; ban đêm có các vì sao, nước xanh đậm, cửa sổ và sứa phát sáng.
+2. Các nút thời tiết: Yên ả, Gió nhẹ, Bão. Khi có bão, sóng lớn hơn, con tàu nghiêng mạnh hơn và mưa xuất hiện bên trong chai.
+3. Các nút camera: Tự do (kéo để xoay quanh, cuộn để thu phóng) và Bám theo (camera đi theo con tàu). Thêm một nút Tạm dừng.
+
+Tiêu đề serif nhỏ ở góc trên bên trái: "The Voyage in a Bottle". Bóng đổ mềm, ánh sáng ấm, chuyển động mượt ở 60 fps.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/voxel-ship-bottle-threejs-scene) · [Bài đăng gốc](https://x.com/Zyphorrl/status/2129311314317087033) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2129317599418761438"></a>
+
+### Mô phỏng diorama thuộc địa Sao Hỏa 3D tự vận hành bằng Three.js
+
+[fayz333](https://x.com/fayzonnn) · 2026-12-05
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/mars-colony-diorama-simulation"><img src="../assets/previews/b86ff782a59df38e155efb19a8a3f46b709e7ef9823c56f3c13f5d497621d7f3.jpg" width="840" loading="lazy" alt="Mô phỏng diorama thuộc địa Sao Hỏa 3D tự vận hành bằng Three.js"></a>
+
+Bình luận đã xác minh của tác giả cung cấp một prompt hoàn chỉnh cho diorama thuộc địa Sao Hỏa 3D tự vận hành, được xây dựng hoàn toàn bằng HTML5 Canvas và Three.js WebGL. Prompt này mô tả các mái vòm, nhà kính, mảng pin mặt trời, tua-bin, bệ phóng, xe tự hành, bảng HUD đo từ xa, hệ thống chiếu sáng quỹ đạo, bão bụi, khí thải tên lửa và chu kỳ mô phỏng liên tục qua nhiều Sol mà không sử dụng tài nguyên bên ngoài.
+
+**Prompt**
+
+```text
+Bạn đang xây dựng một mô phỏng diorama căn cứ Sao Hỏa 3D tự vận hành hoàn toàn bằng mã (HTML5 Canvas / Three.js WebGL). Kết quả sẽ được ghi hình trong một bài benchmark chia đôi màn hình, vì vậy chi tiết kiến trúc, hiệu ứng khí quyển và hoạt động sống động của thuộc địa là yếu tố cốt lõi.
+
+Nhiệm vụ
+Tạo một diorama căn cứ Sao Hỏa 3D dạng đẳng phối cảnh, nổi trên nền tối. Dựng các mái vòm cư trú địa không gian, nhà kính nông nghiệp, mảng pin mặt trời, tua-bin gió, bệ phóng tên lửa với tháp giàn, xe tự hành và HUD đo từ xa hiển thị dữ liệu thuộc địa theo thời gian thực.
+
+Quy tắc bắt buộc
+
+Dựng mọi thứ theo quy trình bằng mã từ đầu. Không sử dụng mô hình 3D, kết cấu bề mặt, HDRI hoặc bất kỳ tài nguyên bên ngoài nào được tải xuống.
+Một workspace độc lập, tự chứa. Không gọi Internet trong thời gian chạy.
+Chỉ mô phỏng tự vận hành: xe tự hành phải tuần tra trên các tuyến đường giữa những mái vòm, tên lửa tiếp tế phải định kỳ hạ cánh và phóng lên cùng luồng khí thải động cơ, đồng thời các chỉ số của thuộc địa phải được cập nhật linh hoạt.
+Bao gồm HUD đo từ xa gọn gàng ở góc trên bên trái, hiển thị Sol hiện tại, số lượng cư dân, số mái vòm đang hoạt động và tỷ lệ oxy.
+
+Hình ảnh và không khí
+
+Các tòa nhà nhiều bộ phận được tạo theo quy trình, có đường nét hình khối riêng biệt, cửa sổ phát sáng, mạng lưới đường sá và đá trên địa hình bên ngoài
+Hệ thống chiếu sáng quỹ đạo động với bóng mềm, tua-bin gió xoay và chuyển động được tạo hoạt ảnh cho bánh xe cũng như lộ trình của xe tự hành
+Các cột khói thể tích trong lúc tên lửa phóng, cùng những cơn bão bụi Sao Hỏa định kỳ quét qua căn cứ và tạm thời làm giảm tầm nhìn
+Camera đẳng phối cảnh chuyển động mượt, bao quát toàn bộ đảo diorama với chiều sâu và độ tương phản sắc nét
+
+Đầu ra cuối cùng
+
+Tự động chạy chu kỳ liên tục qua nhiều Sol ở 60 fps, với diễn tiến hình ảnh rõ ràng khi số cư dân và mức oxy tăng lên.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/mars-colony-diorama-simulation) · [Bài đăng gốc](https://x.com/fayzonnn/status/2129317916411638154) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2129533323160727759"></a>
+
+### Phim ngắn không gian Blender với vành đai hành tinh màu bạc lam và hồ quang điện
+
+[沙龙 Cris](https://x.com/CrisSL0617) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/space-ring-parallax-blender-animation"><img src="../assets/previews/684017e8bc4d68a383ca18738c860ae242aa036fb1d066d58e4b3730646f73ad.jpg" width="840" loading="lazy" alt="Phim ngắn không gian Blender với vành đai hành tinh màu bạc lam và hồ quang điện"></a>
+
+Tác giả bài đăng gốc cung cấp rõ một prompt đầy đủ cho Blender, yêu cầu tạo phim ngắn không gian ngang dài 8,8 giây ở tốc độ 30 khung hình/giây. Bối cảnh gồm vành đai hành tinh màu bạc lam, một hành tinh khí khổng lồ xanh băng, ngôi sao màu cam vàng và những đám mây tối ở tiền cảnh; đồng thời quy định phần xem trước graybox, chuyển cứng sang màu, chuyển động thị sai, hiệu ứng hồ quang điện, cách tổ chức theo lớp, keyframe camera và đầu ra là dự án Blender có thể chỉnh sửa.
+
+**Prompt**
+
+```text
+Dùng Blender để tạo một phim ngắn không gian ngang dài 8,8 giây, ở tốc độ 30 khung hình/giây. Cho camera bay sát vành đai hành tinh màu bạc lam; mặt phẳng vành đai chạy chéo từ góc dưới bên trái lên góc trên bên phải, với những điểm phản sáng vàng li ti xuyên qua các vân băng. Đặt một hành tinh khổng lồ xanh băng ở bên trái và một ngôi sao màu cam vàng ở xa phía trên bên phải, nhỏ hơn ba lần. Đưa đám mây tối ở góc dưới bên phải vào vị trí gần camera nhất. Trong 85 khung hình đầu, chỉ hiển thị graybox; cho hai cụm hồ quang điện trắng mảnh lướt qua bề mặt hành tinh lớn. Ở khung hình 86, hard cut sang màu rồi thực hiện lại một cú máy ngang từ vị trí camera gần tương tự. Cho đám mây tiền cảnh lướt rõ sang trái, còn cặp sao ở xa chỉ từ từ trôi sang phải. Thêm một vòng dòng điện xanh lục nhạt pha trắng xanh và vàng nhạt, hình dạng không đều, quanh bán cầu dưới bên phải của hành tinh xanh; thỉnh thoảng phóng ra các tia sét phân nhánh. Giữ nguyên các lớp và keyframe camera, đồng thời xuất dự án Blender có thể chỉnh sửa.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/space-ring-parallax-blender-animation) · [Bài đăng gốc](https://x.com/CrisSL0617/status/2129533323160727759) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2129594724462022978"></a>
+
+### Game 3D đua mech trên nóc tàu giữa đêm mưa vùng núi
+
+[Max](https://x.com/Maxq5xs) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/mech-train-rooftop-racing-game"><img src="../assets/previews/96516ab11bf02d3fbff433ecaaf66bac4ad958515ffea0afcdedc927c814fdbe.jpg" width="840" loading="lazy" alt="Game 3D đua mech trên nóc tàu giữa đêm mưa vùng núi"></a>
+
+Tác giả cung cấp trong phần bình luận một prompt tiếng Trung hoàn chỉnh để tạo game 3D Three.js có thể chơi được: hai mech hai chân có người điều khiển đua song song trên nóc các đoàn tàu chở hàng chạy qua hẻm núi vùng núi ướt đẫm nước mưa. Prompt quy định mech màu xanh dương và màu đồng, chuyển động chân và cơ chế cố định bàn chân khi tiếp đất, nhảy giữa các đoàn tàu, thao tác A/D, W, S, phím cách, E và F, cửa chớp có thể phá hủy, laser và hiệu ứng âm thanh, cùng một màn trình diễn điện ảnh dài 18 giây có thể phát lại. Sản phẩm cuối là một tệp HTML độc lập chứa tài nguyên nhúng và phải được kiểm thử trên trình duyệt máy tính.
+
+**Prompt**
+
+```text
+Tạo một cảnh Three.js có thể chơi được, mang tính điện ảnh, trong đó hai mech hai chân có người điều khiển đua trên nóc các đoàn tàu chở hàng chạy song song qua một thung lũng núi ướt đẫm nước mưa. Sơn cho mech dẫn đầu lớp giáp xanh dương bong tróc, còn đối thủ mang lớp phủ đồng phong hóa. Xây dựng mỗi mech xoay quanh một yên lái lộ thiên, gồm khung gầm bọc giáp thấp, đôi chân với các khớp nối ngược, piston thủy lực và bàn chân cơ khí bản rộng. Giữ đường nét của cả hai rõ ràng, dễ nhận biết ngay cả khi chúng chồng lên nhau trong cảnh quay ngang.
+
+ Thể hiện tốc độ thông qua chuyển động. Trong lúc tiếp xúc, cố định từng bàn chân đã chạm nóc trên bề mặt nóc tàu đang di chuyển; dùng mũi chân đạp để đẩy thân mech vào bước tiếp theo. Tạo nhịp chạy khác nhau cho hai người lái. Khi người chơi nhảy giữa các đoàn tàu, cho chân mech nén xuống trước khi bật nhảy, truyền động lượng về phía trước qua khoảng cách, rồi hấp thụ lực va chạm khi tiếp đất bằng mắt cá chân, đầu gối và yên lái. Giữ camera đủ ổn định để có thể quan sát bàn chân chạm và tiếp xúc với nóc tàu.
+
+ Cho người chơi dùng phím A/D để đổi hướng, phím W để tăng tốc, phím S để cúi xuống, phím cách để tích lực nhảy, phím E để chuyển sang đoàn tàu liền kề và phím F để bắn xung laser. Đặt một cửa chớp kim loại có thể phá hủy phía trước người chơi. Mỗi lần trúng đạn phải làm điểm va chạm lóe sáng, đồng thời làm bật lỏng một tấm panel để mở ra một lối đi có thể nhìn thấy trên chướng ngại vật. Sử dụng hiệu ứng tia lửa tiết chế, mảnh vỡ rơi xuống, cùng các hiệu ứng âm thanh riêng biệt cho tiếng bước chân kim loại, tiếng va chạm đường ray và tiếng laser đánh trúng mục tiêu.
+
+ Bao gồm một màn trình diễn điện ảnh dài 18 giây có thể phát lại, được điều khiển bởi mô phỏng thời gian thực. Bắt đầu từ góc thấp bên cạnh đoàn tàu, với cả hai mech đều xuất hiện trong khung hình. Bám theo mech xanh dương tăng tốc và bắn xuyên qua cửa chớp. Trước khi bật nhảy, mở rộng góc máy để người xem có thể đánh giá khoảng cách giữa các đoàn tàu; dùng một cú máy duy nhất ghi trọn toàn bộ pha nhảy và tiếp đất, rồi kết thúc khi hai mech đua song song tiến vào thung lũng. Chuyển động camera phải hòa quyện mượt mà và giữ đường chân trời ổn định.
+
+ Bàn giao một tệp HTML độc lập với tài nguyên nhúng và các nút điều khiển biểu tượng tối giản. Sử dụng hình học nóc tàu chi tiết, vật liệu liền mạch, phản xạ ướt tinh tế và chiều sâu khí quyển. Kiểm thử thao tác điều khiển, animation, phát lại màn trình diễn và console của trình duyệt trên trình duyệt máy tính
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/mech-train-rooftop-racing-game) · [Bài đăng gốc](https://x.com/Maxq5xs/status/2129594933963313603) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D
@@ -4083,77 +4145,10 @@ So sánh trực quan tiêu đề, lúc chơi bình thường, từng vùng, bả
 
 ---
 
-<a id="jelly-villa"></a>
-
-### Biệt thự Thạch rau câu
-
-[jared](https://x.com/jaredliu_bravo) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/jelly-villa"><img src="../assets/previews/1e141aa60aaedc2e655f2a8240ca9559a6f42b3deec491818aa0d77363cc175f.png" width="840" loading="lazy" alt="Biệt thự Thạch rau câu"></a>
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/jelly-villa"><img src="../assets/previews/49b4d5a6e6ea8dc12784b5ef9c36c2c15cf29643fe451526e5d48befe1b7b2f2.png" width="840" loading="lazy" alt="Biệt thự Thạch rau câu"></a>
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/jelly-villa"><img src="../assets/previews/7d9dc2c3a075894a82a022de3bd8dab925c534e7b3c53afe341d4df6ab70662e.png" width="840" loading="lazy" alt="Biệt thự Thạch rau câu"></a>
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/jelly-villa"><img src="../assets/previews/9037183297fa632c5ed5d653f2350baeac3fe1d448187b5741986c14b9b6a4d2.png" width="840" loading="lazy" alt="Biệt thự Thạch rau câu"></a>
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/jelly-villa"><img src="../assets/previews/57a43e896b3aea5a46d993d9d46de50447a8c54905b683f4b44bc1b21f6550eb.png" width="840" loading="lazy" alt="Biệt thự Thạch rau câu"></a>
-
-Khuấy vùng biển thạch lấp lánh như đá quý, kéo một chiếc du thuyền thu nhỏ và uốn những hàng cọ quanh biệt thự nhiệt đới. Chuyển qua lại giữa khung cảnh dựng bằng mã và các mô hình biệt thự, du thuyền Tripo P2 chân thực trong cùng một hòn đảo sống động.
-
-**Prompt**
-
-```text
-1. Mục tiêu dự án
-Xây dựng “Jelly Villa”, một thiên đường nhiệt đới thu nhỏ có tính tương tác trên một khối thạch trong mờ được cắt lộ mặt. Khách tham quan có thể khuấy đầm phá, kéo một du thuyền thu nhỏ, thả đồ chơi bãi biển, uốn cây cọ và làm nghiêng hòn đảo. Bối cảnh cần mang cảm giác như một mô hình kiến trúc thanh lịch bất ngờ sống dậy. Đây là bản remix độc lập của jared dựa trên tham chiếu Villa Jelly của Vib3Coded, sử dụng các tài sản biệt thự và du thuyền Tripo P2 thực tế. Ghi công jared bằng https://x.com/jaredliu_bravo và giữ một liên kết riêng “Inspired by Vib3Coded” đến tác phẩm gốc. Không được trình bày video của tác giả tham chiếu như bản ghi hình của bản remix này.
-
-2. Phong cách hình ảnh và đối chiếu
-Dùng video tham chiếu để xác lập khối vuông, góc máy nâng chéo, đầm phá hình chữ L, cao nguyên trồng cây phía sau, ngôi nhà hiện đại màu trắng, hàng cọ sum suê, các lớp mặt cắt lộ ra và con thuyền chuyển động nhẹ. Hãy tái tạo những mối tương quan này thay vì tạo một hòn đảo chung chung. Bản remix cuối sử dụng Three.js/WebGL2 thay vì triển khai WebGPU gốc, để có thể tải tài sản GLB thực qua quy trình chuẩn của trình duyệt.
-Dùng nền giấy ấm quanh mã #edeae3, chữ màu than ô liu đậm, đường phân cách mảnh và các điểm nhấn xanh thường xuân tiết chế. Đặt tiêu đề lớn kiểu serif Georgia “Jelly / Villa.” ở góc trên bên trái, với dòng thứ hai in nghiêng. Giữ mô hình diorama ở trung tâm làm chủ thể chính, chừa khoảng thở quanh các cạnh, đặt một bảng điều khiển nhỏ bên phải và hướng dẫn ngắn gọn, yên tĩnh ở phía dưới. UI bằng tiếng Anh. Camera chính nhìn từ x dương và z dương, với trường nhìn phối cảnh 34 độ. Dùng ánh nắng ấm dịu, ánh sáng bổ trợ mát, ánh sáng môi trường kiểu studio, bóng đổ chân thực, các vật thể bám nền và tone mapping kiểu phim. Giữ sự khác biệt rõ ràng giữa các bề mặt kính, vữa sơn, gỗ teak, cát, gelcoat, kim loại và lá. Tránh tán lá nhợt nhạt và mặt nước phẳng, đục.
-Đặt một điều khiển Before / Compare / After dễ nhận thấy phía trên mô hình. Before dùng một biệt thự dựng bằng procedural được trang trí đầy đủ và một du thuyền procedural. After chỉ thay hai nhóm đối tượng đó bằng các tài sản Tripo thực tế. Compare hiển thị cả hai trong màn hình chia đôi có thể kéo, sử dụng chính xác cùng camera, thời điểm animation, địa hình, cây cọ, mặt nước, ánh sáng và trạng thái đồ chơi. Gắn nhãn trung thực cho hai phía: “Before · Code-built” và “After · Tripo 3D”. Khi kéo thanh chia, cảnh không được reset. Mặc định chuyển sang After khi mô hình tải xong; vẫn phải giữ phương án dự phòng hiển thị cùng trạng thái đang tải/lỗi trung thực nếu tài sản không khả dụng.
-
-3. Thế giới và môi trường
-Khối có kích thước 5.2 × 5.2 đơn vị cảnh. Mặt trên là một trường độ cao liên tục: đáy đầm phá gần 0.35, mực nước mặc định 1.04 và cao nguyên trồng cây gần 1.50. Giữ hòn đảo ở phần phía sau; đầm phá nối liền chạy dọc theo hai cạnh hướng ra phía trước. Tạo bờ cát hơi bất quy tắc và bờ dốc mượt, với cầu thang dẫn từ bãi cỏ xuống bãi biển. Các mặt cắt vuông để lộ những lớp chocolate, caramel, vanilla và bạc hà mỏng, xen các hạt sỏi nhỏ. Các mặt nước dọc trong suốt nằm phía trên những lớp này, với viền meniscus tinh tế. Mặt nước và các mặt cắt của nó phải phản hồi theo cùng bảng màu.
-Đặt biệt thự phía sau sân hiên đá sáng màu, cùng đèn vườn, bụi hoa thấp, bãi cỏ có sọc nhẹ, đá rải rác và cỏ bãi biển. Bố trí chính xác mười cây cọ dừa có thể uốn riêng quanh biệt thự, vẫn để kiến trúc nhìn rõ giữa các tán cây. Mỗi cây có thân cong chia đốt, quả dừa và tán đầy đủ với các tàu lá kép hình lông chim vươn cong, không phải chỉ vài chiếc lá tam giác phẳng. Thêm một ô che nắng màu kem có viền vỏ sò, hai ghế nằm, một kayak màu đỏ đất nung và mái chèo gần bờ. Tỷ lệ của chúng phải luôn nhỏ hơn và nhường vị trí cho ngôi nhà.
-Dùng một tuyến đường liên tục qua đầm phá cho du thuyền: làn ngoài, góc bo tròn, quay lại theo làn trong và các vòng chữ U nhẹ. Giữ thân thuyền cách xa bờ và các vách vuông. Địa hình và mặt nước vẫn phải được tạo bằng procedural để có thể biến dạng và phản ứng; không thay toàn bộ hòn đảo bằng một mesh tĩnh duy nhất.
-
-4. Danh mục tài sản và các slot ổn định
-- biệt thự: một khu nghỉ dưỡng nhiệt đới hiện đại màu trắng, mái phẳng phân tầng, mặt tiền kính tối màu, khung mảnh, ban công, chân đế bằng đá và sân hiên có mái che được bài trí nội thất. Biệt thự nằm trên sân hiên phía sau và là tài sản thay thế chính. Giữ nguyên thiết kế đã import cùng toàn bộ map vật liệu. Đặt vừa và tiếp đất mô hình trong slot biệt thự được đặt tên, kiểm tra mặt tiền trước theo camera và cầu thang. Mô hình Tripo được bàn giao có ba tầng mặt tiền; không được tuyên bố đây là bản sao chính xác của ngôi nhà tham chiếu.
-- du thuyền: một du thuyền dạo biển nhỏ gọn màu trắng-xanh navy, thân nhọn, ghế cockpit màu kem, boong teak, kính chắn gió, mui cứng mảnh, lan can mũi và hai động cơ outboard. Tài sản được tải độc lập và di chuyển quanh đầm phá. Chuẩn hóa chiều dài, xác minh hướng mũi thuyền, căn đường nước và giữ nguyên chi tiết texture. Before và After dùng chung một phép biến đổi chuyển động và cùng cách lấy mẫu lực nổi.
-- cây cọ: mười cây cọ dựng bằng code, với các lò xo uốn có thể chọn riêng và các nhóm hình học/vật liệu dùng chung. Tái sử dụng các bộ phận tĩnh đã gộp để tăng hiệu quả render.
-- vật thể bãi biển: ô che nắng, ghế nằm, kayak, mái chèo, đá, cỏ, đèn, lát nền và bụi cây tạo bằng procedural. Hình học và chi tiết vật liệu của chúng phải giống hệt nhau ở cả hai chế độ đối chiếu.
-- đồ chơi: các nhóm bóng bãi biển sọc, vịt cao su màu vàng và sao biển màu san hô có thể tái sử dụng. Bắt đầu với hai quả bóng trên bờ, hai chú vịt nổi trên nước và hai con sao biển dưới đáy đầm phá.
-- mặt nước, địa hình, bọt, các lớp địa chất, ánh sáng và UI: vẫn được tạo bằng code. Xử lý các proxy va chạm và tương tác độc lập với chi tiết mô hình được tạo để hiển thị.
-Biệt thự và du thuyền là các tài sản text-to-model Tripo P2 thực tế, được tải từ các tệp GLB cùng origin. Giữ prompt tạo và nguồn gốc thực của chúng cùng dự án, tách biệt khỏi đặc tả tái tạo này. Không thay mesh chi tiết bằng hình ảnh hoặc billboard, và không tuyên bố cảnh quan procedural được Tripo tạo ra.
-
-5. Tương tác và phản hồi
-Kéo trên mặt nước để tạo các hõm và gợn sóng chuyển động; thả ra để chúng lan tỏa dần. Triển khai một trường sóng sai phân hữu hạn có giới hạn, được giảm chấn ở bờ, với độ cứng và độ giảm chấn phụ thuộc tham số. Thêm các gợn bề mặt animation nhỏ, sắc độ chiều sâu trông như khúc xạ, highlight specular mượt, màu phụ thuộc độ sâu và các đốm bọt phía sau mềm; không được suy ra pháp tuyến mặt nước từ đạo hàm màn hình theo từng tam giác hoặc phủ các mẫu đường lặp lại. Mô tả đây là mô phỏng mặt nước thời gian thực mang tính nghệ thuật, không phải tuyên bố về độ chính xác vật lý của chất lưu.
-Kéo hòn đảo hoặc mặt cắt của nó để làm toàn bộ cảnh bị xô lệch và nén lại. Neo phần đế và dùng một trường đàn hồi phi tuyến dùng chung cho địa hình, mặt nước, mặt cắt, kiến trúc, thực vật và bóng đổ. Khi thả ra, chuyển động bật quá đà phải được giảm chấn. Một nút “Give the island a wobble” hiển thị rõ sẽ tạo hiệu ứng tương tự. Giữ hình học mặt bên của nước cao hơn đáy địa hình cục bộ để các mặt đồng phẳng không bị nhấp nháy. Việc lấy mẫu mặt nước và tọa độ con trỏ phải dùng cùng một lưới không phản chiếu, với độ cao và pháp tuyến nội suy mượt. Kéo một cây cọ để uốn cong, sau đó thả ra để cây trở về bằng lò xo cùng một làn gió nhẹ khi không tương tác.
-Du thuyền tự động di chuyển quanh tuyến khép kín với tốc độ khoảng 0.38–0.48 đơn vị cảnh mỗi giây. Lấy mẫu bề mặt sóng để điều khiển chuyển động nhấp nhô và chúi/ngóc, thêm độ lắc ngang vừa phải, đồng thời phát xung lực lên nước và bọt phai dần phía sau đuôi thuyền. Cho phép khách tham quan nắm và kéo thuyền qua vùng nước có thể di chuyển; giữ độ lệch khi nắm và bám theo mục tiêu quán tính đã giảm chấn. Khi thả, giữ nguyên vị trí và vận tốc thực tế, sau đó chuyển hướng mượt về tuyến đường. Tuyệt đối không dịch chuyển tức thời đến một điểm trên tuyến. Dùng proxy khoảng hở thân thuyền độc lập, cơ chế trượt theo bờ, tốc độ có giới hạn, hướng chuyển động mượt và lực nổi lò xo bốn điểm để thao tác kéo chậm, nhanh hoặc ngược chiều vẫn ổn định. Thuyền sẽ đẩy các đồ chơi nổi gần đó sang bên.
-Các nút thả sẽ thêm một quả bóng bãi biển, một chú vịt hoặc một con sao biển từ phía trên. Bóng nổi cao, vịt luôn đứng thẳng và sao biển chìm xuống đáy biển. Đồ chơi tạo tia nước và gợn sóng khi chạm mặt nước. Hỗ trợ kéo và thả đồ chơi, trọng lực, chuyển động nổi có giảm chấn, tiếp xúc địa hình và giới hạn theo vách. Tính Afloat, Sunk và Ashore dựa trên trạng thái thực của vật thể. Giới hạn tổng số đồ chơi ở 40, tự loại bỏ đồ chơi cũ nhất để thao tác lặp lại vẫn phản hồi nhanh.
-Cung cấp các bảng màu Turquoise, Curaçao và Raspberry; độ cứng thạch 10–100, mặc định 50; damping 5–90, mặc định 30; thủy triều -10 đến +10 cm, mặc định bằng không. Reset khôi phục đồ chơi, vật lý và các giá trị mặc định. Pause đóng băng thế giới mô phỏng và Resume tiếp tục. Reset view khôi phục khung hình. Orbit bằng cách kéo vùng trống hoặc kéo chuột phải; cuộn hoặc chụm để zoom. Trên màn hình hẹp, giữ hòn đảo dễ sử dụng và thu gọn các điều khiển phía sau thanh “Make some waves” ở dưới cùng. Tránh cuộn ngang hoặc cuộn trang.
-Âm thanh nền đại dương được tổng hợp cục bộ và chỉ bắt đầu sau thao tác của người dùng. Bao gồm công tắc Sound off/on rõ ràng. Cung cấp chế độ toàn màn hình khi được phép và tính năng xuất bưu thiếp PNG trên desktop. Giữ một liên kết rõ ràng “Make this paradise yours” đến workspace tạo nội dung của Tripo, kèm các tham số ghi công jelly-villa, mở trong tab mới.
-
-6. Triển khai kỹ thuật
-Dùng dự án Vite + JavaScript + Three.js độc lập, có package lock riêng và không yêu cầu server hay secret đối với trình duyệt. Đóng gói JavaScript, style, tệp GLB và mọi tài nguyên runtime trên cùng origin. Dùng GLTFLoader cho từng slot mô hình, OrbitControls cho đầu vào camera và renderer dựa trên vật lý với môi trường studio cùng shadow map. Giữ UI dưới dạng HTML có khả năng truy cập, nằm phía trên canvas toàn màn hình. Không phụ thuộc vào script CDN bên thứ ba, code thực thi inline, yêu cầu texture bên ngoài hoặc URL mô hình có chữ ký trong runtime.
-Chuẩn hóa giới hạn GLB mà không thay đổi các bản gốc riêng tư; giữ map, pháp tuyến và UV. Ghi lại mọi phép xoay, scale hoặc nén tại runtime. Gộp cảnh tĩnh, từng cây cọ, mô hình procedural và đồ chơi thành các batch vật liệu phù hợp để hạn chế draw call; tránh các pass truyền sáng tốn kém và drawing buffer luôn được duy trì; giới hạn pixel ratio, lưới sóng và hạt bọt, đồng thời kiểm tra tốc độ khung hình thực tế thay vì hứa hẹn 60 fps trên mọi thiết bị. Dùng requestAnimationFrame với delta time có giới hạn, các substep mô phỏng cố định, đầu vào giảm chấn và kiểm tra số hữu hạn. Đóng băng animation khi Pause; việc thay đổi chế độ đối chiếu không được tạo lại hoặc mô phỏng lại cảnh.
-Hiển thị một giao diện debug nhỏ cho trạng thái hiện tại, mức sẵn sàng của tài sản, phép chiếu camera, năng lượng mặt nước, đồ chơi, vị trí thuyền, pause, bảng màu và chế độ đối chiếu. Giao diện này dùng để xác thực, không thay thế cho việc kiểm thử con trỏ và cảm ứng thực tế. Giữ các tệp tài sản gốc và nguồn gốc riêng tư cho các lượt tải catalog có kiểm soát; chỉ đưa các bản sao runtime cần thiết vào bản build tĩnh.
-
-7. Tiêu chí hoàn thành
-Bàn giao dự án nguồn có thể chỉnh sửa, kèm lệnh cài đặt/build/start, bản build tĩnh production và bản demo công khai hoạt động. Xác minh bố cục lấy cảm hứng từ tham chiếu, hàng cọ sum suê, các lớp mặt cắt rõ ràng, biệt thự tiếp đất đúng cách và du thuyền căn chỉnh đúng từ camera thực tế. Kiểm thử Before, After và thanh chia đối chiếu đã di chuyển, với trạng thái cảnh dùng chung khớp nhau. Xác nhận cả hai GLB tải được với hình học thực và texture nhúng.
-Thực hiện các thao tác khuấy, làm nghiêng, kéo cây cọ, kéo thuyền và tiếp tục hành trình, thả/kéo đồ chơi, kiểm đếm, tất cả bảng màu và thanh trượt, Reset, Pause/Resume, orbit/zoom, bảng điều khiển trên thiết bị di động, âm thanh tùy chọn, toàn màn hình, bưu thiếp và liên kết tạo nội dung. Chạy kiểm tra thuyền nhiều vòng, kéo thuyền liên tục ở tốc độ chậm/nhanh/ngược, kéo tại bờ và biên giới, tính liên tục khi thả, biến dạng đảo khi giữ, chuyển động bật quá đà, thiết lập sóng cực trị và thả đồ chơi lặp lại. Kiểm tra cận cảnh mặt nước, cả bốn mặt và các góc nhìn phía sau để phát hiện highlight tam giác, z-fighting, lỗ hổng, bất ổn hoặc tăng trưởng không giới hạn. Kiểm thử đầu vào con trỏ/cảm ứng thực tế cùng các bài kiểm tra hồi quy vật lý. Kiểm tra ảnh chụp desktop và màn hình hẹp, cũng như lỗi console/network. Xác thực các tương tác tương tự sau khi triển khai và bên trong iframe của trang prompt công khai. Báo cáo trung thực kết quả đo được và giới hạn thiết bị.
-Xuất bản prompt jelly-villa mới, ghi công jared, ghi tác giả gốc trong mục Remix from, liên kết Web Page đã xuất bản, sử dụng ảnh chụp màn hình remix hiện tại và mọi bản ghi hiện tại, đồng thời chỉ giữ video tham chiếu làm bằng chứng nguồn. Hoàn tất tiêu đề, mô tả, Meta và metadata tài sản trong CMS theo ngôn ngữ địa phương. Cải tiến Tripo dễ nhận thấy phải là biệt thự và du thuyền có chi tiết cao, trong khi thế giới xung quanh được giữ nguyên.
-
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/jelly-villa) · [Bản demo](https://jelly-villa.tripo.page/) · [Về danh sách ví dụ](#all-prompts)
-
----
-
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 419 ví dụ trên trang chính thức →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 424 ví dụ trên trang chính thức →</a></strong></p>
 <p><sub>Để README trên GitHub hiển thị mượt mà, chỉ 100 ví dụ mới nhất được trình bày tại đây.</sub></p>
 <br>
 </td></tr>
