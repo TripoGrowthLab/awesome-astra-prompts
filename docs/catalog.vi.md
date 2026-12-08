@@ -28,7 +28,7 @@
 **Khởi đầu cho trò chơi, cảnh 3D hoặc thế giới tương tác tiếp theo của bạn.**
 
 
-**424 · Prompt Astra mới nhất**
+**425 · Prompt Astra mới nhất**
 
 ## Dự án nổi bật
 
@@ -55,7 +55,6 @@
 - [Mô hình cỗ máy thời gian DeLorean trong Blender](#2126381294569292123) · GitHub
 - [Đại lộ GT viễn tưởng cổ điển bất tận](#2127463406248534267) · GitHub
 - [Túi tote bằng cotton có hai quai đeo vai](#2129242428494225561) · GitHub
-- [Thế giới voxel 3D với một chú bồ nông đang đạp xe](#2108203260058259830)
 - [Diorama WebGPU tương tác Pirate Jelly](#2108336208891801999)
 - [Màn ra mắt đồng hồ thông minh ORBIT 3D đậm chất điện ảnh](#2108438685184401904)
 - [Động cơ phản lực 3D tương tác cho giáo dục](#2108459952683811167)
@@ -148,6 +147,7 @@
 - [Mô phỏng diorama thuộc địa Sao Hỏa 3D tự vận hành bằng Three.js](#2129317599418761438)
 - [Phim ngắn không gian Blender với vành đai hành tinh màu bạc lam và hồ quang điện](#2129533323160727759)
 - [Game 3D đua mech trên nóc tàu giữa đêm mưa vùng núi](#2129594724462022978)
+- [Cảnh bay xuyên bàn cờ Android 3D đậm chất điện ảnh](#2129650194086248537)
 - [Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D](#red-light-green-light)
 - [Golden Miner: Game khai thác vàng 3D 24 cấp độ](#golden-miner)
 
@@ -266,26 +266,6 @@ một túi tote bằng cotton có hai quai đeo vai
 ```
 
 [Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/cotton-tote-bag-shoulder-straps) · [Bài đăng gốc](https://github.com/NVlabs/USDCraft) · [Mã nguồn](https://github.com/NVlabs/USDCraft) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2108203260058259830"></a>
-
-### Thế giới voxel 3D với một chú bồ nông đang đạp xe
-
-[filipe](https://x.com/filicroval) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/pelican-riding-bike-voxel-world"><img src="../assets/previews/a8173271188e803338055cd93996d41ba0c29535275302295b0945fb118311b8.jpg" width="840" loading="lazy" alt="Thế giới voxel 3D với một chú bồ nông đang đạp xe"></a>
-
-Một bài đăng so sánh cho biết đây là cùng một prompt đã được sử dụng với Haiku 5.5 và GPT-6 Luna. Prompt yêu cầu tạo một thế giới voxel 3D với hình ảnh chú bồ nông đang đạp xe.
-
-**Prompt**
-
-```text
-Tạo một thế giới voxel 3D với một chú bồ nông đang đạp xe, chất lượng tốt nhất có thể.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/pelican-riding-bike-voxel-world) · [Bài đăng gốc](https://x.com/filicroval/status/2108203260058259830) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
@@ -4000,6 +3980,36 @@ Tạo một cảnh Three.js có thể chơi được, mang tính điện ảnh, 
 
 ---
 
+<a id="2129650194086248537"></a>
+
+### Cảnh bay xuyên bàn cờ Android 3D đậm chất điện ảnh
+
+[Nick Smith](https://x.com/mansfieldrv6) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/neoclassical-chessboard-android-cgi-sequence"><img src="../assets/previews/2ec42872f7b75309b7ef7592f530903e2f9c5c5c7208cd894a570440d4d234d9.jpg" width="840" loading="lazy" alt="Cảnh bay xuyên bàn cờ Android 3D đậm chất điện ảnh"></a>
+
+Prompt đầy đủ của tác giả yêu cầu một chuỗi CGI 3D điện ảnh dài 10 giây, tỉ lệ 16:9, được thực hiện trong một cú máy liên tục. Bối cảnh là đại sảnh tân cổ điển ngập nắng, với bàn cờ phản chiếu, các quân cờ được điêu khắc và một android hình người; tiếp đó là cảnh máy quay bay tốc độ cao len giữa các quân cờ, đặt một quân mã đen, rồi cận cảnh macro mắt hổ phách cơ khí của android. Prompt yêu cầu hình học và ánh sáng nhất quán, vật liệu và vật lý chân thực, đồng thời cấm cắt cảnh, biến dạng hình thái, nhấp nháy, quân cờ lơ lửng, ngón tay thừa, dịch chuyển tức thời, chữ và logo.
+
+**Prompt**
+
+```text
+Tạo một chuỗi CGI 3D điện ảnh dài 10 giây, tỉ lệ 16:9, trong MỘT cú máy liên tục. Không cắt cảnh. Phong cách phim khoa học viễn tưởng cao cấp, vật liệu, ánh sáng và vật lý chân thực.
+
+BỐI CẢNH: Một đại sảnh tân cổ điển khổng lồ, trang trí cầu kỳ, với các hàng cột có rãnh dọc cao vút, những vòm lặp lại, cửa sổ chia ô và trần vòm tối màu với các gân mạ vàng cùng giếng trời. Ánh nắng ấm tạo nên những bóng đổ hình học dài. Một bàn cờ lớn viền vàng chiếm phần tiền cảnh: các ô vuông bằng ngà đánh bóng xen kẽ với đá cẩm thạch xanh đen sẫm, phản chiếu như gương. Những quân cờ điêu khắc truyền thống bằng ngà có vân và đồng sẫm màu phong hóa, với các vòng vàng nhỏ bao quanh phần đế tối màu. Phía bên kia bàn cờ là một android hình người mảnh mai, có khuôn mặt sứ trắng nhẵn, đôi mắt hổ phách phát sáng, giáp trắng phân mảnh, phần cổ cơ khí lộ ra, các ngón tay khớp nối và khớp kim loại. Một quả cầu armillary bằng vàng đứng phía sau nó.
+
+0–4,5 giây: Bắt đầu phía trên một góc gần của bàn cờ, nhìn chéo về phía android. Lập tức tăng tốc và sà xuống gần chạm mặt đá cẩm thạch. Lao đi với tốc độ cực lớn giữa những quân cờ bằng ngà cao vút, lượn trái phải và nghiêng gắt quanh chân quân cờ. Các quân cờ vụt qua cực sát ống kính. Tạo thị sai mạnh ở tiền cảnh, đổi hướng nhanh, nhòe chuyển động theo hướng di chuyển và các hình phản chiếu lao vút bên dưới máy quay. Hãy tạo cảm giác như một cuộc rượt đuổi trên không tốc độ cao thu nhỏ xuyên qua công trình kiến trúc đồ sộ. Các quân cờ vẫn đứng yên.
+
+4,5–7,8 giây: Giảm tốc mượt mà vào góc máy thấp hướng lên, đối diện android. Bàn tay khớp nối của nó nâng một quân mã đen lớn phía trên bàn cờ, các ngón tay ôm tự nhiên quanh đầu ngựa được điêu khắc. Bám theo quân mã khi android chủ động đặt nó xuống một ô cờ. Cho thấy phần đế tiếp xúc gọn với mặt đá cẩm thạch, cùng hình phản chiếu nằm ngay bên dưới. Các ngón tay buông ra tự nhiên.
+
+7,8–10 giây: Không cắt cảnh, quét máy lên qua bàn tay cơ khí rồi nhanh chóng tiến sát khuôn mặt bình thản, vô cảm của android. Kết thúc bằng cận cảnh macro cực độ của một mắt hổ phách, hé lộ mống mắt xoắn ốc vàng được tạo thành từ các chi tiết cơ khí đồng tâm tinh vi bao quanh đồng tử đen.
+
+Duy trì hình học, tỉ lệ, quân cờ, thiết kế android và ánh sáng nhất quán trong suốt cảnh. Chi tiết điêu khắc sắc nét, bảng màu vàng và ngà phong phú, tương phản mạnh, hình phản chiếu chính xác theo vật lý, chuyển động lăn máy quay năng động. Không biến dạng hình thái, nhấp nháy, quân cờ lơ lửng, ngón tay thừa, dịch chuyển tức thời của máy quay, chữ hoặc logo.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/neoclassical-chessboard-android-cgi-sequence) · [Bài đăng gốc](https://x.com/mansfieldrv6/status/2129650536760963532) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D
@@ -4148,7 +4158,7 @@ So sánh trực quan tiêu đề, lúc chơi bình thường, từng vùng, bả
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 424 ví dụ trên trang chính thức →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 425 ví dụ trên trang chính thức →</a></strong></p>
 <p><sub>Để README trên GitHub hiển thị mượt mà, chỉ 100 ví dụ mới nhất được trình bày tại đây.</sub></p>
 <br>
 </td></tr>

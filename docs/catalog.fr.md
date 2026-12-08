@@ -28,7 +28,7 @@
 **Un point de départ pour votre prochain jeu, scène ou monde interactif.**
 
 
-**424 · Derniers prompts Astra**
+**425 · Derniers prompts Astra**
 
 ## Projets à découvrir
 
@@ -55,7 +55,6 @@
 - [Modèle 3D de la machine à voyager dans le temps DeLorean sous Blender](#2126381294569292123) · GitHub
 - [Boulevard GT rétrofuturiste sans fin](#2127463406248534267) · GitHub
 - [Sac cabas en coton à deux anses](#2129242428494225561) · GitHub
-- [Monde 3D en voxels représentant un pélican à vélo](#2108203260058259830)
 - [Diorama WebGPU interactif Pirate Jelly](#2108336208891801999)
 - [Présentation cinématique en 3D de la montre connectée ORBIT](#2108438685184401904)
 - [Moteur à réaction 3D interactif et pédagogique](#2108459952683811167)
@@ -148,6 +147,7 @@
 - [Simulation autonome d’un diorama 3D d’une colonie martienne avec Three.js](#2129317599418761438)
 - [Court métrage spatial Blender avec anneau planétaire argenté-bleu et arcs électriques](#2129533323160727759)
 - [Jeu 3D de course de méchas sur le toit de trains, par nuit pluvieuse en montagne](#2129594724462022978)
+- [Survol cinématographique en 3D d’un échiquier avec un androïde](#2129650194086248537)
 - [1, 2, 3, soleil : jeu de survie en 3D](#red-light-green-light)
 - [Golden Miner : jeu de minage 3D en 24 niveaux](#golden-miner)
 
@@ -266,26 +266,6 @@ un sac cabas en coton à deux anses
 ```
 
 [Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/cotton-tote-bag-shoulder-straps) · [Publication originale](https://github.com/NVlabs/USDCraft) · [Code source](https://github.com/NVlabs/USDCraft) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2108203260058259830"></a>
-
-### Monde 3D en voxels représentant un pélican à vélo
-
-[filipe](https://x.com/filicroval) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/pelican-riding-bike-voxel-world"><img src="../assets/previews/a8173271188e803338055cd93996d41ba0c29535275302295b0945fb118311b8.jpg" width="840" loading="lazy" alt="Monde 3D en voxels représentant un pélican à vélo"></a>
-
-Une publication comparative indique qu’il s’agit du même prompt que celui utilisé avec Haiku 5.5 et GPT-6 Luna. Le prompt demande un monde 3D en voxels mettant en scène un pélican à vélo.
-
-**Prompt**
-
-```text
-Créez un monde 3D en voxels représentant un pélican à vélo, avec le meilleur résultat possible.
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/pelican-riding-bike-voxel-world) · [Publication originale](https://x.com/filicroval/status/2108203260058259830) · [Retour aux exemples](#all-prompts)
 
 ---
 
@@ -3990,6 +3970,36 @@ Créez une scène Three.js jouable et cinématographique montrant deux marcheurs
 
 ---
 
+<a id="2129650194086248537"></a>
+
+### Survol cinématographique en 3D d’un échiquier avec un androïde
+
+[Nick Smith](https://x.com/mansfieldrv6) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/neoclassical-chessboard-android-cgi-sequence"><img src="../assets/previews/2ec42872f7b75309b7ef7592f530903e2f9c5c5c7208cd894a570440d4d234d9.jpg" width="840" loading="lazy" alt="Survol cinématographique en 3D d’un échiquier avec un androïde"></a>
+
+Le prompt complet de l’auteur demande une séquence cinématique en CGI 3D de 10 secondes au format 16:9, tournée en un seul plan continu. Il décrit un hall néoclassique baigné de soleil, avec un échiquier réfléchissant, des pièces d’échecs sculptées et un androïde humanoïde, puis un déplacement de caméra à grande vitesse entre les pièces, la pose d’un cavalier sombre et un très gros plan macro sur l’œil mécanique ambré de l’androïde. Il précise que la géométrie et l’éclairage doivent rester cohérents, avec des matériaux et une physique réalistes, et interdit les coupes, le morphing, le scintillement, les pièces flottantes, les doigts supplémentaires, la téléportation, le texte et les logos.
+
+**Prompt**
+
+```text
+Générez une séquence cinématique en CGI 3D de 10 secondes, au format 16:9, en UN SEUL plan caméra continu. Aucune coupe. Esthétique de film de science-fiction haut de gamme, matériaux, éclairage et physique réalistes.
+
+ENVIRONNEMENT : Un immense hall néoclassique orné, avec de hautes colonnes cannelées, des arcades répétées, des fenêtres à croisillons et un plafond voûté sombre, parcouru de nervures dorées et de puits de lumière. La lumière chaude du soleil projette de longues ombres géométriques. Un grand échiquier bordé d’or domine le premier plan : cases alternées en ivoire poli et en marbre vert très sombre presque noir, aux reflets miroir. Des pièces d’échecs sculptées traditionnelles en ivoire texturé et en bronze sombre patiné, avec de fins anneaux dorés autour de leurs bases sombres. Au-delà de l’échiquier se tient un androïde humanoïde élancé, au visage lisse en porcelaine blanche, aux yeux ambrés lumineux, doté d’une armure blanche segmentée, d’un cou mécanique apparent, de doigts articulés et d’articulations métalliques. Une sphère armillaire dorée se trouve derrière lui.
+
+0–4,5 s : Commencez au-dessus d’un coin proche de l’échiquier, en regardant en diagonale vers l’androïde. Accélérez immédiatement et plongez jusqu’à frôler le marbre. Foncez à une vitesse fulgurante entre les pièces d’échecs en ivoire imposantes, en zigzaguant de gauche à droite et en virant fortement autour de leurs bases. Les pièces passent extrêmement près de l’objectif. Accentuez la parallaxe au premier plan, les changements de direction rapides, le flou de mouvement directionnel et les reflets qui défilent sous la caméra. Donnez l’impression d’une poursuite aérienne miniature à grande vitesse à travers une architecture monumentale. Les pièces d’échecs restent immobiles.
+
+4,5–7,8 s : Ralentissez progressivement jusqu’à un angle bas orienté vers le haut, face à l’androïde. Sa main articulée tient un grand cavalier sombre au-dessus de l’échiquier, les doigts enroulés naturellement autour de la tête de cheval sculptée. Suivez le cavalier vers le bas tandis que l’androïde le pose délibérément sur une case. Montrez la base entrer proprement en contact avec le marbre, avec son reflet juste en dessous. Les doigts se desserrent naturellement.
+
+7,8–10 s : Sans couper, remontez en passant devant la main mécanique, puis avancez rapidement vers le visage calme et inexpressif de l’androïde. Terminez par un très gros plan macro extrême sur un œil ambré, révélant un iris en spirale dorée composé de composants mécaniques concentriques complexes autour d’une pupille noire.
+
+Conservez une géométrie, une échelle, des pièces d’échecs, un design d’androïde et un éclairage cohérents pendant toute la séquence. Détails sculpturaux nets, riche palette dorée et ivoire, contraste dramatique, reflets physiquement exacts, roulis de caméra dynamique. Aucun morphing, scintillement, pièce flottante, doigt supplémentaire, téléportation de la caméra, texte ni logo.
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/neoclassical-chessboard-android-cgi-sequence) · [Publication originale](https://x.com/mansfieldrv6/status/2129650536760963532) · [Retour aux exemples](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 1, 2, 3, soleil : jeu de survie en 3D
@@ -4138,7 +4148,7 @@ Comparez visuellement le titre, la partie normale, chaque région, la carte, les
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/fr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Voir les 424 exemples sur le site officiel →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/fr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Voir les 425 exemples sur le site officiel →</a></strong></p>
 <p><sub>Pour préserver la fluidité du rendu du README sur GitHub, seuls les 100 exemples les plus récents sont affichés ici.</sub></p>
 <br>
 </td></tr>

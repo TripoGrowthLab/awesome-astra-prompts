@@ -28,7 +28,7 @@
 **Bir sonraki oyununuz, sahneniz veya etkileşimli dünyanız için bir başlangıç noktası.**
 
 
-**424 · En yeni Astra istemleri**
+**425 · En yeni Astra istemleri**
 
 ## Öne çıkan projeler
 
@@ -55,7 +55,6 @@
 - [Blender’da DeLorean Zaman Makinesi 3B Modeli](#2126381294569292123) · GitHub
 - [Sonsuz Retro-Fütürist GT Bulvarı](#2127463406248534267) · GitHub
 - [İki omuz askılı pamuklu bez çanta](#2129242428494225561) · GitHub
-- [Bisiklete binen pelikanın 3B voksel dünyası](#2108203260058259830)
 - [Pirate Jelly etkileşimli WebGPU diyoraması](#2108336208891801999)
 - [Sinematik 3B ORBIT akıllı saat ürün tanıtımı](#2108438685184401904)
 - [Etkileşimli eğitici 3B jet motoru](#2108459952683811167)
@@ -148,6 +147,7 @@
 - [Three.js’te Otonom 3B Mars Kolonisi Diorama Simülasyonu](#2129317599418761438)
 - [Gümüş mavisi gezegen halkaları ve elektrik arklarıyla Blender uzay kısa filmi](#2129533323160727759)
 - [Yağmurlu Gecede Dağ Treni Çatısında Mecha Yarışı: 3B Oyun](#2129594724462022978)
+- [Sinematik 3B Android Satranç Tahtası Uçuşu](#2129650194086248537)
 - [Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu](#red-light-green-light)
 - [Golden Miner: 24 Seviyeli 3B Madencilik Oyunu](#golden-miner)
 
@@ -266,26 +266,6 @@ iki omuz askılı pamuklu bez çanta
 ```
 
 [Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/cotton-tote-bag-shoulder-straps) · [Orijinal gönderi](https://github.com/NVlabs/USDCraft) · [Kaynak kodu](https://github.com/NVlabs/USDCraft) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2108203260058259830"></a>
-
-### Bisiklete binen pelikanın 3B voksel dünyası
-
-[filipe](https://x.com/filicroval) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/pelican-riding-bike-voxel-world"><img src="../assets/previews/a8173271188e803338055cd93996d41ba0c29535275302295b0945fb118311b8.jpg" width="840" loading="lazy" alt="Bisiklete binen pelikanın 3B voksel dünyası"></a>
-
-Bir karşılaştırma gönderisinde, bunun Haiku 5.5 ve GPT-6 Luna ile kullanılan promptun aynısı olduğu belirtiliyor. Prompt, bisiklete binen bir pelikanın yer aldığı 3B bir voksel dünyası oluşturulmasını istiyor.
-
-**İstem**
-
-```text
-Elinden gelenin en iyisini yaparak bisiklete binen bir pelikanın 3B voksel dünyasını oluştur
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/pelican-riding-bike-voxel-world) · [Orijinal gönderi](https://x.com/filicroval/status/2108203260058259830) · [Örneklere dön](#all-prompts)
 
 ---
 
@@ -3990,6 +3970,36 @@ Oynanabilir, sinematik bir Three.js sahnesi oluştur: Yağmurla ıslanmış bir 
 
 ---
 
+<a id="2129650194086248537"></a>
+
+### Sinematik 3B Android Satranç Tahtası Uçuşu
+
+[Nick Smith](https://x.com/mansfieldrv6) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/neoclassical-chessboard-android-cgi-sequence"><img src="../assets/previews/2ec42872f7b75309b7ef7592f530903e2f9c5c5c7208cd894a570440d4d234d9.jpg" width="840" loading="lazy" alt="Sinematik 3B Android Satranç Tahtası Uçuşu"></a>
+
+Yazarın tam istemi, tek ve kesintisiz bir çekimde 10 saniyelik, 16:9 oranında sinematik bir 3B CGI sekansı talep ediyor. Güneş alan neoklasik bir salonda; yansıtıcı bir satranç tahtası, heykelsi satranç taşları ve insansı bir android tasvir ediliyor. Ardından kamera taşların arasından yüksek hızla ilerliyor, koyu renkli bir at yerleştiriliyor ve androidin mekanik kehribar gözünün makro yakın planı gösteriliyor. İstemde tutarlı geometri ve aydınlatma, gerçekçi malzemeler ve fizik kuralları belirtiliyor; kesme, şekil değiştirme, titreşim, havada duran taşlar, fazladan parmaklar, ışınlanma, metin ve logo kullanımına izin verilmiyor.
+
+**İstem**
+
+```text
+10 saniyelik, 16:9 oranında, TEK ve kesintisiz bir kamera çekiminden oluşan sinematik bir 3B CGI sekansı oluştur. Kesme yok. Üst düzey bilim kurgu filmi estetiği; gerçekçi malzemeler, aydınlatma ve fizik.
+
+ORTAM: Yüksek yivli sütunlara, tekrarlanan kemerlere, kafesli pencerelere ve altın kaburgalarla çatı pencerelerinin bulunduğu karanlık tonozlu bir tavana sahip, devasa ve süslü neoklasik bir salon. Sıcak güneş ışığı, uzun geometrik gölgeler oluşturuyor. Altın kenarlı büyük bir satranç tahtası ön planda baskın: ayna yansımalarına sahip, dönüşümlü olarak cilalı fildişi ve koyu yeşil-siyah mermer kareler. Dokulu fildişinden ve eskitilmiş koyu bronzdan yapılmış geleneksel heykelsi satranç taşları; koyu renkli tabanların çevresinde ince altın halkalar bulunuyor. Tahtanın arkasında pürüzsüz beyaz porselen yüzlü, ışıldayan kehribar gözlü, segmentli beyaz zırhlı, açıkta mekanik boyunlu, eklemli parmaklara ve metal eklemlere sahip narin bir insansı android duruyor. Arkasında altın bir armiller küre bulunuyor.
+
+0–4.5s: Satranç tahtasının yakın köşesinin üzerinde, androidin çaprazına bakacak şekilde başla. Hemen hızlanarak aşağı süzül ve mermer yüzeye neredeyse değecek kadar alçal. Yükselen fildişi satranç taşlarının arasından muazzam bir hızla ilerle; sağa sola kıvrıl ve tabanlarının çevresinden keskin virajlarla dön. Taşlar objektife son derece yakın biçimde hızla yanından geçsin. Güçlü ön plan paralaksı, hızlı yön değişimleri, yönlü hareket bulanıklığı ve kameranın altında hızla akan yansımalar kullan. Bu sahne, anıtsal bir mimarinin içinden geçen minyatür ölçekte, yüksek hızlı bir hava kovalamacası gibi hissettirsin. Satranç taşları sabit kalsın.
+
+4.5–7.8s: Androidi karşıdan gören, alçak ve yukarı bakan bir açıya yumuşakça yavaşlayarak geç. Androidin eklemli eli, büyük koyu renkli bir atı tahtanın üzerinde tutuyor; parmakları heykelsi at başını doğal biçimde kavramış. Android onu bilinçli bir şekilde bir kareye yerleştirirken atı aşağı doğru takip et. Tabanın mermerle temiz bir temas kurduğunu ve doğrudan altında yansımasının oluştuğunu göster. Parmaklar doğal biçimde serbest bıraksın.
+
+7.8–10s: Kesme yapmadan mekanik elin yanından yukarı süzül ve androidin sakin, ifadesiz yüzüne doğru hızla yaklaş. Siyah göz bebeğinin çevresinde karmaşık eş merkezli mekanik bileşenlerden oluşan altın renkli spiral irisi ortaya çıkaran, tek bir kehribar gözün ekstrem makro yakın planıyla bitir.
+
+Geometriyi, ölçeği, satranç taşlarını, android tasarımını ve aydınlatmayı baştan sona tutarlı koru. Keskin heykelsi ayrıntılar, zengin altın ve fildişi renk paleti, dramatik kontrast, fiziksel olarak doğru yansımalar ve dinamik kamera dönüşü kullan. Şekil değiştirme, titreşim, havada duran taşlar, fazladan parmaklar, kameranın ışınlanması, metin veya logo olmasın.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/neoclassical-chessboard-android-cgi-sequence) · [Orijinal gönderi](https://x.com/mansfieldrv6/status/2129650536760963532) · [Örneklere dön](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu
@@ -4138,7 +4148,7 @@ Başlık, normal oynanış, her bölge, harita, geliştirmeler, başarısızlık
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 424 örneğin tümünü keşfet →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 425 örneğin tümünü keşfet →</a></strong></p>
 <p><sub>GitHub README sayfasının akıcı görüntülenmesi için burada yalnızca en yeni 100 örnek gösterilir.</sub></p>
 <br>
 </td></tr>

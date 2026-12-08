@@ -28,7 +28,7 @@
 **為你的下一個遊戲、場景或互動世界尋找靈感。**
 
 
-**424 · 最新 Astra 提示詞**
+**425 · 最新 Astra 提示詞**
 
 ## 精選作品
 
@@ -55,7 +55,6 @@
 - [Blender《回到未來》時光車 3D 模型](#2126381294569292123) · GitHub
 - [無盡復古未來風 GT 大道](#2127463406248534267) · GitHub
 - [附兩條肩背帶的棉質托特包](#2129242428494225561) · GitHub
-- [鵜鶘騎自行車的 3D 體素世界](#2108203260058259830)
 - [Pirate Jelly 互動式 WebGPU 立體場景](#2108336208891801999)
 - [電影感 3D ORBIT 智慧手錶產品展示](#2108438685184401904)
 - [互動式 3D 噴射引擎](#2108459952683811167)
@@ -148,6 +147,7 @@
 - [Three.js 中的自主 3D 火星殖民地立體模型模擬](#2129317599418761438)
 - [銀藍色行星環與電弧的 Blender 太空短片](#2129533323160727759)
 - [雨夜高山列車車頂機甲競速 3D 遊戲](#2129594724462022978)
+- [電影感 3D 安卓象棋棋盤穿越鏡頭](#2129650194086248537)
 - [紅燈綠燈：3D 生存遊戲](#red-light-green-light)
 - [Golden Miner：24 關 3D 採礦遊戲](#golden-miner)
 
@@ -266,26 +266,6 @@
 ```
 
 [查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/cotton-tote-bag-shoulder-straps) · [查看原文](https://github.com/NVlabs/USDCraft) · [專案原始碼](https://github.com/NVlabs/USDCraft) · [返回案例導覽](#all-prompts)
-
----
-
-<a id="2108203260058259830"></a>
-
-### 鵜鶘騎自行車的 3D 體素世界
-
-[filipe](https://x.com/filicroval) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/pelican-riding-bike-voxel-world"><img src="../assets/previews/a8173271188e803338055cd93996d41ba0c29535275302295b0945fb118311b8.jpg" width="840" loading="lazy" alt="鵜鶘騎自行車的 3D 體素世界"></a>
-
-一篇比較貼文指出，這是與 Haiku 5.5 和 GPT-6 Luna 使用的相同提示詞。該提示詞要求製作一個鵜鶘騎自行車的 3D 體素世界。
-
-**提示詞**
-
-```text
-請盡可能做到最好，製作一個鵜鶘騎自行車的 3D 體素世界
-```
-
-[查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/pelican-riding-bike-voxel-world) · [查看原文](https://x.com/filicroval/status/2108203260058259830) · [返回案例導覽](#all-prompts)
 
 ---
 
@@ -3990,6 +3970,36 @@ FINISH
 
 ---
 
+<a id="2129650194086248537"></a>
+
+### 電影感 3D 安卓象棋棋盤穿越鏡頭
+
+[Nick Smith](https://x.com/mansfieldrv6) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/neoclassical-chessboard-android-cgi-sequence"><img src="../assets/previews/2ec42872f7b75309b7ef7592f530903e2f9c5c5c7208cd894a570440d4d234d9.jpg" width="840" loading="lazy" alt="電影感 3D 安卓象棋棋盤穿越鏡頭"></a>
+
+作者的完整提示詞要求製作一段 10 秒、16:9 的電影感 3D CGI 連續鏡頭序列。場景是一座陽光灑落的新古典大廳，內有具反射效果的棋盤、雕塑般的棋子與人形安卓；接著鏡頭高速穿梭於棋子之間，放置一枚深色馬，最後以微距特寫呈現安卓的機械琥珀色眼睛。提示詞指定全程維持一致的幾何結構與光線、逼真的材質與物理效果，並禁止剪接、變形、閃爍、棋子漂浮、多餘手指、瞬間傳送、文字與標誌。
+
+**提示詞**
+
+```text
+生成一段 10 秒、16:9 的電影感 3D CGI 序列，使用單一且連續的攝影機鏡頭。不得剪接。採用高規格科幻電影美學、逼真的材質、光線與物理效果。
+
+環境：一座巨大華麗的新古典大廳，設有高聳的凹槽圓柱、重複排列的拱門、格狀窗，以及帶有金色肋架與天窗的深色拱頂。溫暖的陽光投射出綿延的幾何陰影。前景是一張大型金邊棋盤：拋光象牙色與深綠黑色大理石方格交錯排列，表面呈現鏡面反射。傳統雕刻棋子採用帶有紋理的象牙材質與風化深色青銅製成，深色底座周圍鑲有精細的金色圓環。棋盤後方站著一名纖 slender 的人形安卓，擁有光滑的白色瓷質臉龐、發光的琥珀色眼睛、分節式白色裝甲、外露的機械頸部、活動式手指與金屬關節。它身後立著一座金色渾天儀。
+
+0–4.5 秒：從棋盤近側的一個角落上方開始，斜向望向安卓。立即加速並俯衝至幾乎貼近大理石表面。以極快速度穿梭於高聳的象牙色棋子之間，左右交織飛行，繞過棋子底座時大幅傾斜轉向。棋子以極近距離高速掠過鏡頭。呈現強烈的前景視差、快速變換的行進方向、具有方向性的動態模糊，以及在攝影機下方疾馳而過的反射。讓這段畫面如同穿越宏偉建築的微型高速空中追逐。棋子全程保持靜止。
+
+4.5–7.8 秒：平順減速，進入低角度仰拍，面向安卓。它的活動式手掌將一枚大型深色馬舉在棋盤上方，手指自然地環抱雕刻出的馬頭。跟隨馬向下移動，直到安卓刻意將它放置在一格棋盤上。呈現底座與大理石表面俐落接觸，並在正下方清楚映出倒影。手指自然放開。
+
+7.8–10 秒：不中斷鏡頭，向上掠過機械手，快速推近安卓平靜且毫無表情的臉。最後以一隻琥珀色眼睛的極端微距特寫作結，呈現由精密同心機械組件構成、環繞黑色瞳孔的金色螺旋虹膜。
+
+全程維持一致的幾何結構、比例、棋子、安卓設計與光線。展現清晰的雕塑細節、濃郁的金色與象牙色調、戲劇性的對比、符合物理的精準反射，以及動態攝影機滾轉。不得出現變形、閃爍、漂浮的棋子、多餘手指、攝影機瞬間傳送、文字或標誌。
+```
+
+[查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/neoclassical-chessboard-android-cgi-sequence) · [查看原文](https://x.com/mansfieldrv6/status/2129650536760963532) · [返回案例導覽](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 紅燈綠燈：3D 生存遊戲
@@ -4138,7 +4148,7 @@ FINISH
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官網查看全部 424 個案例 →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官網查看全部 425 個案例 →</a></strong></p>
 <p><sub>為保持 GitHub README 渲染流暢，這裡僅展示最新 100 個案例。</sub></p>
 <br>
 </td></tr>

@@ -28,7 +28,7 @@
 **Um ponto de partida para seu próximo jogo, cena ou mundo interativo.**
 
 
-**424 · Prompts mais recentes do Astra**
+**425 · Prompts mais recentes do Astra**
 
 ## Projetos em destaque
 
@@ -55,7 +55,6 @@
 - [Modelo 3D da Máquina do Tempo DeLorean no Blender](#2126381294569292123) · GitHub
 - [Boulevard GT retrofuturista infinito](#2127463406248534267) · GitHub
 - [Sacola de algodão com duas alças de ombro](#2129242428494225561) · GitHub
-- [Mundo de voxels 3D com um pelicano andando de bicicleta](#2108203260058259830)
 - [Diorama interativo WebGPU Pirate Jelly](#2108336208891801999)
 - [Revelação cinematográfica em 3D do smartwatch ORBIT](#2108438685184401904)
 - [Motor a jato 3D interativo e educativo](#2108459952683811167)
@@ -148,6 +147,7 @@
 - [Simulação autônoma de diorama 3D de uma colônia em Marte no Three.js](#2129317599418761438)
 - [Curta espacial no Blender com anel planetário prateado-azulado e arcos elétricos](#2129533323160727759)
 - [Corrida de mechas no topo de trens em uma noite chuvosa nas montanhas](#2129594724462022978)
+- [Voo cinematográfico por um tabuleiro de xadrez 3D com android](#2129650194086248537)
 - [Sinal vermelho, sinal verde: jogo de sobrevivência 3D](#red-light-green-light)
 - [Golden Miner: jogo de mineração 3D com 24 níveis](#golden-miner)
 
@@ -266,26 +266,6 @@ uma sacola de algodão com duas alças de ombro
 ```
 
 [Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/cotton-tote-bag-shoulder-straps) · [Publicação original](https://github.com/NVlabs/USDCraft) · [Código-fonte](https://github.com/NVlabs/USDCraft) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2108203260058259830"></a>
-
-### Mundo de voxels 3D com um pelicano andando de bicicleta
-
-[filipe](https://x.com/filicroval) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/pelican-riding-bike-voxel-world"><img src="../assets/previews/a8173271188e803338055cd93996d41ba0c29535275302295b0945fb118311b8.jpg" width="840" loading="lazy" alt="Mundo de voxels 3D com um pelicano andando de bicicleta"></a>
-
-Uma publicação de comparação afirma que este foi o mesmo prompt usado com Haiku 5.5 e GPT-6 Luna. O prompt solicita um mundo de voxels 3D com um pelicano andando de bicicleta.
-
-**Prompt**
-
-```text
-crie um mundo de voxels 3D com um pelicano andando de bicicleta, com a melhor qualidade possível
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/pelican-riding-bike-voxel-world) · [Publicação original](https://x.com/filicroval/status/2108203260058259830) · [Voltar aos exemplos](#all-prompts)
 
 ---
 
@@ -3990,6 +3970,36 @@ Entregue um arquivo HTML independente, com recursos incorporados e controles com
 
 ---
 
+<a id="2129650194086248537"></a>
+
+### Voo cinematográfico por um tabuleiro de xadrez 3D com android
+
+[Nick Smith](https://x.com/mansfieldrv6) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/neoclassical-chessboard-android-cgi-sequence"><img src="../assets/previews/2ec42872f7b75309b7ef7592f530903e2f9c5c5c7208cd894a570440d4d234d9.jpg" width="840" loading="lazy" alt="Voo cinematográfico por um tabuleiro de xadrez 3D com android"></a>
+
+O prompt completo do autor solicita uma sequência cinematográfica de CGI 3D, com 10 segundos e proporção 16:9, em um único plano contínuo. A cena mostra um salão neoclássico iluminado pelo sol, com um tabuleiro de xadrez refletivo, peças de xadrez esculpidas e um android humanoide, seguido por um voo de câmera em alta velocidade entre as peças, pela colocação de um cavalo escuro e por um close macro do olho mecânico âmbar do android. Ele especifica geometria e iluminação consistentes, materiais e física realistas, além de proibir cortes, metamorfoses, cintilação, peças flutuantes, dedos extras, teletransporte, textos e logotipos.
+
+**Prompt**
+
+```text
+Gere uma sequência cinematográfica de CGI 3D com 10 segundos, proporção 16:9, em UM ÚNICO PLANO CONTÍNUO de câmera. Sem cortes. Estética de filme de ficção científica de alto nível, com materiais, iluminação e física realistas.
+
+AMBIENTE: Um enorme salão neoclássico ornamentado, com colunas altas caneladas, arcos repetidos, janelas quadriculadas e um teto abobadado escuro com nervuras douradas e claraboias. A luz quente do sol cria sombras geométricas longas. Um grande tabuleiro de xadrez com bordas douradas domina o primeiro plano: casas alternadas de mármore marfim polido e verde-escuro quase preto, com reflexos espelhados. Peças de xadrez tradicionais esculpidas em marfim texturizado e bronze-escuro envelhecido, com finos anéis dourados ao redor das bases escuras. Além do tabuleiro, há um android humanoide esguio, com rosto liso de porcelana branca, olhos âmbar luminosos, armadura branca segmentada, pescoço mecânico exposto, dedos articulados e juntas metálicas. Uma esfera armilar dourada está atrás dele.
+
+0–4,5 s: Comece acima de um canto próximo do tabuleiro, olhando na diagonal em direção ao android. Acelere imediatamente e desça em um rasante até quase tocar o mármore. Atravesse em velocidade vertiginosa o espaço entre as imponentes peças de marfim, ziguezagueando para a esquerda e para a direita e inclinando-se bruscamente ao contornar suas bases. As peças passam extremamente perto da lente. Crie uma forte paralaxe no primeiro plano, mudanças rápidas de direção, desfoque de movimento direcional e reflexos passando velozmente sob a câmera. Faça com que a cena pareça uma perseguição aérea em alta velocidade, em miniatura, por uma arquitetura monumental. As peças de xadrez permanecem imóveis.
+
+4,5–7,8 s: Desacelere suavemente até chegar a um ângulo baixo voltado para cima, de frente para o android. Sua mão articulada segura um grande cavalo escuro acima do tabuleiro, com os dedos envolvendo naturalmente a cabeça de cavalo esculpida. Acompanhe o cavalo enquanto o android o desce e o coloca deliberadamente em uma casa. Mostre a base fazendo contato limpo com o mármore, com seu reflexo diretamente abaixo dela. Os dedos se soltam naturalmente.
+
+7,8–10 s: Sem cortar, passe para cima pela mão mecânica e avance rapidamente em direção ao rosto calmo e inexpressivo do android. Termine com um close macro extremo de um olho âmbar, revelando uma íris espiralada dourada formada por intrincados componentes mecânicos concêntricos ao redor de uma pupila preta.
+
+Mantenha consistentes a geometria, a escala, as peças de xadrez, o design do android e a iluminação durante toda a sequência. Detalhes esculturais nítidos, rica paleta de dourado e marfim, contraste dramático, reflexos fisicamente precisos e rotação dinâmica da câmera. Sem metamorfoses, cintilação, peças flutuantes, dedos extras, teletransporte da câmera, textos ou logotipos.
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/neoclassical-chessboard-android-cgi-sequence) · [Publicação original](https://x.com/mansfieldrv6/status/2129650536760963532) · [Voltar aos exemplos](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Sinal vermelho, sinal verde: jogo de sobrevivência 3D
@@ -4138,7 +4148,7 @@ Compare visualmente o título, a partida normal, cada região, o mapa, as melhor
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/pt/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver todos os 424 exemplos no site oficial →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/pt/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver todos os 425 exemplos no site oficial →</a></strong></p>
 <p><sub>Para manter a renderização do README do GitHub fluida, mostramos aqui apenas os 100 exemplos mais recentes.</sub></p>
 <br>
 </td></tr>

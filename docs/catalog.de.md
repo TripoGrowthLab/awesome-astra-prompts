@@ -28,7 +28,7 @@
 **Ideen für dein nächstes Spiel, deine nächste Szene oder interaktive Welt.**
 
 
-**424 · Neueste Astra-Prompts**
+**425 · Neueste Astra-Prompts**
 
 ## Ausgewählte Projekte
 
@@ -55,7 +55,6 @@
 - [DeLorean-Zeitmaschine als 3D-Modell in Blender](#2126381294569292123) · GitHub
 - [Endloser Boulevard mit retrofuturistischem GT](#2127463406248534267) · GitHub
 - [Baumwolltasche mit zwei Schulterriemen](#2129242428494225561) · GitHub
-- [3D-Voxel-Welt mit einem Fahrrad fahrenden Pelikan](#2108203260058259830)
 - [Interaktives WebGPU-Diorama „Pirate Jelly“](#2108336208891801999)
 - [Cinematische 3D-Produktvorstellung der ORBIT-Smartwatch](#2108438685184401904)
 - [Interaktives 3D-Lernmodell eines Düsentriebwerks](#2108459952683811167)
@@ -148,6 +147,7 @@
 - [Autonome 3D-Simulation einer Marskolonie als Diorama in Three.js](#2129317599418761438)
 - [Blender-Weltraumkurzfilm mit silberblauem Planetenring und Lichtbögen](#2129533323160727759)
 - [3D-Spiel: Mecha-Rennen auf Zugdächern in einer regnerischen Bergnacht](#2129594724462022978)
+- [Cinematischer 3D-Kameraflug über ein Android-Schachbrett](#2129650194086248537)
 - [Rot, grünes Licht: 3D-Survival-Game](#red-light-green-light)
 - [Golden Miner: 3D-Bergbauspiel mit 24 Levels](#golden-miner)
 
@@ -266,26 +266,6 @@ eine Baumwolltasche mit zwei Schulterriemen
 ```
 
 [Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/cotton-tote-bag-shoulder-straps) · [Originalbeitrag](https://github.com/NVlabs/USDCraft) · [Quellcode](https://github.com/NVlabs/USDCraft) · [Zurück zu den Beispielen](#all-prompts)
-
----
-
-<a id="2108203260058259830"></a>
-
-### 3D-Voxel-Welt mit einem Fahrrad fahrenden Pelikan
-
-[filipe](https://x.com/filicroval) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/de/3d-prompts/pelican-riding-bike-voxel-world"><img src="../assets/previews/a8173271188e803338055cd93996d41ba0c29535275302295b0945fb118311b8.jpg" width="840" loading="lazy" alt="3D-Voxel-Welt mit einem Fahrrad fahrenden Pelikan"></a>
-
-Ein Vergleichsbeitrag erklärt, dass hierfür derselbe Prompt wie bei Haiku 5.5 und GPT-6 Luna verwendet wurde. Der Prompt fordert eine 3D-Voxel-Welt mit einem Fahrrad fahrenden Pelikan.
-
-**Prompt**
-
-```text
-Erstelle eine 3D-Voxel-Welt mit einem Fahrrad fahrenden Pelikan – so hochwertig wie möglich.
-```
-
-[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/pelican-riding-bike-voxel-world) · [Originalbeitrag](https://x.com/filicroval/status/2108203260058259830) · [Zurück zu den Beispielen](#all-prompts)
 
 ---
 
@@ -3990,6 +3970,36 @@ Liefere eine eigenständige HTML-Datei mit eingebetteten Ressourcen und schlicht
 
 ---
 
+<a id="2129650194086248537"></a>
+
+### Cinematischer 3D-Kameraflug über ein Android-Schachbrett
+
+[Nick Smith](https://x.com/mansfieldrv6) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/de/3d-prompts/neoclassical-chessboard-android-cgi-sequence"><img src="../assets/previews/2ec42872f7b75309b7ef7592f530903e2f9c5c5c7208cd894a570440d4d234d9.jpg" width="840" loading="lazy" alt="Cinematischer 3D-Kameraflug über ein Android-Schachbrett"></a>
+
+Der vollständige Prompt des Autors fordert eine 10-sekündige, filmische 3D-CGI-Sequenz im Format 16:9, die in einer einzigen durchgehenden Einstellung gedreht wird. Beschrieben werden eine sonnenbeschienene neoklassizistische Halle mit einem reflektierenden Schachbrett, skulptural gestalteten Schachfiguren und einem humanoiden Androiden. Darauf folgen ein Hochgeschwindigkeitsflug der Kamera zwischen den Figuren, das Aufstellen eines dunklen Springers und eine Makro-Nahaufnahme des mechanischen bernsteinfarbenen Auges des Androiden. Gefordert sind konsistente Geometrie und Beleuchtung, realistische Materialien und Physik sowie der Verzicht auf Schnitte, Morphing, Flackern, schwebende Figuren, zusätzliche Finger, Teleportation, Text und Logos.
+
+**Prompt**
+
+```text
+Erzeuge eine 10-sekündige filmische 3D-CGI-Sequenz im Format 16:9, in EINER durchgehenden Kameraeinstellung. Keine Schnitte. Hochwertige Science-Fiction-Filmästhetik mit realistischen Materialien, realistischer Beleuchtung und realistischer Physik.
+
+UMGEBUNG: Eine gewaltige, prachtvolle neoklassizistische Halle mit hohen kannelierten Säulen, sich wiederholenden Bögen, Fenstern mit Sprossenraster und einer dunklen, gewölbten Decke mit goldenen Rippen und Oberlichtern. Warmes Sonnenlicht erzeugt lange geometrische Schatten. Ein großes Schachbrett mit goldenem Rand dominiert den Vordergrund: abwechselnd polierte elfenbeinfarbene und dunkel grün-schwarze Marmorfelder mit spiegelnden Reflexionen. Traditionell geschnitzte Schachfiguren aus strukturiertem Elfenbein und verwitterter dunkler Bronze, mit feinen goldenen Ringen um die dunklen Sockel. Hinter dem Brett steht ein schlanker humanoider Androide mit einem glatten weißen Porzellangesicht, leuchtend bernsteinfarbenen Augen, segmentierter weißer Panzerung, einem freiliegenden mechanischen Hals, gegliederten Fingern und Metallgelenken. Hinter ihm steht eine goldene Armillarsphäre.
+
+0–4,5 s: Beginne über einer Ecke des Schachbretts und blicke diagonal in Richtung des Androiden. Beschleunige sofort und schwenke nach unten, bis die Kamera den Marmor beinahe berührt. Rase mit enormer Geschwindigkeit zwischen den hoch aufragenden elfenbeinfarbenen Schachfiguren hindurch, webe nach links und rechts und lege dich scharf um ihre Sockel. Die Figuren schießen extrem nah an der Linse vorbei. Starke Parallaxe im Vordergrund, schnelle Richtungswechsel, gerichtete Bewegungsunschärfe und unter der Kamera vorbeirasende Reflexionen. Es soll sich wie eine rasante Luftverfolgungsjagd im Miniaturformat durch monumentale Architektur anfühlen. Die Schachfiguren bleiben unbewegt.
+
+4,5–7,8 s: Bremse sanft in eine tiefe, nach oben gerichtete Perspektive ab, die auf den Androiden blickt. Seine gegliederte Hand hält einen großen dunklen Springer über dem Brett; die Finger umfassen den geschnitzten Pferdekopf auf natürliche Weise. Folge dem Springer nach unten, während der Androide ihn bewusst auf einem Feld platziert. Zeige, wie der Sockel sauber den Marmor berührt und seine Reflexion direkt darunter erscheint. Die Finger lösen sich auf natürliche Weise.
+
+7,8–10 s: Schwenke ohne Schnitt an der mechanischen Hand nach oben vorbei und fahre schnell auf das ruhige, ausdruckslose Gesicht des Androiden zu. Beende die Sequenz mit einer extremen Makro-Nahaufnahme eines bernsteinfarbenen Auges, in der eine goldene Spiraliris aus filigranen konzentrischen mechanischen Komponenten um eine schwarze Pupille sichtbar wird.
+
+Behalte während der gesamten Sequenz konsistente Geometrie, Maßstäbe, Schachfiguren, das Androiden-Design und die Beleuchtung bei. gestochen scharfe skulpturale Details, eine reiche Gold- und Elfenbeinpalette, dramatische Kontraste, physikalisch korrekte Reflexionen und eine dynamische Kamerarotation. Kein Morphing, Flackern, Schweben von Figuren, keine zusätzlichen Finger, Teleportation der Kamera, Texte oder Logos.
+```
+
+[Details ansehen ↗](https://www.tripo3d.ai/de/3d-prompts/neoclassical-chessboard-android-cgi-sequence) · [Originalbeitrag](https://x.com/mansfieldrv6/status/2129650536760963532) · [Zurück zu den Beispielen](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Rot, grünes Licht: 3D-Survival-Game
@@ -4138,7 +4148,7 @@ Vergleiche Titel, normales Spiel, jede Region, Karte, Verbesserungen, Niederlage
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/de/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Alle 424 Beispiele auf der offiziellen Website ansehen →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/de/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Alle 425 Beispiele auf der offiziellen Website ansehen →</a></strong></p>
 <p><sub>Damit GitHub die README flüssig darstellen kann, zeigen wir hier nur die 100 neuesten Beispiele.</sub></p>
 <br>
 </td></tr>

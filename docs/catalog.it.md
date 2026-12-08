@@ -28,7 +28,7 @@
 **Un punto di partenza per il tuo prossimo gioco, scena o mondo interattivo.**
 
 
-**424 · Prompt Astra più recenti**
+**425 · Prompt Astra più recenti**
 
 ## Progetti in evidenza
 
@@ -55,7 +55,6 @@
 - [Modello 3D della macchina del tempo DeLorean in Blender](#2126381294569292123) · GitHub
 - [Boulevard GT retrofuturista infinito](#2127463406248534267) · GitHub
 - [Borsa shopper in cotone con due tracolle](#2129242428494225561) · GitHub
-- [Mondo voxel 3D con un pellicano in bicicletta](#2108203260058259830)
 - [Diorama WebGPU interattivo Pirate Jelly](#2108336208891801999)
 - [Presentazione cinematografica 3D dello smartwatch ORBIT](#2108438685184401904)
 - [Motore a reazione 3D interattivo per l’apprendimento](#2108459952683811167)
@@ -148,6 +147,7 @@
 - [Simulazione di un diorama 3D autonomo di una colonia su Marte in Three.js](#2129317599418761438)
 - [Cortometraggio spaziale in Blender con anelli planetari argento-blu e archi elettrici](#2129533323160727759)
 - [Gioco 3D di corse tra mech sui tetti dei treni, in una notte di pioggia](#2129594724462022978)
+- [Sorvolo cinematografico in 3D di una scacchiera con androide](#2129650194086248537)
 - [Luce rossa, luce verde: gioco di sopravvivenza 3D](#red-light-green-light)
 - [Golden Miner: gioco minerario 3D a 24 livelli](#golden-miner)
 
@@ -266,26 +266,6 @@ una borsa shopper in cotone con due tracolle
 ```
 
 [Vedi dettagli ↗](https://www.tripo3d.ai/it/3d-prompts/cotton-tote-bag-shoulder-straps) · [Post originale](https://github.com/NVlabs/USDCraft) · [Codice sorgente](https://github.com/NVlabs/USDCraft) · [Torna agli esempi](#all-prompts)
-
----
-
-<a id="2108203260058259830"></a>
-
-### Mondo voxel 3D con un pellicano in bicicletta
-
-[filipe](https://x.com/filicroval) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/it/3d-prompts/pelican-riding-bike-voxel-world"><img src="../assets/previews/a8173271188e803338055cd93996d41ba0c29535275302295b0945fb118311b8.jpg" width="840" loading="lazy" alt="Mondo voxel 3D con un pellicano in bicicletta"></a>
-
-Un post di confronto afferma che questo era lo stesso prompt utilizzato con Haiku 5.5 e GPT-6 Luna. Il prompt richiede un mondo voxel 3D con un pellicano in bicicletta.
-
-**Prompt**
-
-```text
-crea un mondo voxel 3D con un pellicano in bicicletta, al meglio delle tue possibilità
-```
-
-[Vedi dettagli ↗](https://www.tripo3d.ai/it/3d-prompts/pelican-riding-bike-voxel-world) · [Post originale](https://x.com/filicroval/status/2108203260058259830) · [Torna agli esempi](#all-prompts)
 
 ---
 
@@ -3990,6 +3970,36 @@ Consegna un file HTML autonomo con risorse incorporate e controlli tramite icone
 
 ---
 
+<a id="2129650194086248537"></a>
+
+### Sorvolo cinematografico in 3D di una scacchiera con androide
+
+[Nick Smith](https://x.com/mansfieldrv6) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/it/3d-prompts/neoclassical-chessboard-android-cgi-sequence"><img src="../assets/previews/2ec42872f7b75309b7ef7592f530903e2f9c5c5c7208cd894a570440d4d234d9.jpg" width="840" loading="lazy" alt="Sorvolo cinematografico in 3D di una scacchiera con androide"></a>
+
+Il prompt completo dell'autore richiede una sequenza cinematografica CGI in 3D della durata di 10 secondi, in formato 16:9 e realizzata in un'unica ripresa continua. Descrive un salone neoclassico illuminato dal sole, con una scacchiera riflettente, pezzi degli scacchi scolpiti e un androide umanoide, seguito da un volo della telecamera ad alta velocità tra i pezzi, dal posizionamento di un cavallo scuro e da un primo piano macro dell'occhio meccanico color ambra dell'androide. Specifica geometria e illuminazione coerenti, materiali e fisica realistici, vietando tagli, morphing, sfarfallii, pezzi fluttuanti, dita aggiuntive, teletrasporto, testo e loghi.
+
+**Prompt**
+
+```text
+Genera una sequenza cinematografica CGI in 3D della durata di 10 secondi, in formato 16:9, con UN'UNICA ripresa continua della telecamera. Niente tagli. Estetica da film di fantascienza di alto livello, con materiali, illuminazione e fisica realistici.
+
+AMBIENTAZIONE: un enorme salone neoclassico riccamente decorato, con alte colonne scanalate, archi ripetuti, finestre a griglia e un soffitto a volta scuro con nervature dorate e lucernari. La luce calda del sole crea lunghe ombre geometriche. Una grande scacchiera bordata d'oro domina il primo piano: caselle alternate in marmo color avorio lucido e verde scuro tendente al nero, con riflessi a specchio. Pezzi degli scacchi tradizionali scolpiti in avorio testurizzato e bronzo scuro brunito, con sottili anelli dorati intorno alle basi scure. Oltre la scacchiera si erge un androide umanoide snello, dal volto liscio in porcellana bianca, occhi luminosi color ambra, armatura bianca segmentata, collo meccanico a vista, dita articolate e giunti metallici. Alle sue spalle si trova una sfera armillare dorata.
+
+0–4,5 s: inizia sopra un angolo vicino della scacchiera, guardando diagonalmente verso l'androide. Accelera immediatamente e scendi in picchiata fino a sfiorare quasi il marmo. Sfreccia a velocità vertiginosa tra gli imponenti pezzi degli scacchi in avorio, serpeggiando a destra e a sinistra e inclinando bruscamente la camera intorno alle loro basi. I pezzi passano vicinissimi all'obiettivo. Forte parallasse in primo piano, rapidi cambi di direzione, motion blur direzionale e riflessi che scorrono sotto la camera. Deve sembrare un inseguimento aereo in miniatura ad alta velocità attraverso un'architettura monumentale. I pezzi degli scacchi restano immobili.
+
+4,5–7,8 s: rallenta gradualmente fino ad assumere un'angolazione bassa rivolta verso l'alto, di fronte all'androide. La sua mano articolata tiene un grande cavallo scuro sopra la scacchiera, con le dita avvolte naturalmente intorno alla testa scolpita del cavallo. Segui il cavallo verso il basso mentre l'androide lo posa deliberatamente su una casella. Mostra la base che entra in contatto netto con il marmo, con il suo riflesso direttamente sotto di essa. Le dita si aprono in modo naturale.
+
+7,8–10 s: senza effettuare tagli, risali passando accanto alla mano meccanica e avvicinati rapidamente al volto calmo e impassibile dell'androide. Concludi con un primissimo piano macro estremo di un occhio color ambra, mostrando un'iride a spirale dorata composta da intricati componenti meccanici concentrici intorno a una pupilla nera.
+
+Mantieni coerenti per tutta la sequenza la geometria, la scala, i pezzi degli scacchi, il design dell'androide e l'illuminazione. Dettagli scultorei nitidi, ricca palette dorata e avorio, contrasto drammatico, riflessi fisicamente accurati, rollio dinamico della camera. Niente morphing, sfarfallii, pezzi fluttuanti, dita aggiuntive, teletrasporto della camera, testo o loghi.
+```
+
+[Vedi dettagli ↗](https://www.tripo3d.ai/it/3d-prompts/neoclassical-chessboard-android-cgi-sequence) · [Post originale](https://x.com/mansfieldrv6/status/2129650536760963532) · [Torna agli esempi](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Luce rossa, luce verde: gioco di sopravvivenza 3D
@@ -4138,7 +4148,7 @@ Confronta visivamente titolo, gioco normale, ogni regione, mappa, potenziamenti,
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/it/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Esplora tutti i 424 esempi sul sito ufficiale →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/it/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Esplora tutti i 425 esempi sul sito ufficiale →</a></strong></p>
 <p><sub>Per mantenere fluido il rendering del README su GitHub, qui mostriamo solo i 100 esempi più recenti.</sub></p>
 <br>
 </td></tr>

@@ -29,7 +29,7 @@
 
 探索 GPT-6 Astra 在 Blender、Three.js、Unreal Engine、Unity 和浏览器中的提示词与 3D 作品。
 
-**424 条案例 · 14 种语言 · 17 条附项目源码**
+**425 条案例 · 14 种语言 · 17 条附项目源码**
 
 ## 精选作品
 
@@ -56,7 +56,6 @@
 - [Blender 中的 DeLorean 时光机 3D 模型](#2126381294569292123) · GitHub
 - [无尽复古未来风 GT 大道](#2127463406248534267) · GitHub
 - [棉质托特包，带两条肩带](#2129242428494225561) · GitHub
-- [骑自行车的鹈鹕 3D 体素世界](#2108203260058259830)
 - [Pirate Jelly：交互式 WebGPU 立体场景](#2108336208891801999)
 - [电影感 3D ORBIT 智能手表产品展示](#2108438685184401904)
 - [交互式喷气发动机 3D 模型](#2108459952683811167)
@@ -149,6 +148,7 @@
 - [Three.js 中的自主 3D 火星殖民地立体沙盘模拟](#2129317599418761438)
 - [银蓝行星环与电弧的 Blender 太空短片](#2129533323160727759)
 - [雨夜高山列车车顶机甲竞速三维游戏](#2129594724462022978)
+- [电影感 3D 安卓人棋盘穿越镜头](#2129650194086248537)
 - [一二三，木头人：3D 生存游戏](#red-light-green-light)
 - [黄金矿工：24 关 3D 挖矿游戏](#golden-miner)
 
@@ -267,26 +267,6 @@
 ```
 
 [查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/cotton-tote-bag-shoulder-straps) · [查看原帖](https://github.com/NVlabs/USDCraft) · [项目源码](https://github.com/NVlabs/USDCraft) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2108203260058259830"></a>
-
-### 骑自行车的鹈鹕 3D 体素世界
-
-[filipe](https://x.com/filicroval) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/pelican-riding-bike-voxel-world"><img src="assets/previews/a8173271188e803338055cd93996d41ba0c29535275302295b0945fb118311b8.jpg" width="840" loading="lazy" alt="骑自行车的鹈鹕 3D 体素世界"></a>
-
-一篇对比文章称，这是与 Haiku 5.5 和 GPT-6 Luna 使用的相同提示词。该提示词要求生成一个骑自行车的鹈鹕 3D 体素世界。
-
-**提示词**
-
-```text
-尽你所能，制作一个骑自行车的鹈鹕 3D 体素世界
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/pelican-riding-bike-voxel-world) · [查看原帖](https://x.com/filicroval/status/2108203260058259830) · [返回案例导航](#all-prompts)
 
 ---
 
@@ -4000,6 +3980,36 @@ FINISH
 
 ---
 
+<a id="2129650194086248537"></a>
+
+### 电影感 3D 安卓人棋盘穿越镜头
+
+[Nick Smith](https://x.com/mansfieldrv6) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/neoclassical-chessboard-android-cgi-sequence"><img src="assets/previews/2ec42872f7b75309b7ef7592f530903e2f9c5c5c7208cd894a570440d4d234d9.jpg" width="840" loading="lazy" alt="电影感 3D 安卓人棋盘穿越镜头"></a>
+
+作者的完整提示词要求制作一段时长 10 秒、画幅比例 16:9、采用一镜到底拍摄的电影感 3D CGI 片段。场景设定在阳光照耀的新古典主义大厅中，包含一张具有反射效果的棋盘、雕塑般的棋子和一名人形安卓人；随后镜头高速穿梭于棋子之间，放置一枚深色马，最后以微距特写呈现安卓人的机械琥珀色眼睛。提示词要求全程保持几何结构和光照一致，材质与物理效果真实，并禁止剪辑、变形、闪烁、棋子悬浮、多余手指、瞬移、文字和 Logo。
+
+**提示词**
+
+```text
+生成一段时长 10 秒、画幅比例 16:9 的电影感 3D CGI 片段，采用一镜到底的连续镜头。禁止剪辑。采用高规格科幻电影美学，呈现真实的材质、光照和物理效果。
+
+环境：一座宏伟华丽的新古典主义大厅，设有高耸的凹槽柱、连续拱门、网格窗，以及带有金色肋条和天窗的深色拱顶。温暖的阳光投下几何形长阴影。前景中央是一张带金色边框的大型棋盘：抛光象牙色与深绿黑色大理石方格交替排列，表面呈现镜面反射。传统雕刻棋子由带纹理的象牙色材质和风化深色青铜制成，深色棋子底座周围饰有精细的金色环。棋盘后方站着一名身形纤细的人形安卓人，拥有光滑的白色瓷质面部、发光的琥珀色眼睛、分段式白色装甲、外露的机械颈部、灵活的手指和金属关节。它身后立着一座金色浑仪。
+
+0–4.5 秒：从棋盘近处一角的上方开始，斜向望向安卓人。镜头立即加速俯冲，降至几乎贴近大理石表面。以极高速度穿过高耸的象牙色棋子之间，左右穿梭，并绕着棋子底座急剧倾转。棋子从镜头旁极近距离飞掠而过。强化前景视差、快速变向、具有方向性的运动模糊，以及镜头下方飞驰而过的倒影。整体感觉应像在宏伟建筑中进行一场微缩尺度的高速空中追逐。棋子始终保持静止。
+
+4.5–7.8 秒：镜头平稳减速，进入低机位仰视角度，正面朝向安卓人。它的灵活手部将一枚大型深色马悬在棋盘上方，手指自然地环绕着雕刻出的马头。跟随这枚马向下移动，表现安卓人有意将它放置在棋盘格上。清楚展示底座与大理石表面干净接触，并在正下方呈现对应倒影。手指自然松开。
+
+7.8–10 秒：不中断镜头，向上掠过机械手，快速推近安卓人平静、毫无表情的面部。最后以一只琥珀色眼睛的极致微距特写收尾，展现由精密同心机械组件构成的金色螺旋虹膜，以及中央的黑色瞳孔。
+
+全程保持几何结构、比例、棋子、安卓人设计和光照的一致性。展现清晰锐利的雕塑细节、浓郁的金色与象牙色调、戏剧性的明暗对比、符合物理规律的准确反射，以及动态镜头滚转。禁止变形、闪烁、棋子悬浮、多余手指、镜头瞬移、文字或 Logo。
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/neoclassical-chessboard-android-cgi-sequence) · [查看原帖](https://x.com/mansfieldrv6/status/2129650536760963532) · [返回案例导航](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 一二三，木头人：3D 生存游戏
@@ -4148,7 +4158,7 @@ FINISH
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/zh/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官网查看全部 424 条案例 →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/zh/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官网查看全部 425 条案例 →</a></strong></p>
 <p><sub>为保持 GitHub README 渲染流畅，这里仅展示最新 100 条案例。</sub></p>
 <br>
 </td></tr>

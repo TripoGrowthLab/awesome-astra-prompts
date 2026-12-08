@@ -29,7 +29,7 @@
 
 Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine, Unity and the browser.
 
-**424 examples · 14 languages · 17 examples with source code**
+**425 examples · 14 languages · 17 examples with source code**
 
 ## Featured projects
 
@@ -56,7 +56,6 @@ Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine
 - [DeLorean Time Machine 3D Model in Blender](#2126381294569292123) · GitHub
 - [Endless Retro-Futurist GT Boulevard](#2127463406248534267) · GitHub
 - [Cotton tote bag with two shoulder straps](#2129242428494225561) · GitHub
-- [3D voxel world of a pelican riding a bike](#2108203260058259830)
 - [Pirate Jelly interactive WebGPU diorama](#2108336208891801999)
 - [Cinematic 3D ORBIT smartwatch product reveal](#2108438685184401904)
 - [Interactive educational 3D jet engine](#2108459952683811167)
@@ -149,6 +148,7 @@ Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine
 - [Autonomous 3D Mars Colony Diorama Simulation in Three.js](#2129317599418761438)
 - [Blender Space Short: Silver-Blue Planetary Ring and Electric Arcs](#2129533323160727759)
 - [Mech Racing on Train Roofs in a Mountain Night — 3D Game](#2129594724462022978)
+- [Cinematic 3D Android Chessboard Flythrough](#2129650194086248537)
 - [Red Light, Green Light: 3D Survival Game](#red-light-green-light)
 - [Golden Miner: 24-Level 3D Mining Game](#golden-miner)
 
@@ -267,26 +267,6 @@ a cotton tote bag with two shoulder straps
 ```
 
 [View detail ↗](https://www.tripo3d.ai/3d-prompts/cotton-tote-bag-shoulder-straps) · [Original post](https://github.com/NVlabs/USDCraft) · [Source code](https://github.com/NVlabs/USDCraft) · [Back to examples](#all-prompts)
-
----
-
-<a id="2108203260058259830"></a>
-
-### 3D voxel world of a pelican riding a bike
-
-[filipe](https://x.com/filicroval) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/3d-prompts/pelican-riding-bike-voxel-world"><img src="../assets/previews/a8173271188e803338055cd93996d41ba0c29535275302295b0945fb118311b8.jpg" width="840" loading="lazy" alt="3D voxel world of a pelican riding a bike"></a>
-
-A comparison post states that this was the same prompt used with Haiku 5.5 and GPT-6 Luna. The prompt requests a 3D voxel world featuring a pelican riding a bike.
-
-**Prompt**
-
-```text
-make a 3D voxel world of a pelican riding a bike, as good as you can
-```
-
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/pelican-riding-bike-voxel-world) · [Original post](https://x.com/filicroval/status/2108203260058259830) · [Back to examples](#all-prompts)
 
 ---
 
@@ -3991,6 +3971,36 @@ Create a playable, cinematic Three.js scene showing two piloted bipedal walkers 
 
 ---
 
+<a id="2129650194086248537"></a>
+
+### Cinematic 3D Android Chessboard Flythrough
+
+[Nick Smith](https://x.com/mansfieldrv6) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/3d-prompts/neoclassical-chessboard-android-cgi-sequence"><img src="../assets/previews/2ec42872f7b75309b7ef7592f530903e2f9c5c5c7208cd894a570440d4d234d9.jpg" width="840" loading="lazy" alt="Cinematic 3D Android Chessboard Flythrough"></a>
+
+The author's full prompt requests a 10-second, 16:9 cinematic 3D CGI sequence in one continuous shot. It describes a sunlit neoclassical hall with a reflective chessboard, sculpted chess pieces and a humanoid android, followed by a high-speed camera flight between the pieces, a dark knight placement, and a macro close-up of the android's mechanical amber eye. It specifies consistent geometry and lighting, realistic materials and physics, and prohibitions against cuts, morphing, flickering, floating pieces, extra fingers, teleportation, text and logos.
+
+**Prompt**
+
+```text
+Generate a 10-second cinematic 3D CGI sequence, 16:9, in ONE continuous camera shot. No cuts. High-end science-fiction film aesthetic, realistic materials, lighting and physics.
+
+ENVIRONMENT: An enormous ornate neoclassical hall with tall fluted columns, repeating arches, gridded windows and a dark vaulted ceiling with gold ribs and skylights. Warm sunlight creates long geometric shadows. A large gold-edged chessboard dominates the foreground: alternating polished ivory and dark green-black marble squares with mirror reflections. Traditional sculpted chess pieces in textured ivory and weathered dark bronze, with fine gold rings around the dark bases. Beyond the board stands a slender humanoid android with a smooth white porcelain face, luminous amber eyes, segmented white armour, exposed mechanical neck, articulated fingers and metallic joints. A golden armillary sphere stands behind it.
+
+0–4.5s: Start above a near corner of the chessboard looking diagonally towards the android. Immediately accelerate and swoop down to almost touch the marble. Race at tremendous speed between the towering ivory chess pieces, weaving left and right, banking sharply around their bases. Pieces rush past extremely close to the lens. Strong foreground parallax, rapid changes of direction, directional motion blur and reflections rushing beneath the camera. Make this feel like a miniature high-speed aerial chase through monumental architecture. The chess pieces remain stationary.
+
+4.5–7.8s: Decelerate smoothly into a low upward-looking angle facing the android. Its articulated hand holds a large dark knight above the board, fingers wrapped naturally around the sculpted horse head. Follow the knight down as the android deliberately places it on a square. Show the base making clean contact with the marble, its reflection directly beneath it. The fingers release naturally.
+
+7.8–10s: Without cutting, sweep upwards past the mechanical hand and rapidly push towards the android's calm, expressionless face. Finish with an extreme macro close-up of one amber eye, revealing a golden spiral iris made of intricate concentric mechanical components around a black pupil.
+
+Maintain consistent geometry, scale, chess pieces, android design and lighting throughout. Crisp sculptural detail, rich gold and ivory palette, dramatic contrast, physically accurate reflections, dynamic camera roll. No morphing, flickering, floating pieces, extra fingers, camera teleportation, text or logos.
+```
+
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/neoclassical-chessboard-android-cgi-sequence) · [Original post](https://x.com/mansfieldrv6/status/2129650536760963532) · [Back to examples](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Red Light, Green Light: 3D Survival Game
@@ -4139,7 +4149,7 @@ Visually compare title, normal play, each region, map, upgrades, failure, and vi
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Explore all 424 examples →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Explore all 425 examples →</a></strong></p>
 <p><sub>To keep GitHub README rendering smooth, only the latest 100 examples are shown here.</sub></p>
 <br>
 </td></tr>
