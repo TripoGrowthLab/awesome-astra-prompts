@@ -29,7 +29,7 @@
 
 Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine, Unity and the browser.
 
-**425 examples · 14 languages · 17 examples with source code**
+**428 examples · 14 languages · 17 examples with source code**
 
 ## Featured projects
 
@@ -56,9 +56,6 @@ Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine
 - [DeLorean Time Machine 3D Model in Blender](#2126381294569292123) · GitHub
 - [Endless Retro-Futurist GT Boulevard](#2127463406248534267) · GitHub
 - [Cotton tote bag with two shoulder straps](#2129242428494225561) · GitHub
-- [Pirate Jelly interactive WebGPU diorama](#2108336208891801999)
-- [Cinematic 3D ORBIT smartwatch product reveal](#2108438685184401904)
-- [Interactive educational 3D jet engine](#2108459952683811167)
 - [Detailed visual 3D presentation of an AH-64E Apache Guardian](#2108475056082850278)
 - [Interactive Honey Keyboard](#2108501256067285443)
 - [Interactive 3D gummy dice experience](#2108505251036774875)
@@ -149,6 +146,9 @@ Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js, Unreal Engine
 - [Blender Space Short: Silver-Blue Planetary Ring and Electric Arcs](#2129533323160727759)
 - [Mech Racing on Train Roofs in a Mountain Night — 3D Game](#2129594724462022978)
 - [Cinematic 3D Android Chessboard Flythrough](#2129650194086248537)
+- [Snowy Midnight Japanese Onsen Diorama in Three.js](#2129698429505056914)
+- [Rainy Ramen Alley Diorama with 3D Gaussian Splatting](#2129700726393770299)
+- [Photorealistic Marina Bay Sands Rooftop Pool 3D Diorama](#2129724380074705193)
 - [Red Light, Green Light: 3D Survival Game](#red-light-green-light)
 - [Golden Miner: 24-Level 3D Mining Game](#golden-miner)
 
@@ -267,96 +267,6 @@ a cotton tote bag with two shoulder straps
 ```
 
 [View detail ↗](https://www.tripo3d.ai/3d-prompts/cotton-tote-bag-shoulder-straps) · [Original post](https://github.com/NVlabs/USDCraft) · [Source code](https://github.com/NVlabs/USDCraft) · [Back to examples](#all-prompts)
-
----
-
-<a id="2108336208891801999"></a>
-
-### Pirate Jelly interactive WebGPU diorama
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/3d-prompts/pirate-jelly-interactive-webgpu-diorama"><img src="../assets/previews/7727b4cb2f7a9b6467210111c81a43e4685f22ca5a561786c8532a16153bdca4.jpg" width="840" loading="lazy" alt="Pirate Jelly interactive WebGPU diorama"></a>
-
-A self-contained procedural interactive pirate-cove jelly diorama: a translucent stratified sea block surrounds a tropical island, skull rock, anchored pirate ship, beach camp, and submerged wreck. It includes shallow-water and rigid-body simulation, direct object interactions, time-of-day controls, and an editorial WebGPU interface.
-
-**Prompt**
-
-```text
-Create a self-contained interactive WebGPU/WGSL page "Pirate Jelly" — part of a "Material Studies" series of jelly dioramas. Single HTML file, no external models, textures, fonts or libraries; everything procedural. English UI.
-
-LOOK & LAYOUT
-- A square block of translucent jelly sea (≈5.2 × 5.2 units) standing on a paper-studio floor; the camera looks in at the front corner at ~27°. The block's cut faces show candy strata (chocolate bedrock, caramel clay, a shell band, vanilla sand); the sea surface and walls refract and tint what's behind them, with caustics on the sea floor, light shafts, a tinted caustic shadow on the floor, foam lace on the shoreline and a bright meniscus on the cut edges.
-- A small tropical island toward the back: sandy beach, a cove facing the viewer, a mossy jungle hump with ~9 gummy palms (ringed caramel trunks, translucent fronds that flutter), lumpy gummy bushes with flowers, ferns, beach grass, rocks around the shore.
-- SKULL ROCK at the island's west tip, standing in the shallows: a cartoon skull sculpted as a signed-distance field (cranium, cheekbones, jaws, deep eye sockets, heart-shaped nose, crack on the crown, rock strata and noise, moss on top, a wet band at the waterline), meshed with surface nets; two rows of separate box teeth set into a carved grin. At night its eye sockets glow like a candle-lit cave.
-- A PIRATE SHIP riding at anchor in front of the island, seen at three-quarters from the stern: black hull with an ochre gunport strake, red bottom, gunports with cannons, raised quarterdeck with lit stern windows and a stern lantern, three masts (square courses and topsails on fore and main, a gaff sail on the mizzen, a jib to the bowsprit), shrouds and stays, and a Jolly Roger (skull and crossed bones drawn procedurally in the shader) streaming aft. Her anchor chain runs from the bow down through the jelly to an anchor lying on the sea floor.
-- The camp on the cove beach: a campfire (stone ring, teepee of logs with glowing ends, embers, a tripod with a pot, two seating logs), an iron-bound treasure chest under a leaning palm with a hinged lid and a heap of gold and gems inside, a shovel in a sand heap, barrels, a crate, a pyramid of round shot, a rum bottle, a rowing boat pulled up with its bow on the sand, and an "X" scored in the sand.
-- On the sea floor: the bow half of an old wreck lying on its side with ribs showing and its broken mast beside it, swaying kelp, a few doubloons, bubbles caught in the jelly.
-
-SIMULATION
-- Linear shallow-water waves on a staggered grid with a little surface tension (springy jelly); the block can be tipped and the sea sloshes and the jelly wobbles (shear + squash).
-- The ship floats on 10 buoyancy points (heave, pitch, roll), is pushed by a gently veering offshore breeze, held by an elastic anchor rode at the bow, and weathervanes into the wind. Her displaced volume is handed back to the sea, so she makes a wake.
-- Rigid bodies: cannonballs (dense, fly in a clean arc, punch a crater, sink and roll on the floor), barrels (float on their side), doubloons (flutter down and settle flat). All interact with the sea (buoyancy, drag, splashes, bubbles), the terrain, the skull, the props, the palm trunks and the ship's hull.
-- One particle system: fire flames (additive), embers, woodsmoke, muzzle flash, white gunsmoke, sea spray, sand puffs, gold glints over the open chest, fireflies at night.
-
-INTERACTION
-- Tap the ship → fire the next gun on the side facing the viewer (ball, flash, smoke, recoil heel). Drag the ship → tow her against the rode; release → she drifts back to her anchor.
-- Tap the chest → lid swings open/shut with a bounce; gold glitters. Tap the fire → it roars and throws sparks. Tap the X → three doubloons pop out of the sand.
-- Drag across the water to make waves; drag a side of the block to tip it; pick up and throw balls/barrels/coins; drag a palm to bend it; drag empty space or right-drag to orbit; wheel/pinch to zoom.
-
-TIME OF DAY
-- A slider from Noon → Afternoon → Golden hour → Sunset → Dusk → Night → Midnight. The sun lowers and warms, the backdrop turns peach, then the moon takes over (dim blue), stars appear on the backdrop, the page UI switches to a dark theme, and the campfire becomes the main light: a flickering point light that warms the sand, palms, sails and gold, reflects in the water, and lights the smoke from below. Stern windows and lantern glow.
-
-UI (editorial, like the series)
-- Top-left masthead: eyebrow "MATERIAL STUDIES", big italic serif title "Pirate / Jelly.", a short line of copy.
-- Status pill (WebGPU · Live / Paused / Unavailable).
-- Right glass panel: "The cove" — buttons Fire a gun / Doubloons / Barrel, a liveliness meter, tally Shots · Afloat · Sunk; "Flavour" — Turquoise, Rum (amber), Kraken (violet) jelly palettes; sliders Firmness, Wave damping, Time of day; Reset / Pause / Reset view.
-- Bottom-left "How to play" line plus small instructions. Space fires a gun.
-- Mobile: the panel becomes a bottom sheet; touch orbit and pinch zoom.
-- Fallback card when WebGPU (or an adapter) isn't available. Respect prefers-reduced-motion.
-```
-
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/pirate-jelly-interactive-webgpu-diorama) · [Original post](https://x.com/vib3coded/status/2108336611796615233) · [Back to examples](#all-prompts)
-
----
-
-<a id="2108438685184401904"></a>
-
-### Cinematic 3D ORBIT smartwatch product reveal
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/3d-prompts/orbit-smartwatch-3d-product-reveal"><img src="../assets/previews/dc5ff406eef3cb325e8ef991c1ba970f65d2ba177ef1006088f8dd6632976813.jpg" width="840" loading="lazy" alt="Cinematic 3D ORBIT smartwatch product reveal"></a>
-
-A prompt for a 12-second cinematic 3D product-reveal film featuring a smartwatch called ORBIT. The author presents it as the same prompt used in a four-model comparison that includes GPT-6 Astra.
-
-**Prompt**
-
-```text
-12s cinematic 3D product reveal film for a smartwatch called ORBIT
-```
-
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/orbit-smartwatch-3d-product-reveal) · [Original post](https://x.com/maker_evan/status/2108438685184401904) · [Back to examples](#all-prompts)
-
----
-
-<a id="2108459952683811167"></a>
-
-### Interactive educational 3D jet engine
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/3d-prompts/interactive-educational-3d-jet-engine"><img src="../assets/previews/e85dc3f83a7cb008583da07354607f87eb723dec0e4df2f72d2ef9f29f7a5da9.jpg" width="840" loading="lazy" alt="Interactive educational 3D jet engine"></a>
-
-A reusable prompt quoted by the root author for an interactive educational 3D jet engine in the browser. The post says the same prompt was run with GPT-6 Astra and Claude Opus 5.5.
-
-**Prompt**
-
-```text
-Build an interactive educational 3D jet engine in the browser
-```
-
-[View detail ↗](https://www.tripo3d.ai/3d-prompts/interactive-educational-3d-jet-engine) · [Original post](https://x.com/maker_evan/status/2108459952683811167) · [Back to examples](#all-prompts)
 
 ---
 
@@ -4001,6 +3911,64 @@ Maintain consistent geometry, scale, chess pieces, android design and lighting t
 
 ---
 
+<a id="2129698429505056914"></a>
+
+### Snowy Midnight Japanese Onsen Diorama in Three.js
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/3d-prompts/snowy-onsen-threejs-diorama"><img src="../assets/previews/0a2081dc9f31dc070182f355428dbbb65eb60da58deb80173626eaafc288359f.jpg" width="840" loading="lazy" alt="Snowy Midnight Japanese Onsen Diorama in Three.js"></a>
+
+**Prompt**
+
+```text
+Build a snowy midnight Japanese onsen diorama in Three.js using a from-scratch 3D Gaussian Splatting engine.
+```
+
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/snowy-onsen-threejs-diorama) · [Original post](https://x.com/lomdaso/status/2129698429505056914) · [Back to examples](#all-prompts)
+
+---
+
+<a id="2129700726393770299"></a>
+
+### Rainy Ramen Alley Diorama with 3D Gaussian Splatting
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/3d-prompts/rainy-ramen-alley-3d-diorama"><img src="../assets/previews/9609dddaae565436162351c632126c667b9b5067e8cacddebead9964bde59e65.jpg" width="840" loading="lazy" alt="Rainy Ramen Alley Diorama with 3D Gaussian Splatting"></a>
+
+Create a rainy ramen alley diorama from scratch using real-time 3D Gaussian Splatting and 400x400 Bayer-dithered pixel art.
+
+**Prompt**
+
+```text
+Build a rainy ramen alley diorama using real-time 3D Gaussian Splatting from scratch + 400x400 Bayer-dithered pixel art.
+```
+
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/rainy-ramen-alley-3d-diorama) · [Original post](https://x.com/lomdaso/status/2129700726393770299) · [Back to examples](#all-prompts)
+
+---
+
+<a id="2129724380074705193"></a>
+
+### Photorealistic Marina Bay Sands Rooftop Pool 3D Diorama
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/3d-prompts/marina-bay-sands-pool-diorama"><img src="../assets/previews/0b748e411b6839be0075c32b32d1644f043234e77614d9acae11fc11d33cfc91.jpg" width="840" loading="lazy" alt="Photorealistic Marina Bay Sands Rooftop Pool 3D Diorama"></a>
+
+A reusable prompt for creating a cinematic, photorealistic 3D scene depicting the Marina Bay Sands rooftop infinity pool in Singapore at dusk. It specifies a floating cutaway-block presentation, a three-quarter overhead camera view and a dark background.
+
+**Prompt**
+
+```text
+Build a cinematic, photorealistic 3D diorama of the rooftop infinity pool on top of Marina Bay Sands in Singapore at dusk, shown as a floating cutaway block from a three-quarter overhead view on a dark background.
+```
+
+[View detail ↗](https://www.tripo3d.ai/3d-prompts/marina-bay-sands-pool-diorama) · [Original post](https://x.com/lomdaso/status/2129724380074705193) · [Back to examples](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Red Light, Green Light: 3D Survival Game
@@ -4149,7 +4117,7 @@ Visually compare title, normal play, each region, map, upgrades, failure, and vi
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Explore all 425 examples →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Explore all 428 examples →</a></strong></p>
 <p><sub>To keep GitHub README rendering smooth, only the latest 100 examples are shown here.</sub></p>
 <br>
 </td></tr>

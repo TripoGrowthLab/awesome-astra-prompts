@@ -28,7 +28,7 @@
 **Un punto de partida para tu próximo juego, escena o mundo interactivo.**
 
 
-**425 · Últimos prompts de Astra**
+**428 · Últimos prompts de Astra**
 
 ## Proyectos destacados
 
@@ -55,9 +55,6 @@
 - [Modelo 3D de la máquina del tiempo DeLorean en Blender](#2126381294569292123) · GitHub
 - [Boulevard GT retrofuturista infinito](#2127463406248534267) · GitHub
 - [Bolsa de algodón con dos asas para el hombro](#2129242428494225561) · GitHub
-- [Diorama interactivo WebGPU Pirate Jelly](#2108336208891801999)
-- [Presentación cinematográfica en 3D del smartwatch ORBIT](#2108438685184401904)
-- [Motor a reacción 3D educativo interactivo](#2108459952683811167)
 - [Presentación visual 3D detallada del AH-64E Apache Guardian](#2108475056082850278)
 - [Teclado interactivo de miel](#2108501256067285443)
 - [Experiencia interactiva con dados de gominola en 3D](#2108505251036774875)
@@ -148,6 +145,9 @@
 - [Cortometraje espacial en Blender con anillos planetarios plateados y azules y arcos eléctricos](#2129533323160727759)
 - [Juego 3D de carreras de mecas sobre trenes en una noche lluviosa de montaña](#2129594724462022978)
 - [Recorrido cinematográfico en 3D por un tablero de ajedrez con un androide](#2129650194086248537)
+- [Diorama de un onsen japonés nevado a medianoche en Three.js](#2129698429505056914)
+- [Diorama de un callejón de ramen bajo la lluvia con 3D Gaussian Splatting](#2129700726393770299)
+- [Diorama 3D fotorrealista de la piscina en la azotea de Marina Bay Sands](#2129724380074705193)
 - [Luz roja, luz verde: juego de supervivencia 3D](#red-light-green-light)
 - [Golden Miner: juego de minería 3D de 24 niveles](#golden-miner)
 
@@ -266,96 +266,6 @@ una bolsa de algodón con dos asas para el hombro
 ```
 
 [Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/cotton-tote-bag-shoulder-straps) · [Publicación original](https://github.com/NVlabs/USDCraft) · [Código fuente](https://github.com/NVlabs/USDCraft) · [Volver a los ejemplos](#all-prompts)
-
----
-
-<a id="2108336208891801999"></a>
-
-### Diorama interactivo WebGPU Pirate Jelly
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/es/3d-prompts/pirate-jelly-interactive-webgpu-diorama"><img src="../assets/previews/7727b4cb2f7a9b6467210111c81a43e4685f22ca5a561786c8532a16153bdca4.jpg" width="840" loading="lazy" alt="Diorama interactivo WebGPU Pirate Jelly"></a>
-
-Un diorama procedural interactivo y autónomo de una cala pirata de gelatina: un bloque de mar translúcido y estratificado rodea una isla tropical, una roca con forma de calavera, un barco pirata fondeado, un campamento en la playa y un pecio sumergido. Incluye simulación de aguas poco profundas y cuerpos rígidos, interacción directa con los objetos, controles de hora del día y una interfaz WebGPU de estilo editorial.
-
-**Prompt**
-
-```text
-Crea una página interactiva WebGPU/WGSL autónoma llamada «Pirate Jelly», parte de una serie de «Estudios de materiales» sobre dioramas de gelatina. Un único archivo HTML, sin modelos, texturas, fuentes ni bibliotecas externas; todo debe ser procedural. Interfaz en inglés.
-
-ASPECTO Y DISTRIBUCIÓN
-- Un bloque cuadrado de mar de gelatina translúcida (≈5,2 × 5,2 unidades) sobre un suelo de estudio de papel; la cámara lo observa desde la esquina frontal con un ángulo de ~27°. Las caras cortadas del bloque muestran estratos de caramelo (lecho de roca de chocolate, arcilla de caramelo, una franja de conchas y arena de vainilla); la superficie y las paredes del mar refractan y tiñen lo que hay detrás, con cáusticas en el fondo marino, haces de luz, una sombra de cáusticas teñida sobre el suelo, encaje de espuma en la orilla y un menisco brillante en los bordes cortados.
-- Una pequeña isla tropical hacia el fondo: playa de arena, una cala orientada hacia el espectador, un promontorio selvático cubierto de musgo con ~9 palmeras de gominola (troncos de caramelo anillados y frondas translúcidas que se agitan), arbustos de gominola abultados con flores, helechos, hierba de playa y rocas alrededor de la costa.
-- ROCA CON FORMA DE CALAVERA en el extremo oeste de la isla, situada en aguas poco profundas: una calavera de estilo cartoon esculpida como un campo de distancia con signo (cráneo, pómulos, mandíbulas, cuencas oculares profundas, nariz en forma de corazón, grieta en la coronilla, estratos y ruido de roca, musgo en la parte superior y una franja húmeda en la línea de flotación), mallada mediante redes de superficie; dos filas de dientes independientes en forma de caja encajados en una sonrisa tallada. Por la noche, sus cuencas oculares brillan como una cueva iluminada por velas.
-- Un BARCO PIRATA fondeado frente a la isla, visto en tres cuartos desde la popa: casco negro con una hilera de portas de color ocre, fondo rojo, portas con cañones, alcázar elevado con ventanas de popa iluminadas y un farol en la popa, tres mástiles (velas cuadradas y gavias en el trinquete y el mayor, una vela cangreja en el mesana, un foque hasta el bauprés), obenques y estays, y una Jolly Roger (calavera y tibias cruzadas dibujadas proceduralmente en el shader) ondeando hacia popa. La cadena del ancla va desde la proa hacia abajo, atraviesa la gelatina y llega a un ancla apoyada en el fondo marino.
-- El campamento en la playa de la cala: una fogata (aro de piedras, tipi de troncos con extremos incandescentes, brasas, un trípode con una olla y dos troncos para sentarse), un cofre del tesoro con herrajes de hierro bajo una palmera inclinada, con la tapa articulada y un montón de monedas de oro y gemas dentro, una pala en un montón de arena, barriles, una caja, una pirámide de balas redondas, una botella de ron, un bote de remos arrastrado hasta la orilla con la proa sobre la arena y una «X» marcada en la arena.
-- En el fondo marino: la mitad de proa de un pecio antiguo tumbado de lado, con las cuadernas a la vista y su mástil roto junto a él, algas que se mecen, algunos doblones y burbujas atrapadas en la gelatina.
-
-SIMULATION
-- Ondas lineales de aguas poco profundas sobre una cuadrícula escalonada, con un poco de tensión superficial (gelatina elástica); el bloque puede inclinarse, el mar se agita y la gelatina se tambalea (cizallamiento + compresión).
-- El barco flota sobre 10 puntos de flotabilidad (ascenso y descenso, cabeceo y balanceo), recibe el empuje de una brisa marina que cambia suavemente de dirección, queda sujeto por un cabo de fondeo elástico en la proa y orienta la proa hacia el viento. El volumen desplazado se devuelve al mar, por lo que genera una estela.
-- Cuerpos rígidos: balas de cañón (densas, vuelan en un arco limpio, abren un cráter, se hunden y ruedan por el fondo), barriles (flotan de lado) y doblones (descienden revoloteando y se posan planos). Todos interactúan con el mar (flotabilidad, resistencia, salpicaduras y burbujas), el terreno, la calavera, los elementos de atrezo, los troncos de las palmeras y el casco del barco.
-- Un único sistema de partículas: llamas de fuego (aditivas), brasas, humo de leña, fogonazo, humo blanco de cañón, rocío marino, nubes de arena, destellos de oro sobre el cofre abierto y luciérnagas nocturnas.
-
-INTERACTION
-- Toca el barco → dispara el siguiente cañón del costado orientado hacia el espectador (bala, fogonazo, humo y escora de retroceso). Arrastra el barco → remólcalo contra el cabo; suéltalo → vuelve a derivar hasta el ancla.
-- Toca el cofre → la tapa se abre y se cierra con un rebote; el oro centellea. Toca el fuego → ruge y lanza chispas. Toca la X → tres doblones salen disparados de la arena.
-- Arrastra sobre el agua para crear olas; arrastra un lateral del bloque para inclinarlo; recoge y lanza bolas, barriles y monedas; arrastra una palmera para doblarla; arrastra un espacio vacío o usa el botón derecho para orbitar; usa la rueda o pellizca para ampliar y reducir.
-
-HORA DEL DÍA
-- Un deslizador desde Mediodía → Tarde → Hora dorada → Atardecer → Crepúsculo → Noche → Medianoche. El sol desciende y adquiere tonos más cálidos, el fondo se vuelve melocotón y después la luna toma el relevo (azul tenue); aparecen estrellas en el fondo, la interfaz de la página cambia a un tema oscuro y la fogata se convierte en la luz principal: una luz puntual parpadeante que calienta la arena, las palmeras, las velas y el oro, se refleja en el agua e ilumina el humo desde abajo. Las ventanas de popa y el farol resplandecen.
-
-INTERFAZ (editorial, como la serie)
-- Cabecera en la esquina superior izquierda: antetítulo «MATERIAL STUDIES», título grande en cursiva con serif «Pirate / Jelly.» y una breve línea de texto.
-- Píldora de estado (WebGPU · En directo / En pausa / No disponible).
-- Panel de cristal a la derecha: «La cala» — botones Disparar un cañón / Doblones / Barril, un medidor de actividad y los contadores Disparos · A flote · Hundidos; «Sabor» — paletas de gelatina Turquesa, Ron (ámbar) y Kraken (violeta); deslizadores Firmeza, Amortiguación de olas y Hora del día; Restablecer / Pausar / Restablecer vista.
-- Línea «Cómo jugar» en la esquina inferior izquierda, además de instrucciones breves. La barra espaciadora dispara un cañón.
-- En móviles: el panel se convierte en una hoja inferior; orbita mediante gestos táctiles y pellizca para ampliar y reducir.
-- Tarjeta alternativa cuando WebGPU (o un adaptador) no está disponible. Respeta prefers-reduced-motion.
-```
-
-[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/pirate-jelly-interactive-webgpu-diorama) · [Publicación original](https://x.com/vib3coded/status/2108336611796615233) · [Volver a los ejemplos](#all-prompts)
-
----
-
-<a id="2108438685184401904"></a>
-
-### Presentación cinematográfica en 3D del smartwatch ORBIT
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/es/3d-prompts/orbit-smartwatch-3d-product-reveal"><img src="../assets/previews/dc5ff406eef3cb325e8ef991c1ba970f65d2ba177ef1006088f8dd6632976813.jpg" width="840" loading="lazy" alt="Presentación cinematográfica en 3D del smartwatch ORBIT"></a>
-
-Un prompt para una película cinematográfica de presentación de producto en 3D, de 12 segundos, protagonizada por un smartwatch llamado ORBIT. El autor lo presenta como el mismo prompt utilizado en una comparativa entre cuatro modelos que incluye GPT-6 Astra.
-
-**Prompt**
-
-```text
-Película cinematográfica de presentación de producto en 3D, de 12 segundos, para un smartwatch llamado ORBIT
-```
-
-[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/orbit-smartwatch-3d-product-reveal) · [Publicación original](https://x.com/maker_evan/status/2108438685184401904) · [Volver a los ejemplos](#all-prompts)
-
----
-
-<a id="2108459952683811167"></a>
-
-### Motor a reacción 3D educativo interactivo
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/es/3d-prompts/interactive-educational-3d-jet-engine"><img src="../assets/previews/e85dc3f83a7cb008583da07354607f87eb723dec0e4df2f72d2ef9f29f7a5da9.jpg" width="840" loading="lazy" alt="Motor a reacción 3D educativo interactivo"></a>
-
-Un prompt reutilizable citado por el autor principal para crear un motor a reacción 3D educativo e interactivo en el navegador. La publicación indica que el mismo prompt se ejecutó con GPT-6 Astra y Claude Opus 5.5.
-
-**Prompt**
-
-```text
-Crea un motor a reacción 3D educativo e interactivo en el navegador
-```
-
-[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/interactive-educational-3d-jet-engine) · [Publicación original](https://x.com/maker_evan/status/2108459952683811167) · [Volver a los ejemplos](#all-prompts)
 
 ---
 
@@ -4000,6 +3910,64 @@ Mantén una geometría, escala, piezas de ajedrez, diseño del androide e ilumin
 
 ---
 
+<a id="2129698429505056914"></a>
+
+### Diorama de un onsen japonés nevado a medianoche en Three.js
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/es/3d-prompts/snowy-onsen-threejs-diorama"><img src="../assets/previews/0a2081dc9f31dc070182f355428dbbb65eb60da58deb80173626eaafc288359f.jpg" width="840" loading="lazy" alt="Diorama de un onsen japonés nevado a medianoche en Three.js"></a>
+
+**Prompt**
+
+```text
+Crea un diorama nevado de un onsen japonés a medianoche en Three.js utilizando un motor de 3D Gaussian Splatting desarrollado desde cero.
+```
+
+[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/snowy-onsen-threejs-diorama) · [Publicación original](https://x.com/lomdaso/status/2129698429505056914) · [Volver a los ejemplos](#all-prompts)
+
+---
+
+<a id="2129700726393770299"></a>
+
+### Diorama de un callejón de ramen bajo la lluvia con 3D Gaussian Splatting
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/es/3d-prompts/rainy-ramen-alley-3d-diorama"><img src="../assets/previews/9609dddaae565436162351c632126c667b9b5067e8cacddebead9964bde59e65.jpg" width="840" loading="lazy" alt="Diorama de un callejón de ramen bajo la lluvia con 3D Gaussian Splatting"></a>
+
+Crea desde cero un diorama de un callejón de ramen bajo la lluvia con 3D Gaussian Splatting en tiempo real y pixel art de 400x400 con tramado Bayer.
+
+**Prompt**
+
+```text
+Crea desde cero un diorama de un callejón de ramen bajo la lluvia con 3D Gaussian Splatting en tiempo real + pixel art de 400x400 con tramado Bayer.
+```
+
+[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/rainy-ramen-alley-3d-diorama) · [Publicación original](https://x.com/lomdaso/status/2129700726393770299) · [Volver a los ejemplos](#all-prompts)
+
+---
+
+<a id="2129724380074705193"></a>
+
+### Diorama 3D fotorrealista de la piscina en la azotea de Marina Bay Sands
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/es/3d-prompts/marina-bay-sands-pool-diorama"><img src="../assets/previews/0b748e411b6839be0075c32b32d1644f043234e77614d9acae11fc11d33cfc91.jpg" width="840" loading="lazy" alt="Diorama 3D fotorrealista de la piscina en la azotea de Marina Bay Sands"></a>
+
+Prompt reutilizable para crear una escena 3D cinematográfica y fotorrealista que represente la piscina infinita de la azotea de Marina Bay Sands, en Singapur, al anochecer. Especifica una presentación en forma de bloque flotante seccionado, una vista de cámara elevada en tres cuartos y un fondo oscuro.
+
+**Prompt**
+
+```text
+Crea un diorama 3D cinematográfico y fotorrealista de la piscina infinita situada en la azotea de Marina Bay Sands, en Singapur, al anochecer. Muéstralo como un bloque flotante seccionado, desde una vista elevada en tres cuartos y sobre un fondo oscuro.
+```
+
+[Ver detalles ↗](https://www.tripo3d.ai/es/3d-prompts/marina-bay-sands-pool-diorama) · [Publicación original](https://x.com/lomdaso/status/2129724380074705193) · [Volver a los ejemplos](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Luz roja, luz verde: juego de supervivencia 3D
@@ -4148,7 +4116,7 @@ Compara visualmente el título, la partida normal, cada región, el mapa, las me
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/es/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver los 425 ejemplos en el sitio oficial →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/es/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver los 428 ejemplos en el sitio oficial →</a></strong></p>
 <p><sub>Para que el README de GitHub se renderice con fluidez, aquí solo se muestran los 100 ejemplos más recientes.</sub></p>
 <br>
 </td></tr>

@@ -29,7 +29,7 @@
 
 探索 GPT-6 Astra 在 Blender、Three.js、Unreal Engine、Unity 和浏览器中的提示词与 3D 作品。
 
-**425 条案例 · 14 种语言 · 17 条附项目源码**
+**428 条案例 · 14 种语言 · 17 条附项目源码**
 
 ## 精选作品
 
@@ -56,9 +56,6 @@
 - [Blender 中的 DeLorean 时光机 3D 模型](#2126381294569292123) · GitHub
 - [无尽复古未来风 GT 大道](#2127463406248534267) · GitHub
 - [棉质托特包，带两条肩带](#2129242428494225561) · GitHub
-- [Pirate Jelly：交互式 WebGPU 立体场景](#2108336208891801999)
-- [电影感 3D ORBIT 智能手表产品展示](#2108438685184401904)
-- [交互式喷气发动机 3D 模型](#2108459952683811167)
 - [AH-64E Apache Guardian 详细 3D 视觉展示](#2108475056082850278)
 - [可交互蜂蜜键盘](#2108501256067285443)
 - [互动式 3D 软糖骰子体验](#2108505251036774875)
@@ -149,6 +146,9 @@
 - [银蓝行星环与电弧的 Blender 太空短片](#2129533323160727759)
 - [雨夜高山列车车顶机甲竞速三维游戏](#2129594724462022978)
 - [电影感 3D 安卓人棋盘穿越镜头](#2129650194086248537)
+- [Three.js 雪夜日式温泉微缩场景](#2129698429505056914)
+- [雨夜拉面小巷立体场景与 3D 高斯泼溅](#2129700726393770299)
+- [Marina Bay Sands 屋顶无边泳池写实 3D 微缩场景](#2129724380074705193)
 - [一二三，木头人：3D 生存游戏](#red-light-green-light)
 - [黄金矿工：24 关 3D 挖矿游戏](#golden-miner)
 
@@ -267,96 +267,6 @@
 ```
 
 [查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/cotton-tote-bag-shoulder-straps) · [查看原帖](https://github.com/NVlabs/USDCraft) · [项目源码](https://github.com/NVlabs/USDCraft) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2108336208891801999"></a>
-
-### Pirate Jelly：交互式 WebGPU 立体场景
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/pirate-jelly-interactive-webgpu-diorama"><img src="assets/previews/7727b4cb2f7a9b6467210111c81a43e4685f22ca5a561786c8532a16153bdca4.jpg" width="840" loading="lazy" alt="Pirate Jelly：交互式 WebGPU 立体场景"></a>
-
-一个自包含的程序化交互式海盗海湾果冻立体场景：半透明的分层海水方块环绕着热带岛屿、骷髅岩、停泊的海盗船、海滩营地和沉船残骸。场景包含浅水与刚体模拟、直接物体交互、昼夜时间控制，以及编辑感十足的 WebGPU 界面。
-
-**提示词**
-
-```text
-创建一个自包含的交互式 WebGPU/WGSL 页面“Pirate Jelly”——它属于“Material Studies”果冻立体场景系列。使用单个 HTML 文件，不依赖外部模型、纹理、字体或库；所有内容均为程序化生成。界面使用英文。
-
-外观与布局
-- 一个约 5.2 × 5.2 单位的半透明果冻海水方块，立在纸张质感的工作室地面上；摄像机从约 27° 的前角位置向内观察。方块的切面呈现糖果般的分层结构（巧克力基岩、焦糖黏土、贝壳层、香草沙）；海面和侧壁会折射并染色其后的景物，海床上有焦散光、光柱，地面上有带色焦散阴影，海岸线铺着蕾丝般的泡沫，切面边缘带有明亮的弯月面高光。
-- 后方是一座小型热带岛屿：沙滩、朝向观众的海湾、一座长满苔藓的丛林丘陵，其上约有 9 棵果冻棕榈树（带环纹焦糖树干，半透明的叶片随风 flutter），还有凹凸不平的果冻灌木和花朵、蕨类、海滩草，以及环绕海岸的岩石。
-- 骷髅岩位于岛屿西端，矗立在浅水中：以有符号距离场雕刻出的卡通骷髅（颅骨、颧骨、下颌、深邃的眼窝、心形鼻孔、头顶裂纹、岩层与噪声，顶部覆有苔藓，水线处有湿润带），再通过表面网格化生成网格；两排独立的盒状牙齿嵌在雕刻出的咧嘴中。夜间，眼窝会像烛光照亮的洞穴一样发光。
-- 一艘海盗船在岛屿前方抛锚停泊，以船尾三分之四视角呈现：黑色船体配赭黄色炮门饰带和红色船底，炮门内装有火炮；抬高的艉楼设有亮灯的船尾窗和艉灯；三根桅杆（前桅和主桅挂方帆与上帆，后桅挂高低帆，艏斜桅挂三角帆）；配有支索和稳索，以及一面随风向船尾飘扬的海盗旗（骷髅与交叉骨骼由着色器程序化绘制）。锚链从船首向下穿过果冻海水，连接到躺在海床上的锚。
-- 海湾沙滩上的营地：篝火（石圈、末端发光的圆木锥棚、余烬、带锅的三脚架、两根坐凳木）；一只铁箍宝箱放在倾斜的棕榈树下，带铰链的箱盖打开后露出一堆金币和宝石；沙堆里插着一把铲子，旁边有木桶、木箱、圆形炮弹堆、朗姆酒瓶；一艘划艇被拖上岸，船首停在沙滩上；沙地上刻着一个“X”。
-- 海床上是一艘侧翻的老旧沉船船首半段，露出肋骨，折断的桅杆倒在旁边；海带来回摇摆，几枚金币散落其中，气泡被困在果冻海水里。
-
-SIMULATION
-- 在交错网格上模拟线性浅水波，并加入少量表面张力（呈现富有弹性的果冻效果）；方块可以被倾斜，海水会晃动，果冻也会发生摇摆变形（剪切 + 挤压）。
-- 海盗船通过 10 个浮力采样点漂浮（升沉、纵摇、横摇），受一阵轻柔且逐渐转向的离岸风推动，由船首的弹性锚索牵引，并会自动转向风向。船体排开的水体积会返还给海水，因此航行时会产生尾流。
-- 刚体：炮弹（密度高，沿流畅的弧线飞行，撞出凹坑，落入海底后在地面上沉降并滚动）、木桶（侧卧漂浮）、金币（飘落后平摊着地）。所有物体都能与海水（浮力、阻力、水花、气泡）、地形、骷髅岩、道具、棕榈树干和船体发生交互。
-- 一个粒子系统：火焰（加法混合）、余烬、木烟、炮口闪光、白色炮烟、海水飞沫、沙尘、打开的宝箱上方闪烁的金光，以及夜间的萤火虫。
-
-INTERACTION
-- 点击海盗船 → 开火，发射观众所在一侧的下一门火炮（炮弹、闪光、烟雾、后坐力造成的侧倾）。拖动海盗船 → 逆着锚索方向将其拖走；松开 → 海盗船漂回锚点。
-- 点击宝箱 → 箱盖带有弹性地摆动开合；金币闪闪发光。点击篝火 → 火焰轰然燃烧并迸出火星。点击 X → 三枚金币从沙中弹出。
-- 在水面上拖动以制造波浪；拖动方块的一侧使其倾斜；拾取并投掷炮弹、木桶和金币；拖动棕榈树使其弯曲；拖动空白区域或使用右键拖动来旋转视角；滚轮/双指捏合进行缩放。
-
-昼夜时间
-- 一个从 Noon → Afternoon → Golden hour → Sunset → Dusk → Night → Midnight 的滑块。太阳逐渐降低并转为暖色，背景变为桃色，随后由月亮接管照明（昏暗的蓝色）；背景上出现星星，页面界面切换为深色主题，篝火成为主光源：闪烁的点光源为沙地、棕榈树、船帆和金币染上暖色，在水面形成倒影，并从下方照亮烟雾。船尾窗和灯笼发出光芒。
-
-界面（延续该系列的编辑感）
-- 左上角页眉：眉题“Material Studies”、大号斜体衬线标题“Pirate / Jelly.”，以及一行简短文案。
-- 状态胶囊（WebGPU · Live / Paused / Unavailable）。
-- 右侧玻璃质感面板：“The cove”——按钮 Fire a gun / Doubloons / Barrel、活力计，以及 Shots · Afloat · Sunk 计数；“Flavour”——Turquoise、Rum（琥珀色）、Kraken（紫罗兰色）果冻调色板；滑块 Firmness、Wave damping、Time of day；Reset / Pause / Reset view。
-- 左下角显示“How to play”及简短操作说明。按空格键开火。
-- 移动端：面板变为底部抽屉；支持触摸旋转视角和双指捏合缩放。
-- 当 WebGPU（或适配器）不可用时显示备用卡片。遵循 prefers-reduced-motion。
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/pirate-jelly-interactive-webgpu-diorama) · [查看原帖](https://x.com/vib3coded/status/2108336611796615233) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2108438685184401904"></a>
-
-### 电影感 3D ORBIT 智能手表产品展示
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/orbit-smartwatch-3d-product-reveal"><img src="assets/previews/dc5ff406eef3cb325e8ef991c1ba970f65d2ba177ef1006088f8dd6632976813.jpg" width="840" loading="lazy" alt="电影感 3D ORBIT 智能手表产品展示"></a>
-
-一条 12 秒电影感 3D 产品展示短片的提示词，主角是一款名为 ORBIT 的智能手表。作者称这是其用于四模型对比的同一条提示词，参与对比的模型包括 GPT-6 Astra。
-
-**提示词**
-
-```text
-为名为 ORBIT 的智能手表制作一条 12 秒电影感 3D 产品展示短片
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/orbit-smartwatch-3d-product-reveal) · [查看原帖](https://x.com/maker_evan/status/2108438685184401904) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2108459952683811167"></a>
-
-### 交互式喷气发动机 3D 模型
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/interactive-educational-3d-jet-engine"><img src="assets/previews/e85dc3f83a7cb008583da07354607f87eb723dec0e4df2f72d2ef9f29f7a5da9.jpg" width="840" loading="lazy" alt="交互式喷气发动机 3D 模型"></a>
-
-根作者引用的可复用提示词，用于在浏览器中制作交互式喷气发动机 3D 教学模型。帖子称，该提示词也曾使用 GPT-6 Astra 和 Claude Opus 5.5 运行。
-
-**提示词**
-
-```text
-在浏览器中制作交互式喷气发动机 3D 教学模型
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/interactive-educational-3d-jet-engine) · [查看原帖](https://x.com/maker_evan/status/2108459952683811167) · [返回案例导航](#all-prompts)
 
 ---
 
@@ -4010,6 +3920,64 @@ FINISH
 
 ---
 
+<a id="2129698429505056914"></a>
+
+### Three.js 雪夜日式温泉微缩场景
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/snowy-onsen-threejs-diorama"><img src="assets/previews/0a2081dc9f31dc070182f355428dbbb65eb60da58deb80173626eaafc288359f.jpg" width="840" loading="lazy" alt="Three.js 雪夜日式温泉微缩场景"></a>
+
+**提示词**
+
+```text
+使用从零构建的 3D 高斯泼溅引擎，在 Three.js 中打造一幅雪夜日式温泉微缩场景。
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/snowy-onsen-threejs-diorama) · [查看原帖](https://x.com/lomdaso/status/2129698429505056914) · [返回案例导航](#all-prompts)
+
+---
+
+<a id="2129700726393770299"></a>
+
+### 雨夜拉面小巷立体场景与 3D 高斯泼溅
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/rainy-ramen-alley-3d-diorama"><img src="assets/previews/9609dddaae565436162351c632126c667b9b5067e8cacddebead9964bde59e65.jpg" width="840" loading="lazy" alt="雨夜拉面小巷立体场景与 3D 高斯泼溅"></a>
+
+从零开始，使用实时 3D 高斯泼溅和 400x400 拜耳抖动像素画，创作一个雨夜拉面小巷立体场景。
+
+**提示词**
+
+```text
+从零开始，使用实时 3D 高斯泼溅和 400x400 拜耳抖动像素画，打造一个雨夜拉面小巷立体场景。
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/rainy-ramen-alley-3d-diorama) · [查看原帖](https://x.com/lomdaso/status/2129700726393770299) · [返回案例导航](#all-prompts)
+
+---
+
+<a id="2129724380074705193"></a>
+
+### Marina Bay Sands 屋顶无边泳池写实 3D 微缩场景
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/marina-bay-sands-pool-diorama"><img src="assets/previews/0b748e411b6839be0075c32b32d1644f043234e77614d9acae11fc11d33cfc91.jpg" width="840" loading="lazy" alt="Marina Bay Sands 屋顶无边泳池写实 3D 微缩场景"></a>
+
+用于创建电影感写实 3D 场景的可复用提示词：呈现新加坡 Marina Bay Sands 的屋顶无边泳池与黄昏景色。提示词指定以悬浮剖面方块的形式呈现，采用四分之三俯视镜头，并使用深色背景。
+
+**提示词**
+
+```text
+创建一个具有电影感的写实 3D 微缩场景：呈现黄昏时分新加坡 Marina Bay Sands 顶部的屋顶无边泳池，以悬浮剖面方块的形式展示，采用四分之三俯视视角，并置于深色背景中。
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/marina-bay-sands-pool-diorama) · [查看原帖](https://x.com/lomdaso/status/2129724380074705193) · [返回案例导航](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 一二三，木头人：3D 生存游戏
@@ -4158,7 +4126,7 @@ FINISH
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/zh/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官网查看全部 425 条案例 →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/zh/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官网查看全部 428 条案例 →</a></strong></p>
 <p><sub>为保持 GitHub README 渲染流畅，这里仅展示最新 100 条案例。</sub></p>
 <br>
 </td></tr>

@@ -28,7 +28,7 @@
 **Um ponto de partida para seu próximo jogo, cena ou mundo interativo.**
 
 
-**425 · Prompts mais recentes do Astra**
+**428 · Prompts mais recentes do Astra**
 
 ## Projetos em destaque
 
@@ -55,9 +55,6 @@
 - [Modelo 3D da Máquina do Tempo DeLorean no Blender](#2126381294569292123) · GitHub
 - [Boulevard GT retrofuturista infinito](#2127463406248534267) · GitHub
 - [Sacola de algodão com duas alças de ombro](#2129242428494225561) · GitHub
-- [Diorama interativo WebGPU Pirate Jelly](#2108336208891801999)
-- [Revelação cinematográfica em 3D do smartwatch ORBIT](#2108438685184401904)
-- [Motor a jato 3D interativo e educativo](#2108459952683811167)
 - [Apresentação visual 3D detalhada do AH-64E Apache Guardian](#2108475056082850278)
 - [Teclado de Mel Interativo](#2108501256067285443)
 - [Experiência interativa com dados de goma de mascar em 3D](#2108505251036774875)
@@ -148,6 +145,9 @@
 - [Curta espacial no Blender com anel planetário prateado-azulado e arcos elétricos](#2129533323160727759)
 - [Corrida de mechas no topo de trens em uma noite chuvosa nas montanhas](#2129594724462022978)
 - [Voo cinematográfico por um tabuleiro de xadrez 3D com android](#2129650194086248537)
+- [Diorama de um onsen japonês em uma noite de neve no Three.js](#2129698429505056914)
+- [Diorama de um Beco de Lámen na Chuva com 3D Gaussian Splatting](#2129700726393770299)
+- [Diorama 3D fotorrealista da piscina na cobertura do Marina Bay Sands](#2129724380074705193)
 - [Sinal vermelho, sinal verde: jogo de sobrevivência 3D](#red-light-green-light)
 - [Golden Miner: jogo de mineração 3D com 24 níveis](#golden-miner)
 
@@ -266,96 +266,6 @@ uma sacola de algodão com duas alças de ombro
 ```
 
 [Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/cotton-tote-bag-shoulder-straps) · [Publicação original](https://github.com/NVlabs/USDCraft) · [Código-fonte](https://github.com/NVlabs/USDCraft) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2108336208891801999"></a>
-
-### Diorama interativo WebGPU Pirate Jelly
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/pirate-jelly-interactive-webgpu-diorama"><img src="../assets/previews/7727b4cb2f7a9b6467210111c81a43e4685f22ca5a561786c8532a16153bdca4.jpg" width="840" loading="lazy" alt="Diorama interativo WebGPU Pirate Jelly"></a>
-
-Um diorama procedural interativo e autocontido de uma enseada pirata em formato de jelly: um bloco de mar translúcido em camadas envolve uma ilha tropical, uma rocha em forma de caveira, um navio pirata ancorado, um acampamento na praia e um naufrágio submerso. Inclui simulação de águas rasas e corpos rígidos, interação direta com objetos, controles de horário do dia e uma interface WebGPU editorial.
-
-**Prompt**
-
-```text
-Crie uma página WebGPU/WGSL interativa e autocontida chamada "Pirate Jelly" — parte da série "Material Studies" de dioramas de jelly. Um único arquivo HTML, sem modelos, texturas, fontes ou bibliotecas externas; tudo procedural. Interface em inglês.
-
-VISUAL E LAYOUT
-- Um bloco quadrado de mar de jelly translúcido (≈5,2 × 5,2 unidades) sobre um piso de estúdio de papel; a câmera observa a quina frontal a ~27°. As faces cortadas do bloco revelam camadas de confeitaria (rocha-mãe de chocolate, argila de caramelo, uma faixa de conchas, areia de baunilha); a superfície e as paredes do mar refratam e tingem o que está atrás delas, com cáusticas no fundo do mar, feixes de luz, uma sombra de cáustica colorida no piso, espuma rendada na linha da costa e um menisco brilhante nas bordas cortadas.
-- Uma pequena ilha tropical ao fundo: praia arenosa, uma enseada voltada para o observador, uma elevação de selva coberta de musgo com ~9 palmeiras de gummy (troncos de caramelo anelados e folhas translúcidas que tremulam), arbustos de gummy irregulares com flores, samambaias, capim de praia e rochas ao redor da margem.
-- ROCHA-CAVEIRA na ponta oeste da ilha, em águas rasas: uma caveira cartunesca esculpida como um campo de distância assinado (crânio, maçãs do rosto, mandíbulas, órbitas profundas, nariz em forma de coração, rachadura no topo, estratos e ruído de rocha, musgo no alto e uma faixa molhada na linha d'água), com malha gerada por surface nets; duas fileiras de dentes em caixas separadas encaixadas em um sorriso esculpido. À noite, as órbitas brilham como uma caverna iluminada por velas.
-- Um NAVIO PIRATA ancorado em frente à ilha, visto em três quartos pela popa: casco preto com uma faixa ocre de portinholas, fundo vermelho, portinholas com canhões, tombadilho elevado com janelas iluminadas na popa e uma lanterna de popa, três mastros (velas quadradas e sobrevelas no traquete e no grande, uma vela de carangueja no mezena, uma genoa no gurupés), enfrechates e estais, além de uma Jolly Roger (caveira e ossos cruzados desenhados proceduralmente no shader) tremulando para ré. A corrente da âncora sai da proa, desce pelo jelly e chega a uma âncora no fundo do mar.
-- O acampamento na praia da enseada: uma fogueira (círculo de pedras, pirâmide de toras com pontas incandescentes, brasas, um tripé com panela e duas toras para sentar), um baú do tesouro com ferragens de ferro sob uma palmeira inclinada, com tampa articulada e um monte de ouro e gemas dentro, uma pá em um monte de areia, barris, um caixote, uma pirâmide de balas de canhão, uma garrafa de rum, um bote puxado para a areia com a proa encostada nela e um "X" marcado na areia.
-- No fundo do mar: a metade da proa de um naufrágio antigo tombada de lado, com as cavernas aparentes e o mastro quebrado ao lado, algas balançando, algumas dobrões e bolhas presas no jelly.
-
-SIMULATION
-- Ondas lineares de águas rasas em uma grade escalonada, com um pouco de tensão superficial (jelly elástico); o bloco pode ser inclinado, fazendo o mar se agitar e o jelly oscilar (cisalhamento + squash).
-- O navio flutua sobre 10 pontos de flutuabilidade (movimento vertical, arfagem e balanço), é empurrado por uma brisa marítima que muda suavemente de direção, mantido por um cabo elástico de âncora na proa e gira para se alinhar ao vento. O volume deslocado é devolvido ao mar, criando uma esteira.
-- Corpos rígidos: balas de canhão (densas, voam em um arco preciso, abrem uma cratera, afundam e rolam pelo piso), barris (flutuam de lado), dobrões (descem esvoaçando e pousam horizontalmente). Todos interagem com o mar (flutuabilidade, arrasto, respingos e bolhas), o terreno, a caveira, os elementos de cenário, os troncos das palmeiras e o casco do navio.
-- Um único sistema de partículas: chamas da fogueira (aditivas), brasas, fumaça de lenha, clarão de disparo, fumaça branca de canhão, borrifos do mar, nuvens de areia, brilhos dourados sobre o baú aberto e vaga-lumes à noite.
-
-INTERACTION
-- Toque no navio → dispare o próximo canhão do lado voltado para o observador (bala, clarão, fumaça, inclinação de recuo). Arraste o navio → reboque-o contra o cabo; solte → ele volta a derivar até a âncora.
-- Toque no baú → a tampa abre/fecha com um balanço; o ouro cintila. Toque na fogueira → ela aumenta e lança faíscas. Toque no X → três dobrões saltam da areia.
-- Arraste sobre a água para criar ondas; arraste uma lateral do bloco para incliná-lo; pegue e arremesse bolas, barris e moedas; arraste uma palmeira para curvá-la; arraste uma área vazia ou use o botão direito para orbitar; use a roda do mouse ou o gesto de pinça para aplicar zoom.
-
-HORÁRIO DO DIA
-- Um controle deslizante de Meio-dia → Tarde → Hora dourada → Pôr do sol → Crepúsculo → Noite → Meia-noite. O sol desce e aquece a cena, o fundo fica pêssego e então a lua assume (azul suave); estrelas aparecem no fundo, a interface da página muda para um tema escuro e a fogueira se torna a principal fonte de luz: uma luz pontual bruxuleante que aquece a areia, as palmeiras, as velas e o ouro, reflete na água e ilumina a fumaça por baixo. As janelas da popa e a lanterna brilham.
-
-INTERFACE (editorial, como na série)
-- Cabeçalho no canto superior esquerdo: antetítulo "MATERIAL STUDIES", título grande em serifa e itálico "Pirate / Jelly.", e uma frase curta.
-- Indicador de status (WebGPU · Ativo / Pausado / Indisponível).
-- Painel de vidro à direita: "A enseada" — botões Disparar um canhão / Dobrões / Barril, um medidor de vivacidade e contadores Disparos · Flutuando · Afundado; "Sabor" — paletas de jelly Turquesa, Rum (âmbar) e Kraken (violeta); controles deslizantes Firmeza, Amortecimento das ondas e Horário do dia; Reiniciar / Pausar / Redefinir visualização.
-- Linha "Como jogar" no canto inferior esquerdo, com instruções curtas. A barra de espaço dispara um canhão.
-- Em dispositivos móveis: o painel vira uma gaveta inferior; orbite com o toque e use a pinça para aplicar zoom.
-- Cartão alternativo quando o WebGPU (ou um adaptador) não estiver disponível. Respeite prefers-reduced-motion.
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/pirate-jelly-interactive-webgpu-diorama) · [Publicação original](https://x.com/vib3coded/status/2108336611796615233) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2108438685184401904"></a>
-
-### Revelação cinematográfica em 3D do smartwatch ORBIT
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/orbit-smartwatch-3d-product-reveal"><img src="../assets/previews/dc5ff406eef3cb325e8ef991c1ba970f65d2ba177ef1006088f8dd6632976813.jpg" width="840" loading="lazy" alt="Revelação cinematográfica em 3D do smartwatch ORBIT"></a>
-
-Um prompt para um filme cinematográfico de revelação de produto em 3D, com 12 segundos de duração, apresentando um smartwatch chamado ORBIT. O autor o apresenta como o mesmo prompt usado em uma comparação entre quatro modelos que inclui o GPT-6 Astra.
-
-**Prompt**
-
-```text
-Filme cinematográfico de revelação de produto em 3D, com 12 segundos de duração, para um smartwatch chamado ORBIT
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/orbit-smartwatch-3d-product-reveal) · [Publicação original](https://x.com/maker_evan/status/2108438685184401904) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2108459952683811167"></a>
-
-### Motor a jato 3D interativo e educativo
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/interactive-educational-3d-jet-engine"><img src="../assets/previews/e85dc3f83a7cb008583da07354607f87eb723dec0e4df2f72d2ef9f29f7a5da9.jpg" width="840" loading="lazy" alt="Motor a jato 3D interativo e educativo"></a>
-
-Um prompt reutilizável, citado pelo autor da publicação, para criar um motor a jato 3D interativo e educativo no navegador. A publicação informa que o mesmo prompt foi executado com GPT-6 Astra e Claude Opus 5.5.
-
-**Prompt**
-
-```text
-Crie um motor a jato 3D interativo e educativo no navegador
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/interactive-educational-3d-jet-engine) · [Publicação original](https://x.com/maker_evan/status/2108459952683811167) · [Voltar aos exemplos](#all-prompts)
 
 ---
 
@@ -4000,6 +3910,64 @@ Mantenha consistentes a geometria, a escala, as peças de xadrez, o design do an
 
 ---
 
+<a id="2129698429505056914"></a>
+
+### Diorama de um onsen japonês em uma noite de neve no Three.js
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/snowy-onsen-threejs-diorama"><img src="../assets/previews/0a2081dc9f31dc070182f355428dbbb65eb60da58deb80173626eaafc288359f.jpg" width="840" loading="lazy" alt="Diorama de um onsen japonês em uma noite de neve no Three.js"></a>
+
+**Prompt**
+
+```text
+Crie um diorama de um onsen japonês em uma noite de neve no Three.js usando um motor de 3D Gaussian Splatting desenvolvido do zero.
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/snowy-onsen-threejs-diorama) · [Publicação original](https://x.com/lomdaso/status/2129698429505056914) · [Voltar aos exemplos](#all-prompts)
+
+---
+
+<a id="2129700726393770299"></a>
+
+### Diorama de um Beco de Lámen na Chuva com 3D Gaussian Splatting
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/rainy-ramen-alley-3d-diorama"><img src="../assets/previews/9609dddaae565436162351c632126c667b9b5067e8cacddebead9964bde59e65.jpg" width="840" loading="lazy" alt="Diorama de um Beco de Lámen na Chuva com 3D Gaussian Splatting"></a>
+
+Crie do zero um diorama de um beco de lámen na chuva usando 3D Gaussian Splatting em tempo real e pixel art com dithering Bayer em 400x400.
+
+**Prompt**
+
+```text
+Crie do zero um diorama de um beco de lámen na chuva usando 3D Gaussian Splatting em tempo real + pixel art com dithering Bayer em 400x400.
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/rainy-ramen-alley-3d-diorama) · [Publicação original](https://x.com/lomdaso/status/2129700726393770299) · [Voltar aos exemplos](#all-prompts)
+
+---
+
+<a id="2129724380074705193"></a>
+
+### Diorama 3D fotorrealista da piscina na cobertura do Marina Bay Sands
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/marina-bay-sands-pool-diorama"><img src="../assets/previews/0b748e411b6839be0075c32b32d1644f043234e77614d9acae11fc11d33cfc91.jpg" width="840" loading="lazy" alt="Diorama 3D fotorrealista da piscina na cobertura do Marina Bay Sands"></a>
+
+Um prompt reutilizável para criar uma cena 3D cinematográfica e fotorrealista da piscina de borda infinita na cobertura do Marina Bay Sands, em Singapura, ao entardecer. Especifica uma apresentação em bloco seccionado flutuante, uma vista de câmera aérea em três quartos e um fundo escuro.
+
+**Prompt**
+
+```text
+Crie um diorama 3D cinematográfico e fotorrealista da piscina de borda infinita na cobertura do Marina Bay Sands, em Singapura, ao entardecer, apresentado como um bloco seccionado flutuante, visto de cima em um ângulo de três quartos, sobre um fundo escuro.
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/marina-bay-sands-pool-diorama) · [Publicação original](https://x.com/lomdaso/status/2129724380074705193) · [Voltar aos exemplos](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Sinal vermelho, sinal verde: jogo de sobrevivência 3D
@@ -4148,7 +4116,7 @@ Compare visualmente o título, a partida normal, cada região, o mapa, as melhor
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/pt/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver todos os 425 exemplos no site oficial →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/pt/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver todos os 428 exemplos no site oficial →</a></strong></p>
 <p><sub>Para manter a renderização do README do GitHub fluida, mostramos aqui apenas os 100 exemplos mais recentes.</sub></p>
 <br>
 </td></tr>

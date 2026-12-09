@@ -28,7 +28,7 @@
 **次のゲーム、シーン、インタラクティブな世界づくりのヒントに。**
 
 
-**425 · 最新の Astra プロンプト**
+**428 · 最新の Astra プロンプト**
 
 ## 注目の作品
 
@@ -55,9 +55,6 @@
 - [Blenderで作るDeLoreanタイムマシンの3Dモデル](#2126381294569292123) · GitHub
 - [果てしなく続くレトロフューチャーなGT大通り](#2127463406248534267) · GitHub
 - [コットン製トートバッグ（ショルダーストラップ2本）](#2129242428494225561) · GitHub
-- [Pirate Jelly インタラクティブ WebGPU ジオラマ](#2108336208891801999)
-- [シネマティックな3D ORBITスマートウォッチのプロダクトリビール](#2108438685184401904)
-- [インタラクティブな教育用3Dジェットエンジン](#2108459952683811167)
 - [AH-64E アパッチ・ガーディアンの詳細な3Dビジュアルプレゼンテーション](#2108475056082850278)
 - [インタラクティブなハニーキーボード](#2108501256067285443)
 - [インタラクティブな3Dグミダイス体験](#2108505251036774875)
@@ -148,6 +145,9 @@
 - [銀青色の惑星リングと電弧を描くBlender宇宙ショートフィルム](#2129533323160727759)
 - [雨夜の山岳列車屋上を駆けるメカの3Dゲーム](#2129594724462022978)
 - [シネマティックな3Dアンドロイド・チェスボード・フライスルー](#2129650194086248537)
+- [雪降る真夜中の日本の温泉ジオラマ（Three.js）](#2129698429505056914)
+- [3Dガウシアンスプラッティングで作る雨のラーメン横丁ジオラマ](#2129700726393770299)
+- [フォトリアルなMarina Bay Sands屋上プールの3Dジオラマ](#2129724380074705193)
 - [Red Light, Green Light：3Dサバイバルゲーム](#red-light-green-light)
 - [Golden Miner：全24レベルの3D採掘ゲーム](#golden-miner)
 
@@ -266,96 +266,6 @@ Python、ヘッドレスBlenderのCyclesパストレーシング、NumPy、FFmpe
 ```
 
 [詳細を見る ↗](https://www.tripo3d.ai/ja/3d-prompts/cotton-tote-bag-shoulder-straps) · [元の投稿](https://github.com/NVlabs/USDCraft) · [ソースコード](https://github.com/NVlabs/USDCraft) · [作例一覧に戻る](#all-prompts)
-
----
-
-<a id="2108336208891801999"></a>
-
-### Pirate Jelly インタラクティブ WebGPU ジオラマ
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/ja/3d-prompts/pirate-jelly-interactive-webgpu-diorama"><img src="../assets/previews/7727b4cb2f7a9b6467210111c81a43e4685f22ca5a561786c8532a16153bdca4.jpg" width="840" loading="lazy" alt="Pirate Jelly インタラクティブ WebGPU ジオラマ"></a>
-
-自己完結型のプロシージャルな海賊の入り江のジェリー・ジオラマ。半透明で層状になった海のブロックが、熱帯の島、ドクロ岩、錨泊する海賊船、浜辺のキャンプ、海底の難破船を囲みます。浅水流シミュレーションと剛体シミュレーション、オブジェクトへの直接操作、時刻設定、エディトリアルな WebGPU インターフェースを備えています。
-
-**プロンプト**
-
-```text
-自己完結型のインタラクティブな WebGPU/WGSL ページ「Pirate Jelly」を作成してください。「Material Studies」シリーズのジェリー・ジオラマの一作です。単一の HTML ファイルで構成し、外部モデル、テクスチャ、フォント、ライブラリは使用せず、すべてプロシージャルに生成してください。UI は英語です。
-
-ルック＆レイアウト
-- 紙張りのスタジオ床に、半透明なジェリー状の海の立方体ブロック（約 5.2 × 5.2 ユニット）を置きます。カメラは正面の角から約 27°の角度で内部を見下ろします。ブロックの切断面には、チョコレート色の岩盤、キャラメル色の粘土、貝殻の層、バニラ色の砂というキャンディのような地層を見せます。海面と壁は背後のものを屈折させ、色を付けます。海底にはコースティクス、光の筋、床に色付きのコースティクス影、海岸線にはレース状の泡、切断面の縁には明るいメニスカスを加えます。
-- 奥側には小さな熱帯の島を配置します。砂浜、こちらを向いた入り江、苔むしたジャングルの丘、約 9 本のグミ風ヤシ（輪状のキャラメル色の幹と、揺れる半透明の葉）、花の咲く起伏のあるグミ風の茂み、シダ、浜辺の草、海岸沿いの岩を配置します。
-- 島の西端の浅瀬に「SKULL ROCK」を立たせます。符号付き距離場（cranium、頬骨、顎、深い眼窩、ハート形の鼻、頭頂部のひび、岩の層とノイズ、頂部の苔、水面際の濡れた帯）で造形した漫画風のドクロを、サーフェスネットでメッシュ化します。彫り込んだ笑顔には、独立したボックス形の歯を 2 列に埋め込みます。夜には眼窩が、ろうそくに照らされた洞窟のように光ります。
-- 島の手前には、錨泊する「PIRATE SHIP」を配置します。船尾側から見た斜め後方の視点にし、黒い船体、黄土色の砲門帯、赤い船底、砲門と大砲、明かりの灯る船尾窓と船尾ランタンを備えた高い船尾楼を作ります。マストは 3 本で、フォアマストとメインマストには横帆とトップスル、ミズンマストにはガフセイル、バウスプリットにはジブを張ります。シュラウドとステーを加え、帆には（ドクロと交差した骨をシェーダーでプロシージャルに描いた）ジョリー・ロジャーを船尾方向になびかせます。錨鎖は船首からジェリーの中を通り、海底に横たわる錨まで伸ばします。
-- 入り江の浜辺にキャンプを作ります。焚き火（石の輪、先端が光る丸太を組んだティピー、熾火、鍋を吊るした三脚、腰掛け用の丸太 2 本）、傾いたヤシの木の下に鉄帯付きの宝箱（開閉する蓋と、中に積まれた金貨や宝石）、砂の山に刺さったシャベル、樽、木箱、丸い砲弾のピラミッド、ラム酒のボトル、船首を砂に乗り上げた手漕ぎボート、「X」の印を配置します。
-- 海底には、肋材を見せて横倒しになった古い難破船の船首側半分と、その横に折れたマストを置きます。揺れる海藻、数枚のダブロン金貨、ジェリーの中に閉じ込められた泡も加えます。
-
-SIMULATION
-- 少しだけ表面張力を持つ、ずらしたグリッド上の線形浅水波を使います（弾むジェリー）。ブロックは傾けられ、海は揺らめき、ジェリーはせん断とスクワッシュで揺れます。
-- 船は 10 個の浮力ポイントで浮かび（上下動、ピッチ、ロール）、ゆっくり向きを変える沖風に押され、船首の弾性アンカーロープで係留され、風向きに合わせて向きを変えます。排水した体積を海に戻すことで、航跡を生じさせます。
-- 剛体として、砲弾（密度が高く、きれいな弧を描いて飛び、クレーターを穿ち、沈んで床を転がる）、樽（横倒しで浮く）、ダブロン金貨（ひらひら落ちて平らに着地）を実装します。すべて海（浮力、抗力、水しぶき、泡）、地形、ドクロ、プロップ、ヤシの幹、船体と相互作用させます。
-- パーティクルシステムは 1 つだけ使い、炎（加算合成）、熾火、煙、砲口炎、白い砲煙、飛沫、砂煙、開いた宝箱の上で輝く金、夜のホタルを表現します。
-
-INTERACTION
-- 船をタップすると、こちら側に向いた舷側の次の大砲を発射します（砲弾、閃光、煙、反動による船体の傾き）。船をドラッグすると、アンカーロープに逆らって牽引できます。離すと、船は錨へ向かって漂い戻ります。
-- 宝箱をタップすると、蓋がバウンスしながら開閉し、金貨がきらめきます。火をタップすると、炎が燃え上がって火の粉を飛ばします。「X」をタップすると、砂の中からダブロン金貨が 3 枚飛び出します。
-- 水面をドラッグして波を起こします。ブロックの側面をドラッグして傾けます。ボール、樽、コインを拾って投げます。ヤシの木をドラッグしてしならせます。何もない場所をドラッグ、または右ドラッグでオービット操作を行います。ホイールまたはピンチでズームします。
-
-時刻
-- 正午 → 午後 → ゴールデンアワー → 夕暮れ → 薄暮 → 夜 → 真夜中を切り替えるスライダーを用意します。太陽は低くなり、暖かな色味に変化します。背景は桃色になり、その後、月が（淡い青色で）主役になります。背景に星が現れ、ページ UI はダークテーマに切り替わります。焚き火は主光源となり、砂、ヤシ、帆、金を暖かく照らし、水面に反射する揺らめく点光源として機能します。煙は下から照らします。船尾窓とランタンも光らせます。
-
-UI（シリーズらしいエディトリアルなデザイン）
-- 左上のマストヘッドには、アイブロウ「MATERIAL STUDIES」、大きな斜体セリフ体のタイトル「Pirate / Jelly.」、短いコピーを置きます。
-- ステータスピル（WebGPU · Live / Paused / Unavailable）。
-- 右側のガラスパネル：「The cove」には Fire a gun / Doubloons / Barrel ボタン、活気メーター、Shots · Afloat · Sunk の集計を配置します。「Flavour」には Turquoise、Rum（amber）、Kraken（violet）のジェリーパレットを用意します。スライダーは Firmness、Wave damping、Time of day とし、Reset / Pause / Reset view も配置します。
-- 左下には「How to play」の行と簡単な操作説明を置きます。スペースキーで大砲を発射します。
-- モバイルではパネルをボトムシートに変更し、タッチでオービット、ピンチでズームできるようにします。
-- WebGPU（またはアダプター）が利用できない場合はフォールバックカードを表示します。prefers-reduced-motion を尊重してください。
-```
-
-[詳細を見る ↗](https://www.tripo3d.ai/ja/3d-prompts/pirate-jelly-interactive-webgpu-diorama) · [元の投稿](https://x.com/vib3coded/status/2108336611796615233) · [作例一覧に戻る](#all-prompts)
-
----
-
-<a id="2108438685184401904"></a>
-
-### シネマティックな3D ORBITスマートウォッチのプロダクトリビール
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/ja/3d-prompts/orbit-smartwatch-3d-product-reveal"><img src="../assets/previews/dc5ff406eef3cb325e8ef991c1ba970f65d2ba177ef1006088f8dd6632976813.jpg" width="840" loading="lazy" alt="シネマティックな3D ORBITスマートウォッチのプロダクトリビール"></a>
-
-ORBITというスマートウォッチを主役にした、12秒のシネマティックな3Dプロダクトリビール映像用プロンプト。GPT-6 Astraを含む4モデル比較で使用したものと同じプロンプトとして紹介されています。
-
-**プロンプト**
-
-```text
-ORBITというスマートウォッチの12秒間のシネマティックな3Dプロダクトリビール映像
-```
-
-[詳細を見る ↗](https://www.tripo3d.ai/ja/3d-prompts/orbit-smartwatch-3d-product-reveal) · [元の投稿](https://x.com/maker_evan/status/2108438685184401904) · [作例一覧に戻る](#all-prompts)
-
----
-
-<a id="2108459952683811167"></a>
-
-### インタラクティブな教育用3Dジェットエンジン
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/ja/3d-prompts/interactive-educational-3d-jet-engine"><img src="../assets/previews/e85dc3f83a7cb008583da07354607f87eb723dec0e4df2f72d2ef9f29f7a5da9.jpg" width="840" loading="lazy" alt="インタラクティブな教育用3Dジェットエンジン"></a>
-
-ルート投稿者が引用した、ブラウザ上で動作するインタラクティブな教育用3Dジェットエンジン向けの再利用可能なプロンプト。投稿によると、同じプロンプトをGPT-6 AstraとClaude Opus 5.5で実行した。
-
-**プロンプト**
-
-```text
-ブラウザ上で動作するインタラクティブな教育用3Dジェットエンジンを構築する
-```
-
-[詳細を見る ↗](https://www.tripo3d.ai/ja/3d-prompts/interactive-educational-3d-jet-engine) · [元の投稿](https://x.com/maker_evan/status/2108459952683811167) · [作例一覧に戻る](#all-prompts)
 
 ---
 
@@ -4009,6 +3919,64 @@ Blenderで8.8秒、30fpsの横長宇宙ショートフィルムを制作して�
 
 ---
 
+<a id="2129698429505056914"></a>
+
+### 雪降る真夜中の日本の温泉ジオラマ（Three.js）
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/ja/3d-prompts/snowy-onsen-threejs-diorama"><img src="../assets/previews/0a2081dc9f31dc070182f355428dbbb65eb60da58deb80173626eaafc288359f.jpg" width="840" loading="lazy" alt="雪降る真夜中の日本の温泉ジオラマ（Three.js）"></a>
+
+**プロンプト**
+
+```text
+ゼロから構築した3Dガウシアンスプラッティングエンジンを使い、Three.jsで雪が降る真夜中の日本の温泉ジオラマを制作します。
+```
+
+[詳細を見る ↗](https://www.tripo3d.ai/ja/3d-prompts/snowy-onsen-threejs-diorama) · [元の投稿](https://x.com/lomdaso/status/2129698429505056914) · [作例一覧に戻る](#all-prompts)
+
+---
+
+<a id="2129700726393770299"></a>
+
+### 3Dガウシアンスプラッティングで作る雨のラーメン横丁ジオラマ
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/ja/3d-prompts/rainy-ramen-alley-3d-diorama"><img src="../assets/previews/9609dddaae565436162351c632126c667b9b5067e8cacddebead9964bde59e65.jpg" width="840" loading="lazy" alt="3Dガウシアンスプラッティングで作る雨のラーメン横丁ジオラマ"></a>
+
+リアルタイム3Dガウシアンスプラッティングと400×400のベイヤーディザリングによるピクセルアートを使い、雨のラーメン横丁ジオラマをゼロから作成します。
+
+**プロンプト**
+
+```text
+リアルタイム3Dガウシアンスプラッティングと400×400のベイヤーディザリングによるピクセルアートを使い、雨のラーメン横丁ジオラマをゼロから制作する。
+```
+
+[詳細を見る ↗](https://www.tripo3d.ai/ja/3d-prompts/rainy-ramen-alley-3d-diorama) · [元の投稿](https://x.com/lomdaso/status/2129700726393770299) · [作例一覧に戻る](#all-prompts)
+
+---
+
+<a id="2129724380074705193"></a>
+
+### フォトリアルなMarina Bay Sands屋上プールの3Dジオラマ
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/ja/3d-prompts/marina-bay-sands-pool-diorama"><img src="../assets/previews/0b748e411b6839be0075c32b32d1644f043234e77614d9acae11fc11d33cfc91.jpg" width="840" loading="lazy" alt="フォトリアルなMarina Bay Sands屋上プールの3Dジオラマ"></a>
+
+夕暮れのシンガポールにあるMarina Bay Sandsの屋上インフィニティプールを、シネマティックかつフォトリアルな3Dシーンとして描くための再利用可能なプロンプトです。浮遊する断面ブロック形式、斜め上方からの3/4アングル、暗い背景を指定します。
+
+**プロンプト**
+
+```text
+夕暮れのシンガポールにあるMarina Bay Sands屋上のインフィニティプールを、シネマティックでフォトリアルな3Dジオラマとして制作してください。暗い背景の中に浮かぶ断面ブロックとして、斜め上方からの3/4ビューで表現します。
+```
+
+[詳細を見る ↗](https://www.tripo3d.ai/ja/3d-prompts/marina-bay-sands-pool-diorama) · [元の投稿](https://x.com/lomdaso/status/2129724380074705193) · [作例一覧に戻る](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Red Light, Green Light：3Dサバイバルゲーム
@@ -4157,7 +4125,7 @@ Gilded Hollowでは、暗い苔むした周囲に温かみのあるゴールド�
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/ja/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">全 425 件の作例を公式サイトで見る →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/ja/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">全 428 件の作例を公式サイトで見る →</a></strong></p>
 <p><sub>GitHub README をスムーズに表示するため、ここでは最新の作例 100 件のみを掲載しています。</sub></p>
 <br>
 </td></tr>

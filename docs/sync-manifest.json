@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "model": "gpt-6-astra",
   "count": 100,
-  "totalCount": 425,
+  "totalCount": 428,
   "sourceCodeCount": 17,
   "limit": 100,
   "locales": [
@@ -27,9 +27,6 @@
     "2126381294569292123",
     "2127463406248534267",
     "2129242428494225561",
-    "2108336208891801999",
-    "2108438685184401904",
-    "2108459952683811167",
     "2108475056082850278",
     "2108501256067285443",
     "2108505251036774875",
@@ -120,6 +117,9 @@
     "2129533323160727759",
     "2129594724462022978",
     "2129650194086248537",
+    "2129698429505056914",
+    "2129700726393770299",
+    "2129724380074705193",
     "red-light-green-light",
     "golden-miner"
   ],
@@ -135,9 +135,6 @@
     "2126381294569292123",
     "2127463406248534267",
     "2129242428494225561",
-    "2108336208891801999",
-    "2108438685184401904",
-    "2108459952683811167",
     "2108475056082850278",
     "2108501256067285443",
     "2108505251036774875",
@@ -228,6 +225,9 @@
     "2129533323160727759",
     "2129594724462022978",
     "2129650194086248537",
+    "2129698429505056914",
+    "2129700726393770299",
+    "2129724380074705193",
     "red-light-green-light",
     "golden-miner",
     "crazy-tanks-3d-island-artillery",
@@ -237,78 +237,78 @@
   "files": [
     {
       "path": "assets/manifest.json",
-      "sha256": "75a7aa9fc53c3905363d8fafe24bdb322b44e337c6ea47a291fffe692c8b1178",
-      "bytes": 57055
+      "sha256": "a71edf00caa76164327eeb828ac5847ba6d5f2afe4313fbfd4aa1336881feeed",
+      "bytes": 57056
     },
     {
       "path": "docs/catalog.de.md",
-      "sha256": "3b0bcfa003460dba205f6bc6f8894341681a6fad3a0fde939c8b0d75c16d9d78",
-      "bytes": 361790
+      "sha256": "f5833b7317e25101de9202a136bb1c0f89905cd95a1bc4ef03c288bd879e46ad",
+      "bytes": 355402
     },
     {
       "path": "docs/catalog.en.md",
-      "sha256": "e7cb015141bfa2c85344955cbeae8b72f5f4e6c8f9c0a6eb85e184a2862d10a4",
-      "bytes": 304852
+      "sha256": "2d43b6705c20eac205508bbfeed46f6216b5d2d7ceff7b369a9d43f5ff7570ef",
+      "bytes": 299689
     },
     {
       "path": "docs/catalog.es.md",
-      "sha256": "ddee9ecb23c3862f54cf7e43b7c07c125a313dfc375558cee6fe90cb13773c6b",
-      "bytes": 365919
+      "sha256": "7cbde23b92b2173f67920b1a0f8d90343a267f2cd1d50558288ad4e7466d694a",
+      "bytes": 359319
     },
     {
       "path": "docs/catalog.fr.md",
-      "sha256": "976f720debea5f42f34bbeabe23f0c5713ae2cae4daadac0397f8f62103609b4",
-      "bytes": 384086
+      "sha256": "0e1e23e9baafd11d9c3995c0e8318ba691105cc7e361e20c9c7158fedf15fc69",
+      "bytes": 377191
     },
     {
       "path": "docs/catalog.it.md",
-      "sha256": "13942789d016750d1c23ffef235f28f29af9e979610d7bf963f114a5018ba315",
-      "bytes": 357871
+      "sha256": "cfa90368b0cecfa80ddf2be0eea1245ef1b0b383d5d07b51e85a3b512f48e323",
+      "bytes": 351467
     },
     {
       "path": "docs/catalog.ja.md",
-      "sha256": "6513866ae29b6e01df002f7adb3be7e098aaf1cdcbc606b4289f598bbbdcfb0e",
-      "bytes": 413577
+      "sha256": "0dbcb95dc4bd386eb748c27d2aab86fb6a7a816ba2e96abbdc2cc381a3b32320",
+      "bytes": 406126
     },
     {
       "path": "docs/catalog.ko.md",
-      "sha256": "0bc7116857c72cd2128972a24c5e71b9adb85ef08d7b36e7f1048f6d09ee8cfd",
-      "bytes": 384472
+      "sha256": "75c0ba1a2d5cbc6e7fb7a0e00d7bd807bb914309311f57921ed342cb0ee3b9e1",
+      "bytes": 377569
     },
     {
       "path": "docs/catalog.pt.md",
-      "sha256": "29f434fe18cea4d7e3b6047d8ea6b442babc71932a7904317f1b9c1489659d73",
-      "bytes": 354810
+      "sha256": "54a2f36cf7b40f227eacc8f3b61a40c7115dc9bf131c906719da3ffadba22ef2",
+      "bytes": 348607
     },
     {
       "path": "docs/catalog.ru.md",
-      "sha256": "46da11c2b44f3aaa43878b8e88345c5de91264a192ac37b25c921e2dbcab1497",
-      "bytes": 575659
+      "sha256": "7951c34f7aa1c4831580a6a42e3af4f01d3ab946edab2017c9752eb12fbc22ac",
+      "bytes": 565387
     },
     {
       "path": "docs/catalog.tr.md",
-      "sha256": "ed042454729ca1b41441dbc910b9908b97106021b8aee3ba1e59169cff34477b",
-      "bytes": 362055
+      "sha256": "bc0e9657e7420f485ba1b9738b3f4d9ba29169a2cd698425bf23bab353ddb91a",
+      "bytes": 355660
     },
     {
       "path": "docs/catalog.uk.md",
-      "sha256": "3a3db7f3697b22ba402241720600155b5530612aabbf744c9258a3f9dee310ae",
-      "bytes": 558061
+      "sha256": "de24da6a730461177d0d449d4bf3adb1048c3a44c24aef90a113d6b13ec0038b",
+      "bytes": 547672
     },
     {
       "path": "docs/catalog.vi.md",
-      "sha256": "2d57e46106cd68558c9e5fdc4112b6d7df9c5c5778330d503fd5f31889987b34",
-      "bytes": 401607
+      "sha256": "e0e94bb3835c84030ee56c24c00fe485719e440f1e9ff05b1cca841b13c6a298",
+      "bytes": 394809
     },
     {
       "path": "docs/catalog.zh-Hant.md",
-      "sha256": "d964405fc79dc10d3941e2460cb46589b1ba04bfeeecac2c739599c588b7aa44",
-      "bytes": 304009
+      "sha256": "00ff7e7ca3808805549e28ab303b7de44322ce9b8ff31d8fa9d4297fb76a7e2c",
+      "bytes": 298680
     },
     {
       "path": "docs/catalog.zh.md",
-      "sha256": "ede88c5791e993f5bcb0b72a6f4d38b434830531dc9997e164fefbe181583998",
-      "bytes": 303670
+      "sha256": "8eebbe0f878f762386cb6ed1a4e26667ae6c12f86bef069d195b5ec64537c92f",
+      "bytes": 298181
     },
     {
       "path": "docs/with-code.md",
@@ -317,13 +317,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "226eb00fb6fc9532a318ad6702b8a55ae80184db20a395d8287810c7a124b476",
-      "bytes": 304435
+      "sha256": "f0f1966272aade9d119c64e6d390e5ed7a447db7ba78bf77aa753ee6127d7a59",
+      "bytes": 299272
     },
     {
       "path": "README.zh-CN.md",
-      "sha256": "4800a76c3eaae13f7bb5fd031a390beff625fcef60dbc4c5f92a177ce659afe2",
-      "bytes": 303253
+      "sha256": "f24c99e01c03ad2eb3b67d6a935e564049655e13f545fe9b3e837b53f86b64f7",
+      "bytes": 297764
     }
   ]
 }

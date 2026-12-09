@@ -28,7 +28,7 @@
 **為你的下一個遊戲、場景或互動世界尋找靈感。**
 
 
-**425 · 最新 Astra 提示詞**
+**428 · 最新 Astra 提示詞**
 
 ## 精選作品
 
@@ -55,9 +55,6 @@
 - [Blender《回到未來》時光車 3D 模型](#2126381294569292123) · GitHub
 - [無盡復古未來風 GT 大道](#2127463406248534267) · GitHub
 - [附兩條肩背帶的棉質托特包](#2129242428494225561) · GitHub
-- [Pirate Jelly 互動式 WebGPU 立體場景](#2108336208891801999)
-- [電影感 3D ORBIT 智慧手錶產品展示](#2108438685184401904)
-- [互動式 3D 噴射引擎](#2108459952683811167)
 - [AH-64E Apache Guardian 詳細 3D 視覺展示](#2108475056082850278)
 - [互動式蜂蜜鍵盤](#2108501256067285443)
 - [互動式 3D 軟糖骰子體驗](#2108505251036774875)
@@ -148,6 +145,9 @@
 - [銀藍色行星環與電弧的 Blender 太空短片](#2129533323160727759)
 - [雨夜高山列車車頂機甲競速 3D 遊戲](#2129594724462022978)
 - [電影感 3D 安卓象棋棋盤穿越鏡頭](#2129650194086248537)
+- [Three.js：雪夜日本溫泉立體模型場景](#2129698429505056914)
+- [雨中拉麵巷弄立體模型場景與 3D Gaussian Splatting](#2129700726393770299)
+- [濱海灣金沙屋頂泳池寫實 3D 立體模型](#2129724380074705193)
 - [紅燈綠燈：3D 生存遊戲](#red-light-green-light)
 - [Golden Miner：24 關 3D 採礦遊戲](#golden-miner)
 
@@ -266,96 +266,6 @@
 ```
 
 [查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/cotton-tote-bag-shoulder-straps) · [查看原文](https://github.com/NVlabs/USDCraft) · [專案原始碼](https://github.com/NVlabs/USDCraft) · [返回案例導覽](#all-prompts)
-
----
-
-<a id="2108336208891801999"></a>
-
-### Pirate Jelly 互動式 WebGPU 立體場景
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/pirate-jelly-interactive-webgpu-diorama"><img src="../assets/previews/7727b4cb2f7a9b6467210111c81a43e4685f22ca5a561786c8532a16153bdca4.jpg" width="840" loading="lazy" alt="Pirate Jelly 互動式 WebGPU 立體場景"></a>
-
-一個自成一體、以程序生成的互動式海盜海灣果凍立體場景：半透明的分層海水方塊包圍著熱帶島嶼、骷髏岩、停泊的海盜船、海灘營地與沉沒的沉船。場景包含淺水模擬與剛體模擬、直接物件互動、一天中的時間控制，以及編輯風格的 WebGPU 介面。
-
-**提示詞**
-
-```text
-建立一個自成一體的互動式 WebGPU／WGSL 網頁「Pirate Jelly」——這是「Material Studies」果凍立體場景系列的一部分。使用單一 HTML 檔案，不使用外部模型、貼圖、字型或函式庫；所有內容都以程序生成。介面使用英文。
-
-外觀與配置
-- 一個約 5.2 × 5.2 單位的半透明果凍海水方塊，立在紙張攝影棚地面上；攝影機從前方角落以約 27° 的角度望入。方塊的切面呈現糖果般的分層（巧克力基岩、焦糖黏土、貝殼層、香草沙）；海面與側壁會折射並為後方景物染色，海床上有焦散光、光柱，地面上有帶色的焦散陰影，海岸線有蕾絲般的泡沫，切邊則帶有明亮的彎月面高光。
-- 後方有一座小型熱帶島嶼：沙灘、朝向觀看者的海灣，以及覆滿苔蘚的叢林丘陵；上面有約 9 棵果凍棕櫚樹（帶環紋的焦糖樹幹、會飄動的半透明棕櫚葉）、凹凸不平的果凍灌木與花朵、蕨類、海灘草，岸邊散布著岩石。
-- 骷髏岩位於島嶼西端，矗立在淺灘中：以有號距離場雕刻出的卡通骷髏（頭顱、顴骨、下顎、深邃的眼窩、心形鼻孔、頭頂裂痕、岩層與雜訊，頂部覆著苔蘚，水線處有濕潤帶），並以表面網格生成網格；兩排獨立的盒狀牙齒嵌在雕刻出的咧嘴笑中。夜晚時，眼窩會像燭光照亮的洞穴般發光。
-- 一艘海盜船在島嶼前方下錨停泊，從船尾以三分之四角度觀看：黑色船身配赭黃色炮門列、紅色船底、帶火炮的炮門、抬高的後甲板，以及點亮的船尾窗和船尾燈籠；三根桅杆（前桅與主桅掛方帆和上桅帆，後桅掛高低帆，船首斜桅掛三角帆）、支索與穩索，以及一面向船尾飄揚的海盜旗（骷髏與交叉骨頭以著色器程序繪製）。錨鏈從船首向下穿過果凍，連到海床上的錨。
-- 海灣沙灘上的營地：營火（石圈、末端發光的圓木帳篷、餘燼、帶鍋子的三腳架、兩根座椅木樁）、一棵傾斜棕櫚樹下的鐵箍寶箱（帶鉸鏈箱蓋，裡面堆滿金幣和寶石）、沙堆中的鏟子、木桶、木箱、圓形炮彈堆成的金字塔、一瓶蘭姆酒、一艘拉上岸且船首擱在沙上的划艇，以及沙地上刻出的「X」記號。
-- 海床上：一艘側倒的老沉船船首半段，露出肋骨，旁邊躺著折斷的桅杆；海帶隨波擺動，幾枚金幣散落其中，果凍裡還卡著氣泡。
-
-SIMULATION
-- 在錯列網格上模擬線性淺水波，加入少量表面張力（呈現有彈性的果凍）；方塊可以傾斜，海水會晃動，果凍也會搖晃變形（剪切＋擠壓）。
-- 船隻由 10 個浮力點支撐（升沉、俯仰、橫搖），受到緩慢轉向的離岸風推動，船首由彈性錨索固定，並會隨風向轉動。船隻排開的體積會回饋給海水，因此會形成尾流。
-- 剛體：炮彈（密度高、沿平順弧線飛行、擊出彈坑、沉下後在地面滾動）、木桶（側躺漂浮）、金幣（飄落後平躺定住）。所有物件都會與海水（浮力、阻力、水花、氣泡）、地形、骷髏岩、場景道具、棕櫚樹幹和船身互動。
-- 一套粒子系統：火焰（加成混合）、餘燼、木煙、炮口閃光、白色硝煙、海水飛沫、沙塵、開啟寶箱上方閃爍的金光，以及夜間的螢火蟲。
-
-INTERACTION
-- 點擊船隻 → 開火攻擊面向觀看者一側的下一門火炮（炮彈、閃光、煙霧、後座力造成的側傾）。拖曳船隻 → 逆著錨索方向拖動；放開 → 船隻漂回錨點。
-- 點擊寶箱 → 箱蓋帶彈性地擺動開啟／關閉；金幣閃閃發光。點擊營火 → 火勢轟然竄起並噴出火花。點擊 X 記號 → 三枚金幣從沙中彈出。
-- 在水面上拖曳以製造波浪；拖曳方塊的一側使其傾斜；撿起並丟擲球體／木桶／硬幣；拖曳棕櫚樹使其彎曲；拖曳空白處或按住滑鼠右鍵拖曳以環繞旋轉；滾動滑鼠滾輪／雙指捏合以縮放。
-
-一天中的時間
-- 使用滑桿選擇：正午 → 午後 → 黃金時段 → 日落 → 黃昏 → 夜晚 → 午夜。太陽逐漸降低並轉為暖色，背景變成蜜桃色，接著由月亮接手（昏暗的藍光）；背景出現星星，網頁介面切換為深色主題，營火成為主要光源：閃爍的點光源為沙地、棕櫚樹、帆和金幣增添暖色，在水面映出倒影，並從下方照亮煙霧。船尾窗與燈籠會發光。
-
-介面（延續系列的編輯風格）
-- 左上角標題區：眉標「MATERIAL STUDIES」、大型斜體襯線標題「Pirate / Jelly.」，以及一行簡短文案。
-- 狀態膠囊（WebGPU · Live／Paused／Unavailable）。
-- 右側玻璃面板：「The cove」——按鈕 Fire a gun／Doubloons／Barrel、活力計，以及 Shots · Afloat · Sunk 統計；「Flavour」——提供 Turquoise、Rum（琥珀色）、Kraken（紫羅蘭色）果凍色盤；滑桿 Firmness、Wave damping、Time of day；Reset／Pause／Reset view。
-- 左下角顯示「How to play」文字與簡短操作說明。按下空白鍵開火。
-- 行動裝置：面板改為底部抽屜；支援觸控環繞旋轉與雙指捏合縮放。
-- WebGPU（或轉接器）無法使用時顯示備援卡片。尊重 prefers-reduced-motion。
-```
-
-[查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/pirate-jelly-interactive-webgpu-diorama) · [查看原文](https://x.com/vib3coded/status/2108336611796615233) · [返回案例導覽](#all-prompts)
-
----
-
-<a id="2108438685184401904"></a>
-
-### 電影感 3D ORBIT 智慧手錶產品展示
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/orbit-smartwatch-3d-product-reveal"><img src="../assets/previews/dc5ff406eef3cb325e8ef991c1ba970f65d2ba177ef1006088f8dd6632976813.jpg" width="840" loading="lazy" alt="電影感 3D ORBIT 智慧手錶產品展示"></a>
-
-一段以名為 ORBIT 的智慧手錶為主角、長度 12 秒的電影感 3D 產品展示影片提示詞。作者表示，這也是包含 GPT-6 Astra 在內的四模型比較中所使用的相同提示詞。
-
-**提示詞**
-
-```text
-一段 12 秒、以名為 ORBIT 的智慧手錶為主角的電影感 3D 產品展示影片
-```
-
-[查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/orbit-smartwatch-3d-product-reveal) · [查看原文](https://x.com/maker_evan/status/2108438685184401904) · [返回案例導覽](#all-prompts)
-
----
-
-<a id="2108459952683811167"></a>
-
-### 互動式 3D 噴射引擎
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/interactive-educational-3d-jet-engine"><img src="../assets/previews/e85dc3f83a7cb008583da07354607f87eb723dec0e4df2f72d2ef9f29f7a5da9.jpg" width="840" loading="lazy" alt="互動式 3D 噴射引擎"></a>
-
-根作者引用的可重複使用提示詞，用於在瀏覽器中製作互動式教育 3D 噴射引擎。貼文表示，這段提示詞也曾搭配 GPT-6 Astra 與 Claude Opus 5.5 執行。
-
-**提示詞**
-
-```text
-在瀏覽器中製作互動式教育 3D 噴射引擎
-```
-
-[查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/interactive-educational-3d-jet-engine) · [查看原文](https://x.com/maker_evan/status/2108459952683811167) · [返回案例導覽](#all-prompts)
 
 ---
 
@@ -4000,6 +3910,64 @@ FINISH
 
 ---
 
+<a id="2129698429505056914"></a>
+
+### Three.js：雪夜日本溫泉立體模型場景
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/snowy-onsen-threejs-diorama"><img src="../assets/previews/0a2081dc9f31dc070182f355428dbbb65eb60da58deb80173626eaafc288359f.jpg" width="840" loading="lazy" alt="Three.js：雪夜日本溫泉立體模型場景"></a>
+
+**提示詞**
+
+```text
+使用從零打造的 3D 高斯潑濺引擎，在 Three.js 中建立雪夜日本溫泉立體模型場景。
+```
+
+[查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/snowy-onsen-threejs-diorama) · [查看原文](https://x.com/lomdaso/status/2129698429505056914) · [返回案例導覽](#all-prompts)
+
+---
+
+<a id="2129700726393770299"></a>
+
+### 雨中拉麵巷弄立體模型場景與 3D Gaussian Splatting
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/rainy-ramen-alley-3d-diorama"><img src="../assets/previews/9609dddaae565436162351c632126c667b9b5067e8cacddebead9964bde59e65.jpg" width="840" loading="lazy" alt="雨中拉麵巷弄立體模型場景與 3D Gaussian Splatting"></a>
+
+使用即時 3D Gaussian Splatting 與 400x400 拜耳抖動像素藝術，從零打造雨中的拉麵巷弄立體模型場景。
+
+**提示詞**
+
+```text
+使用即時 3D Gaussian Splatting，從零打造雨中的拉麵巷弄立體模型場景，並加入 400x400 拜耳抖動像素藝術。
+```
+
+[查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/rainy-ramen-alley-3d-diorama) · [查看原文](https://x.com/lomdaso/status/2129700726393770299) · [返回案例導覽](#all-prompts)
+
+---
+
+<a id="2129724380074705193"></a>
+
+### 濱海灣金沙屋頂泳池寫實 3D 立體模型
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/marina-bay-sands-pool-diorama"><img src="../assets/previews/0b748e411b6839be0075c32b32d1644f043234e77614d9acae11fc11d33cfc91.jpg" width="840" loading="lazy" alt="濱海灣金沙屋頂泳池寫實 3D 立體模型"></a>
+
+可重複使用的提示詞，用於建立一幕電影感十足、寫實風格的 3D 場景，呈現新加坡濱海灣金沙的屋頂無邊際泳池與黃昏景色。指定以懸浮剖面方塊呈現，搭配四分之三俯視鏡頭與深色背景。
+
+**提示詞**
+
+```text
+建立一個電影感十足、寫實風格的 3D 立體模型，呈現黃昏時分新加坡濱海灣金沙頂端的屋頂無邊際泳池；以懸浮剖面方塊的形式呈現，採用深色背景與四分之三俯視角。
+```
+
+[查看詳情 ↗](https://www.tripo3d.ai/zh-Hant/3d-prompts/marina-bay-sands-pool-diorama) · [查看原文](https://x.com/lomdaso/status/2129724380074705193) · [返回案例導覽](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 紅燈綠燈：3D 生存遊戲
@@ -4148,7 +4116,7 @@ FINISH
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官網查看全部 425 個案例 →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/zh-Hant/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官網查看全部 428 個案例 →</a></strong></p>
 <p><sub>為保持 GitHub README 渲染流暢，這裡僅展示最新 100 個案例。</sub></p>
 <br>
 </td></tr>

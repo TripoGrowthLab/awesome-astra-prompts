@@ -28,7 +28,7 @@
 **Khởi đầu cho trò chơi, cảnh 3D hoặc thế giới tương tác tiếp theo của bạn.**
 
 
-**425 · Prompt Astra mới nhất**
+**428 · Prompt Astra mới nhất**
 
 ## Dự án nổi bật
 
@@ -55,9 +55,6 @@
 - [Mô hình cỗ máy thời gian DeLorean trong Blender](#2126381294569292123) · GitHub
 - [Đại lộ GT viễn tưởng cổ điển bất tận](#2127463406248534267) · GitHub
 - [Túi tote bằng cotton có hai quai đeo vai](#2129242428494225561) · GitHub
-- [Diorama WebGPU tương tác Pirate Jelly](#2108336208891801999)
-- [Màn ra mắt đồng hồ thông minh ORBIT 3D đậm chất điện ảnh](#2108438685184401904)
-- [Động cơ phản lực 3D tương tác cho giáo dục](#2108459952683811167)
 - [Bản trình bày 3D trực quan chi tiết về AH-64E Apache Guardian](#2108475056082850278)
 - [Bàn phím mật ong tương tác](#2108501256067285443)
 - [Trải nghiệm xúc xắc dẻo 3D tương tác](#2108505251036774875)
@@ -148,6 +145,9 @@
 - [Phim ngắn không gian Blender với vành đai hành tinh màu bạc lam và hồ quang điện](#2129533323160727759)
 - [Game 3D đua mech trên nóc tàu giữa đêm mưa vùng núi](#2129594724462022978)
 - [Cảnh bay xuyên bàn cờ Android 3D đậm chất điện ảnh](#2129650194086248537)
+- [Mô hình diorama suối nước nóng Nhật Bản giữa đêm tuyết rơi trong Three.js](#2129698429505056914)
+- [Mô hình thu nhỏ hẻm ramen ngày mưa với 3D Gaussian Splatting](#2129700726393770299)
+- [Mô hình diorama 3D hồ bơi trên sân thượng Marina Bay Sands chân thực như ảnh](#2129724380074705193)
 - [Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D](#red-light-green-light)
 - [Golden Miner: Game khai thác vàng 3D 24 cấp độ](#golden-miner)
 
@@ -266,96 +266,6 @@ một túi tote bằng cotton có hai quai đeo vai
 ```
 
 [Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/cotton-tote-bag-shoulder-straps) · [Bài đăng gốc](https://github.com/NVlabs/USDCraft) · [Mã nguồn](https://github.com/NVlabs/USDCraft) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2108336208891801999"></a>
-
-### Diorama WebGPU tương tác Pirate Jelly
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/pirate-jelly-interactive-webgpu-diorama"><img src="../assets/previews/7727b4cb2f7a9b6467210111c81a43e4685f22ca5a561786c8532a16153bdca4.jpg" width="840" loading="lazy" alt="Diorama WebGPU tương tác Pirate Jelly"></a>
-
-Một diorama thạch procedural tương tác về vịnh hải tặc, hoạt động độc lập: một khối biển trong mờ phân lớp bao quanh đảo nhiệt đới, đá đầu lâu, tàu hải tặc neo đậu, trại bên bờ biển và xác tàu chìm. Tác phẩm bao gồm mô phỏng nước nông và vật thể cứng, tương tác trực tiếp với vật thể, điều khiển thời gian trong ngày và giao diện WebGPU mang tính biên tập.
-
-**Prompt**
-
-```text
-Tạo một trang WebGPU/WGSL tương tác, hoạt động độc lập, có tên "Pirate Jelly" — thuộc series "Material Studies" về các diorama thạch. Chỉ dùng một tệp HTML, không dùng model, kết cấu bề mặt, font hoặc thư viện bên ngoài; mọi thứ đều được tạo procedural. Giao diện tiếng Anh.
-
-BỐ CỤC & HÌNH ẢNH
-- Một khối biển thạch trong mờ hình vuông (≈5.2 × 5.2 đơn vị) đặt trên sàn studio giấy; camera nhìn vào góc trước ở góc khoảng 27°. Các mặt cắt của khối thể hiện những lớp màu như kẹo (đá nền chocolate, đất sét caramel, dải vỏ sò, cát vanilla); mặt biển và các vách khúc xạ, nhuộm màu những gì phía sau, với hiệu ứng caustic trên đáy biển, các tia sáng, bóng caustic pha màu trên sàn, viền bọt ren dọc bờ và đường meniscus sáng trên các cạnh cắt.
-- Một đảo nhiệt đới nhỏ ở phía sau: bãi cát, vịnh hướng về phía người xem, mô đất rừng rậm phủ rêu với khoảng 9 cây cọ dạng gummy (thân caramel có các vòng, tàu lá trong mờ lay động), bụi gummy gồ ghề có hoa, dương xỉ, cỏ biển và đá quanh bờ.
-- ĐÁ ĐẦU LÂU ở mũi phía tây của đảo, đứng trong vùng nước nông: một chiếc đầu lâu hoạt hình được điêu khắc bằng trường khoảng cách có dấu (signed-distance field), gồm hộp sọ, gò má, hàm, hốc mắt sâu, mũi hình trái tim, vết nứt trên đỉnh, các lớp đá và nhiễu, rêu trên đầu cùng một dải ướt ở mực nước; tạo mesh bằng surface nets. Hai hàng răng dạng hộp riêng biệt được cắm vào nụ cười đã tạc. Ban đêm, các hốc mắt phát sáng như hang động được thắp nến.
-- Một TÀU HẢI TẶC neo đậu trước đảo, nhìn chếch ba phần tư từ phía đuôi tàu: thân tàu màu đen với dải cửa pháo màu vàng đất, đáy đỏ, các cửa pháo có đại bác, boong lái nâng cao với cửa sổ đuôi tàu phát sáng và đèn đuôi; ba cột buồm (buồm vuông và buồm trên cùng ở cột trước và cột chính, buồm gaff ở cột sau, buồm jib nối với cần mũi), dây chằng và dây néo, cùng cờ Jolly Roger (đầu lâu và xương chéo được vẽ procedural trong shader) bay về phía đuôi. Xích neo chạy từ mũi tàu xuống xuyên qua lớp thạch đến chiếc neo nằm trên đáy biển.
-- Khu trại trên bãi biển trong vịnh: một đống lửa trại (vòng đá, lều teepee bằng các khúc gỗ có đầu phát sáng, than hồng, giá ba chân treo nồi, hai khúc gỗ làm ghế), rương kho báu viền sắt dưới một cây cọ nghiêng với nắp bản lề và đống vàng, đá quý bên trong, xẻng trong đống cát, thùng, hòm gỗ, kim tự tháp đạn tròn, chai rum, thuyền chèo được kéo lên bờ với mũi nằm trên cát và một dấu "X" khắc trên cát.
-- Dưới đáy biển: nửa mũi của một xác tàu cũ nằm nghiêng, lộ các sườn tàu, cột buồm gãy nằm bên cạnh, rong bẹ đung đưa, vài đồng doubloon và bong bóng mắc trong lớp thạch.
-
-SIMULATION
-- Sóng nước nông tuyến tính trên lưới so le, có thêm một chút sức căng bề mặt (thạch đàn hồi); có thể nghiêng khối để nước biển sóng sánh và lớp thạch lắc lư (biến dạng shear + squash).
-- Tàu nổi trên 10 điểm lực nổi (nhấp nhô, chúi, nghiêng), bị đẩy bởi gió ngoài khơi đổi hướng nhẹ, được giữ bằng dây neo đàn hồi ở mũi và tự xoay theo hướng gió. Thể tích nước bị tàu chiếm chỗ được hoàn trả cho biển, tạo ra vệt sóng.
-- Vật thể cứng: đạn đại bác (đặc, bay theo cung gọn, tạo hố lõm, chìm rồi lăn trên sàn), thùng (nổi nghiêng sang một bên), doubloon (rơi lượn rồi nằm phẳng). Tất cả tương tác với biển (lực nổi, lực cản, nước bắn, bong bóng), địa hình, đầu lâu, đạo cụ, thân cây cọ và thân tàu.
-- Một hệ thống hạt: ngọn lửa (cộng màu), than hồng, khói gỗ, chớp đầu nòng, khói súng trắng, nước biển bắn, bụi cát, ánh lấp lánh của vàng trên rương mở và đom đóm ban đêm.
-
-INTERACTION
-- Chạm vào tàu → khai hỏa khẩu pháo tiếp theo ở mạn hướng về phía người xem (đạn, chớp lửa, khói, thân tàu giật nghiêng). Kéo tàu → kéo tàu ngược dây neo; thả ra → tàu trôi về neo.
-- Chạm vào rương → nắp bật mở/đóng với độ nảy; vàng lấp lánh. Chạm vào lửa → lửa bùng lên và bắn tia lửa. Chạm vào dấu X → ba đồng doubloon bật ra khỏi cát.
-- Kéo trên mặt nước để tạo sóng; kéo một mặt của khối để nghiêng khối; nhặt và ném bóng, thùng hoặc xu; kéo cây cọ để làm cong; kéo vùng trống hoặc kéo chuột phải để xoay camera; lăn con lăn hoặc chụm để zoom.
-
-THỜI GIAN TRONG NGÀY
-- Một thanh trượt từ Buổi trưa → Buổi chiều → Giờ vàng → Hoàng hôn → Chạng vạng → Ban đêm → Nửa đêm. Mặt trời hạ thấp và ánh sáng ấm hơn, phông nền chuyển sang màu đào, sau đó mặt trăng thay thế (ánh xanh lam dịu), các vì sao xuất hiện trên phông nền, giao diện trang chuyển sang chủ đề tối và lửa trại trở thành nguồn sáng chính: một đèn điểm chập chờn làm ấm cát, cây cọ, cánh buồm và vàng, phản chiếu trên mặt nước, đồng thời chiếu sáng khói từ bên dưới. Cửa sổ đuôi tàu và đèn cũng phát sáng.
-
-GIAO DIỆN (mang tính biên tập, giống series)
-- Tiêu đề đầu trang ở góc trên trái: dòng nhãn nhỏ "MATERIAL STUDIES", tiêu đề serif nghiêng lớn "Pirate / Jelly.", kèm một câu giới thiệu ngắn.
-- Nhãn trạng thái (WebGPU · Đang chạy / Tạm dừng / Không khả dụng).
-- Bảng kính bên phải: "The cove" — các nút Bắn đại bác / Doubloon / Thùng, đồng hồ đo độ sinh động, bộ đếm Shots · Afloat · Sunk; "Flavour" — các bảng màu thạch Turquoise, Rum (hổ phách), Kraken (tím violet); các thanh trượt Firmness, Wave damping, Time of day; Reset / Pause / Reset view.
-- Dòng "How to play" ở góc dưới trái kèm hướng dẫn ngắn. Phím Space khai hỏa đại bác.
-- Trên di động: bảng chuyển thành bottom sheet; vuốt để xoay camera và chụm để zoom.
-- Thẻ dự phòng khi WebGPU (hoặc adapter) không khả dụng. Tôn trọng tùy chọn prefers-reduced-motion.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/pirate-jelly-interactive-webgpu-diorama) · [Bài đăng gốc](https://x.com/vib3coded/status/2108336611796615233) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2108438685184401904"></a>
-
-### Màn ra mắt đồng hồ thông minh ORBIT 3D đậm chất điện ảnh
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/orbit-smartwatch-3d-product-reveal"><img src="../assets/previews/dc5ff406eef3cb325e8ef991c1ba970f65d2ba177ef1006088f8dd6632976813.jpg" width="840" loading="lazy" alt="Màn ra mắt đồng hồ thông minh ORBIT 3D đậm chất điện ảnh"></a>
-
-Prompt cho một video ra mắt sản phẩm 3D đậm chất điện ảnh dài 12 giây, giới thiệu đồng hồ thông minh ORBIT. Tác giả cho biết đây cũng là prompt được dùng trong một bài so sánh bốn mô hình, bao gồm GPT-6 Astra.
-
-**Prompt**
-
-```text
-Video ra mắt sản phẩm 3D đậm chất điện ảnh dài 12 giây cho đồng hồ thông minh ORBIT
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/orbit-smartwatch-3d-product-reveal) · [Bài đăng gốc](https://x.com/maker_evan/status/2108438685184401904) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2108459952683811167"></a>
-
-### Động cơ phản lực 3D tương tác cho giáo dục
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-educational-3d-jet-engine"><img src="../assets/previews/e85dc3f83a7cb008583da07354607f87eb723dec0e4df2f72d2ef9f29f7a5da9.jpg" width="840" loading="lazy" alt="Động cơ phản lực 3D tương tác cho giáo dục"></a>
-
-Prompt có thể tái sử dụng do tác giả chính trích dẫn để tạo động cơ phản lực 3D tương tác phục vụ giáo dục trên trình duyệt. Bài đăng cho biết cùng một prompt đã được chạy với GPT-6 Astra và Claude Opus 5.5.
-
-**Prompt**
-
-```text
-Xây dựng động cơ phản lực 3D tương tác phục vụ giáo dục trên trình duyệt
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/interactive-educational-3d-jet-engine) · [Bài đăng gốc](https://x.com/maker_evan/status/2108459952683811167) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
@@ -4010,6 +3920,64 @@ Duy trì hình học, tỉ lệ, quân cờ, thiết kế android và ánh sáng
 
 ---
 
+<a id="2129698429505056914"></a>
+
+### Mô hình diorama suối nước nóng Nhật Bản giữa đêm tuyết rơi trong Three.js
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/snowy-onsen-threejs-diorama"><img src="../assets/previews/0a2081dc9f31dc070182f355428dbbb65eb60da58deb80173626eaafc288359f.jpg" width="840" loading="lazy" alt="Mô hình diorama suối nước nóng Nhật Bản giữa đêm tuyết rơi trong Three.js"></a>
+
+**Prompt**
+
+```text
+Tạo một mô hình diorama suối nước nóng Nhật Bản giữa đêm tuyết rơi trong Three.js bằng công cụ 3D Gaussian Splatting tự xây dựng từ đầu.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/snowy-onsen-threejs-diorama) · [Bài đăng gốc](https://x.com/lomdaso/status/2129698429505056914) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2129700726393770299"></a>
+
+### Mô hình thu nhỏ hẻm ramen ngày mưa với 3D Gaussian Splatting
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/rainy-ramen-alley-3d-diorama"><img src="../assets/previews/9609dddaae565436162351c632126c667b9b5067e8cacddebead9964bde59e65.jpg" width="840" loading="lazy" alt="Mô hình thu nhỏ hẻm ramen ngày mưa với 3D Gaussian Splatting"></a>
+
+Tạo một mô hình thu nhỏ hẻm ramen ngày mưa từ đầu bằng 3D Gaussian Splatting thời gian thực và pixel art 400x400 áp dụng dithering Bayer.
+
+**Prompt**
+
+```text
+Tạo từ đầu một mô hình thu nhỏ hẻm ramen ngày mưa bằng 3D Gaussian Splatting thời gian thực kết hợp pixel art 400x400 áp dụng dithering Bayer.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/rainy-ramen-alley-3d-diorama) · [Bài đăng gốc](https://x.com/lomdaso/status/2129700726393770299) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2129724380074705193"></a>
+
+### Mô hình diorama 3D hồ bơi trên sân thượng Marina Bay Sands chân thực như ảnh
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/marina-bay-sands-pool-diorama"><img src="../assets/previews/0b748e411b6839be0075c32b32d1644f043234e77614d9acae11fc11d33cfc91.jpg" width="840" loading="lazy" alt="Mô hình diorama 3D hồ bơi trên sân thượng Marina Bay Sands chân thực như ảnh"></a>
+
+Prompt có thể tái sử dụng để tạo một cảnh 3D điện ảnh, chân thực như ảnh, mô tả hồ bơi vô cực trên sân thượng Marina Bay Sands ở Singapore lúc chạng vạng. Prompt quy định cách trình bày dưới dạng khối cắt lớp nổi, góc máy từ trên cao chếch ba phần tư và phông nền tối.
+
+**Prompt**
+
+```text
+Tạo một diorama 3D mang phong cách điện ảnh, chân thực như ảnh, mô tả hồ bơi vô cực trên sân thượng Marina Bay Sands ở Singapore lúc chạng vạng; trình bày dưới dạng khối cắt lớp nổi, với góc nhìn từ trên cao chếch ba phần tư trên nền tối.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/marina-bay-sands-pool-diorama) · [Bài đăng gốc](https://x.com/lomdaso/status/2129724380074705193) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D
@@ -4158,7 +4126,7 @@ So sánh trực quan tiêu đề, lúc chơi bình thường, từng vùng, bả
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 425 ví dụ trên trang chính thức →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 428 ví dụ trên trang chính thức →</a></strong></p>
 <p><sub>Để README trên GitHub hiển thị mượt mà, chỉ 100 ví dụ mới nhất được trình bày tại đây.</sub></p>
 <br>
 </td></tr>

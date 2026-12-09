@@ -28,7 +28,7 @@
 **다음 게임, 장면, 인터랙티브 세계를 위한 아이디어를 찾아보세요.**
 
 
-**425 · 최신 Astra 프롬프트**
+**428 · 최신 Astra 프롬프트**
 
 ## 추천 작품
 
@@ -55,9 +55,6 @@
 - [Blender로 제작하는 드로리안 타임머신 3D 모델](#2126381294569292123) · GitHub
 - [끝없이 이어지는 레트로 퓨처리즘 GT 대로](#2127463406248534267) · GitHub
 - [어깨끈 2개가 달린 면 토트백](#2129242428494225561) · GitHub
-- [Pirate Jelly 인터랙티브 WebGPU 디오라마](#2108336208891801999)
-- [시네마틱 3D ORBIT 스마트워치 제품 공개](#2108438685184401904)
-- [인터랙티브 교육용 3D 제트 엔진](#2108459952683811167)
 - [AH-64E Apache Guardian의 상세한 3D 비주얼 프레젠테이션](#2108475056082850278)
 - [인터랙티브 꿀 키보드](#2108501256067285443)
 - [인터랙티브 3D 젤리 주사위 체험](#2108505251036774875)
@@ -148,6 +145,9 @@
 - [은청색 행성 고리와 전기 아크가 등장하는 Blender 우주 단편](#2129533323160727759)
 - [비 내리는 밤, 고산 열차 지붕 위의 메카 레이싱 3D 게임](#2129594724462022978)
 - [시네마틱 3D 안드로이드 체스판 플라이 스루](#2129650194086248537)
+- [Three.js로 만드는 눈 내리는 한밤중의 일본 온천 디오라마](#2129698429505056914)
+- [실시간 3D Gaussian Splatting으로 구현한 비 내리는 라멘 골목 디오라마](#2129700726393770299)
+- [마리나 베이 샌즈 루프톱 수영장 실사풍 3D 디오라마](#2129724380074705193)
 - [무궁화꽃이 피었습니다: 3D 서바이벌 게임](#red-light-green-light)
 - [Golden Miner: 24레벨 3D 채굴 게임](#golden-miner)
 
@@ -266,96 +266,6 @@ Python, 헤드리스 Blender의 Cycles 패스 트레이싱, NumPy, FFmpeg를 사
 ```
 
 [자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/cotton-tote-bag-shoulder-straps) · [원본 게시물](https://github.com/NVlabs/USDCraft) · [소스 코드](https://github.com/NVlabs/USDCraft) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2108336208891801999"></a>
-
-### Pirate Jelly 인터랙티브 WebGPU 디오라마
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/pirate-jelly-interactive-webgpu-diorama"><img src="../assets/previews/7727b4cb2f7a9b6467210111c81a43e4685f22ca5a561786c8532a16153bdca4.jpg" width="840" loading="lazy" alt="Pirate Jelly 인터랙티브 WebGPU 디오라마"></a>
-
-독립 실행형 절차적 인터랙티브 해적 만 젤리 디오라마입니다. 반투명한 층 구조의 바다 블록 안에 열대 섬, 해골 바위, 정박한 해적선, 해변 캠프, 수몰 난파선이 들어 있습니다. 얕은 물과 강체 시뮬레이션, 오브젝트 직접 상호작용, 시간대 조절, 에디토리얼 스타일의 WebGPU 인터페이스를 제공합니다.
-
-**프롬프트**
-
-```text
-독립 실행형 인터랙티브 WebGPU/WGSL 페이지 "Pirate Jelly"를 제작합니다. "Material Studies" 젤리 디오라마 시리즈의 일부입니다. 외부 모델, 텍스처, 폰트 또는 라이브러리를 사용하지 않는 단일 HTML 파일로 구성하며, 모든 요소는 절차적으로 생성합니다. UI는 영어로 표시합니다.
-
-룩 & 레이아웃
-- 종이 스튜디오 바닥 위에 놓인 정사각형 반투명 젤리 바다 블록(약 5.2 × 5.2 단위)을 구성합니다. 카메라는 약 27° 각도로 앞쪽 모서리를 바라봅니다. 블록의 절단면에는 캔디처럼 보이는 층(초콜릿 기반암, 캐러멜 점토, 조개층, 바닐라 모래)이 드러납니다. 바다 표면과 벽은 뒤쪽의 물체를 굴절시키고 색을 입히며, 해저에는 코스틱, 빛내림, 바닥에 드리운 색감 있는 코스틱 그림자, 해안선의 레이스 같은 거품, 절단면 가장자리의 밝은 메니스커스를 표현합니다.
-- 뒤쪽에는 작은 열대 섬을 배치합니다. 모래 해변, 관람자를 향한 만, 약 9그루의 젤리 야자수가 있는 이끼 낀 정글 언덕, 꽃이 핀 울퉁불퉁한 젤리 덤불, 양치식물, 해변 풀, 해안 주변의 바위로 구성합니다. 야자수는 고리 무늬 캐러멜 줄기와 살랑이는 반투명 잎을 가집니다.
-- 섬 서쪽 끝 얕은 물에 SKULL ROCK을 세웁니다. SDF(signed-distance field)로 조형한 만화풍 해골로, 두개골, 광대뼈, 턱, 깊게 들어간 눈구멍, 하트 모양 코, 정수리의 균열, 바위 층과 노이즈, 꼭대기의 이끼, 수면선의 젖은 띠를 표현합니다. 서피스 네츠로 메시를 생성합니다. 조각한 웃는 입 안에는 별도의 박스형 이빨 두 줄을 배치합니다. 밤에는 눈구멍이 촛불이 비치는 동굴처럼 빛납니다.
-- 섬 앞에는 해적선을 정박시킵니다. 선미 쪽에서 3/4 시점으로 보이게 하며, 검은 선체에 황토색 포문 스트레이크와 붉은 하부를 적용합니다. 포문에는 대포를 넣고, 높인 선미 갑판에는 불이 켜진 선미 창과 선미 랜턴을 배치합니다. 세 개의 돛대에는 전방 및 주 돛대의 가로돛과 톱세일, 미즌마스트의 개프 세일, 선수 기둥으로 이어지는 지브를 구성합니다. 슈라우드와 스테이를 추가하고, 셰이더에서 해골과 교차한 뼈를 절차적으로 그린 졸리 로저가 선미 방향으로 펄럭이게 합니다. 닻줄은 선수에서 젤리 속을 통과해 해저에 놓인 닻까지 이어집니다.
-- 만의 해변에는 캠프를 구성합니다. 돌을 두른 모닥불, 끝부분이 빛나는 통나무 티피, 불씨, 냄비가 걸린 삼각대, 앉을 수 있는 통나무 두 개를 배치합니다. 기울어진 야자수 아래에는 경첩 달린 뚜껑과 내부의 금화 및 보석 더미가 있는 철제 보강 보물 상자를 둡니다. 모래 더미의 삽, 통, 나무 상자, 둥근 포탄 더미, 럼주병, 선수 부분을 모래 위에 올린 노 젓는 배, 모래에 새긴 "X"도 추가합니다.
-- 해저에는 옆으로 누운 오래된 난파선의 선수 부분을 배치하고, 드러난 늑골과 옆에 부러져 놓인 돛대를 표현합니다. 흔들리는 다시마, 몇 개의 더블룬, 젤리 속에 갇힌 기포도 추가합니다.
-
-SIMULATION
-- 약간의 표면 장력을 적용한 엇갈린 격자의 선형 얕은물 파동을 구현합니다(탄성 있는 젤리). 블록을 기울이면 바다가 출렁이고 젤리가 흔들립니다(전단 + 스쿼시).
-- 선박은 10개의 부력 지점으로 떠 있으며(상하 운동, 피치, 롤), 부드럽게 방향이 바뀌는 앞바다 바람에 밀립니다. 선수의 탄성 닻줄이 선박을 잡아 주고, 선박은 바람을 향해 풍향계처럼 방향을 돌립니다. 선박이 밀어낸 부피를 바다에 다시 반영하므로 항적이 생깁니다.
-- 강체 오브젝트를 구현합니다. 포탄은 밀도가 높아 깔끔한 포물선 궤적으로 날아가 분화구를 만들고, 가라앉은 뒤 바닥에서 구릅니다. 통은 옆으로 누운 채 뜨고, 더블룬은 팔랑거리며 내려와 평평하게 안착합니다. 모든 오브젝트는 바다(부력, 항력, 물보라, 기포), 지형, 해골, 소품, 야자수 줄기, 선박 선체와 상호작용합니다.
-- 하나의 파티클 시스템으로 불꽃(가산 블렌딩), 불씨, 장작 연기, 포구 섬광, 흰 포연, 바다 물보라, 모래 먼지, 열린 보물 상자 위의 금빛 반짝임, 밤의 반딧불을 구현합니다.
-
-INTERACTION
-- 선박을 탭하면 관람자 쪽을 향한 측면에서 다음 대포를 발사합니다(포탄, 섬광, 연기, 반동으로 인한 선체 기울어짐). 선박을 드래그하면 닻줄을 당기며 끌려오고, 손을 떼면 닻으로 다시 떠밀려 돌아갑니다.
-- 보물 상자를 탭하면 뚜껑이 탄성 있게 튕기며 열리고 닫히고, 금화가 반짝입니다. 불을 탭하면 불길이 크게 타오르며 불꽃을 튀깁니다. X를 탭하면 모래에서 더블룬 세 개가 튀어나옵니다.
-- 물 위를 드래그해 파도를 만듭니다. 블록의 한쪽 면을 드래그해 기울이고, 공·통·동전을 집어 던지며, 야자수를 드래그해 휘게 합니다. 빈 공간을 드래그하거나 오른쪽 버튼으로 드래그해 궤도 회전하고, 휠 또는 핀치로 확대·축소합니다.
-
-시간대
-- 정오 → 오후 → 골든아워 → 일몰 → 땅거미 → 밤 → 자정으로 이어지는 슬라이더를 제공합니다. 태양은 낮아지며 따뜻한 색으로 변하고, 배경은 복숭앗빛으로 바뀐 뒤 달이 대신 떠오릅니다(어두운 푸른빛). 배경에 별이 나타나고 페이지 UI는 다크 테마로 전환됩니다. 모닥불은 주요 광원이 되어 모래, 야자수, 돛, 금화를 따뜻하게 비추고, 수면에 반사되며, 아래에서 연기를 밝히는 깜박이는 점광원으로 작동합니다. 선미 창과 랜턴도 빛납니다.
-
-UI(시리즈와 같은 에디토리얼 스타일)
-- 왼쪽 상단 매스트헤드: 작은 상단 문구 "MATERIAL STUDIES", 큰 이탤릭 세리프 제목 "Pirate / Jelly.", 짧은 설명 문구를 배치합니다.
-- 상태 필: "WebGPU · Live / Paused / Unavailable"를 표시합니다.
-- 오른쪽 글래스 패널: "The cove"에는 Fire a gun / Doubloons / Barrel 버튼, 생동감 미터, Shots · Afloat · Sunk 집계를 표시합니다. "Flavour"에는 Turquoise, Rum(amber), Kraken(violet) 젤리 팔레트를 제공합니다. Firmness, Wave damping, Time of day 슬라이더와 Reset / Pause / Reset view 버튼도 배치합니다.
-- 왼쪽 하단에 "How to play" 문구와 간단한 조작 안내를 표시합니다. 스페이스 키로 대포를 발사합니다.
-- 모바일에서는 패널이 하단 시트로 바뀌며, 터치로 궤도 회전하고 핀치로 확대·축소합니다.
-- WebGPU(또는 어댑터)를 사용할 수 없을 때 표시할 대체 안내 카드를 제공합니다. prefers-reduced-motion 설정을 존중합니다.
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/pirate-jelly-interactive-webgpu-diorama) · [원본 게시물](https://x.com/vib3coded/status/2108336611796615233) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2108438685184401904"></a>
-
-### 시네마틱 3D ORBIT 스마트워치 제품 공개
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/orbit-smartwatch-3d-product-reveal"><img src="../assets/previews/dc5ff406eef3cb325e8ef991c1ba970f65d2ba177ef1006088f8dd6632976813.jpg" width="840" loading="lazy" alt="시네마틱 3D ORBIT 스마트워치 제품 공개"></a>
-
-ORBIT라는 스마트워치를 주제로 한 12초 시네마틱 3D 제품 공개 영상용 프롬프트입니다. GPT-6 Astra를 포함한 4개 모델 비교에 사용한 것과 동일한 프롬프트라고 소개합니다.
-
-**프롬프트**
-
-```text
-ORBIT라는 스마트워치를 위한 12초 시네마틱 3D 제품 공개 영상
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/orbit-smartwatch-3d-product-reveal) · [원본 게시물](https://x.com/maker_evan/status/2108438685184401904) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2108459952683811167"></a>
-
-### 인터랙티브 교육용 3D 제트 엔진
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/interactive-educational-3d-jet-engine"><img src="../assets/previews/e85dc3f83a7cb008583da07354607f87eb723dec0e4df2f72d2ef9f29f7a5da9.jpg" width="840" loading="lazy" alt="인터랙티브 교육용 3D 제트 엔진"></a>
-
-브라우저에서 작동하는 인터랙티브 교육용 3D 제트 엔진을 제작하기 위해 루트 작성자가 인용한 재사용 가능한 프롬프트입니다. 게시물에 따르면 동일한 프롬프트를 GPT-6 Astra와 Claude Opus 5.5에서 실행했습니다.
-
-**프롬프트**
-
-```text
-브라우저에서 인터랙티브 교육용 3D 제트 엔진을 제작하세요
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/interactive-educational-3d-jet-engine) · [원본 게시물](https://x.com/maker_evan/status/2108459952683811167) · [사례 목록으로](#all-prompts)
 
 ---
 
@@ -4000,6 +3910,64 @@ Blender로 8.8초 길이, 초당 30프레임의 가로형 우주 단편을 제�
 
 ---
 
+<a id="2129698429505056914"></a>
+
+### Three.js로 만드는 눈 내리는 한밤중의 일본 온천 디오라마
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/snowy-onsen-threejs-diorama"><img src="../assets/previews/0a2081dc9f31dc070182f355428dbbb65eb60da58deb80173626eaafc288359f.jpg" width="840" loading="lazy" alt="Three.js로 만드는 눈 내리는 한밤중의 일본 온천 디오라마"></a>
+
+**프롬프트**
+
+```text
+처음부터 직접 구현한 3D Gaussian Splatting 엔진을 사용해 Three.js로 눈 내리는 한밤중의 일본 온천 디오라마를 만들어 보세요.
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/snowy-onsen-threejs-diorama) · [원본 게시물](https://x.com/lomdaso/status/2129698429505056914) · [사례 목록으로](#all-prompts)
+
+---
+
+<a id="2129700726393770299"></a>
+
+### 실시간 3D Gaussian Splatting으로 구현한 비 내리는 라멘 골목 디오라마
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/rainy-ramen-alley-3d-diorama"><img src="../assets/previews/9609dddaae565436162351c632126c667b9b5067e8cacddebead9964bde59e65.jpg" width="840" loading="lazy" alt="실시간 3D Gaussian Splatting으로 구현한 비 내리는 라멘 골목 디오라마"></a>
+
+실시간 3D Gaussian Splatting과 400x400 바이엘 디더링 픽셀 아트를 사용해 비 내리는 라멘 골목 디오라마를 처음부터 제작합니다.
+
+**프롬프트**
+
+```text
+실시간 3D Gaussian Splatting과 400x400 바이엘 디더링 픽셀 아트로 비 내리는 라멘 골목 디오라마를 처음부터 제작합니다.
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/rainy-ramen-alley-3d-diorama) · [원본 게시물](https://x.com/lomdaso/status/2129700726393770299) · [사례 목록으로](#all-prompts)
+
+---
+
+<a id="2129724380074705193"></a>
+
+### 마리나 베이 샌즈 루프톱 수영장 실사풍 3D 디오라마
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/marina-bay-sands-pool-diorama"><img src="../assets/previews/0b748e411b6839be0075c32b32d1644f043234e77614d9acae11fc11d33cfc91.jpg" width="840" loading="lazy" alt="마리나 베이 샌즈 루프톱 수영장 실사풍 3D 디오라마"></a>
+
+해 질 무렵 싱가포르 마리나 베이 샌즈의 루프톱 인피니티 풀을 묘사한 시네마틱 실사풍 3D 장면을 제작하기 위한 재사용 가능한 프롬프트입니다. 어두운 배경 위에 단면을 잘라낸 블록이 떠 있는 형태로 표현하고, 사선 상부 시점의 카메라 구도를 지정합니다.
+
+**프롬프트**
+
+```text
+해 질 무렵 싱가포르 마리나 베이 샌즈 꼭대기의 루프톱 인피니티 풀을 시네마틱 실사풍 3D 디오라마로 제작하세요. 어두운 배경 위에 단면을 잘라낸 블록이 떠 있는 형태로 표현하고, 사선 상부 시점에서 보여 주세요.
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/marina-bay-sands-pool-diorama) · [원본 게시물](https://x.com/lomdaso/status/2129724380074705193) · [사례 목록으로](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 무궁화꽃이 피었습니다: 3D 서바이벌 게임
@@ -4148,7 +4116,7 @@ Gilded Hollow에서는 어두운 이끼빛 녹색 환경과 따뜻한 금색을 
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/ko/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">공식 사이트에서 전체 사례 425개 보기 →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/ko/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">공식 사이트에서 전체 사례 428개 보기 →</a></strong></p>
 <p><sub>GitHub README가 원활하게 렌더링되도록 최신 사례 100개만 표시합니다.</sub></p>
 <br>
 </td></tr>

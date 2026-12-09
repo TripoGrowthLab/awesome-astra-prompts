@@ -28,7 +28,7 @@
 **Bir sonraki oyununuz, sahneniz veya etkileşimli dünyanız için bir başlangıç noktası.**
 
 
-**425 · En yeni Astra istemleri**
+**428 · En yeni Astra istemleri**
 
 ## Öne çıkan projeler
 
@@ -55,9 +55,6 @@
 - [Blender’da DeLorean Zaman Makinesi 3B Modeli](#2126381294569292123) · GitHub
 - [Sonsuz Retro-Fütürist GT Bulvarı](#2127463406248534267) · GitHub
 - [İki omuz askılı pamuklu bez çanta](#2129242428494225561) · GitHub
-- [Pirate Jelly etkileşimli WebGPU diyoraması](#2108336208891801999)
-- [Sinematik 3B ORBIT akıllı saat ürün tanıtımı](#2108438685184401904)
-- [Etkileşimli eğitici 3B jet motoru](#2108459952683811167)
 - [Ayrıntılı görsel 3B AH-64E Apache Guardian sunumu](#2108475056082850278)
 - [Etkileşimli Bal Klavyesi](#2108501256067285443)
 - [Etkileşimli 3B jelibon zar deneyimi](#2108505251036774875)
@@ -148,6 +145,9 @@
 - [Gümüş mavisi gezegen halkaları ve elektrik arklarıyla Blender uzay kısa filmi](#2129533323160727759)
 - [Yağmurlu Gecede Dağ Treni Çatısında Mecha Yarışı: 3B Oyun](#2129594724462022978)
 - [Sinematik 3B Android Satranç Tahtası Uçuşu](#2129650194086248537)
+- [Three.js'te Karlı Gece Yarısı Japon Onsen Dioraması](#2129698429505056914)
+- [3D Gaussian Splatting ile Yağmurlu Ramen Sokağı Dioraması](#2129700726393770299)
+- [Fotogerçekçi Marina Bay Sands Çatı Havuzu 3B Dioraması](#2129724380074705193)
 - [Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu](#red-light-green-light)
 - [Golden Miner: 24 Seviyeli 3B Madencilik Oyunu](#golden-miner)
 
@@ -266,96 +266,6 @@ iki omuz askılı pamuklu bez çanta
 ```
 
 [Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/cotton-tote-bag-shoulder-straps) · [Orijinal gönderi](https://github.com/NVlabs/USDCraft) · [Kaynak kodu](https://github.com/NVlabs/USDCraft) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2108336208891801999"></a>
-
-### Pirate Jelly etkileşimli WebGPU diyoraması
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-08
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/pirate-jelly-interactive-webgpu-diorama"><img src="../assets/previews/7727b4cb2f7a9b6467210111c81a43e4685f22ca5a561786c8532a16153bdca4.jpg" width="840" loading="lazy" alt="Pirate Jelly etkileşimli WebGPU diyoraması"></a>
-
-Kendi kendine çalışan, prosedürel ve etkileşimli bir korsan koyu jöle diyoraması: yarı saydam, katmanlı bir deniz bloğu; tropik adayı, kafatası kayasını, demirlemiş korsan gemisini, sahil kampını ve suya batmış batığı çevreler. Sığ su ve rijit cisim simülasyonu, doğrudan nesne etkileşimleri, günün saati kontrolleri ve editoryal bir WebGPU arayüzü içerir.
-
-**İstem**
-
-```text
-Kendi kendine çalışan etkileşimli bir WebGPU/WGSL sayfası oluştur: "Pirate Jelly" — "Material Studies" jöle diyoramaları serisinin bir parçası. Tek bir HTML dosyası kullan; harici model, doku, yazı tipi veya kütüphane kullanma; her şey prosedürel olsun. İngilizce arayüz.
-
-GÖRÜNÜM VE YERLEŞİM
-- Kâğıt kaplı bir stüdyo zemininde duran, yarı saydam jöle denizden oluşan kare bir blok (yaklaşık 5,2 × 5,2 birim); kamera, ön köşeye yaklaşık 27° açıyla bakar. Bloğun kesilmiş yüzeylerinde şekerleme katmanları görülür (çikolata ana kaya, karamel kil, kabuk şeridi, vanilyalı kum); deniz yüzeyi ve duvarları arkalarındaki görüntüyü kırar ve renklendirir; deniz tabanında kaustikler, ışık huzmeleri, zeminde renkli bir kaustik gölgesi, kıyı çizgisinde köpük danteli ve kesik kenarlarda parlak bir menisküs bulunur.
-- Arkaya doğru küçük bir tropik ada: kumlu plaj, izleyiciye dönük bir koy, yaklaşık 9 jel palmiye ağacının bulunduğu yosunlu bir orman tümseği (halkalı karamel gövdeler, dalgalanan yarı saydam yapraklar), çiçekli yumrulu jel çalıları, eğrelti otları, sahil otları ve kıyı çevresinde kayalar.
-- KAFATASI KAYASI, adanın batı ucunda sığ suların içinde yükselir: işaretli uzaklık alanı olarak modellenmiş çizgi film tarzı bir kafatası (kafatası kubbesi, elmacık kemikleri, çeneler, derin göz çukurları, kalp biçimli burun, tepede çatlak, kaya katmanları ve gürültü dokusu, üstünde yosun, su çizgisinde ıslak bir bant), yüzey ağlarıyla mesh'e dönüştürülmüş. Oyulmuş sırıtışa yerleştirilmiş iki sıra ayrı kutu diş bulunur. Geceleri göz çukurları mum ışığı alan bir mağara gibi parlar.
-- Adanın önünde demir atmış bir KORSAN GEMİSİ, kıç tarafından üç çeyrek açıyla görülür: sarı-kahverengi top mazgalı şeritli siyah gövde, kırmızı alt kısım, toplu top mazgalları, aydınlatılmış kıç pencereleri ve kıç feneri bulunan yükseltilmiş kıç güvertesi, üç direk (pruva ve ana direkte kare yelkenler ve üst yelkenler, mizzen direkte bumba yelkeni, bowsprit'e bağlı bir flok), çarmıklar ve ıskotalar; kıç tarafında rüzgârda dalgalanan bir Jolly Roger (shader içinde prosedürel olarak çizilmiş kafatası ve çapraz kemikler). Çapa zinciri baştan jölenin içinden aşağı iner ve deniz tabanında duran bir çapaya bağlanır.
-- Koy plajındaki kamp: kamp ateşi (taş çember, uçları parlayan kütüklerden çadır biçimi, közler, üzerinde tencere bulunan bir tripod, iki oturma kütüğü), eğilmiş bir palmiye ağacının altında menteşeli kapağı ve içinde yığılmış altınlarla mücevherler bulunan demir kuşaklı hazine sandığı, kum yığınında bir kürek, variller, bir sandık, yuvarlak güllelerden bir piramit, bir rom şişesi, pruvası kuma çekilmiş bir kayık ve kuma çizilmiş bir "X".
-- Deniz tabanında: kaburgaları görünen, yana yatmış eski bir batığın pruva yarısı ve yanında kırık direği, sallanan kelpler, birkaç doblon ve jölenin içinde sıkışmış baloncuklar.
-
-SIMULATION
-- Biraz yüzey gerilimine sahip, şaşırtmalı ızgara üzerinde doğrusal sığ su dalgaları (yay gibi esnek jöle); blok eğilebilir, deniz çalkalanabilir ve jöle yalpalayıp biçim değiştirebilir (kayma + ezilme).
-- Gemi 10 kaldırma noktasının üzerinde yüzer (dikey hareket, baş-kıç ve yalpa); yönü yavaşça değişen açık deniz rüzgârı tarafından itilir, baştaki elastik çapa halatıyla tutulur ve rüzgâra göre yönlenir. Yer değiştirdiği su hacmi denize geri aktarılır; böylece gemi bir iz oluşturur.
-- Rijit cisimler: gülleler (yoğun, temiz bir yay çizerek uçar, krater açar, batar ve zeminde yuvarlanır), variller (yanları üzerinde yüzer), doblonlar (süzülerek aşağı iner ve düz biçimde yerleşir). Hepsi denizle (kaldırma kuvveti, sürükleme, sıçramalar, baloncuklar), araziyle, kafatasıyla, dekorlarla, palmiye gövdeleriyle ve gemi gövdesiyle etkileşime girer.
-- Tek bir parçacık sistemi: ateş alevleri (toplamalı), közler, odun dumanı, namlu alevi, beyaz barut dumanı, deniz serpintisi, kum püskürtüleri, açık sandığın üzerindeki altın parıltıları ve geceleri ateşböcekleri.
-
-INTERACTION
-- Gemiye dokun → izleyiciye bakan taraftaki sıradaki topu ateşle (gülle, alev, duman, geri tepme yalpası). Gemiyi sürükle → çapa halatına karşı çek; bırak → demir yerine doğru geri süzülsün.
-- Sandığa dokun → kapak sekerek açılıp kapansın; altınlar parıldasın. Ateşe dokun → alevler kükreyip kıvılcım saçsın. X'e dokun → kumdan üç doblon fırlasın.
-- Dalga oluşturmak için suyun üzerinde sürükle; bloğu eğmek için bir kenarını sürükle; topları, varilleri ve sikkeleri alıp fırlat; bir palmiye ağacını bükmek için sürükle; boş alanda sürükle veya sağ tuşla sürükleyerek yörüngede döndür; yakınlaştırmak için tekerleği kullan veya parmaklarını kıstır.
-
-GÜNÜN SAATİ
-- Öğle → Öğleden sonra → Altın saat → Gün batımı → Alacakaranlık → Gece → Gece yarısı arasında değişen bir kaydırıcı. Güneş alçalır ve ortam ısınır, arka plan şeftali rengine döner, ardından ay devreye girer (loş mavi); arka planda yıldızlar belirir, sayfa arayüzü koyu temaya geçer ve kamp ateşi ana ışık kaynağı olur: kumu, palmiyeleri, yelkenleri ve altınları ısıtan, suya yansıyan, dumanı alttan aydınlatan titreşimli bir noktasal ışık. Kıç pencereleri ve fener parlar.
-
-ARAYÜZ (seriyle uyumlu, editoryal)
-- Sol üstte masthead: üst başlık olarak "MATERIAL STUDIES", büyük italik serif başlık olarak "Pirate / Jelly." ve kısa bir metin satırı.
-- Durum rozeti (WebGPU · Live / Paused / Unavailable).
-- Sağda cam panel: "The cove" — Fire a gun / Doubloons / Barrel düğmeleri, canlılık ölçeri, Shots · Afloat · Sunk çetelesi; "Flavour" — Turquoise, Rum (amber), Kraken (mor) jöle paletleri; Firmness, Wave damping, Time of day kaydırıcıları; Reset / Pause / Reset view.
-- Sol altta "How to play" satırı ve kısa talimatlar. Boşluk tuşu top ateşler.
-- Mobilde panel alt sayfaya dönüşür; dokunarak yörüngede döndürme ve parmakları kıstırarak yakınlaştırma.
-- WebGPU (veya bir bağdaştırıcı) kullanılamadığında yedek kart göster. prefers-reduced-motion tercihlerine uy.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/pirate-jelly-interactive-webgpu-diorama) · [Orijinal gönderi](https://x.com/vib3coded/status/2108336611796615233) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2108438685184401904"></a>
-
-### Sinematik 3B ORBIT akıllı saat ürün tanıtımı
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/orbit-smartwatch-3d-product-reveal"><img src="../assets/previews/dc5ff406eef3cb325e8ef991c1ba970f65d2ba177ef1006088f8dd6632976813.jpg" width="840" loading="lazy" alt="Sinematik 3B ORBIT akıllı saat ürün tanıtımı"></a>
-
-ORBIT adlı akıllı saati konu alan 12 saniyelik sinematik 3B ürün tanıtım filmi için bir prompt. Yazar bunu, GPT-6 Astra’nın da yer aldığı dört model karşılaştırmasında kullanılan promptun aynısı olarak sunuyor.
-
-**İstem**
-
-```text
-ORBIT adlı akıllı saat için 12 saniyelik sinematik 3B ürün tanıtım filmi
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/orbit-smartwatch-3d-product-reveal) · [Orijinal gönderi](https://x.com/maker_evan/status/2108438685184401904) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2108459952683811167"></a>
-
-### Etkileşimli eğitici 3B jet motoru
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/interactive-educational-3d-jet-engine"><img src="../assets/previews/e85dc3f83a7cb008583da07354607f87eb723dec0e4df2f72d2ef9f29f7a5da9.jpg" width="840" loading="lazy" alt="Etkileşimli eğitici 3B jet motoru"></a>
-
-Kök yazarın tarayıcıda etkileşimli eğitici bir 3B jet motoru oluşturmak için alıntıladığı, yeniden kullanılabilir bir istem. Gönderide aynı istemin GPT-6 Astra ve Claude Opus 5.5 ile çalıştırıldığı belirtiliyor.
-
-**İstem**
-
-```text
-Tarayıcıda etkileşimli, eğitici bir 3B jet motoru oluştur
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/interactive-educational-3d-jet-engine) · [Orijinal gönderi](https://x.com/maker_evan/status/2108459952683811167) · [Örneklere dön](#all-prompts)
 
 ---
 
@@ -4000,6 +3910,64 @@ Geometriyi, ölçeği, satranç taşlarını, android tasarımını ve aydınlat
 
 ---
 
+<a id="2129698429505056914"></a>
+
+### Three.js'te Karlı Gece Yarısı Japon Onsen Dioraması
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/snowy-onsen-threejs-diorama"><img src="../assets/previews/0a2081dc9f31dc070182f355428dbbb65eb60da58deb80173626eaafc288359f.jpg" width="840" loading="lazy" alt="Three.js'te Karlı Gece Yarısı Japon Onsen Dioraması"></a>
+
+**İstem**
+
+```text
+Sıfırdan geliştirilen bir 3D Gaussian Splatting motoru kullanarak Three.js'te karlı, gece yarısı temalı bir Japon onsen dioraması oluşturun.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/snowy-onsen-threejs-diorama) · [Orijinal gönderi](https://x.com/lomdaso/status/2129698429505056914) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2129700726393770299"></a>
+
+### 3D Gaussian Splatting ile Yağmurlu Ramen Sokağı Dioraması
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/rainy-ramen-alley-3d-diorama"><img src="../assets/previews/9609dddaae565436162351c632126c667b9b5067e8cacddebead9964bde59e65.jpg" width="840" loading="lazy" alt="3D Gaussian Splatting ile Yağmurlu Ramen Sokağı Dioraması"></a>
+
+Gerçek zamanlı 3D Gaussian Splatting ve 400x400 Bayer dithering uygulanmış piksel sanatı kullanarak sıfırdan yağmurlu bir ramen sokağı dioraması oluşturun.
+
+**İstem**
+
+```text
+Gerçek zamanlı 3D Gaussian Splatting kullanarak sıfırdan yağmurlu bir ramen sokağı dioraması oluşturun + 400x400 Bayer dithering uygulanmış piksel sanatı.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/rainy-ramen-alley-3d-diorama) · [Orijinal gönderi](https://x.com/lomdaso/status/2129700726393770299) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2129724380074705193"></a>
+
+### Fotogerçekçi Marina Bay Sands Çatı Havuzu 3B Dioraması
+
+[jensen](https://x.com/lomdaso) · 2026-12-06
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/marina-bay-sands-pool-diorama"><img src="../assets/previews/0b748e411b6839be0075c32b32d1644f043234e77614d9acae11fc11d33cfc91.jpg" width="840" loading="lazy" alt="Fotogerçekçi Marina Bay Sands Çatı Havuzu 3B Dioraması"></a>
+
+Singapur’daki Marina Bay Sands çatı sonsuzluk havuzunu alacakaranlıkta betimleyen sinematik, fotogerçekçi bir 3B sahne oluşturmak için yeniden kullanılabilir prompt. Yüzen bir kesit blok sunumu, tepeden üç çeyrek kamera açısı ve karanlık bir arka plan belirtir.
+
+**İstem**
+
+```text
+Singapur’daki Marina Bay Sands’ın tepesindeki çatı sonsuzluk havuzunu alacakaranlıkta, karanlık bir arka plan üzerinde tepeden üç çeyrek açıyla gösterilen yüzen bir kesit blok olarak sinematik ve fotogerçekçi bir 3B diorama şeklinde oluştur.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/marina-bay-sands-pool-diorama) · [Orijinal gönderi](https://x.com/lomdaso/status/2129724380074705193) · [Örneklere dön](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu
@@ -4148,7 +4116,7 @@ Başlık, normal oynanış, her bölge, harita, geliştirmeler, başarısızlık
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 425 örneğin tümünü keşfet →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 428 örneğin tümünü keşfet →</a></strong></p>
 <p><sub>GitHub README sayfasının akıcı görüntülenmesi için burada yalnızca en yeni 100 örnek gösterilir.</sub></p>
 <br>
 </td></tr>
