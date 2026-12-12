@@ -28,7 +28,7 @@
 **Bir sonraki oyununuz, sahneniz veya etkileşimli dünyanız için bir başlangıç noktası.**
 
 
-**428 · En yeni Astra istemleri**
+**439 · En yeni Astra istemleri**
 
 ## Öne çıkan projeler
 
@@ -55,17 +55,6 @@
 - [Blender’da DeLorean Zaman Makinesi 3B Modeli](#2126381294569292123) · GitHub
 - [Sonsuz Retro-Fütürist GT Bulvarı](#2127463406248534267) · GitHub
 - [İki omuz askılı pamuklu bez çanta](#2129242428494225561) · GitHub
-- [Ayrıntılı görsel 3B AH-64E Apache Guardian sunumu](#2108475056082850278)
-- [Etkileşimli Bal Klavyesi](#2108501256067285443)
-- [Etkileşimli 3B jelibon zar deneyimi](#2108505251036774875)
-- [Etkileşimli Yüzen Neon Ada](#2108574047948656981)
-- [Castle Jelly etkileşimli WebGPU diyoraması](#2108649845405929924)
-- [Gaussian Splat'ler için Photoshop](#2108711089827647965)
-- [Krom bir küre üzerinde etkileşimli 3B kumaş simülasyonu](#2108912938656407888)
-- [Three.js'te Mario karakteri](#2108976915449012592)
-- [Etkileşimli gerçekçi 3B otoyol araç sahnesi](#2108981890493358527)
-- [Tidepool Jelly: Etkileşimli 3B Kıyı Ekosistemi](#2109015574177075610)
-- [Gerçeküstü Three.js ve WebGPU 3B görseli](#2109060292667982172)
 - [Düşük poligonlu açık dünya sürüş sandbox oyunu](#2109153428635267345)
 - [Yürüme animasyonlu Blender goblini modeli](#2109268147068862675)
 - [Pelüş Penguen WebGPU Malzeme Çalışması](#2109288662319919127)
@@ -148,6 +137,17 @@
 - [Three.js'te Karlı Gece Yarısı Japon Onsen Dioraması](#2129698429505056914)
 - [3D Gaussian Splatting ile Yağmurlu Ramen Sokağı Dioraması](#2129700726393770299)
 - [Fotogerçekçi Marina Bay Sands Çatı Havuzu 3B Dioraması](#2129724380074705193)
+- [Blender’da Kodla Paslı Monster Truck](#2130726088431288410)
+- [Three.js ile kristal küre oluşturma](#2130744517254840757)
+- [Alacakaranlıkta Eyfel Kulesi](#2130756367539642684)
+- [Saturn V Roket Fırlatması](#2130857209626288251)
+- [Noel Gecesi Eve Dönen Kırmızı Süper Otomobil](#2131046061464809754)
+- [Noel Gecesi Eve Dönen Kırmızı Süper Otomobil](#2131063895494140111)
+- [Altı Serbestlik Dereceli Masaüstü Robot Kolu CAD Montajı](#2131091336187216242)
+- [Gerçekten Karıştıran Bir Blender](#2131126673433317873)
+- [Crazy Jetski Rider: 3B Jet Ski Yarış Oyunu](#2131139175646728357)
+- [Etkileşimli YBCO Kuantum Kilitlenmeli Maglev Laboratuvarı](#2131174988044484911)
+- [Ejderhanın Diyarı: Döngüsel 3B Pop-Up Kitap Animasyonu](#2131356676162756814)
 - [Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu](#red-light-green-light)
 - [Golden Miner: 24 Seviyeli 3B Madencilik Oyunu](#golden-miner)
 
@@ -266,461 +266,6 @@ iki omuz askılı pamuklu bez çanta
 ```
 
 [Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/cotton-tote-bag-shoulder-straps) · [Orijinal gönderi](https://github.com/NVlabs/USDCraft) · [Kaynak kodu](https://github.com/NVlabs/USDCraft) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2108475056082850278"></a>
-
-### Ayrıntılı görsel 3B AH-64E Apache Guardian sunumu
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/ah-64e-apache-guardian-3d-presentation"><img src="../assets/previews/fd8142675f34e3f821c50b1c40d77c14511da5856c49286395ea2a89c2ace83d.jpg" width="840" loading="lazy" alt="Ayrıntılı görsel 3B AH-64E Apache Guardian sunumu"></a>
-
-Bir karşılaştırma gönderisinde, aynı istemin GPT-6 Astra ve Claude Opus 5.5 ile çalıştırıldığı belirtiliyor. İstem, AH-64E Apache Guardian helikopterinin ayrıntılı bir görsel 3B sunumunu oluşturmayı istiyor.
-
-**İstem**
-
-```text
-Ayrıntılı bir görsel 3B AH-64E Apache Guardian sunumu oluştur
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/ah-64e-apache-guardian-3d-presentation) · [Orijinal gönderi](https://x.com/maker_evan/status/2108475056082850278) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2108501256067285443"></a>
-
-### Etkileşimli Bal Klavyesi
-
-[Harry Jackson](https://x.com/keydol123) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/interactive-honey-keyboard"><img src="../assets/previews/9bb3e9bf5252fdffa56150b6a6dfa89a3fc2d4f071253f34bd489af5d41f0f41.jpg" width="840" loading="lazy" alt="Etkileşimli Bal Klavyesi"></a>
-
-Bal kullanılarak etkileşimli bir klavye oluşturun. Ana gönderide, bunun bağlantısı verilen GPT-6 Astra uygulaması karşılaştırmasında kullanılan istemin aynısı olduğu belirtiliyor.
-
-**İstem**
-
-```text
-Bal kullanılarak etkileşimli bir klavye oluşturun.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/interactive-honey-keyboard) · [Orijinal gönderi](https://x.com/keydol123/status/2108501256067285443) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2108505251036774875"></a>
-
-### Etkileşimli 3B jelibon zar deneyimi
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/interactive-3d-gummy-dice-experience"><img src="../assets/previews/21e4b35516b67133cef39cd3c41d552c7db21e89fe63f222b52f28809e0cf961.jpg" width="840" loading="lazy" alt="Etkileşimli 3B jelibon zar deneyimi"></a>
-
-Tarayıcı tabanlı, etkileşimli bir 3B jelibon zar deneyimi. Kök yazar, aynı istemin GPT-6 Astra ve Claude Opus 5.5 ile kullanıldığını belirtiyor.
-
-**İstem**
-
-```text
-Tarayıcıda etkileşimli bir 3B jelibon zar deneyimi oluştur
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/interactive-3d-gummy-dice-experience) · [Orijinal gönderi](https://x.com/maker_evan/status/2108505251036774875) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2108574047948656981"></a>
-
-### Etkileşimli Yüzen Neon Ada
-
-[Fazley](https://x.com/itsfazley) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/floating-neon-island-interactive-3d-scene"><img src="../assets/previews/c4e9c93bb51b2459443d30da91ac4a590395a7ba3da6969786e682099641851b.jpg" width="840" loading="lazy" alt="Etkileşimli Yüzen Neon Ada"></a>
-
-Yazar tarafından sağlanan bu prompt; çimlerle, kayalık yan yüzeylerle, neon bir ağaçla, parçacıklarla, atmosferik sisle, sinematik aydınlatmayla, yavaş dönüşle ve fareyle kontrol edilen kamera paralaksıyla prosedürel olarak oluşturulmuş yüzen bir adadan oluşan eksiksiz bir Three.js ve Vite etkileşimli 3B sahnesi içindir. Gönderide, aynı promptun iki model arasında karşılaştırıldığı belirtiliyor.
-
-**İstem**
-
-```text
-Three.js, JavaScript ve Vite kullanarak etkileyici, etkileşimli bir 3B sahne oluşturun.
-
-Kavram: Yüzen Neon Ada
-
-Karanlık bir uzay ortamında asılı duran küçük bir yüzen ada oluşturun.
-
-Gereksinimler:
-Üstü çimlerle, yan yüzeyleri kayalıklarla kaplı, prosedürel geometriyle oluşturulmuş yüzen bir ada.
-Merkezinde, yaprakları animasyonlu ve ışık yayan neon bir ağaç.
-Adanın çevresinde süzülen küçük, ışık saçan parçacıklar.
-İnce bir atmosferik sise sahip, yıldızlarla dolu bir arka plan.
-Gerçekçi aydınlatma, gölgeler, ortam kaplama ve bloom efektleri.
-Yavaşça dönen ve akıcı, doğal bir animasyona sahip ada.
-İnce paralaks efektine sahip, fareyle kontrol edilen kamera hareketi.
-Başlığı “SON ADA” ve küçük bir talimatı “Keşfetmek için sürükle.” gösteren minimalist bir arayüz.
-Masaüstü ve mobil cihazlarda çalışan duyarlı bir düzen.
-
-Görsel Yön
-Özenle hazırlanmış, sinematik ve oyun estetiğine sahip bir görünüm hedefleyin. Koyu lacivert bir arka plan, camgöbeği ve mor neon vurgular ve yumuşak atmosferik aydınlatma kullanın.
-
-Teknik Kısıtlamalar
-Vite ile birlikte Three.js kullanın.
-Tüm geometriyi prosedürel olarak oluşturun. Harici 3B model veya ücretli varlık kullanmayın.
-Kodu temiz ve düzenli tutun.
-Sahnenin modern bir tarayıcıda akıcı şekilde çalışmasını sağlayın.
-Gerekli tüm kurulum talimatlarını ekleyin.
-
-Öncelik: Görsel kalite, akıcı animasyon ve bütünlüklü bir sanat yönetimi. Sıradan görünen bir demodan kaçının. Sahne, bağımsız bir oyundan çıkmış küçük bir dünya hissi vermeli.
-
-Nasıl oluşturulacağını yalnızca açıklamak yerine eksiksiz ve çalıştırılabilir projeyi oluşturun.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/floating-neon-island-interactive-3d-scene) · [Orijinal gönderi](https://x.com/itsfazley/status/2108574052294017509) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2108649845405929924"></a>
-
-### Castle Jelly etkileşimli WebGPU diyoraması
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/castle-jelly-interactive-webgpu-diorama"><img src="../assets/previews/45f0f466b9571f31fc1af32aac463458c2b6038abc7e828a5fc2e20652a38ce2.jpg" width="840" loading="lazy" alt="Castle Jelly etkileşimli WebGPU diyoraması"></a>
-
-Yazar, aynı istemle GPT-6 Astra ve Claude karşılaştırması için doğrulanmış bir yorumda bu istemi paylaştı. İstem; masalsı bir uçurum kalesi, katmanlı şekerleme-kaya arazisi, şelale fiziği, yelkenli bir kalyon ve havai fişekler, köprü hareketi, paralar, dalgalar ve günün saati için dokunmatik kontroller içeren etkileşimli bir WebGPU jöle gölü diyoraması talep ediyor.
-
-**İstem**
-
-```text
-"Castle Jelly" adında, tek dosyalı bir WebGPU "malzeme çalışması" sayfası oluştur. Jelly diorama serimin (Pirate Jelly / Island Jelly) tarzında olsun: kâğıt bir stüdyoda masa üzerinde duran, kesit yüzlerinde şekerleme katmanlarını gösteren, sallanan jöle gölünden oluşan kare bir blok; italik serif başlık "Castle / Jelly.", sağda cam bir kontrol paneli, sol altta "How to play" satırı, İngilizce arayüz ve mobil alt sayfa düzeni.
-Diyorama: Bir uçurumun üzerindeki masalsı kale. Bloğun arka-sol kısmı bir plato olsun; platonun önü, şekerleme çizgili kayadan oluşan dik bir duvar (bloğun kesit yüzleriyle eşleşen pasta katmanı benzeri katmanlar ve gölün altında bir moloz eteği) oluştursun. Bu yüzey SDF'den surface nets yöntemiyle modellenmiş, yukarı baktığı yerlerde yosunlarla kaplı olsun. Çimenlikte krem rengi bir kale; yuvarlak kuleler, parlak pembe/lila/mavi konik çatılar, altın alem uçları, dalgalanan flamalar, mazgallı duvarlar, büyük bir salon, kemerli pencereler (gündüz koyu cam, gece lamba ışığı), asma köprülü bir kapı binası, kapının yanında bir mangal, jelibon çamları, çiçekli çalılar ve sazlar bulunsun. Bir nehir kaynaktan doğsun, kapının yanından geçip asma köprünün altından aksın ve kenardan dökülerek yay çizip jöle gölüne şelale olarak insin — ardından jölenin içinde akmaya devam etsin: lifleri dağılan bir sütun, aşağı doğru sürüklenip sonra yükselen kabarcıklar ve göl tabanı boyunca akan parlak akıntı iplikleri. Şelale yüzeye vursun (sığ su dalgaları, köpük, sıçrama ve sis). Küçük bir kraliyet kalyonu (mavi gövde, beyaz yelkenler ve taçlı sancak) gölde turlar atsın.
-Etkileşimler: Havai fişekler (kulelerden fırlayan roketler, kaleyi ve gölü aydınlatan renkli patlamalar; geceleri otomatik), köprüyü indirme/kaldırma, kraliyet selamı (gemi ateş eder, su sıçrar), dilek paraları (şelalenin altındaki havuza); bir kuleye / kapıya / mangala / gemiye dokunma, dalga oluşturmak için suyu sürükleme, bloğu eğme, para ve topları fırlatma, çamları bükme. Kaydırıcılar: Sertlik, Şelale (akış), Dalga sönümü, Günün saati (öğle → gün batımı → yıldızlı gece). Seçenekler: Glacier, Rose, Lilac. Gölgeler, kaustikler, jölenin içinden kırılma, sabit adımlı fizik.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/castle-jelly-interactive-webgpu-diorama) · [Orijinal gönderi](https://x.com/vib3coded/status/2108649989098594707) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2108711089827647965"></a>
-
-### Gaussian Splat'ler için Photoshop
-
-[duck engineer](https://x.com/equacc) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/photoshop-like-gaussian-splat-editor"><img src="../assets/previews/76060816d4af306e2fa9a9994188e7d8176886fc50cb4249ef1dd048624cf6a5.jpg" width="840" loading="lazy" alt="Gaussian Splat'ler için Photoshop"></a>
-
-Gaussian splat'ler için etkileşimli, Photoshop benzeri bir düzenleyici talebi. Yazar, bu proje için Astra'ya bir akşamda istek gönderdiğini söylüyor.
-
-**İstem**
-
-```text
-hey, https://t.co/y592QAHMZH yeterli olmadığı için Gaussian splat'ler için Photoshop'u geliştirelim
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/photoshop-like-gaussian-splat-editor) · [Orijinal gönderi](https://x.com/equacc/status/2108711089827647965) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2108912938656407888"></a>
-
-### Krom bir küre üzerinde etkileşimli 3B kumaş simülasyonu
-
-[EvoLink.ai](https://x.com/EvoLinkAi) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/interactive-cloth-simulation-chrome-sphere"><img src="../assets/previews/9ad6950acc582fada95a4d2b581046313eebc4abdc1ca173922e7e6900310540.jpg" width="840" loading="lazy" alt="Krom bir küre üzerinde etkileşimli 3B kumaş simülasyonu"></a>
-
-EvoLink.ai tarafından bir yazar yorumunda yayımlanan bu prompt, tarayıcı tabanlı etkileşimli bir 3B kumaş simülasyonunu tanımlar. Mercan kırmızısı saten kumaşın fizik kurallarına uygun biçimde düşerek krom bir kürenin üzerine serilmesini; 4'ten 4.096 dörtgene kadar altı mesh yoğunluğunun açıkça etiketlenmesini; 24 saniyelik deterministik bir sunumu ve kumaşı doğrudan sürükleme kontrollerini belirtir.
-
-**İstem**
-
-```text
-Yapay zekâ kodlama modelleri arasında görsel bir karşılaştırma için kusursuz, etkileşimli bir 3B kumaş simülasyonu oluşturun.
-
-Merkezdeki görsel: kare şeklinde bir kumaş parçası sabit duran krom bir kürenin üzerine düşsün. Deformasyonun nasıl değiştiğini göstermek için tamamen aynı düşüşü giderek daha yoğun kumaş mesh'leriyle tekrarlayın.
-
-Three.js ve TypeScript/JavaScript kullanarak çalışan bir tarayıcı uygulaması oluşturun. Uygulamayı mevcut çalışma alanında hayata geçirip çalıştırın. Projeyi bağımsız olarak tamamlayın, test edin ve bitirmeden önce sorunları giderin.
-
-GÖRSEL YÖN
-
-Premium ve tuhaf biçimde tatmin edici bir 3B animasyon hedefleyin: net biçimde görülen tek ve büyük bir konu, güzel bir kumaş, inandırıcı temas ve ölçülü stüdyo aydınlatması.
-
-16:9 kompozisyon kullanın. Tamamlanan kayıt, dikey 9:16 bir videonun içinde diğer iki kayıtla üst üste yerleştirilecek; bu nedenle telefon ekranının üçte birine küçültüldüğünde her şey okunabilir kalmalı.
-
-Sahne:
-- Mat, koyu antrasit bir zeminin üzerinde sabit duran, cilalı krom bir küre.
-- Kürenin üzerinde yatay olarak asılı duran, zengin mercan kırmızısı saten kumaştan kare bir parça.
-- Kumaşın kenar uzunluğu, küre çapının yaklaşık 2,6 katı olmalı; böylece kenarlar kürenin çevresine dökülebilmeli.
-- Büyük ve yumuşak bir ana ışık, hafif bir dolgu ışığı ve ince bir kenar ışığı.
-- Krom yüzeyin okunabilir olmasını sağlayan geniş stüdyo yansımaları.
-- Yumuşak temas gölgeleri ve görünür kıvrımlar.
-- Kumaş, küre ve zemin arasında güçlü ayrım sağlayan, ölçülü ve koyu bir arka plan.
-
-Kumaş kauçuk, sıvı, folyo veya plastik gibi değil, dokunmuş saten gibi görünmeli. İnce bir doku ve ölçülü bir parlaklık kullanın. Her iki yüzü de doğru şekilde render edin.
-
-Kürenin üstünü ve aşağı sarkan kumaş kenarlarını gösterecek sabit, hafif yüksekten bakan üç çeyrek kamera açısı seçin. İlk düşüş için yeterli alan bırakırken konuyu büyük tutun.
-
-Otomatik sunum sırasında kamera yörüngede dönmemeli. Dekoratif kontrol paneli, markalama, model adları, giriş açılış ekranı veya gereksiz metin kullanmayın.
-
-GERÇEK KUMAŞ SİMÜLASYONU
-
-Gerçek zamanlı fizik simülasyonu kullanın. Konuma dayalı veya genişletilmiş konuma dayalı dinamikler çözücüsü uygun olabilir; ancak güvenilir ve performanslı biçimde uygulayabileceğiniz bir yöntem seçin.
-
-Hareket; yerçekimi, kısıtlar ve çarpışma işleme süreçlerinden ortaya çıkmalı.
-
-Şunları yapmayın:
-- Kumaş yerine önceden kaydedilmiş video kullanmayın.
-- Simülasyonun yerine shader dalgası veya hazır vertex animasyonu kullanmayın.
-- Vertex'leri önceden hesaplanmış dökümlü şekle doğru animasyonla taşımayın.
-- Mesh'le ilgisi olmayan rastgele yüz sayıları göstermeyin.
-- Düşük çözünürlüklü bir etiket gösterirken yüksek çözünürlüklü kumaşa geçmeyin.
-
-Şunları uygulayın:
-- Yerçekimi.
-- Esnemeye direnen yapısal kısıtlar.
-- Kayma direnci.
-- Bükülme direnci.
-- Sönümleme.
-- Kararlı küre ve zemin çarpışmaları.
-- Kumaşın havada yüzmesine neden olmadan görünür kesişmeleri önleyen küçük bir çarpışma payı.
-- Render kare hızından bağımsız, tutarlı simülasyon zamanlaması.
-
-Kumaş serbest bırakıldığında tamamen serbest olmalı; köşelerini sabitlemeyin.
-
-Her mesh yoğunluğunda aynı fiziksel boyutları ve hedef malzeme özelliklerini kullanın. Mesh aralığını hesaba katarak kütleleri ve kısıtları ayarlayın; böylece mesh yoğunluğunu değiştirmek toplam kütleyi veya kumaş sertliğini keyfi biçimde değiştirmesin.
-
-Her seviyede aynı deterministik başlangıç düzenini kullanın. Küreye göre küçük, sabit bir ofset veya döndürme, görsel açıdan hoş asimetrik kıvrımlar oluşturmak için kabul edilebilir; ancak tüm çalıştırmalarda aynı kalmalı.
-
-Kumaşın küreyi kesip geçmesini önlemeye öncelik verin. Düşük mesh çözünürlüklerinde yalnızca vertex'leri kontrol etmek yeterli değildir: vertex'ler kürenin dışında kalırken bir kenar veya üçgen küreyle kesişebilir. Bunu pratikte mümkün olduğunca iyi yönetin ve hataları kamera yerleşimiyle gizlemeyin.
-
-Düşük çözünürlüklü mesh'lerin düşük çözünürlüklü görünmesine izin verin. Daha yüksek çözünürlükler, uydurma bir “iyileştirme” olmadan daha ayrıntılı deformasyonu doğal biçimde ortaya çıkarmalı.
-
-MESH ÇÖZÜNÜRLÜKLERİ VE DOĞRU ETİKETLEME
-
-Şu kare simülasyon ızgaralarını kullanın:
-
-2 × 2 hücre = 4 dörtgen
-4 × 4 hücre = 16 dörtgen
-8 × 8 hücre = 64 dörtgen
-16 × 16 hücre = 256 dörtgen
-32 × 32 hücre = 1.024 dörtgen
-64 × 64 hücre = 4.096 dörtgen
-
-Her dörtgen, iki üçgen olarak render edilir.
-
-Büyük kayıt etiketi şu şekilde okunmalı:
-“4 YÜZ”
-“16 YÜZ”
-“64 YÜZ”
-“256 YÜZ”
-“1.024 YÜZ”
-“4.096 YÜZ”
-
-Küçük ve tutarlı bir alt başlık ekleyin:
-“dörtgen ızgara”
-
-Genişletilmiş kontrollerde tam dörtgen, üçgen ve vertex sayılarını gösterin. Bu değerleri etkin mesh'ten türetin.
-
-Görüntülenen çözünürlüğü yanlış temsil eden gizli subdivision eklemeyin. Shading yumuşak olabilir; ancak kumaşın görünen geometrisi seçilen ızgarayla eşleşmeli.
-
-OTOMATİK SUNUM — TAM OLARAK 24 SANİYE
-
-Deterministik bir dizi başlatan bir “Sunum” düğmesi ekleyin.
-
-Her biri tam dört saniye süren altı aşama:
-
-1. 4 yüz
-2. 16 yüz
-3. 64 yüz
-4. 256 yüz
-5. 1.024 yüz
-6. 4.096 yüz
-
-Her aşama için:
-- İlk 0,25 saniye: kumaşı aynı askıdaki başlangıç konumuna sıfırlayın ve güncellenen sayıyı gösterin.
-- Sonraki 3,75 saniye: kumaşı serbest bırakıp düşüşünü ve dökümlenmesini simüle edin.
-- Yükleme ekranı veya uzun bir geçiş olmadan hemen sonraki aşamaya sıfırlayın.
-
-Çözünürlükler arasında geçişin fark edilir bir duraklamaya neden olmaması için gerekli kaynakları önceden oluşturun veya hazırlayın.
-
-Kamera, aydınlatma, kumaş rengi, nesne konumları ve simülasyon zaman ölçeğini baştan sona aynı tutun.
-
-Kare hızını korumak için yüksek çözünürlüklerde simülasyonu yavaşlatmayın. Bunun yerine çözücüyü optimize edin.
-
-Sonda son sahneyi koruyun ve etkileşime izin verin. Tek tıklamayla yeniden oynatma sağlayın.
-
-INTERACTION
-
-Otomatik sunumun dışında şunları destekleyin:
-- Herhangi bir mesh çözünürlüğünü seçme.
-- Kumaşı düşürme/sıfırlama.
-- Duraklatma/devam ettirme.
-- İnce bir wireframe kaplamasını açıp kapatma.
-- Kumaşı fare veya dokunma ile tutup sürükleme.
-- Normal simülasyonun devam etmesi için kumaşı bırakma.
-
-Sürükleme, kumaşın tamamını ışınlamak yerine tutulan bölgeyi geçici olarak kısıtlamalı. Simülasyonu kararlı tutmak için sürüklemeyi sınırlayın.
-
-Çözünürlüğü değiştirmek, kumaşı temiz biçimde yenisiyle değiştirmeli ve durumunu sıfırlamalı.
-
-Kontrolleri ve imleci etkin değilken gizleyen bir kayıt modu sağlayın; yalnızca sahne ile kompakt yüz sayısı etiketi kalsın. Etiket, tüm aşamalarda tam olarak aynı konumda kalmalı.
-
-Ana sahneyi duyarlı tasarlayın ve güvenilir bir 16:9 kayıt düzeni sağlayın. Kaydırma çubuklarından ve kesilen içerikten kaçının.
-
-MÜHENDİSLİK VE PERFORMANS
-
-Çalışma alanında bulunan araçları ve bağımlılıkları kullanın. Prosedürel malzemeler ve ortam aydınlatması kullanılabilir; kırılgan harici asset URL'lerine bağımlı olmaktan kaçının.
-
-Masaüstünde 60 fps'de akıcı oynatmayı, en yüksek çözünürlükte ise minimum 30 fps'yi hedefleyin. Mümkünse performansı gerçek tarayıcıda ölçün. Ölçmediğiniz bir kare hızını iddia etmeyin.
-
-Sabit simülasyon zaman adımları, uygun alt adımlar ve verimli veri yapıları kullanın. Kare başına gereksiz bellek ayırmaktan kaçının.
-
-Şunları yönetin:
-- Tekrarlanan sunum başlatmaları.
-- Simülasyon sırasında sıfırlama.
-- Etkileşim sırasında çözünürlük değiştirme.
-- İşaretçinin canvas dışına bırakılması.
-- Pencerenin yeniden boyutlandırılması.
-- Yenilenen geometrilerin ve olay işleyicilerinin temizlenmesi.
-
-Performans sorun çıkarmaya başlarsa görsel kaliteyi düşürmeden önce optimizasyon yapın. İstenen mesh çözünürlüğünü sessizce azaltmayın.
-
-PRIORITIES
-
-1. Çalışan kumaş fiziği ve küreyle inandırıcı temas.
-2. Güzel ve okunabilir kumaş ile aydınlatma.
-3. Güvenilir ve senkronize 24 saniyelik sunum.
-4. Akıcı performans.
-5. Minimal ve işlevsel kontroller.
-
-Kapsamı odaklı tutun. İlgisiz arayüzler veya ek sahneler oluşturmaya zaman harcamayın.
-
-VALIDATION
-
-Bitirmeden önce:
-- Uygulamayı çalıştırın.
-- Her mesh sayısını doğrulayın.
-- Sunumun tamamını çalıştırın.
-- Yüksek çözünürlüklü kıvrımların yanı sıra düşük çözünürlüklü çarpışmaları da inceleyin.
-- Sıfırlama, yeniden oynatma, wireframe ve sürüklemeyi test edin.
-- 16:9 kayıt kompozisyonunu kontrol edin.
-- Tarayıcı araçları kullanılabiliyorsa tarayıcı hatalarını inceleyin.
-- Gözlemlediğiniz sorunları giderin.
-
-Tarayıcıyı görsel olarak inceleyemiyorsanız, görsel doğrulama yaptığınızı iddia etmek yerine bunu açıkça belirtin.
-
-Kısa bir özetle tamamlayın:
-- Uygulamanın nasıl başlatılacağı.
-- Sunum ve kayıt modunun nasıl başlatılacağı.
-- Nelerin test edildiği.
-- Kalan sınırlamalar.
-
-Yalnızca bir uygulama planı değil, çalışan uygulamayı teslim edin.
-
-@noclipepe'den ilham alın
-
-Agent'inizde Haiku 5.5 API'sini kullanın:
-
-https://t.co/BmU7fO6uOJ
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/interactive-cloth-simulation-chrome-sphere) · [Orijinal gönderi](https://x.com/EvoLinkAi/status/2108912941328154844) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2108976915449012592"></a>
-
-### Three.js'te Mario karakteri
-
-[eliancode](https://x.com/eliancodex) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/mario-character-threejs-model"><img src="../assets/previews/e698e6d30c93446fff510a2eb8e96ba3792afc5d8fdca299bb1f222dc12f6fd9.png" width="840" loading="lazy" alt="Three.js'te Mario karakteri"></a>
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/mario-character-threejs-model"><img src="../assets/previews/3a86573361bba61c5eb7c7f4c34e3c92f4cd1d5bc816d311437cc79f274b2174.jpg" width="840" loading="lazy" alt="Three.js'te Mario karakteri"></a>
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/mario-character-threejs-model"><img src="../assets/previews/e3038c4dfabfc061f9357a587d3e0b5668dab44637d713225f0448bdd5067348.jpg" width="840" loading="lazy" alt="Three.js'te Mario karakteri"></a>
-
-Harici varlık kullanmadan, tek ve kendi içinde çalışan bir HTML dosyasında Mario'yu 3B karakter olarak Three.js ile yeniden oluşturma prompt'u. Kök yazar bunu GPT-6 Luna High ile Grok 4.7 High karşılaştırmasında kullanılan prompt olarak sunuyor.
-
-**İstem**
-
-```text
-Mario'yu (oyunu değil, karakteri) Three.js'te yeniden oluştur. Tek bir HTML dosyası kullan; harici varlık kullanma.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/mario-character-threejs-model) · [Orijinal gönderi](https://x.com/eliancodex/status/2108976915449012592) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2108981890493358527"></a>
-
-### Etkileşimli gerçekçi 3B otoyol araç sahnesi
-
-[sgarlen](https://x.com/sgarlen01) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/interactive-realistic-highway-car-scene"><img src="../assets/previews/cc06e0cb614b7c3e46b27123aa4704e11465367098809d2570d81eb5ffba6124.jpg" width="840" loading="lazy" alt="Etkileşimli gerçekçi 3B otoyol araç sahnesi"></a>
-
-GPT Astra ile Opus 5.5 arasında aynı promptla yapılan karşılaştırmada kullanılan, kaynak yazarın kelimesi kelimesine aktardığı tek satırlık bir prompt. Otoyolda yüksek hızla ilerleyen bir otomobilin gerçekçi, etkileşimli bir 3B sahnesini ister. Gönderide listelenen çıktı ayrıntıları promptun parçası değildir.
-
-**İstem**
-
-```text
-Otoyolda yüksek hızla ilerleyen bir otomobilin gerçekçi bir 3B sahnesini oluşturun ve etkileşimli hâle getirin
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/interactive-realistic-highway-car-scene) · [Orijinal gönderi](https://x.com/sgarlen01/status/2108981890493358527) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2109015574177075610"></a>
-
-### Tidepool Jelly: Etkileşimli 3B Kıyı Ekosistemi
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/tidepool-jelly-interactive-3d-ecosystem"><img src="../assets/previews/2c30633f7bcda16b7c0efd2c6c9e3641f6e6fbed39460f26df37eb304ca7831c.jpg" width="840" loading="lazy" alt="Tidepool Jelly: Etkileşimli 3B Kıyı Ekosistemi"></a>
-
-Yazar tarafından paylaşılan, etkileşimli bir 3B jöle gelgit havuzu ekosistemi için hazırlanmış prompt: animasyonlu gelgitlere, etkileşimli suya, jöle benzeri deniz canlılarına, canlı kartlarına, kamera kontrollerine ve ayarlanabilir çevre ayarlarına sahip, kesiti görünen yüzen bir kıyı. Ana gönderide, aynı promptun ChatGPT-6 Astra ve Claude Opus 5.5 ile karşılaştırıldığı belirtiliyor.
-
-**İstem**
-
-```text
-“Tidepool Jelly” adında, her şeyin yumuşak, esnek ve yarı saydam jöleden yapılmış gibi göründüğü, etkileşimli bir 3B minyatür kıyı ekosistemi oluştur.
-Sıcak kirli beyaz bir arka planın önünde yüzen, yükseltilmiş ve kesiti görünen bir kıyı şeridi göster. Yüzeyin altında katmanlı kum ve kayalara; sığ turkuaz suya; kayalık gelgit havuzlarına; yuvarlak çakıl taşlarına; deniz kabuklarına ve küçük kıyı bitkisi kümelerine yer ver. Yörünge ve yakınlaştırma kontrollerine sahip ortografik bir kamera kullan.
-Sahnenin yıldızı su olsun: inandırıcı dalgalar, yayılan halkalar, yansımalar, kırılma, su altı kaustik desenleri ve ıslak bir kıyı şeridi oluştur. Havuzları doldurup boşaltan, yükselip alçalan bir gelgiti canlandır. Suya tıklamak veya suyun üzerinde sürüklemek, doğal biçimde sönümlenen yerel halkalar oluşturmalı.
-Havuzları animasyonlu jöle deniz canlılarıyla doldur: küçük yengeçler, denizyıldızları, deniz şakayıkları, salyangozlar, midyeler, karidesler ve küçük balıklar. Her türe kendine özgü hareket ve davranış kazandır. Yengeçler kayaların arasında dolaşsın, deniz şakayıkları akıntıyla sallansın, salyangozlar yavaşça ilerlesin ve balıklar gevşek gruplar hâlinde yüzsün. Hareket ederken vücutları hafifçe sallanıp deforme olmalı.
-Kullanıcıların bir canlıya tıklayarak kamerayı ona odaklamasını ve kısa bir tür kartı açmasını sağla. Hafif etkileşimler, önce esnek bir tepkiyi tetiklemeli; ardından canlı akıcı biçimde eski şekline dönmeli.
-Şunları içeren temiz ve minimal bir kontrol paneli ekle:
-Gelgit yüksekliği ve otomatik gelgit döngüsü.
-Dalga gücü ve su berraklığı.
-Jöle yumuşaklığı.
-Gece ve gündüz aydınlatması.
-Tür görünürlüğü açma/kapatma seçenekleri.
-Duraklatma, sıfırlama ve ekosistemi rastgeleleştirme düğmesi.
-Geceleri suya ve seçili canlılara ince bir biyolüminesans ışıltısı ekle.
-Zarif editoryal tipografi, geniş beyaz alanlar ve ölçülü bir arayüz stili kullan. “Tidepool Jelly” başlığını sol üst köşeye, kontrolleri sağ tarafa yerleştir. Sahne ekranın büyük bölümünü kaplamalı.
-Three.js ve gerektiğinde özel shader'lar kullanarak tamamen çalışan bir tarayıcı deneyimi oluştur. Güzel suya, inandırıcı canlı hareketlerine, dokunsal jöle malzemelerine ve akıcı performansa öncelik ver. Tüm kontroller çalışmalı. Statik maketlerden, yer tutucu varlıklardan ve arayüzü gereğinden fazla büyüten öğelerden kaçın.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/tidepool-jelly-interactive-3d-ecosystem) · [Orijinal gönderi](https://x.com/vib3coded/status/2109016138030141473) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2109060292667982172"></a>
-
-### Gerçeküstü Three.js ve WebGPU 3B görseli
-
-[ashe](https://x.com/ashebytes) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/trippy-threejs-webgpu-3d-visual"><img src="../assets/previews/600ddd83a61a53793dd2a19a4c2e1ee377ae17c60e440f66cf9dfcb8b65193d8.jpg" width="840" loading="lazy" alt="Gerçeküstü Three.js ve WebGPU 3B görseli"></a>
-
-Three.js ve WebGPU kullanılarak fantastik, eğlenceli bir 3B görsel oluşturulmasını isteyen, Astra veya Opus 5.5 için paylaşılmış bir prompt önerisi. Gönderi bunu, bağlantısı verilen Navier–Stokes açıklamasında gerçekten kullanılan girdi olarak değil, genel amaçlı bir görselleştirme promptu olarak sunuyor.
-
-**İstem**
-
-```text
-Three.js ve WebGPU kullanarak 3B yeteneklerini sergileyecek, gerçekten gerçeküstü bir görsel oluşturabilir misin? Aklına gelen fantastik ve eğlenceli herhangi bir şeyi yapabilirsin... Bunu https://t.co/QLGn7mQK6h içine yerleştirebilirsin
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/trippy-threejs-webgpu-3d-visual) · [Orijinal gönderi](https://x.com/ashebytes/status/2109060292667982172) · [Örneklere dön](#all-prompts)
 
 ---
 
@@ -3968,6 +3513,242 @@ Singapur’daki Marina Bay Sands’ın tepesindeki çatı sonsuzluk havuzunu ala
 
 ---
 
+<a id="2130726088431288410"></a>
+
+### Blender’da Kodla Paslı Monster Truck
+
+[JasonMich](https://x.com/JasonMichalas) · 2026-12-09
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/rusty-monster-truck-blender-model"><img src="../assets/previews/8c2c0d4bdf2cec847e6c98739fb68d89579ca1456a5fdb08d6728876e4313691.jpg" width="840" loading="lazy" alt="Blender’da Kodla Paslı Monster Truck"></a>
+
+Blender’da kod kullanarak paslı bir monster truck oluşturma promptu. Kaynakta bu promptun GPT-6.2 Astra ile Sonnet 5.5’i karşılaştırmak için kullanılan promptun aynısı olduğu belirtiliyor.
+
+**İstem**
+
+```text
+Blender’da kodla paslı bir monster truck oluştur
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/rusty-monster-truck-blender-model) · [Orijinal gönderi](https://x.com/JasonMichalas/status/2130726088431288410) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2130744517254840757"></a>
+
+### Three.js ile kristal küre oluşturma
+
+[Orion](https://x.com/0xOrionVega) · 2026-12-09
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/threejs-crystal-ball-model"><img src="../assets/previews/e7bb457569d7a8655a4550b0d235b0a38d9b2db80f2f40fb856e403054f369de.jpg" width="840" loading="lazy" alt="Three.js ile kristal küre oluşturma"></a>
+
+Bu istem, hiçbir görsel kullanmadan Three.js ile bir kristal küre oluşturmayı gerektiriyor. Yazar, bunun Astra ile Opus'u karşılaştırırken kullandığı aynı istem olduğunu belirtiyor.
+
+**İstem**
+
+```text
+Three.js ile hiçbir görsel kullanmadan bir kristal küre oluştur
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/threejs-crystal-ball-model) · [Orijinal gönderi](https://x.com/0xOrionVega/status/2130744517254840757) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2130756367539642684"></a>
+
+### Alacakaranlıkta Eyfel Kulesi
+
+[Hollin](https://x.com/thehollin) · 2026-12-09
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/eiffel-tower-dusk-3d-scene"><img src="../assets/previews/396a1d783e77b96380c1a89675f751ab2bb21139f3e12def7ba88b83303f1558.jpg" width="840" loading="lazy" alt="Alacakaranlıkta Eyfel Kulesi"></a>
+
+Alacakaranlıkta Eyfel Kulesi oluşturmak için bir prompt. Bu gönderi, bir kıyaslama değil, konsept render karşılaştırması sunuyor.
+
+**İstem**
+
+```text
+alacakaranlıkta Eyfel Kulesi oluştur
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/eiffel-tower-dusk-3d-scene) · [Orijinal gönderi](https://x.com/thehollin/status/2130756367539642684) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2130857209626288251"></a>
+
+### Saturn V Roket Fırlatması
+
+[Lumen](https://x.com/lumenxbt) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/saturn-v-rocket-launch-animation"><img src="../assets/previews/13b46f90519810f7e8ed338f9bc45df005fb6cc930f26385c60265cfe5c02b75.jpg" width="840" loading="lazy" alt="Saturn V Roket Fırlatması"></a>
+
+Saturn V roketinin fırlatılmasını isteyen bir prompt. Bu gönderide, Astra 6.3 ve Opus 5.6 çıktılarını karşılaştırmak için kullanılan aynı prompt sunuluyor.
+
+**İstem**
+
+```text
+Saturn V roketini fırlat
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/saturn-v-rocket-launch-animation) · [Orijinal gönderi](https://x.com/lumenxbt/status/2130857209626288251) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2131046061464809754"></a>
+
+### Noel Gecesi Eve Dönen Kırmızı Süper Otomobil
+
+[Spacerrrr](https://x.com/MechM4N) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/christmas-night-supercar-driving-scene"><img src="../assets/previews/f93504e0f2d80da9a5578a2f0a616c46dc87aaf25c45f796682c4e175039e85d.jpg" width="840" loading="lazy" alt="Noel Gecesi Eve Dönen Kırmızı Süper Otomobil"></a>
+
+Noel gecesi eve dönen kırmızı bir süper otomobili betimleyen kısa bir Three.js sahne istemi.
+
+**İstem**
+
+```text
+Noel gecesi eve dönen kırmızı bir süper otomobil. Three.js, 20 saniye
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/christmas-night-supercar-driving-scene) · [Orijinal gönderi](https://x.com/MechM4N/status/2131046061464809754) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2131063895494140111"></a>
+
+### Noel Gecesi Eve Dönen Kırmızı Süper Otomobil
+
+[𝗦𝗺𝗮𝗿𝘁𝗰𝗼𝗶𝗻 🃟](https://x.com/smartcoin69) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/christmas-night-supercar-driving-movie"><img src="../assets/previews/c2a072a0a5cc6ab2acb4daf5178afe91790be5e30343b65e43cd19a3460fd006.jpg" width="840" loading="lazy" alt="Noel Gecesi Eve Dönen Kırmızı Süper Otomobil"></a>
+
+Noel gecesi eve dönen kırmızı bir süper otomobili konu alan 20 saniyelik bir Three.js filmi. Yazar, bu promptun aynısının hem ChatGPT-6.3 Astra'ya hem de Opus 5.6'ya verildiğini söylüyor.
+
+**İstem**
+
+```text
+noel gecesi eve dönen kırmızı bir süper otomobil, Three.js, 20 saniye
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/christmas-night-supercar-driving-movie) · [Orijinal gönderi](https://x.com/smartcoin69/status/2131063895494140111) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2131091336187216242"></a>
+
+### Altı Serbestlik Dereceli Masaüstü Robot Kolu CAD Montajı
+
+[adam.new](https://adam.new/) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/six-degree-robot-arm-step-model"><img src="../assets/previews/1099dc011fe3fdf68d3aaaca957216ced34ed3569dd14d9cb2a8062c7e1450b4.jpg" width="840" loading="lazy" alt="Altı Serbestlik Dereceli Masaüstü Robot Kolu CAD Montajı"></a>
+
+AdamBench tasarım brief'i, modelin seri bağlantılı akıllı servolardan oluşan, altı serbestlik dereceli eksiksiz bir masaüstü robot kolu montajı oluşturmasını ister. Her mafsal, servonun her iki tarafından desteklenen gerçek bir dönel bağlantı olmalıdır. Tamamlanan model STEP dosyası olarak teslim edilmelidir.
+
+**İstem**
+
+```text
+Seri bağlantılı akıllı servolardan oluşan, altı serbestlik dereceli eksiksiz bir masaüstü robot kolunu montaj olarak modelleyin. Her mafsal, servonun her iki tarafından desteklenen gerçek bir dönel bağlantı olmalıdır. Nihai modeli STEP dosyası olarak teslim edin.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/six-degree-robot-arm-step-model) · [Orijinal gönderi](https://adam.new/research/adambench) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2131126673433317873"></a>
+
+### Gerçekten Karıştıran Bir Blender
+
+[Mentat](https://x.com/0xMentaat) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/functional-blender-appliance-model"><img src="../assets/previews/27e6bad15d9ac1f3bdb08598e8012fc5b06c374f995a3f2dd613da7a2c027a75.jpg" width="840" loading="lazy" alt="Gerçekten Karıştıran Bir Blender"></a>
+
+Gerçekten karıştırmak üzere tasarlanmış bir blender için Blender modelleme promptu.
+
+**İstem**
+
+```text
+Gerçekten karıştıran bir blender modeli oluştur.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/functional-blender-appliance-model) · [Orijinal gönderi](https://x.com/0xMentaat/status/2131126673433317873) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2131139175646728357"></a>
+
+### Crazy Jetski Rider: 3B Jet Ski Yarış Oyunu
+
+[Mento](https://x.com/meent0) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/jetski-racing-game-threejs"><img src="../assets/previews/dc103979e8c2618cd7a4af128e3fb1859012922dfb3900c61c29122f9254fbac.jpg" width="840" loading="lazy" alt="Crazy Jetski Rider: 3B Jet Ski Yarış Oyunu"></a>
+
+Üçüncü şahıs kamera, dalgalı ve yansıtıcı su, su sıçramaları, hızlandırma kapıları, içinden atlanacak halkalar, yüzen engeller, yönlendirme ve hızlandırma kontrolleri, rampa hareketleri, skor ve çarpan arayüzü, bitiş çizgisi ve yeniden başlatma düğmesi içeren tek dosyalık Three.js jet ski yarış oyunu istemi.
+
+**İstem**
+
+```text
+Three.js kullanarak, "Crazy Jetski Rider" adlı 3B jet ski yarış oyununu tek bir HTML dosyası olarak oluşturun.
+
+- Jet skinin arkasında konumlanan üçüncü şahıs kamera; dalgalı, yansımalar içeren ve su sıçratan su
+- Hızlandırma kapıları, içinden atlanacak halkalar ve yüzen engeller içeren bir parkur
+- Yönlendirme için ok tuşları veya WASD, hızlandırma için boşluk tuşu; rampalardan atlayışlar ve basit hareketler
+- Arayüz: skor, hız, temiz sürüşlerle artan çarpan ve ekranda beliren hareket adı
+- Seviye, final skorunuzu ve yeniden başlatma düğmesini gösteren bir bitiş çizgisinde sona ersin
+- Dizüstü bilgisayarda akıcı 60 FPS
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/jetski-racing-game-threejs) · [Orijinal gönderi](https://x.com/meent0/status/2131419901793325421) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2131174988044484911"></a>
+
+### Etkileşimli YBCO Kuantum Kilitlenmeli Maglev Laboratuvarı
+
+[Alexey Fateev](https://x.com/superalesha) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/ybco-quantum-locking-maglev-lab"><img src="../assets/previews/e3f83d7de593e4f54ccd0f2edbe738bb8cdf3cf6e8e535ce1b9d55e71b84c339.jpg" width="840" loading="lazy" alt="Etkileşimli YBCO Kuantum Kilitlenmeli Maglev Laboratuvarı"></a>
+
+Etkileşimli bir WebGL süperiletkenlik laboratuvarı için yeniden kullanılabilir bir istem. Tarayıcı tabanlı bu 3B deneyimde, üç manyetik ray arasına sabitlenmiş bir YBCO kristali ve numuneyi 92 K'nin üzerine çıkararak manyetik kilidi bozan bir ısıtma lazeri bulunur.
+
+**İstem**
+
+```text
+YBCO kristalini üç ray arasına sabitleyin ve tarayıcınızda ısıtma lazeriyle sıcaklığını 92 K'nin üzerine çıkarın:
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/ybco-quantum-locking-maglev-lab) · [Orijinal gönderi](https://x.com/superalesha/status/2131175032990716080) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2131356676162756814"></a>
+
+### Ejderhanın Diyarı: Döngüsel 3B Pop-Up Kitap Animasyonu
+
+[Mento](https://x.com/meent0) · 2026-12-11
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/dragon-realm-popup-book-animation"><img src="../assets/previews/4c024e9079efef835a94b58427246b1557fb9827898976298053957200aa61db.jpg" width="840" loading="lazy" alt="Ejderhanın Diyarı: Döngüsel 3B Pop-Up Kitap Animasyonu"></a>
+
+three.js kullanarak tek bir HTML dosyasında döngüsel bir 3B pop-up kitap animasyonu oluşturun. Kitap, sıcak ve yumuşak ışıklandırma altında ahşap bir çalışma masasının üzerinde dururken kamera yavaşça çevresinde dolanır. Kitap otomatik olarak açılır ve kale, ejderha, bir gemiye saldıran kraken, büyülü orman ve gökyüzü krallığının yer aldığı beş animasyonlu çift sayfa sunar. Her sahnede yükselen, katlanan ve gölgeler oluşturan katmanlı kâğıt kesme figürleri kullanılır; her çift sayfada bir başlık bulunur. Kitap, üzerinde &quot;The End&quot; yazan son sayfada kapanır.
+
+**İstem**
+
+```text
+three.js kullanarak tek bir HTML dosyasında 3B pop-up kitap animasyonu oluşturun.
+
+- ahşap bir çalışma masasının üzerinde duran eski ciltli kitap, sıcak ve yumuşak ışıklandırma, yavaşça çevresinde dolanan bir kamera
+- kapağında "The Dragon's Realm" yazan kitap kendi kendine açılır
+- her biri otomatik olarak çevrilen 5 çift sayfa; her sayfadaki kâğıt sahnesi sayfadan yükselerek açılır:
+  1. kale, 2. ejderha, 3. bir gemiye saldıran kraken, 4. büyülü orman, 5. gökyüzü krallığı
+- her sahne yükselen, katlanan ve gölgeler oluşturan katmanlı kâğıt kesme figürlerinden oluşur
+- her çift sayfanın altına basılmış küçük bir başlık
+- son çift sayfadan sonra kitap, üzerinde "The End" yazan son sayfada kapanır
+- akıcı 60 fps, animasyonun tamamı döngüsel olsun
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/dragon-realm-popup-book-animation) · [Orijinal gönderi](https://x.com/meent0/status/2131356768022233310) · [Örneklere dön](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Kırmızı Işık, Yeşil Işık: 3B Hayatta Kalma Oyunu
@@ -4116,7 +3897,7 @@ Başlık, normal oynanış, her bölge, harita, geliştirmeler, başarısızlık
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 428 örneğin tümünü keşfet →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 439 örneğin tümünü keşfet →</a></strong></p>
 <p><sub>GitHub README sayfasının akıcı görüntülenmesi için burada yalnızca en yeni 100 örnek gösterilir.</sub></p>
 <br>
 </td></tr>

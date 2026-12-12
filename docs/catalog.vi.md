@@ -28,7 +28,7 @@
 **Khởi đầu cho trò chơi, cảnh 3D hoặc thế giới tương tác tiếp theo của bạn.**
 
 
-**428 · Prompt Astra mới nhất**
+**439 · Prompt Astra mới nhất**
 
 ## Dự án nổi bật
 
@@ -55,17 +55,6 @@
 - [Mô hình cỗ máy thời gian DeLorean trong Blender](#2126381294569292123) · GitHub
 - [Đại lộ GT viễn tưởng cổ điển bất tận](#2127463406248534267) · GitHub
 - [Túi tote bằng cotton có hai quai đeo vai](#2129242428494225561) · GitHub
-- [Bản trình bày 3D trực quan chi tiết về AH-64E Apache Guardian](#2108475056082850278)
-- [Bàn phím mật ong tương tác](#2108501256067285443)
-- [Trải nghiệm xúc xắc dẻo 3D tương tác](#2108505251036774875)
-- [Đảo neon bay tương tác](#2108574047948656981)
-- [Mô hình tương tác WebGPU Castle Jelly](#2108649845405929924)
-- [Photoshop cho Gaussian splat](#2108711089827647965)
-- [Mô phỏng vải 3D tương tác trên quả cầu chrome](#2108912938656407888)
-- [Nhân vật Mario trong Three.js](#2108976915449012592)
-- [Cảnh ô tô 3D chân thực, tương tác trên đường cao tốc](#2108981890493358527)
-- [Tidepool Jelly – hệ sinh thái ven biển 3D tương tác](#2109015574177075610)
-- [Hình ảnh 3D kỳ ảo bằng Three.js và WebGPU](#2109060292667982172)
 - [Game sandbox lái xe thế giới mở low-poly](#2109153428635267345)
 - [Mô hình Goblin trong Blender với hoạt ảnh đi bộ](#2109268147068862675)
 - [Nghiên cứu vật liệu WebGPU: Chim cánh cụt bông](#2109288662319919127)
@@ -148,6 +137,17 @@
 - [Mô hình diorama suối nước nóng Nhật Bản giữa đêm tuyết rơi trong Three.js](#2129698429505056914)
 - [Mô hình thu nhỏ hẻm ramen ngày mưa với 3D Gaussian Splatting](#2129700726393770299)
 - [Mô hình diorama 3D hồ bơi trên sân thượng Marina Bay Sands chân thực như ảnh](#2129724380074705193)
+- [Xe địa hình khổng lồ hoen gỉ trong Blender bằng mã lệnh](#2130726088431288410)
+- [Tạo quả cầu pha lê bằng Three.js](#2130744517254840757)
+- [Tháp Eiffel lúc chạng vạng](#2130756367539642684)
+- [Phóng tên lửa Saturn V](#2130857209626288251)
+- [Siêu xe đỏ về nhà trong đêm Giáng sinh](#2131046061464809754)
+- [Siêu xe đỏ về nhà đêm Giáng sinh](#2131063895494140111)
+- [Cụm lắp ráp CAD cánh tay robot để bàn 6 bậc tự do](#2131091336187216242)
+- [Máy xay sinh tố thật sự xay được](#2131126673433317873)
+- [Crazy Jetski Rider: Game đua mô tô nước 3D](#2131139175646728357)
+- [Phòng thí nghiệm Maglev khóa lượng tử YBCO tương tác](#2131174988044484911)
+- [Hoạt ảnh sách pop-up 3D lặp: The Dragon's Realm](#2131356676162756814)
 - [Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D](#red-light-green-light)
 - [Golden Miner: Game khai thác vàng 3D 24 cấp độ](#golden-miner)
 
@@ -266,461 +266,6 @@ một túi tote bằng cotton có hai quai đeo vai
 ```
 
 [Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/cotton-tote-bag-shoulder-straps) · [Bài đăng gốc](https://github.com/NVlabs/USDCraft) · [Mã nguồn](https://github.com/NVlabs/USDCraft) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2108475056082850278"></a>
-
-### Bản trình bày 3D trực quan chi tiết về AH-64E Apache Guardian
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/ah-64e-apache-guardian-3d-presentation"><img src="../assets/previews/fd8142675f34e3f821c50b1c40d77c14511da5856c49286395ea2a89c2ace83d.jpg" width="840" loading="lazy" alt="Bản trình bày 3D trực quan chi tiết về AH-64E Apache Guardian"></a>
-
-Một bài đăng so sánh cho biết cùng một prompt đã được chạy bằng GPT-6 Astra và Claude Opus 5.5. Prompt yêu cầu tạo bản trình bày 3D trực quan chi tiết về trực thăng AH-64E Apache Guardian.
-
-**Prompt**
-
-```text
-Tạo bản trình bày 3D trực quan chi tiết về AH-64E Apache Guardian
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/ah-64e-apache-guardian-3d-presentation) · [Bài đăng gốc](https://x.com/maker_evan/status/2108475056082850278) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2108501256067285443"></a>
-
-### Bàn phím mật ong tương tác
-
-[Harry Jackson](https://x.com/keydol123) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-honey-keyboard"><img src="../assets/previews/9bb3e9bf5252fdffa56150b6a6dfa89a3fc2d4f071253f34bd489af5d41f0f41.jpg" width="840" loading="lazy" alt="Bàn phím mật ong tương tác"></a>
-
-Tạo một bàn phím tương tác làm từ mật ong. Bài đăng gốc xác định đây là cùng một prompt được dùng để so sánh với ứng dụng GPT-6 Astra được liên kết.
-
-**Prompt**
-
-```text
-Tạo một bàn phím tương tác làm từ mật ong.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/interactive-honey-keyboard) · [Bài đăng gốc](https://x.com/keydol123/status/2108501256067285443) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2108505251036774875"></a>
-
-### Trải nghiệm xúc xắc dẻo 3D tương tác
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-3d-gummy-dice-experience"><img src="../assets/previews/21e4b35516b67133cef39cd3c41d552c7db21e89fe63f222b52f28809e0cf961.jpg" width="840" loading="lazy" alt="Trải nghiệm xúc xắc dẻo 3D tương tác"></a>
-
-Trải nghiệm xúc xắc dẻo 3D tương tác trên trình duyệt. Tác giả gốc cho biết đã sử dụng cùng một prompt với GPT-6 Astra và Claude Opus 5.5.
-
-**Prompt**
-
-```text
-Tạo trải nghiệm xúc xắc dẻo 3D tương tác trên trình duyệt
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/interactive-3d-gummy-dice-experience) · [Bài đăng gốc](https://x.com/maker_evan/status/2108505251036774875) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2108574047948656981"></a>
-
-### Đảo neon bay tương tác
-
-[Fazley](https://x.com/itsfazley) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/floating-neon-island-interactive-3d-scene"><img src="../assets/previews/c4e9c93bb51b2459443d30da91ac4a590395a7ba3da6969786e682099641851b.jpg" width="840" loading="lazy" alt="Đảo neon bay tương tác"></a>
-
-Prompt do tác giả cung cấp để xây dựng một cảnh 3D tương tác hoàn chỉnh bằng Three.js và Vite: một hòn đảo bay được tạo hình theo quy trình, có cỏ, vách đá, cây neon, hạt phát sáng, sương mù khí quyển, ánh sáng điện ảnh, chuyển động xoay chậm và hiệu ứng thị sai của camera điều khiển bằng chuột. Bài đăng cho biết cùng một prompt đã được so sánh trên hai mô hình.
-
-**Prompt**
-
-```text
-Xây dựng một cảnh 3D tương tác đẹp mắt bằng Three.js, JavaScript và Vite.
-
-Ý tưởng: Một hòn đảo neon bay
-
-Tạo một hòn đảo nhỏ lơ lửng trong không gian tối.
-
-Yêu cầu:
-Một hòn đảo bay được tạo từ hình học quy trình, có cỏ trên bề mặt và các vách đá.
-Một cây neon phát sáng ở trung tâm, với những tán lá phát xạ chuyển động.
-Các hạt phát sáng nhỏ lơ lửng xung quanh hòn đảo.
-Nền đầy sao với sương mù khí quyển nhẹ.
-Ánh sáng, bóng đổ, hiệu ứng che khuất môi trường và hiệu ứng bloom chân thực.
-Hòn đảo xoay chậm với chuyển động mượt mà, tự nhiên.
-Camera chuyển động theo chuột, tạo hiệu ứng thị sai nhẹ.
-Giao diện tối giản hiển thị tiêu đề “HÒN ĐẢO CUỐI CÙNG” và một hướng dẫn ngắn: “Kéo để khám phá.”
-Bố cục tương thích, hoạt động tốt trên máy tính và thiết bị di động.
-
-Định hướng hình ảnh
-Hướng đến phong cách bóng bẩy, điện ảnh, đậm chất game. Sử dụng nền xanh navy tối, các điểm nhấn neon màu cyan và tím, cùng ánh sáng khí quyển dịu.
-
-Ràng buộc kỹ thuật
-Sử dụng Three.js với Vite.
-Tạo toàn bộ hình học theo quy trình. Không sử dụng mô hình 3D bên ngoài hoặc tài sản trả phí.
-Giữ mã nguồn sạch sẽ và có tổ chức.
-Đảm bảo cảnh chạy mượt trên các trình duyệt hiện đại.
-Bao gồm mọi hướng dẫn thiết lập cần thiết.
-
-Ưu tiên: chất lượng hình ảnh, chuyển động mượt mà và định hướng mỹ thuật nhất quán. Tránh tạo cảm giác như một bản demo chung chung. Hãy khiến cảnh này giống một thế giới thu nhỏ trong một tựa game indie.
-
-Xây dựng dự án hoàn chỉnh, có thể chạy được thay vì chỉ giải thích cách tạo dự án.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/floating-neon-island-interactive-3d-scene) · [Bài đăng gốc](https://x.com/itsfazley/status/2108574052294017509) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2108649845405929924"></a>
-
-### Mô hình tương tác WebGPU Castle Jelly
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/castle-jelly-interactive-webgpu-diorama"><img src="../assets/previews/45f0f466b9571f31fc1af32aac463458c2b6038abc7e828a5fc2e20652a38ce2.jpg" width="840" loading="lazy" alt="Mô hình tương tác WebGPU Castle Jelly"></a>
-
-Tác giả cung cấp prompt này trong một bình luận đã xác minh để so sánh GPT-6 Astra và Claude với cùng một prompt. Prompt yêu cầu tạo một mô hình tương tác WebGPU về hồ thạch dẻo, với lâu đài trên vách đá bước ra từ truyện cổ tích, địa hình đá kẹo nhiều lớp, mô phỏng vật lý thác nước, một chiếc thuyền buồm và các điều khiển cảm ứng để kích hoạt pháo hoa, di chuyển cầu, thả tiền xu, tạo sóng và thay đổi thời gian trong ngày.
-
-**Prompt**
-
-```text
-Tạo một trang WebGPU "nghiên cứu vật liệu" dạng tệp đơn có tên "Castle Jelly", theo phong cách loạt mô hình thạch dẻo của tôi (Pirate Jelly / Island Jelly): một khối hồ thạch dẻo rung lắc hình vuông đặt trên bàn trong xưởng giấy, các mặt cắt để lộ những lớp kẹo, tiêu đề chữ serif in nghiêng "Castle / Jelly.", bảng điều khiển bằng kính ở bên phải, dòng "How to play" ở góc dưới bên trái, giao diện bằng tiếng Anh, bố cục bottom sheet trên thiết bị di động.
-Mô hình: một lâu đài bước ra từ truyện cổ tích trên vách đá. Phía sau bên trái khối là một cao nguyên, mặt trước là vách đá dựng đứng với các lớp đá sọc như kẹo (các lớp địa tầng dạng bánh nhiều lớp khớp với những mặt cắt của khối, một bãi đá vụn nằm dưới hồ), được tạo lưới từ SDF bằng surface nets, phủ rêu ở những phần hướng lên trên. Trên bãi cỏ: một lâu đài màu kem với các tháp tròn, mái chóp bóng màu hồng/tử đinh hương/xanh dương, chóp mái mạ vàng, cờ hiệu phấp phới, tường có merlon, đại sảnh, cửa sổ vòm (kính tối vào ban ngày, ánh đèn vào ban đêm), nhà cổng có cầu kéo, lò than cạnh cổng, những cây thông dẻo, bụi cây nở hoa và lau sậy. Một dòng sông trồi lên từ mạch nước, chảy qua cổng bên dưới cầu kéo rồi đổ khỏi mép thành thác nước, uốn cong rơi xuống hồ thạch dẻo — và tiếp tục chảy bên trong lớp thạch: một cột nước tơi dần, các bong bóng bị dòng nước đẩy xuống rồi nổi lên, những sợi dòng chảy sáng rực tuôn dọc đáy hồ. Thác nước nện xuống mặt hồ (sóng nước nông, bọt, nước bắn và sương). Một chiếc thuyền buồm hoàng gia nhỏ (thân thuyền xanh dương, buồm trắng, cờ hiệu vương miện) đi vòng quanh hồ.
-Tương tác: Pháo hoa (tên lửa phóng từ các tháp, những chùm sáng nhiều màu chiếu sáng lâu đài và hồ; tự động kích hoạt vào ban đêm), Hạ/Nâng cầu, Chào mừng hoàng gia (tàu khai hỏa, nước bắn tung tóe), Tiền xu ước nguyện (thả xuống hồ nước bên dưới thác); chạm vào một tòa tháp / cổng / lò than / con tàu, kéo mặt nước để tạo sóng, nghiêng khối, ném tiền xu và bóng, uốn những cây thông. Thanh trượt: Độ cứng, Thác nước (lưu lượng), Độ tắt dần của sóng, Thời gian trong ngày (trưa → hoàng hôn → đêm đầy sao). Biến thể: Glacier, Rose, Lilac. Bóng đổ, caustics, khúc xạ xuyên qua lớp thạch dẻo, mô phỏng vật lý theo bước thời gian cố định.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/castle-jelly-interactive-webgpu-diorama) · [Bài đăng gốc](https://x.com/vib3coded/status/2108649989098594707) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2108711089827647965"></a>
-
-### Photoshop cho Gaussian splat
-
-[duck engineer](https://x.com/equacc) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/photoshop-like-gaussian-splat-editor"><img src="../assets/previews/76060816d4af306e2fa9a9994188e7d8176886fc50cb4249ef1dd048624cf6a5.jpg" width="840" loading="lazy" alt="Photoshop cho Gaussian splat"></a>
-
-Yêu cầu xây dựng một trình chỉnh sửa Gaussian splat tương tác, có trải nghiệm tương tự Photoshop. Tác giả cho biết họ đã đề nghị Astra thực hiện dự án này chỉ trong một buổi tối.
-
-**Prompt**
-
-```text
-này, hãy xây dựng Photoshop cho Gaussian splat vì https://t.co/y592QAHMZH là chưa đủ
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/photoshop-like-gaussian-splat-editor) · [Bài đăng gốc](https://x.com/equacc/status/2108711089827647965) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2108912938656407888"></a>
-
-### Mô phỏng vải 3D tương tác trên quả cầu chrome
-
-[EvoLink.ai](https://x.com/EvoLinkAi) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-cloth-simulation-chrome-sphere"><img src="../assets/previews/9ad6950acc582fada95a4d2b581046313eebc4abdc1ca173922e7e6900310540.jpg" width="840" loading="lazy" alt="Mô phỏng vải 3D tương tác trên quả cầu chrome"></a>
-
-Prompt do EvoLink.ai đăng trong phần bình luận của tác giả, dành cho một mô phỏng vải 3D tương tác chạy trên trình duyệt. Prompt này mô tả một tấm vải satin đỏ san hô rơi và phủ vật lý lên quả cầu chrome, với sáu mật độ lưới được ghi nhãn trung thực từ 4 đến 4.096 quad, một màn trình diễn tất định kéo dài 24 giây và các điều khiển kéo vải trực tiếp.
-
-**Prompt**
-
-```text
-Xây dựng một mô phỏng vải 3D tương tác, hoàn thiện chỉn chu để so sánh trực quan giữa các mô hình lập trình AI.
-
-Hình ảnh trung tâm: một tấm vải hình vuông rơi xuống quả cầu chrome đứng yên. Lặp lại chính xác cú rơi này với các lưới vải ngày càng dày, cho thấy biến dạng thay đổi như thế nào.
-
-Tạo một ứng dụng trình duyệt hoạt động bằng Three.js và TypeScript/JavaScript. Triển khai và chạy ứng dụng trong workspace hiện tại. Tự hoàn thiện dự án, kiểm thử và sửa lỗi trước khi kết thúc.
-
-ĐỊNH HƯỚNG HÌNH ẢNH
-
-Hướng đến một hoạt ảnh 3D cao cấp, cuốn hút một cách lạ thường: một chủ thể lớn, dễ nhìn, chất liệu vải đẹp, tiếp xúc thuyết phục và ánh sáng studio tiết chế.
-
-Sử dụng bố cục 16:9. Bản ghi hoàn thiện sẽ được xếp cùng hai bản ghi khác trong một video dọc 9:16, vì vậy mọi thứ phải vẫn dễ đọc khi thu nhỏ còn một phần ba màn hình điện thoại.
-
-Bối cảnh:
-- Một quả cầu chrome đánh bóng đứng yên phía trên sàn màu than đậm, bề mặt mờ.
-- Một tấm vải satin đỏ san hô đậm, hình vuông, được treo nằm ngang phía trên quả cầu.
-- Chiều dài mỗi cạnh vải xấp xỉ 2,6 lần đường kính quả cầu để các mép có thể phủ xuống quanh quả cầu.
-- Một đèn chính lớn, mềm; đèn bù dịu; và đèn viền tinh tế.
-- Các vùng phản xạ studio rộng giúp bề mặt chrome dễ nhận biết.
-- Bóng tiếp xúc mềm và các nếp gấp rõ ràng.
-- Nền tối tiết chế, tạo độ tách biệt rõ giữa vải, quả cầu và sàn.
-
-Vải phải trông như satin dệt, không phải cao su, chất lỏng, lá kim loại hay nhựa. Dùng kết cấu bề mặt tinh tế và độ bóng vừa phải. Kết xuất chính xác cả hai mặt.
-
-Chọn góc máy cố định, hơi nâng cao, theo phối cảnh ba phần tư để nhìn thấy phần đỉnh quả cầu và các mép vải buông xuống. Giữ chủ thể lớn nhưng chừa đủ khoảng trống cho cú rơi ban đầu.
-
-Không xoay camera trong màn trình diễn tự động. Không thêm bảng điều khiển trang trí, nhận diện thương hiệu, tên mô hình, màn hình chào mở đầu hoặc văn bản không cần thiết.
-
-MÔ PHỎNG VẢI THỰC
-
-Sử dụng mô phỏng vật lý thời gian thực. Bộ giải động lực học dựa trên vị trí hoặc động lực học dựa trên vị trí mở rộng đều phù hợp, nhưng hãy chọn phương án có thể triển khai ổn định và đạt hiệu năng tốt.
-
-Chuyển động phải phát sinh từ trọng lực, các ràng buộc và xử lý va chạm.
-
-Không được:
-- Thay vải bằng video quay sẵn.
-- Dùng sóng shader hoặc hoạt ảnh đỉnh dựng sẵn để thay cho mô phỏng.
-- Hoạt ảnh hóa các đỉnh hướng đến một hình dạng phủ đã tính trước.
-- Hiển thị số mặt tùy ý, không liên quan đến lưới.
-- Thay bằng vải độ phân giải cao trong khi hiển thị nhãn độ phân giải thấp.
-
-Hãy triển khai:
-- Trọng lực.
-- Các ràng buộc cấu trúc chống kéo giãn.
-- Khả năng chống xô lệch.
-- Khả năng chống uốn.
-- Giảm chấn.
-- Va chạm ổn định với quả cầu và sàn.
-- Một khoảng đệm va chạm nhỏ để ngăn giao cắt nhìn thấy được mà không khiến vải bị lơ lửng.
-- Nhịp mô phỏng nhất quán, không phụ thuộc vào tốc độ khung hình kết xuất.
-
-Khi được thả, vải hoàn toàn tự do: không ghim các góc.
-
-Sử dụng cùng kích thước vật lý và các thuộc tính vật liệu mục tiêu ở mọi mật độ lưới. Tính đến khoảng cách giữa các đỉnh khi thiết lập khối lượng và ràng buộc, để việc thay đổi mật độ lưới không làm thay đổi tùy tiện tổng khối lượng hoặc độ cứng của vải.
-
-Sử dụng cùng một thiết lập ban đầu tất định ở mọi cấp độ. Có thể dùng một độ lệch hoặc góc xoay cố định nhỏ so với quả cầu để tạo các nếp gấp bất đối xứng đẹp mắt, nhưng phải giữ nguyên qua mọi lần chạy.
-
-Ưu tiên ngăn vải xuyên qua quả cầu. Ở độ phân giải lưới thô, chỉ kiểm tra các đỉnh là chưa đủ: một cạnh hoặc tam giác có thể giao với quả cầu trong khi các đỉnh vẫn nằm bên ngoài. Hãy xử lý vấn đề này trong phạm vi thực tế có thể, không che giấu lỗi bằng cách đặt camera.
-
-Cho phép lưới thô trông đúng là lưới thô. Độ phân giải cao hơn phải tự nhiên cho thấy biến dạng chi tiết hơn, không được tạo ra “cải thiện” giả tạo.
-
-ĐỘ PHÂN GIẢI LƯỚI VÀ GHI NHÃN TRUNG THỰC
-
-Sử dụng các lưới mô phỏng hình vuông sau:
-
-2 × 2 ô = 4 quad
-4 × 4 ô = 16 quad
-8 × 8 ô = 64 quad
-16 × 16 ô = 256 quad
-32 × 32 ô = 1.024 quad
-64 × 64 ô = 4.096 quad
-
-Mỗi quad được kết xuất thành hai tam giác.
-
-Nhãn lớn trong bản ghi phải hiển thị:
-“4 MẶT”
-“16 MẶT”
-“64 MẶT”
-“256 MẶT”
-“1.024 MẶT”
-“4.096 MẶT”
-
-Thêm một phụ đề nhỏ, nhất quán:
-“lưới quad”
-
-Trong phần điều khiển mở rộng, hiển thị chính xác số quad, tam giác và đỉnh. Tính các số này từ lưới đang hoạt động.
-
-Không thêm phép chia nhỏ ẩn làm sai lệch độ phân giải đang hiển thị. Có thể dùng đổ bóng mượt, nhưng hình học nhìn thấy của vải phải khớp với lưới đã chọn.
-
-MÀN TRÌNH DIỄN TỰ ĐỘNG — CHÍNH XÁC 24 GIÂY
-
-Thêm nút “Màn trình diễn” để bắt đầu một chuỗi tất định.
-
-Sáu giai đoạn, mỗi giai đoạn chính xác bốn giây:
-
-1. 4 mặt
-2. 16 mặt
-3. 64 mặt
-4. 256 mặt
-5. 1.024 mặt
-6. 4.096 mặt
-
-Với mỗi giai đoạn:
-- 0,25 giây đầu: đặt lại vải về đúng vị trí treo ban đầu và hiển thị số lượng mới.
-- 3,75 giây tiếp theo: thả vải rồi mô phỏng quá trình rơi và phủ xuống.
-- Đặt lại ngay sang giai đoạn tiếp theo, không có màn hình tải hoặc chuyển cảnh dài.
-
-Tạo sẵn hoặc chuẩn bị các tài nguyên cần thiết để việc chuyển độ phân giải không gây ra khoảng dừng đáng chú ý.
-
-Giữ nguyên camera, ánh sáng, màu vải, vị trí đối tượng và tỷ lệ thời gian mô phỏng trong suốt quá trình.
-
-Không làm chậm mô phỏng ở độ phân giải cao hơn để duy trì tốc độ khung hình. Hãy tối ưu bộ giải thay vào đó.
-
-Khi kết thúc, giữ lại cảnh cuối và cho phép tương tác. Cung cấp nút phát lại bằng một cú nhấp.
-
-INTERACTION
-
-Ngoài màn trình diễn tự động, hỗ trợ:
-- Chọn bất kỳ độ phân giải lưới nào.
-- Thả/đặt lại vải.
-- Tạm dừng/tiếp tục.
-- Bật/tắt lớp phủ wireframe tinh tế.
-- Nắm và kéo vải bằng chuột hoặc thao tác chạm.
-- Thả vải để mô phỏng bình thường tiếp tục.
-
-Việc kéo phải tạm thời tạo ràng buộc cho vùng được nắm, không dịch chuyển toàn bộ vải tức thời. Giới hạn thao tác kéo để mô phỏng luôn ổn định.
-
-Việc chuyển độ phân giải phải thay thế vải sạch sẽ và đặt lại trạng thái của nó.
-
-Cung cấp chế độ ghi hình ẩn các điều khiển và con trỏ khi không hoạt động, chỉ để lại cảnh và nhãn số mặt nhỏ gọn. Nhãn phải giữ nguyên đúng vị trí ở mọi giai đoạn.
-
-Làm cho cảnh chính có khả năng thích ứng, với bố cục ghi hình 16:9 đáng tin cậy. Tránh thanh cuộn và nội dung bị cắt.
-
-KỸ THUẬT VÀ HIỆU NĂNG
-
-Sử dụng các công cụ và dependency có sẵn trong workspace. Hoan nghênh vật liệu tạo thủ tục và ánh sáng môi trường; tránh phụ thuộc vào các URL tài nguyên bên ngoài thiếu ổn định.
-
-Hướng đến phát lại mượt trên máy tính để bàn ở 60 fps, với mục tiêu tối thiểu 30 fps ở độ phân giải cao nhất. Đo hiệu năng trên trình duyệt thực tế nếu có thể. Không tuyên bố tốc độ khung hình chưa được đo.
-
-Sử dụng bước thời gian mô phỏng cố định, số bước phụ phù hợp và cấu trúc dữ liệu hiệu quả. Tránh cấp phát bộ nhớ không cần thiết ở mỗi khung hình.
-
-Xử lý các trường hợp:
-- Bắt đầu màn trình diễn nhiều lần.
-- Đặt lại trong khi đang mô phỏng.
-- Chuyển độ phân giải trong khi tương tác.
-- Thả con trỏ bên ngoài canvas.
-- Thay đổi kích thước cửa sổ.
-- Dọn dẹp hình học và bộ xử lý sự kiện đã được thay thế.
-
-Nếu hiệu năng trở thành vấn đề, hãy tối ưu trước khi giảm chất lượng hình ảnh. Không âm thầm giảm độ phân giải lưới được yêu cầu.
-
-PRIORITIES
-
-1. Vật lý vải hoạt động và tiếp xúc thuyết phục với quả cầu.
-2. Vải và ánh sáng đẹp, dễ quan sát.
-3. Màn trình diễn 24 giây đồng bộ, đáng tin cậy.
-4. Hiệu năng mượt mà.
-5. Điều khiển tối giản, có chức năng.
-
-Giữ phạm vi tập trung. Không dành thời gian xây dựng UI không liên quan hoặc các cảnh bổ sung.
-
-VALIDATION
-
-Trước khi hoàn tất:
-- Chạy ứng dụng.
-- Xác minh mọi số lượng lưới.
-- Chạy toàn bộ màn trình diễn.
-- Kiểm tra va chạm ở độ phân giải thấp cũng như các nếp gấp ở độ phân giải cao.
-- Kiểm thử đặt lại, phát lại, wireframe và thao tác kéo.
-- Kiểm tra bố cục ghi hình 16:9.
-- Kiểm tra lỗi trình duyệt nếu có công cụ trình duyệt.
-- Sửa các vấn đề phát hiện được.
-
-Nếu không thể kiểm tra trực quan trình duyệt, hãy nói rõ điều đó thay vì tuyên bố đã xác minh bằng mắt.
-
-Kết thúc bằng một phần tóm tắt ngắn:
-- Cách khởi chạy ứng dụng.
-- Cách bắt đầu màn trình diễn và chế độ ghi hình.
-- Những gì đã kiểm thử.
-- Các giới hạn còn lại, nếu có.
-
-Bàn giao ứng dụng hoạt động được, không chỉ một kế hoạch triển khai.
-
-Lấy cảm hứng từ @noclipepe
-
-Sử dụng API Haiku 5.5 trong agent của bạn:
-
-https://t.co/BmU7fO6uOJ
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/interactive-cloth-simulation-chrome-sphere) · [Bài đăng gốc](https://x.com/EvoLinkAi/status/2108912941328154844) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2108976915449012592"></a>
-
-### Nhân vật Mario trong Three.js
-
-[eliancode](https://x.com/eliancodex) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/mario-character-threejs-model"><img src="../assets/previews/e698e6d30c93446fff510a2eb8e96ba3792afc5d8fdca299bb1f222dc12f6fd9.png" width="840" loading="lazy" alt="Nhân vật Mario trong Three.js"></a>
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/mario-character-threejs-model"><img src="../assets/previews/3a86573361bba61c5eb7c7f4c34e3c92f4cd1d5bc816d311437cc79f274b2174.jpg" width="840" loading="lazy" alt="Nhân vật Mario trong Three.js"></a>
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/mario-character-threejs-model"><img src="../assets/previews/e3038c4dfabfc061f9357a587d3e0b5668dab44637d713225f0448bdd5067348.jpg" width="840" loading="lazy" alt="Nhân vật Mario trong Three.js"></a>
-
-Prompt tái tạo Mario dưới dạng nhân vật 3D trong Three.js, sử dụng một tệp HTML độc lập duy nhất và không có tài nguyên bên ngoài. Tác giả phần gốc giới thiệu đây là prompt dùng để so sánh GPT-6 Luna High với Grok 4.7 High.
-
-**Prompt**
-
-```text
-Tái tạo Mario (nhân vật, không phải trò chơi) bằng Three.js. Sử dụng một tệp HTML duy nhất, không dùng tài nguyên bên ngoài.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/mario-character-threejs-model) · [Bài đăng gốc](https://x.com/eliancodex/status/2108976915449012592) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2108981890493358527"></a>
-
-### Cảnh ô tô 3D chân thực, tương tác trên đường cao tốc
-
-[sgarlen](https://x.com/sgarlen01) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-realistic-highway-car-scene"><img src="../assets/previews/cc06e0cb614b7c3e46b27123aa4704e11465367098809d2570d81eb5ffba6124.jpg" width="840" loading="lazy" alt="Cảnh ô tô 3D chân thực, tương tác trên đường cao tốc"></a>
-
-Một prompt nguyên văn một dòng của tác giả, được dùng để so sánh GPT Astra và Opus 5.5 với cùng một prompt. Prompt yêu cầu tạo cảnh 3D chân thực, có tính tương tác, mô phỏng ô tô chạy tốc độ cao trên đường cao tốc. Các chi tiết đầu ra được liệt kê trong bài đăng không thuộc prompt.
-
-**Prompt**
-
-```text
-tạo một cảnh 3D chân thực về một chiếc ô tô chạy tốc độ cao trên đường cao tốc và cho phép người dùng tương tác
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/interactive-realistic-highway-car-scene) · [Bài đăng gốc](https://x.com/sgarlen01/status/2108981890493358527) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2109015574177075610"></a>
-
-### Tidepool Jelly – hệ sinh thái ven biển 3D tương tác
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/tidepool-jelly-interactive-3d-ecosystem"><img src="../assets/previews/2c30633f7bcda16b7c0efd2c6c9e3641f6e6fbed39460f26df37eb304ca7831c.jpg" width="840" loading="lazy" alt="Tidepool Jelly – hệ sinh thái ven biển 3D tương tác"></a>
-
-Prompt do tác giả đăng để tạo một hệ sinh thái bãi thủy triều 3D tương tác với chủ đề sứa: một mảng bờ biển dạng cắt lớp lơ lửng, thủy triều chuyển động, mặt nước phản ứng, sinh vật biển giống thạch, thẻ thông tin sinh vật, điều khiển camera và các thiết lập môi trường có thể điều chỉnh. Bài đăng gốc cho biết prompt này đã được so sánh giữa ChatGPT-6 Astra và Claude Opus 5.5.
-
-**Prompt**
-
-```text
-Tạo “Tidepool Jelly” – một hệ sinh thái ven biển 3D thu nhỏ, tương tác, trong đó mọi thứ đều có cảm giác mềm mại, dẻo quánh và được làm từ thạch trong mờ.
-Hiển thị một lát cắt bờ biển dạng cắt lớp, nhìn từ trên xuống, lơ lửng trên nền trắng ngà ấm. Bao gồm các lớp cát và đá bên dưới bề mặt, vùng nước nông màu xanh ngọc, các hồ thủy triều đầy đá, sỏi tròn, vỏ sò và những mảng cây xanh ven biển nhỏ. Sử dụng camera trực giao với các điều khiển xoay quanh và thu phóng.
-Biến mặt nước thành điểm nhấn của cảnh: tạo sóng thuyết phục, gợn nước lan tỏa, phản chiếu, khúc xạ, caustic dưới nước và bờ biển ướt. Tạo hoạt ảnh thủy triều lên xuống, làm các hồ đầy rồi rút cạn. Khi nhấp hoặc kéo qua mặt nước, người dùng phải tạo được các gợn nước cục bộ và chúng sẽ tự nhiên mờ dần.
-Bố trí các sinh vật biển dạng thạch có hoạt ảnh trong hồ: cua nhỏ, sao biển, hải quỳ, ốc, trai, tôm và cá nhỏ. Tạo chuyển động và hành vi riêng cho từng loài. Cua bò lách quanh các tảng đá, hải quỳ đung đưa theo dòng nước, ốc bò chậm rãi và cá bơi thành các nhóm lỏng. Cơ thể của chúng phải khẽ lắc lư và biến dạng khi di chuyển.
-Cho phép người dùng nhấp vào một sinh vật để camera lấy nét vào đó và hiển thị thẻ thông tin loài nhỏ gọn. Cho phép các tương tác nhẹ nhàng kích hoạt phản ứng mềm dẻo, sau đó hình dạng trở lại ban đầu một cách mượt mà.
-Thêm một bảng điều khiển gọn gàng, tối giản với:
-Độ cao thủy triều và chu kỳ thủy triều tự động.
-Cường độ sóng và độ trong của nước.
-Độ mềm của thạch.
-Ánh sáng ngày và đêm.
-Nút bật/tắt hiển thị từng loài.
-Nút tạm dừng, đặt lại và ngẫu nhiên hóa hệ sinh thái.
-Vào ban đêm, bổ sung hiệu ứng phát quang sinh học tinh tế trong nước và ở một số sinh vật được chọn.
-Sử dụng kiểu chữ biên tập thanh lịch, khoảng trắng thoáng và phong cách giao diện tiết chế. Đặt tiêu đề “Tidepool Jelly” ở góc trên bên trái và các nút điều khiển ở bên phải. Cảnh phải chiếm phần lớn màn hình.
-Xây dựng một trải nghiệm trình duyệt hoạt động đầy đủ bằng Three.js và dùng shader tùy chỉnh khi hữu ích. Ưu tiên mặt nước đẹp mắt, chuyển động sinh vật đáng tin, vật liệu thạch giàu cảm giác chạm và hiệu năng mượt mà. Tất cả điều khiển phải hoạt động. Tránh bản mô phỏng tĩnh, tài nguyên thay thế và các thành phần giao diện quá khổ.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/tidepool-jelly-interactive-3d-ecosystem) · [Bài đăng gốc](https://x.com/vib3coded/status/2109016138030141473) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2109060292667982172"></a>
-
-### Hình ảnh 3D kỳ ảo bằng Three.js và WebGPU
-
-[ashe](https://x.com/ashebytes) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/trippy-threejs-webgpu-3d-visual"><img src="../assets/previews/600ddd83a61a53793dd2a19a4c2e1ee377ae17c60e440f66cf9dfcb8b65193d8.jpg" width="840" loading="lazy" alt="Hình ảnh 3D kỳ ảo bằng Three.js và WebGPU"></a>
-
-Một đề xuất prompt được đăng cho Astra hoặc Opus 5.5, yêu cầu tạo hình ảnh 3D kỳ ảo, giàu trí tưởng tượng bằng Three.js và WebGPU. Bài đăng giới thiệu đây là prompt trực quan hóa tổng quát, không phải đầu vào đã được xác nhận cho phần giải thích Navier–Stokes được liên kết.
-
-**Prompt**
-
-```text
-Bạn có thể tạo cho tôi một hình ảnh thực sự ảo giác bằng Three.js và WebGPU để phô diễn khả năng 3D của mình không? Hãy tạo bất kỳ điều gì kỳ ảo và ngộ nghĩnh nảy ra trong đầu bạn... bạn có thể đặt nó vào https://t.co/QLGn7mQK6h
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/trippy-threejs-webgpu-3d-visual) · [Bài đăng gốc](https://x.com/ashebytes/status/2109060292667982172) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
@@ -3978,6 +3523,242 @@ Tạo một diorama 3D mang phong cách điện ảnh, chân thực như ảnh, 
 
 ---
 
+<a id="2130726088431288410"></a>
+
+### Xe địa hình khổng lồ hoen gỉ trong Blender bằng mã lệnh
+
+[JasonMich](https://x.com/JasonMichalas) · 2026-12-09
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/rusty-monster-truck-blender-model"><img src="../assets/previews/8c2c0d4bdf2cec847e6c98739fb68d89579ca1456a5fdb08d6728876e4313691.jpg" width="840" loading="lazy" alt="Xe địa hình khổng lồ hoen gỉ trong Blender bằng mã lệnh"></a>
+
+Prompt tạo xe địa hình khổng lồ hoen gỉ trong Blender bằng mã lệnh. Nguồn này giới thiệu đây là cùng một prompt được dùng để so sánh GPT-6.2 Astra và Sonnet 5.5.
+
+**Prompt**
+
+```text
+tạo xe địa hình khổng lồ hoen gỉ trong Blender bằng mã lệnh
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/rusty-monster-truck-blender-model) · [Bài đăng gốc](https://x.com/JasonMichalas/status/2130726088431288410) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2130744517254840757"></a>
+
+### Tạo quả cầu pha lê bằng Three.js
+
+[Orion](https://x.com/0xOrionVega) · 2026-12-09
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/threejs-crystal-ball-model"><img src="../assets/previews/e7bb457569d7a8655a4550b0d235b0a38d9b2db80f2f40fb856e403054f369de.jpg" width="840" loading="lazy" alt="Tạo quả cầu pha lê bằng Three.js"></a>
+
+Prompt yêu cầu dùng Three.js để tạo một quả cầu pha lê mà không sử dụng bất kỳ hình ảnh nào. Tác giả cho biết đây là cùng một prompt được dùng để so sánh Astra và Opus.
+
+**Prompt**
+
+```text
+Dùng Three.js để tạo một quả cầu pha lê, không sử dụng bất kỳ hình ảnh nào
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/threejs-crystal-ball-model) · [Bài đăng gốc](https://x.com/0xOrionVega/status/2130744517254840757) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2130756367539642684"></a>
+
+### Tháp Eiffel lúc chạng vạng
+
+[Hollin](https://x.com/thehollin) · 2026-12-09
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/eiffel-tower-dusk-3d-scene"><img src="../assets/previews/396a1d783e77b96380c1a89675f751ab2bb21139f3e12def7ba88b83303f1558.jpg" width="840" loading="lazy" alt="Tháp Eiffel lúc chạng vạng"></a>
+
+Prompt dựng Tháp Eiffel lúc chạng vạng. Bài đăng giới thiệu phần so sánh bản dựng ý tưởng, không phải bài kiểm tra chuẩn.
+
+**Prompt**
+
+```text
+dựng Tháp Eiffel lúc chạng vạng
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/eiffel-tower-dusk-3d-scene) · [Bài đăng gốc](https://x.com/thehollin/status/2130756367539642684) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2130857209626288251"></a>
+
+### Phóng tên lửa Saturn V
+
+[Lumen](https://x.com/lumenxbt) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/saturn-v-rocket-launch-animation"><img src="../assets/previews/13b46f90519810f7e8ed338f9bc45df005fb6cc930f26385c60265cfe5c02b75.jpg" width="840" loading="lazy" alt="Phóng tên lửa Saturn V"></a>
+
+Một prompt yêu cầu tạo cảnh phóng tên lửa Saturn V. Bài đăng giới thiệu đây là cùng một prompt được dùng để so sánh kết quả đầu ra của Astra 6.3 và Opus 5.6.
+
+**Prompt**
+
+```text
+phóng tên lửa Saturn V
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/saturn-v-rocket-launch-animation) · [Bài đăng gốc](https://x.com/lumenxbt/status/2130857209626288251) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131046061464809754"></a>
+
+### Siêu xe đỏ về nhà trong đêm Giáng sinh
+
+[Spacerrrr](https://x.com/MechM4N) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/christmas-night-supercar-driving-scene"><img src="../assets/previews/f93504e0f2d80da9a5578a2f0a616c46dc87aaf25c45f796682c4e175039e85d.jpg" width="840" loading="lazy" alt="Siêu xe đỏ về nhà trong đêm Giáng sinh"></a>
+
+Prompt cảnh Three.js ngắn mô tả một chiếc siêu xe đỏ đang về nhà trong đêm Giáng sinh.
+
+**Prompt**
+
+```text
+một chiếc siêu xe đỏ đang về nhà trong đêm Giáng sinh. Three.js, 20 giây
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/christmas-night-supercar-driving-scene) · [Bài đăng gốc](https://x.com/MechM4N/status/2131046061464809754) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131063895494140111"></a>
+
+### Siêu xe đỏ về nhà đêm Giáng sinh
+
+[𝗦𝗺𝗮𝗿𝘁𝗰𝗼𝗶𝗻 🃟](https://x.com/smartcoin69) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/christmas-night-supercar-driving-movie"><img src="../assets/previews/c2a072a0a5cc6ab2acb4daf5178afe91790be5e30343b65e43cd19a3460fd006.jpg" width="840" loading="lazy" alt="Siêu xe đỏ về nhà đêm Giáng sinh"></a>
+
+Một phim Three.js dài 20 giây về một siêu xe màu đỏ đang lái xe về nhà vào đêm Giáng sinh. Tác giả cho biết đã cung cấp chính xác prompt này cho cả ChatGPT-6.3 Astra và Opus 5.6.
+
+**Prompt**
+
+```text
+một siêu xe màu đỏ đang lái xe về nhà vào đêm Giáng sinh, Three.js, 20 giây
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/christmas-night-supercar-driving-movie) · [Bài đăng gốc](https://x.com/smartcoin69/status/2131063895494140111) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131091336187216242"></a>
+
+### Cụm lắp ráp CAD cánh tay robot để bàn 6 bậc tự do
+
+[adam.new](https://adam.new/) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/six-degree-robot-arm-step-model"><img src="../assets/previews/1099dc011fe3fdf68d3aaaca957216ced34ed3569dd14d9cb2a8062c7e1450b4.jpg" width="840" loading="lazy" alt="Cụm lắp ráp CAD cánh tay robot để bàn 6 bậc tự do"></a>
+
+Bản thiết kế AdamBench yêu cầu tạo một cụm lắp ráp hoàn chỉnh cho cánh tay robot để bàn 6 bậc tự do, sử dụng các servo thông minh giao tiếp nối tiếp. Mỗi khớp phải là một khớp quay thực sự, được đỡ ở cả hai phía của servo; mô hình hoàn thiện phải được xuất dưới dạng tệp STEP.
+
+**Prompt**
+
+```text
+Dựng một cụm lắp ráp hoàn chỉnh cho cánh tay robot để bàn 6 bậc tự do, sử dụng các servo thông minh giao tiếp nối tiếp. Mỗi khớp phải là một khớp quay thực sự, được đỡ ở cả hai phía của servo. Xuất mô hình cuối cùng dưới dạng tệp STEP.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/six-degree-robot-arm-step-model) · [Bài đăng gốc](https://adam.new/research/adambench) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131126673433317873"></a>
+
+### Máy xay sinh tố thật sự xay được
+
+[Mentat](https://x.com/0xMentaat) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/functional-blender-appliance-model"><img src="../assets/previews/27e6bad15d9ac1f3bdb08598e8012fc5b06c374f995a3f2dd613da7a2c027a75.jpg" width="840" loading="lazy" alt="Máy xay sinh tố thật sự xay được"></a>
+
+Prompt dựng mô hình máy xay sinh tố bằng Blender, với thiết kế có thể thực sự xay được.
+
+**Prompt**
+
+```text
+Tạo một chiếc máy xay sinh tố thực sự xay được.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/functional-blender-appliance-model) · [Bài đăng gốc](https://x.com/0xMentaat/status/2131126673433317873) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131139175646728357"></a>
+
+### Crazy Jetski Rider: Game đua mô tô nước 3D
+
+[Mento](https://x.com/meent0) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/jetski-racing-game-threejs"><img src="../assets/previews/dc103979e8c2618cd7a4af128e3fb1859012922dfb3900c61c29122f9254fbac.jpg" width="840" loading="lazy" alt="Crazy Jetski Rider: Game đua mô tô nước 3D"></a>
+
+Prompt tạo game đua mô tô nước Three.js trong một tệp duy nhất, với camera góc nhìn người thứ ba, mặt nước gợn sóng phản chiếu, hiệu ứng nước bắn, cổng tăng tốc, vòng nhảy, chướng ngại vật nổi, điều khiển lái và tăng tốc, các màn biểu diễn trên dốc, HUD hiển thị điểm số và hệ số nhân, vạch đích cùng nút chơi lại.
+
+**Prompt**
+
+```text
+Xây dựng game đua mô tô nước 3D có tên "Crazy Jetski Rider" dưới dạng một tệp HTML duy nhất bằng three.js.
+
+- camera góc nhìn người thứ ba phía sau mô tô nước, mặt nước có sóng, hiệu ứng phản chiếu và nước bắn
+- đường đua có các cổng tăng tốc, vòng để nhảy qua và chướng ngại vật nổi
+- dùng phím mũi tên hoặc WASD để lái, phím cách để tăng tốc, nhảy khỏi dốc và thực hiện các động tác đơn giản
+- HUD: điểm số, tốc độ, hệ số nhân tăng dần khi chạy sạch, tên động tác biểu diễn bật lên trên màn hình
+- màn chơi kết thúc tại vạch đích, hiển thị điểm số cuối cùng và nút chơi lại
+- duy trì tốc độ mượt 60 fps trên laptop
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/jetski-racing-game-threejs) · [Bài đăng gốc](https://x.com/meent0/status/2131419901793325421) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131174988044484911"></a>
+
+### Phòng thí nghiệm Maglev khóa lượng tử YBCO tương tác
+
+[Alexey Fateev](https://x.com/superalesha) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/ybco-quantum-locking-maglev-lab"><img src="../assets/previews/e3f83d7de593e4f54ccd0f2edbe738bb8cdf3cf6e8e535ce1b9d55e71b84c339.jpg" width="840" loading="lazy" alt="Phòng thí nghiệm Maglev khóa lượng tử YBCO tương tác"></a>
+
+Prompt có thể tái sử dụng cho phòng thí nghiệm siêu dẫn WebGL tương tác. Prompt yêu cầu ghim một tinh thể YBCO trên ba thanh ray từ tính, cùng laser gia nhiệt làm mẫu vật nóng vượt 92 K để phá vỡ trạng thái khóa từ trong trải nghiệm 3D chạy trên trình duyệt.
+
+**Prompt**
+
+```text
+Ghim tinh thể YBCO trên ba thanh ray, rồi dùng laser gia nhiệt làm tinh thể nóng vượt 92 K ngay trong trình duyệt để phá vỡ trạng thái khóa lượng tử:
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/ybco-quantum-locking-maglev-lab) · [Bài đăng gốc](https://x.com/superalesha/status/2131175032990716080) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131356676162756814"></a>
+
+### Hoạt ảnh sách pop-up 3D lặp: The Dragon's Realm
+
+[Mento](https://x.com/meent0) · 2026-12-11
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/dragon-realm-popup-book-animation"><img src="../assets/previews/4c024e9079efef835a94b58427246b1557fb9827898976298053957200aa61db.jpg" width="840" loading="lazy" alt="Hoạt ảnh sách pop-up 3D lặp: The Dragon's Realm"></a>
+
+Tạo một hoạt ảnh sách pop-up 3D lặp dưới dạng một tệp HTML duy nhất bằng three.js. Cuốn sách đặt trên bàn gỗ dưới ánh sáng ấm dịu, trong khi camera từ từ xoay quanh. Sách tự động mở ra và trình bày năm trang đôi có hoạt ảnh, lần lượt là lâu đài, rồng, kraken tấn công một con tàu, khu rừng kỳ ảo và vương quốc trên mây. Mỗi cảnh sử dụng các lớp chi tiết giấy cắt rời nhô lên, gấp lại và đổ bóng, kèm chú thích trên mỗi trang đôi. Cuốn sách khép lại ở trang cuối có dòng chữ &quot;The End&quot;.
+
+**Prompt**
+
+```text
+Xây dựng một hoạt ảnh sách pop-up 3D dưới dạng một tệp HTML duy nhất bằng three.js.
+
+- một cuốn sách bìa cứng cũ đặt trên bàn gỗ, ánh sáng ấm dịu, camera từ từ xoay quanh
+- bìa sách ghi "The Dragon's Realm", sách tự mở ra
+- 5 trang đôi, mỗi trang tự động lật và cảnh giấy bên trong bung lên khỏi trang:
+  1. lâu đài, 2. rồng, 3. kraken tấn công một con tàu, 4. khu rừng kỳ ảo, 5. vương quốc trên mây
+- mỗi cảnh được tạo từ các lớp chi tiết giấy cắt rời nhô lên, gấp lại và đổ bóng
+- một chú thích nhỏ in ở cuối mỗi trang đôi
+- sau trang đôi cuối cùng, sách khép lại ở trang cuối có dòng chữ "The End"
+- mượt mà ở 60 fps, toàn bộ hoạt ảnh lặp lại
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/dragon-realm-popup-book-animation) · [Bài đăng gốc](https://x.com/meent0/status/2131356768022233310) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D
@@ -4126,7 +3907,7 @@ So sánh trực quan tiêu đề, lúc chơi bình thường, từng vùng, bả
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 428 ví dụ trên trang chính thức →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 439 ví dụ trên trang chính thức →</a></strong></p>
 <p><sub>Để README trên GitHub hiển thị mượt mà, chỉ 100 ví dụ mới nhất được trình bày tại đây.</sub></p>
 <br>
 </td></tr>

@@ -29,7 +29,7 @@
 
 探索 GPT-6 Astra 在 Blender、Three.js、Unreal Engine、Unity 和浏览器中的提示词与 3D 作品。
 
-**428 条案例 · 14 种语言 · 17 条附项目源码**
+**439 条案例 · 14 种语言 · 17 条附项目源码**
 
 ## 精选作品
 
@@ -56,17 +56,6 @@
 - [Blender 中的 DeLorean 时光机 3D 模型](#2126381294569292123) · GitHub
 - [无尽复古未来风 GT 大道](#2127463406248534267) · GitHub
 - [棉质托特包，带两条肩带](#2129242428494225561) · GitHub
-- [AH-64E Apache Guardian 详细 3D 视觉展示](#2108475056082850278)
-- [可交互蜂蜜键盘](#2108501256067285443)
-- [互动式 3D 软糖骰子体验](#2108505251036774875)
-- [可交互的漂浮霓虹岛](#2108574047948656981)
-- [Castle Jelly 互动式 WebGPU 立体微缩场景](#2108649845405929924)
-- [高斯泼溅版 Photoshop](#2108711089827647965)
-- [镀铬球体上的交互式 3D 布料模拟](#2108912938656407888)
-- [Three.js 中的马里奥角色](#2108976915449012592)
-- [交互式写实 3D 高速公路汽车场景](#2108981890493358527)
-- [潮池水母：互动式 3D 海岸生态系统](#2109015574177075610)
-- [Three.js 与 WebGPU 迷幻 3D 视觉效果](#2109060292667982172)
 - [低多边形开放世界驾驶沙盒游戏](#2109153428635267345)
 - [带行走动画的 Blender 地精模型](#2109268147068862675)
 - [毛绒企鹅 WebGPU 材质研究](#2109288662319919127)
@@ -149,6 +138,17 @@
 - [Three.js 雪夜日式温泉微缩场景](#2129698429505056914)
 - [雨夜拉面小巷立体场景与 3D 高斯泼溅](#2129700726393770299)
 - [Marina Bay Sands 屋顶无边泳池写实 3D 微缩场景](#2129724380074705193)
+- [在 Blender 中用代码制作生锈怪兽卡车](#2130726088431288410)
+- [用 Three.js 制作水晶球](#2130744517254840757)
+- [黄昏时分的埃菲尔铁塔](#2130756367539642684)
+- [土星五号火箭发射](#2130857209626288251)
+- [圣诞夜驾驶红色超级跑车回家](#2131046061464809754)
+- [圣诞夜驾驶红色超级跑车回家](#2131063895494140111)
+- [六自由度桌面机械臂 CAD 装配体](#2131091336187216242)
+- [一台真正能搅拌的搅拌机](#2131126673433317873)
+- [疯狂水上摩托骑手：3D 水上摩托竞速游戏](#2131139175646728357)
+- [交互式 YBCO 量子锁定磁悬浮实验室](#2131174988044484911)
+- [《龙之领域》循环 3D 立体书动画](#2131356676162756814)
 - [一二三，木头人：3D 生存游戏](#red-light-green-light)
 - [黄金矿工：24 关 3D 挖矿游戏](#golden-miner)
 
@@ -267,461 +267,6 @@
 ```
 
 [查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/cotton-tote-bag-shoulder-straps) · [查看原帖](https://github.com/NVlabs/USDCraft) · [项目源码](https://github.com/NVlabs/USDCraft) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2108475056082850278"></a>
-
-### AH-64E Apache Guardian 详细 3D 视觉展示
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/ah-64e-apache-guardian-3d-presentation"><img src="../assets/previews/fd8142675f34e3f821c50b1c40d77c14511da5856c49286395ea2a89c2ace83d.jpg" width="840" loading="lazy" alt="AH-64E Apache Guardian 详细 3D 视觉展示"></a>
-
-一篇对比文章称，使用 GPT-6 Astra 和 Claude Opus 5.5 分别运行了同一提示词。该提示词要求对 AH-64E Apache Guardian 直升机进行详细的 3D 视觉展示。
-
-**提示词**
-
-```text
-创建 AH-64E Apache Guardian 的详细 3D 视觉展示
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/ah-64e-apache-guardian-3d-presentation) · [查看原帖](https://x.com/maker_evan/status/2108475056082850278) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2108501256067285443"></a>
-
-### 可交互蜂蜜键盘
-
-[Harry Jackson](https://x.com/keydol123) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/interactive-honey-keyboard"><img src="../assets/previews/9bb3e9bf5252fdffa56150b6a6dfa89a3fc2d4f071253f34bd489af5d41f0f41.jpg" width="840" loading="lazy" alt="可交互蜂蜜键盘"></a>
-
-创建一个由蜂蜜制成的可交互键盘。主帖表明，这是与链接中的 GPT-6 Astra 应用进行对比时使用的同一条提示词。
-
-**提示词**
-
-```text
-构建一个由蜂蜜制成的可交互键盘。
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/interactive-honey-keyboard) · [查看原帖](https://x.com/keydol123/status/2108501256067285443) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2108505251036774875"></a>
-
-### 互动式 3D 软糖骰子体验
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/interactive-3d-gummy-dice-experience"><img src="../assets/previews/21e4b35516b67133cef39cd3c41d552c7db21e89fe63f222b52f28809e0cf961.jpg" width="840" loading="lazy" alt="互动式 3D 软糖骰子体验"></a>
-
-基于浏览器的互动式 3D 软糖骰子体验。根作者称，GPT-6 Astra 和 Claude Opus 5.5 使用了相同的提示词。
-
-**提示词**
-
-```text
-在浏览器中创建一个互动式 3D 软糖骰子体验
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/interactive-3d-gummy-dice-experience) · [查看原帖](https://x.com/maker_evan/status/2108505251036774875) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2108574047948656981"></a>
-
-### 可交互的漂浮霓虹岛
-
-[Fazley](https://x.com/itsfazley) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/floating-neon-island-interactive-3d-scene"><img src="../assets/previews/c4e9c93bb51b2459443d30da91ac4a590395a7ba3da6969786e682099641851b.jpg" width="840" loading="lazy" alt="可交互的漂浮霓虹岛"></a>
-
-作者提供的一条提示词，用于创建完整的 Three.js 和 Vite 交互式 3D 场景：一个程序化生成的漂浮岛屿，包含草地、岩石侧壁、霓虹树、粒子、氛围雾、电影感灯光、缓慢旋转，以及由鼠标驱动的摄像机视差。帖子称，同一条提示词已在两个模型之间进行了对比。
-
-**提示词**
-
-```text
-使用 Three.js、JavaScript 和 Vite，构建一个精美的交互式 3D 场景。
-
-概念：漂浮霓虹岛
-
-创建一个悬浮在黑暗太空环境中的小型漂浮岛屿。
-
-要求：
-使用程序化几何体制作漂浮岛屿，顶部覆盖草地，侧面呈现岩石质感。
-在岛屿中央加入一棵发光的霓虹树，树叶带有动态自发光效果。
-在岛屿周围加入少量漂浮的发光粒子。
-使用布满星星的背景，并加入 subtle 的氛围雾。
-加入真实感灯光、阴影、环境光遮蔽和泛光效果。
-让岛屿缓慢旋转，并配合平滑自然的动画。
-使用鼠标控制摄像机移动，呈现细微的视差效果。
-加入极简 UI，显示标题“THE LAST ISLAND”和一条简短提示：“拖动探索”。
-采用响应式布局，确保在桌面端和移动端都能正常显示。
-
-视觉方向
-追求精致、电影感、游戏化的美术风格。使用深海军蓝背景，搭配青色和紫色霓虹点缀，以及柔和的氛围光照。
-
-技术限制
-使用 Three.js 和 Vite。
-所有几何体都必须通过程序化方式生成。不得使用外部 3D 模型或付费资源。
-保持代码整洁、结构清晰。
-确保场景能在现代浏览器中流畅运行。
-提供所有必要的设置说明。
-
-优先级：视觉质量、动画流畅度和统一的艺术方向。避免做成千篇一律的演示项目，要让它像一款独立游戏中的微型世界。
-
-构建完整且可运行的项目，不要只解释如何创建它。
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/floating-neon-island-interactive-3d-scene) · [查看原帖](https://x.com/itsfazley/status/2108574052294017509) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2108649845405929924"></a>
-
-### Castle Jelly 互动式 WebGPU 立体微缩场景
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/castle-jelly-interactive-webgpu-diorama"><img src="../assets/previews/45f0f466b9571f31fc1af32aac463458c2b6038abc7e828a5fc2e20652a38ce2.jpg" width="840" loading="lazy" alt="Castle Jelly 互动式 WebGPU 立体微缩场景"></a>
-
-作者在一条经验证的评论中提供了此提示词，用于相同提示词下 GPT-6 Astra 与 Claude 的对比。提示词要求创建一个互动式 WebGPU 果冻湖立体微缩场景：包含童话风格的悬崖城堡、分层糖果岩地形、瀑布物理效果、航行中的帆船，以及可触控的烟花、吊桥升降、金币、水波和时间控制。
-
-**提示词**
-
-```text
-创建一个名为“Castle Jelly”的单文件 WebGPU“材质研究”页面，风格参考我的果冻立体微缩场景系列（Pirate Jelly / Island Jelly）：在纸艺工作室的桌面上放置一块方形、微微晃动的果冻湖，切割面展示糖果色地层；右侧为玻璃质感控制面板，左下角显示“玩法说明”，界面使用英文，并采用适合移动端的底部抽屉布局。
-立体场景：悬崖上的童话城堡。方块后侧左方是一片高原，前方是由糖果条纹岩石构成的陡直岩壁（与方块切割面相匹配的千层蛋糕式地层，湖面下方为碎石坡）；使用 SDF 和表面网格生成网格，朝上的表面覆盖着苔藓。草地上有一座奶油色城堡，配有圆形塔楼、光泽粉色／淡紫色／蓝色锥形屋顶、金色尖顶饰、飘动的三角旗、雉堞城墙、大厅、拱形窗户（白天为深色玻璃，夜晚透出灯光）、带吊桥的门楼、门旁的火盆、果冻质感的松树、开花灌木和芦苇。一条河从泉眼涌出，经过城门，从吊桥下流过，再从边缘倾泻而下，形成弧形瀑布落入果冻湖中——并继续向果冻内部流动：水流形成逐渐散开的羽状水团，被气泡带动向下后再上浮，明亮的水流丝线沿着湖底流淌。瀑布冲击水面，产生浅水波、泡沫、水花和薄雾。一艘小型皇家帆船（蓝色船身、白色船帆、王冠旗帜）绕湖航行。
-互动：烟花（从塔楼发射火箭，绽放彩色烟花，照亮城堡和湖面；夜间自动播放）、降下／升起吊桥、皇家鸣礼炮（船只开火并激起水花）、许愿金币（投入瀑布下方的水池）；点击塔楼／城门／火盆／船只，拖动水面制造波浪，倾斜方块，投掷金币和球，弯折松树。滑块：硬度、瀑布（流量）、波浪阻尼、时间（正午 → 日落 → 星空夜晚）。配色：冰川、玫瑰、淡紫。加入阴影、焦散、果冻内部折射和固定步长物理模拟。
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/castle-jelly-interactive-webgpu-diorama) · [查看原帖](https://x.com/vib3coded/status/2108649989098594707) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2108711089827647965"></a>
-
-### 高斯泼溅版 Photoshop
-
-[duck engineer](https://x.com/equacc) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/photoshop-like-gaussian-splat-editor"><img src="../assets/previews/76060816d4af306e2fa9a9994188e7d8176886fc50cb4249ef1dd048624cf6a5.jpg" width="840" loading="lazy" alt="高斯泼溅版 Photoshop"></a>
-
-为高斯泼溅打造的交互式 Photoshop 风格编辑器构想。作者称，这是他在一个晚上向 Astra 提出的项目。
-
-**提示词**
-
-```text
-嘿，我们来做一个高斯泼溅版 Photoshop，因为 https://t.co/y592QAHMZH 还不够
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/photoshop-like-gaussian-splat-editor) · [查看原帖](https://x.com/equacc/status/2108711089827647965) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2108912938656407888"></a>
-
-### 镀铬球体上的交互式 3D 布料模拟
-
-[EvoLink.ai](https://x.com/EvoLinkAi) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/interactive-cloth-simulation-chrome-sphere"><img src="../assets/previews/9ad6950acc582fada95a4d2b581046313eebc4abdc1ca173922e7e6900310540.jpg" width="840" loading="lazy" alt="镀铬球体上的交互式 3D 布料模拟"></a>
-
-EvoLink.ai 在作者评论中发布的提示词，用于构建基于浏览器的交互式 3D 布料模拟。提示词指定了一块珊瑚红色缎面布料从空中真实落下并披覆在镀铬球体上，使用 4 到 4,096 个四边形的六档明确标注网格密度，完成一次确定性的 24 秒展示，并支持直接拖拽布料。
-
-**提示词**
-
-```text
-构建一个精致、可交互的 3D 布料模拟，用于对比不同 AI 编程模型的视觉效果。
-
-核心画面：一块方形布料落到静止的镀铬球体上。使用逐步增加密度的布料网格，完全重复相同的下落过程，展示形变的变化。
-
-使用 Three.js 和 TypeScript/JavaScript 创建一个可运行的浏览器应用，并在当前工作区中实现和运行。自主完成项目，在结束前进行测试并修复问题。
-
-视觉方向
-
-目标是打造高级、令人满足的 3D 动画：一个大而清晰可见的主体、漂亮的布料、可信的接触效果，以及克制的摄影棚灯光。
-
-采用 16:9 构图。最终录制画面会与另外两段录制内容上下排列在一个竖版 9:16 视频中，因此缩小到手机屏幕三分之一大小后，所有内容仍必须清晰可读。
-
-场景：
-- 静止的抛光镀铬球体，位于哑光深炭灰色地面上方。
-- 一块浓郁珊瑚红色的方形缎面布料，水平悬浮在球体上方。
-- 布料边长约为球体直径的 2.6 倍，使边缘能够披覆到球体周围。
-- 一盏大型柔和主光、柔和补光，以及一盏细微轮廓光。
-- 宽阔的摄影棚反射，使镀铬材质清晰可辨。
-- 柔和的接触阴影和清晰可见的褶皱。
-- 克制的深色背景，让布料、球体和地面之间形成明显区分。
-
-布料应呈现织物缎面的质感，而不是橡胶、液体、箔材或塑料。使用细微纹理和克制的光泽。正确渲染正反两面。
-
-选择固定的略微俯视三分之四视角，能够看到球体顶部和垂下的布料边缘。主体要足够大，同时为初始下落留出充足空间。
-
-自动展示期间不得环绕移动镜头。不要加入装饰性仪表盘、品牌信息、模型名称、开场闪屏或不必要的文字。
-
-真实布料模拟
-
-使用实时物理模拟。可以采用基于位置的动力学或扩展基于位置的动力学求解器，但应选择能够可靠运行且性能良好的实现方案。
-
-运动必须由重力、约束和碰撞处理自然产生。
-
-不要：
-- 用预录视频替代布料。
-- 使用着色器波动或预制顶点动画代替模拟。
-- 将顶点动画至预计算的披覆形状。
-- 显示与网格无关的任意面数。
-- 显示低分辨率标签，却换入高分辨率布料。
-
-实现以下内容：
-- 重力。
-- 抵抗拉伸的结构约束。
-- 抗剪切。
-- 抗弯曲。
-- 阻尼。
-- 稳定的球体和地面碰撞。
-- 较小的碰撞边距，避免出现明显穿插，同时不让布料悬浮。
-- 独立于渲染帧率的一致模拟计时。
-
-布料释放后必须完全自由：不要固定四角。
-
-所有网格密度都使用相同的物理尺寸和目标材质属性。设置质量和约束时要考虑网格间距，确保改变网格密度不会任意改变总质量或布料刚度。
-
-每个级别都使用相同的确定性初始设置。可以相对球体添加小幅固定偏移或旋转，以形成更有吸引力的不对称褶皱，但所有运行都必须保持一致。
-
-优先防止布料穿过球体。对于粗网格，仅检查顶点是不够的：边或三角形可能在顶点仍位于球体外部时与球体相交。应尽可能妥善处理这一情况，不要通过镜头位置掩盖失败。
-
-允许粗网格呈现粗糙效果。更高分辨率应自然展现更细致的形变，不要人为伪造“改善”。
-
-网格分辨率与如实标注
-
-使用以下方形模拟网格：
-
-2 × 2 个网格单元 = 4 个四边形
-4 × 4 个网格单元 = 16 个四边形
-8 × 8 个网格单元 = 64 个四边形
-16 × 16 个网格单元 = 256 个四边形
-32 × 32 个网格单元 = 1,024 个四边形
-64 × 64 个网格单元 = 4,096 个四边形
-
-每个四边形都渲染为两个三角形。
-
-录制画面中的大号标签应显示：
-“4 个面”
-“16 个面”
-“64 个面”
-“256 个面”
-“1,024 个面”
-“4,096 个面”
-
-加入统一的小号副标题：
-“四边形网格”
-
-在展开的控制面板中显示准确的四边形、三角形和顶点数量，并从当前网格中计算得出。
-
-不要添加会误导显示分辨率的隐藏细分。着色可以使用平滑着色，但布料的可见几何形状必须与所选网格一致。
-
-自动展示——恰好 24 秒
-
-添加一个“展示”按钮，用于启动确定性序列。
-
-共六个阶段，每阶段恰好 4 秒：
-
-1. 4 个面
-2. 16 个面
-3. 64 个面
-4. 256 个面
-5. 1,024 个面
-6. 4,096 个面
-
-每个阶段：
-- 前 0.25 秒：将布料重置到完全一致的悬浮初始位置，并显示更新后的数量。
-- 接下来 3.75 秒：释放布料，模拟其下落和披覆过程。
-- 立即重置进入下一阶段，不显示加载画面，也不要设置过长的转场。
-
-预先创建或准备所需资源，确保切换分辨率时不会出现明显停顿。
-
-整个过程中保持镜头、灯光、布料颜色、物体位置和模拟时间尺度一致。
-
-不要为了保持帧率而在更高分辨率下放慢模拟，应优化求解器。
-
-结束时保留最后一个场景并允许交互。提供一键重播功能。
-
-INTERACTION
-
-在自动展示之外，支持：
-- 选择任意网格分辨率。
-- 使布料下落/重置。
-- 暂停/继续。
-- 切换细微的线框叠加层。
-- 使用鼠标或触控抓取并拖动布料。
-- 释放布料，使正常模拟恢复。
-
-拖动时应临时约束被抓取区域，而不是让整块布料瞬移。限制拖动范围，以保持模拟稳定。
-
-切换分辨率时必须干净地替换布料并重置其状态。
-
-提供录制模式：未激活时隐藏控件和光标，只保留场景与紧凑的面数标签。所有阶段的标签必须完全位于同一位置。
-
-使主场景具备响应式布局，并提供可靠的 16:9 录制画面。避免出现滚动条和内容裁切。
-
-工程与性能
-
-使用工作区中可用的工具和依赖。可以使用程序化材质和环境光照；避免依赖脆弱的外部资源 URL。
-
-目标是在桌面端以 60 fps 流畅播放，在最高分辨率下最低达到 30 fps。如条件允许，应在实际浏览器中测量性能。不要声称未经测量的帧率。
-
-使用固定模拟时间步长、适当的子步数和高效数据结构。避免每帧进行不必要的内存分配。
-
-处理以下情况：
-- 重复启动展示。
-- 模拟过程中重置。
-- 交互期间切换分辨率。
-- 在画布外释放指针。
-- 窗口调整大小。
-- 清理被替换的几何体和事件处理器。
-
-如果性能出现问题，应先优化，再降低视觉质量。不要悄悄降低要求的网格分辨率。
-
-PRIORITIES
-
-1. 可运行的布料物理模拟，以及与球体可信的接触效果。
-2. 漂亮且清晰易读的布料与灯光。
-3. 可靠同步的 24 秒展示。
-4. 流畅性能。
-5. 简洁、实用的控制项。
-
-保持范围聚焦。不要花时间构建无关的 UI 或额外场景。
-
-VALIDATION
-
-完成前：
-- 运行应用。
-- 验证每个网格数量。
-- 运行完整展示。
-- 检查低分辨率碰撞以及高分辨率褶皱。
-- 测试重置、重播、线框和拖动。
-- 检查 16:9 录制构图。
-- 如果浏览器工具可用，检查浏览器错误。
-- 修复发现的问题。
-
-如果无法直观检查浏览器，应明确说明，而不是声称已完成视觉验证。
-
-最后附上简短总结：
-- 如何启动应用。
-- 如何启动展示和录制模式。
-- 测试了哪些内容。
-- 仍有哪些限制。
-
-交付可运行的应用，而不只是实现方案。
-
-灵感来自 @noclipepe
-
-在你的 agent 中使用 Haiku 5.5 API：
-
-https://t.co/BmU7fO6uOJ
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/interactive-cloth-simulation-chrome-sphere) · [查看原帖](https://x.com/EvoLinkAi/status/2108912941328154844) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2108976915449012592"></a>
-
-### Three.js 中的马里奥角色
-
-[eliancode](https://x.com/eliancodex) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/mario-character-threejs-model"><img src="../assets/previews/e698e6d30c93446fff510a2eb8e96ba3792afc5d8fdca299bb1f222dc12f6fd9.png" width="840" loading="lazy" alt="Three.js 中的马里奥角色"></a>
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/mario-character-threejs-model"><img src="../assets/previews/3a86573361bba61c5eb7c7f4c34e3c92f4cd1d5bc816d311437cc79f274b2174.jpg" width="840" loading="lazy" alt="Three.js 中的马里奥角色"></a>
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/mario-character-threejs-model"><img src="../assets/previews/e3038c4dfabfc061f9357a587d3e0b5668dab44637d713225f0448bdd5067348.jpg" width="840" loading="lazy" alt="Three.js 中的马里奥角色"></a>
-
-用于在 Three.js 中重现马里奥 3D 角色的提示词，要求在单个自包含 HTML 文件中完成，且不使用外部资源。原作者将其介绍为用于 GPT-6 Luna High 与 Grok 4.7 High 对比测试的提示词。
-
-**提示词**
-
-```text
-在 Three.js 中重现马里奥这一角色（不是马里奥游戏）。使用单个 HTML 文件，不使用外部资源。
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/mario-character-threejs-model) · [查看原帖](https://x.com/eliancodex/status/2108976915449012592) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2108981890493358527"></a>
-
-### 交互式写实 3D 高速公路汽车场景
-
-[sgarlen](https://x.com/sgarlen01) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/interactive-realistic-highway-car-scene"><img src="../assets/previews/cc06e0cb614b7c3e46b27123aa4704e11465367098809d2570d81eb5ffba6124.jpg" width="840" loading="lazy" alt="交互式写实 3D 高速公路汽车场景"></a>
-
-原作者逐字引用的一行提示词，用于 GPT Astra 与 Opus 5.5 的同提示词对比。该提示词要求生成一个写实的交互式 3D 高速公路汽车场景。帖子中列出的输出详情不属于提示词内容。
-
-**提示词**
-
-```text
-构建一个汽车在高速公路上高速行驶的写实 3D 场景，并使其具备交互功能
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/interactive-realistic-highway-car-scene) · [查看原帖](https://x.com/sgarlen01/status/2108981890493358527) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2109015574177075610"></a>
-
-### 潮池水母：互动式 3D 海岸生态系统
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/tidepool-jelly-interactive-3d-ecosystem"><img src="../assets/previews/2c30633f7bcda16b7c0efd2c6c9e3641f6e6fbed39460f26df37eb304ca7831c.jpg" width="840" loading="lazy" alt="潮池水母：互动式 3D 海岸生态系统"></a>
-
-作者发布的互动式 3D 果冻潮池生态系统提示词：一个漂浮的剖切式海岸场景，包含动态潮汐、交互式水体、果冻般的海洋生物、生物卡片、镜头控制和可调节的环境设置。原帖称，这条相同的提示词曾在 ChatGPT-6 Astra 和 Claude Opus 5.5 之间进行对比。
-
-**提示词**
-
-```text
-创建“潮池水母”——一个互动式 3D 微型海岸生态系统，让场景中的一切都呈现柔软、Q 弹、半透明果冻般的质感。
-在暖白色背景前展示一段悬浮的抬升式剖切海岸。地表下方加入分层的沙土和岩石，浅青绿色水体、岩石潮池、圆润卵石、贝壳，以及零星的海岸绿植。使用正交相机，并提供环绕和缩放控制。
-让水体成为场景主角：呈现可信的波浪、扩散的涟漪、反射、折射、水下焦散和湿润的岸线。制作涨潮与退潮动画，让潮汐注满并排空潮池。用户点击或拖过水面时，应在对应位置产生局部涟漪，并自然淡出。
-在潮池中加入会动的果冻质感海洋生物：小螃蟹、海星、海葵、蜗牛、贻贝、虾和小鱼。为每个物种设计独特的移动方式与行为。螃蟹绕着岩石横行，海葵随水流摇摆，蜗牛缓慢爬行，小鱼成松散群体游动。它们移动时，身体应轻柔地摆动并发生形变。
-用户点击生物后，让镜头聚焦该生物，并显示紧凑的物种卡片。允许轻柔的互动触发 Q 弹反应，随后平滑恢复原始形状。
-添加简洁、极简的控制面板，包含：
-潮汐高度和自动潮汐循环。
-波浪强度和水体清晰度。
-果冻柔软度。
-昼夜照明。
-物种显示开关。
-暂停、重置和随机化生态系统按钮。
-夜间让水体和选定的生物呈现细腻的生物发光效果。
-采用优雅的编辑风格字体、充足留白和克制的 UI 样式。将“潮池水母”标题置于左上角，控制项放在右侧。场景应占据屏幕的主要视觉区域。
-使用 Three.js 和适用场景下的自定义着色器，构建完整可用的浏览器体验。优先打磨出色的水体效果、可信的生物运动、富有触感的果冻材质和流畅的运行性能。所有控制项都必须有效。避免静态模型图、占位资源和过大的界面元素。
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/tidepool-jelly-interactive-3d-ecosystem) · [查看原帖](https://x.com/vib3coded/status/2109016138030141473) · [返回案例导航](#all-prompts)
-
----
-
-<a id="2109060292667982172"></a>
-
-### Three.js 与 WebGPU 迷幻 3D 视觉效果
-
-[ashe](https://x.com/ashebytes) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/zh/3d-prompts/trippy-threejs-webgpu-3d-visual"><img src="../assets/previews/600ddd83a61a53793dd2a19a4c2e1ee377ae17c60e440f66cf9dfcb8b65193d8.jpg" width="840" loading="lazy" alt="Three.js 与 WebGPU 迷幻 3D 视觉效果"></a>
-
-一条提示词推荐，建议使用 Astra 或 Opus 5.5，通过 Three.js 和 WebGPU 制作奇幻、灵动的 3D 视觉效果。该帖子将其作为通用的可视化提示词，并非链接中的 Navier–Stokes 讲解内容所确认使用的输入。
-
-**提示词**
-
-```text
-你能不能用 Three.js 和 WebGPU 为我创作一个非常迷幻的视觉效果，展示一下你的 3D 能力？随便做出你想到的任何奇幻又妙趣横生的东西……可以把它放在 https://t.co/QLGn7mQK6h 里
-```
-
-[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/trippy-threejs-webgpu-3d-visual) · [查看原帖](https://x.com/ashebytes/status/2109060292667982172) · [返回案例导航](#all-prompts)
 
 ---
 
@@ -3978,6 +3523,242 @@ FINISH
 
 ---
 
+<a id="2130726088431288410"></a>
+
+### 在 Blender 中用代码制作生锈怪兽卡车
+
+[JasonMich](https://x.com/JasonMichalas) · 2026-12-09
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/rusty-monster-truck-blender-model"><img src="../assets/previews/8c2c0d4bdf2cec847e6c98739fb68d89579ca1456a5fdb08d6728876e4313691.jpg" width="840" loading="lazy" alt="在 Blender 中用代码制作生锈怪兽卡车"></a>
+
+使用代码在 Blender 中制作生锈怪兽卡车的提示词。原文将其介绍为用于比较 GPT-6.2 Astra 和 Sonnet 5.5 的同一条提示词。
+
+**提示词**
+
+```text
+使用代码在 Blender 中制作一辆生锈的怪兽卡车
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/rusty-monster-truck-blender-model) · [查看原帖](https://x.com/JasonMichalas/status/2130726088431288410) · [返回案例导航](#all-prompts)
+
+---
+
+<a id="2130744517254840757"></a>
+
+### 用 Three.js 制作水晶球
+
+[Orion](https://x.com/0xOrionVega) · 2026-12-09
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/threejs-crystal-ball-model"><img src="../assets/previews/e7bb457569d7a8655a4550b0d235b0a38d9b2db80f2f40fb856e403054f369de.jpg" width="840" loading="lazy" alt="用 Three.js 制作水晶球"></a>
+
+提示词要求用 Three.js 制作一个水晶球，并且不使用任何图片。作者称这是 Astra 与 Opus 对比时使用的同一提示词。
+
+**提示词**
+
+```text
+用 three.js 做一个水晶球，不用任何图片
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/threejs-crystal-ball-model) · [查看原帖](https://x.com/0xOrionVega/status/2130744517254840757) · [返回案例导航](#all-prompts)
+
+---
+
+<a id="2130756367539642684"></a>
+
+### 黄昏时分的埃菲尔铁塔
+
+[Hollin](https://x.com/thehollin) · 2026-12-09
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/eiffel-tower-dusk-3d-scene"><img src="../assets/previews/396a1d783e77b96380c1a89675f751ab2bb21139f3e12def7ba88b83303f1558.jpg" width="840" loading="lazy" alt="黄昏时分的埃菲尔铁塔"></a>
+
+用于构建黄昏时分埃菲尔铁塔的提示词。该帖子展示的是概念渲染对比，而非基准测试。
+
+**提示词**
+
+```text
+构建黄昏时分的埃菲尔铁塔
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/eiffel-tower-dusk-3d-scene) · [查看原帖](https://x.com/thehollin/status/2130756367539642684) · [返回案例导航](#all-prompts)
+
+---
+
+<a id="2130857209626288251"></a>
+
+### 土星五号火箭发射
+
+[Lumen](https://x.com/lumenxbt) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/saturn-v-rocket-launch-animation"><img src="../assets/previews/13b46f90519810f7e8ed338f9bc45df005fb6cc930f26385c60265cfe5c02b75.jpg" width="840" loading="lazy" alt="土星五号火箭发射"></a>
+
+一个用于生成土星五号火箭发射场景的提示词。帖子将其介绍为用于对比 Astra 6.3 和 Opus 5.6 输出效果的同一提示词。
+
+**提示词**
+
+```text
+发射土星五号火箭
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/saturn-v-rocket-launch-animation) · [查看原帖](https://x.com/lumenxbt/status/2130857209626288251) · [返回案例导航](#all-prompts)
+
+---
+
+<a id="2131046061464809754"></a>
+
+### 圣诞夜驾驶红色超级跑车回家
+
+[Spacerrrr](https://x.com/MechM4N) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/christmas-night-supercar-driving-scene"><img src="../assets/previews/f93504e0f2d80da9a5578a2f0a616c46dc87aaf25c45f796682c4e175039e85d.jpg" width="840" loading="lazy" alt="圣诞夜驾驶红色超级跑车回家"></a>
+
+一段简短的 Three.js 场景提示词：描绘一辆红色超级跑车在圣诞夜驶回家。
+
+**提示词**
+
+```text
+一辆红色超级跑车在圣诞夜驶回家。Three.js，20 秒
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/christmas-night-supercar-driving-scene) · [查看原帖](https://x.com/MechM4N/status/2131046061464809754) · [返回案例导航](#all-prompts)
+
+---
+
+<a id="2131063895494140111"></a>
+
+### 圣诞夜驾驶红色超级跑车回家
+
+[𝗦𝗺𝗮𝗿𝘁𝗰𝗼𝗶𝗻 🃟](https://x.com/smartcoin69) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/christmas-night-supercar-driving-movie"><img src="../assets/previews/c2a072a0a5cc6ab2acb4daf5178afe91790be5e30343b65e43cd19a3460fd006.jpg" width="840" loading="lazy" alt="圣诞夜驾驶红色超级跑车回家"></a>
+
+一部时长 20 秒的 Three.js 影片，讲述一辆红色超级跑车在圣诞夜开车回家。作者称，这条完整提示词同时提供给了 ChatGPT-6.3 Astra 和 Opus 5.6。
+
+**提示词**
+
+```text
+一辆红色超级跑车在圣诞夜开车回家，Three.js，20 秒
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/christmas-night-supercar-driving-movie) · [查看原帖](https://x.com/smartcoin69/status/2131063895494140111) · [返回案例导航](#all-prompts)
+
+---
+
+<a id="2131091336187216242"></a>
+
+### 六自由度桌面机械臂 CAD 装配体
+
+[adam.new](https://adam.new/) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/six-degree-robot-arm-step-model"><img src="../assets/previews/1099dc011fe3fdf68d3aaaca957216ced34ed3569dd14d9cb2a8062c7e1450b4.jpg" width="840" loading="lazy" alt="六自由度桌面机械臂 CAD 装配体"></a>
+
+AdamBench 设计简报要求模型使用串行智能舵机构建一个完整的六自由度桌面机械臂装配体。每个关节都必须是真实的旋转关节接口，并在舵机两侧提供支撑。完成的模型必须以 STEP 文件交付。
+
+**提示词**
+
+```text
+将一个完整的六自由度桌面机械臂建模为装配体，使用串行智能舵机组装。每个关节都必须是真实的旋转关节接口，并在舵机两侧提供支撑。将最终模型以 STEP 文件交付。
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/six-degree-robot-arm-step-model) · [查看原帖](https://adam.new/research/adambench) · [返回案例导航](#all-prompts)
+
+---
+
+<a id="2131126673433317873"></a>
+
+### 一台真正能搅拌的搅拌机
+
+[Mentat](https://x.com/0xMentaat) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/functional-blender-appliance-model"><img src="../assets/previews/27e6bad15d9ac1f3bdb08598e8012fc5b06c374f995a3f2dd613da7a2c027a75.jpg" width="840" loading="lazy" alt="一台真正能搅拌的搅拌机"></a>
+
+用于制作一台真正能搅拌食材的搅拌机的 Blender 建模提示词。
+
+**提示词**
+
+```text
+制作一台真正能搅拌食材的搅拌机。
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/functional-blender-appliance-model) · [查看原帖](https://x.com/0xMentaat/status/2131126673433317873) · [返回案例导航](#all-prompts)
+
+---
+
+<a id="2131139175646728357"></a>
+
+### 疯狂水上摩托骑手：3D 水上摩托竞速游戏
+
+[Mento](https://x.com/meent0) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/jetski-racing-game-threejs"><img src="../assets/previews/dc103979e8c2618cd7a4af128e3fb1859012922dfb3900c61c29122f9254fbac.jpg" width="840" loading="lazy" alt="疯狂水上摩托骑手：3D 水上摩托竞速游戏"></a>
+
+使用 Three.js 制作的单文件水上摩托竞速游戏，包含第三人称视角、波浪与反射水面、水花、加速门、跳跃环、漂浮障碍物、转向和加速控制、坡道特技、分数与倍率 HUD、终点线以及重新开始按钮。
+
+**提示词**
+
+```text
+使用 three.js，以单个 HTML 文件构建一款名为“Crazy Jetski Rider”的 3D 水上摩托竞速游戏。
+
+- 使用位于水上摩托后方的第三人称摄像机，水面带有波浪、反射和水花
+- 赛道包含加速门、供玩家穿越的跳跃环和漂浮障碍物
+- 使用方向键或 WASD 转向，按空格键加速，可从坡道起跳并完成简单特技
+- HUD 显示分数、速度，以及随着连续无失误表现不断增长的倍率；特技名称会弹出显示在屏幕上
+- 到达终点线后关卡结束，显示最终分数和重新开始按钮
+- 在笔记本电脑上保持流畅的 60 FPS
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/jetski-racing-game-threejs) · [查看原帖](https://x.com/meent0/status/2131419901793325421) · [返回案例导航](#all-prompts)
+
+---
+
+<a id="2131174988044484911"></a>
+
+### 交互式 YBCO 量子锁定磁悬浮实验室
+
+[Alexey Fateev](https://x.com/superalesha) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/ybco-quantum-locking-maglev-lab"><img src="../assets/previews/e3f83d7de593e4f54ccd0f2edbe738bb8cdf3cf6e8e535ce1b9d55e71b84c339.jpg" width="840" loading="lazy" alt="交互式 YBCO 量子锁定磁悬浮实验室"></a>
+
+用于创建交互式 WebGL 超导实验室的可复用提示词。它要求将一块 YBCO 晶体固定在三条磁性导轨上，并通过加热激光将样品升温至 92 K 以上，从而解除磁锁定，在浏览器中呈现 3D 交互体验。
+
+**提示词**
+
+```text
+在浏览器中将 YBCO 晶体固定在三条导轨上，再用加热激光将其加热至 92 K 以上：
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/ybco-quantum-locking-maglev-lab) · [查看原帖](https://x.com/superalesha/status/2131175032990716080) · [返回案例导航](#all-prompts)
+
+---
+
+<a id="2131356676162756814"></a>
+
+### 《龙之领域》循环 3D 立体书动画
+
+[Mento](https://x.com/meent0) · 2026-12-11
+
+<a href="https://www.tripo3d.ai/zh/3d-prompts/dragon-realm-popup-book-animation"><img src="../assets/previews/4c024e9079efef835a94b58427246b1557fb9827898976298053957200aa61db.jpg" width="840" loading="lazy" alt="《龙之领域》循环 3D 立体书动画"></a>
+
+使用 three.js 创建一个单 HTML 文件的循环 3D 立体书动画。书本放在木质书桌上，沐浴在温暖柔和的光线中，镜头缓慢环绕。书本自动打开，呈现五个动态跨页场景：城堡、巨龙、袭击船只的克拉肯、魔法森林和天空王国。每个场景都由层叠的纸艺剪影构成，能够升起、折叠并投下阴影，每个跨页底部都配有说明文字。最后书本合上，停留在写着“全书完”的终页。
+
+**提示词**
+
+```text
+使用 three.js 创建一个单 HTML 文件的 3D 立体书动画。
+
+- 一本放在木质书桌上的古老精装书，配合温暖柔和的光线，以及缓慢环绕的镜头
+- 封面写着《龙之领域》，书本自动打开
+- 5 个跨页，每个跨页都会自动翻动，纸艺场景从页面上向上展开：
+  1. 城堡，2. 巨龙，3. 袭击船只的克拉肯，4. 魔法森林，5. 天空王国
+- 每个场景都由层叠的纸艺剪影构成，能够升起、折叠并投下阴影
+- 每个跨页底部印有简短说明文字
+- 最后一个跨页结束后，书本合上，停留在写着“全书完”的终页
+- 保持流畅的 60 fps，整个动画循环播放
+```
+
+[查看详情 ↗](https://www.tripo3d.ai/zh/3d-prompts/dragon-realm-popup-book-animation) · [查看原帖](https://x.com/meent0/status/2131356768022233310) · [返回案例导航](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 一二三，木头人：3D 生存游戏
@@ -4126,7 +3907,7 @@ FINISH
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/zh/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官网查看全部 428 条案例 →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/zh/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">前往官网查看全部 439 条案例 →</a></strong></p>
 <p><sub>为保持 GitHub README 渲染流畅，这里仅展示最新 100 条案例。</sub></p>
 <br>
 </td></tr>

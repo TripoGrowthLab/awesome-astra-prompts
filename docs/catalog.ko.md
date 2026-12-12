@@ -28,7 +28,7 @@
 **다음 게임, 장면, 인터랙티브 세계를 위한 아이디어를 찾아보세요.**
 
 
-**428 · 최신 Astra 프롬프트**
+**439 · 최신 Astra 프롬프트**
 
 ## 추천 작품
 
@@ -55,17 +55,6 @@
 - [Blender로 제작하는 드로리안 타임머신 3D 모델](#2126381294569292123) · GitHub
 - [끝없이 이어지는 레트로 퓨처리즘 GT 대로](#2127463406248534267) · GitHub
 - [어깨끈 2개가 달린 면 토트백](#2129242428494225561) · GitHub
-- [AH-64E Apache Guardian의 상세한 3D 비주얼 프레젠테이션](#2108475056082850278)
-- [인터랙티브 꿀 키보드](#2108501256067285443)
-- [인터랙티브 3D 젤리 주사위 체험](#2108505251036774875)
-- [인터랙티브 플로팅 네온 아일랜드](#2108574047948656981)
-- [Castle Jelly 인터랙티브 WebGPU 디오라마](#2108649845405929924)
-- [Gaussian Splat용 Photoshop](#2108711089827647965)
-- [크롬 구체 위의 인터랙티브 3D 천 시뮬레이션](#2108912938656407888)
-- [Three.js로 구현한 마리오 캐릭터](#2108976915449012592)
-- [실감 나는 인터랙티브 3D 고속도로 자동차 장면](#2108981890493358527)
-- [Tidepool Jelly 인터랙티브 3D 해안 생태계](#2109015574177075610)
-- [몽환적인 Three.js 및 WebGPU 3D 비주얼](#2109060292667982172)
 - [로우폴리 오픈월드 드라이빙 샌드박스 게임](#2109153428635267345)
 - [블렌더 고블린 모델과 걷기 애니메이션](#2109268147068862675)
 - [봉제 펭귄 WebGPU 머티리얼 스터디](#2109288662319919127)
@@ -148,6 +137,17 @@
 - [Three.js로 만드는 눈 내리는 한밤중의 일본 온천 디오라마](#2129698429505056914)
 - [실시간 3D Gaussian Splatting으로 구현한 비 내리는 라멘 골목 디오라마](#2129700726393770299)
 - [마리나 베이 샌즈 루프톱 수영장 실사풍 3D 디오라마](#2129724380074705193)
+- [코드로 Blender에서 만드는 녹슨 몬스터 트럭](#2130726088431288410)
+- [Three.js로 크리스털 구 만들기](#2130744517254840757)
+- [해 질 무렵의 에펠탑](#2130756367539642684)
+- [새턴 V 로켓 발사](#2130857209626288251)
+- [크리스마스 밤, 집으로 향하는 빨간 슈퍼카](#2131046061464809754)
+- [크리스마스 밤, 집으로 향하는 빨간 슈퍼카](#2131063895494140111)
+- [6자유도 데스크톱 로봇 팔 CAD 어셈블리](#2131091336187216242)
+- [실제로 재료를 갈아주는 블렌더](#2131126673433317873)
+- [Crazy Jetski Rider: 3D 제트스키 레이싱 게임](#2131139175646728357)
+- [인터랙티브 YBCO 양자 고정 자기부상 실험실](#2131174988044484911)
+- [드래곤의 왕국을 배경으로 한 루프형 3D 팝업북 애니메이션](#2131356676162756814)
 - [무궁화꽃이 피었습니다: 3D 서바이벌 게임](#red-light-green-light)
 - [Golden Miner: 24레벨 3D 채굴 게임](#golden-miner)
 
@@ -266,461 +266,6 @@ Python, 헤드리스 Blender의 Cycles 패스 트레이싱, NumPy, FFmpeg를 사
 ```
 
 [자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/cotton-tote-bag-shoulder-straps) · [원본 게시물](https://github.com/NVlabs/USDCraft) · [소스 코드](https://github.com/NVlabs/USDCraft) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2108475056082850278"></a>
-
-### AH-64E Apache Guardian의 상세한 3D 비주얼 프레젠테이션
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/ah-64e-apache-guardian-3d-presentation"><img src="../assets/previews/fd8142675f34e3f821c50b1c40d77c14511da5856c49286395ea2a89c2ace83d.jpg" width="840" loading="lazy" alt="AH-64E Apache Guardian의 상세한 3D 비주얼 프레젠테이션"></a>
-
-비교 게시글에 따르면, 동일한 프롬프트를 GPT-6 Astra와 Claude Opus 5.5에서 실행했습니다. 이 프롬프트는 AH-64E Apache Guardian 헬리콥터의 상세한 3D 비주얼 프레젠테이션을 요청합니다.
-
-**프롬프트**
-
-```text
-AH-64E Apache Guardian의 상세한 3D 비주얼 프레젠테이션을 제작하세요
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/ah-64e-apache-guardian-3d-presentation) · [원본 게시물](https://x.com/maker_evan/status/2108475056082850278) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2108501256067285443"></a>
-
-### 인터랙티브 꿀 키보드
-
-[Harry Jackson](https://x.com/keydol123) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/interactive-honey-keyboard"><img src="../assets/previews/9bb3e9bf5252fdffa56150b6a6dfa89a3fc2d4f071253f34bd489af5d41f0f41.jpg" width="840" loading="lazy" alt="인터랙티브 꿀 키보드"></a>
-
-꿀로 만든 인터랙티브 키보드를 제작합니다. 루트 게시물에서는 이 프롬프트가 링크된 GPT-6 Astra 앱 비교에 사용된 것과 동일하다고 설명합니다.
-
-**프롬프트**
-
-```text
-꿀로 만든 인터랙티브 키보드를 제작하세요.
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/interactive-honey-keyboard) · [원본 게시물](https://x.com/keydol123/status/2108501256067285443) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2108505251036774875"></a>
-
-### 인터랙티브 3D 젤리 주사위 체험
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/interactive-3d-gummy-dice-experience"><img src="../assets/previews/21e4b35516b67133cef39cd3c41d552c7db21e89fe63f222b52f28809e0cf961.jpg" width="840" loading="lazy" alt="인터랙티브 3D 젤리 주사위 체험"></a>
-
-브라우저에서 즐기는 인터랙티브 3D 젤리 주사위 체험입니다. 원 작성자는 GPT-6 Astra와 Claude Opus 5.5에 동일한 프롬프트를 사용했다고 밝혔습니다.
-
-**프롬프트**
-
-```text
-브라우저에서 인터랙티브 3D 젤리 주사위 체험을 제작하세요
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/interactive-3d-gummy-dice-experience) · [원본 게시물](https://x.com/maker_evan/status/2108505251036774875) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2108574047948656981"></a>
-
-### 인터랙티브 플로팅 네온 아일랜드
-
-[Fazley](https://x.com/itsfazley) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/floating-neon-island-interactive-3d-scene"><img src="../assets/previews/c4e9c93bb51b2459443d30da91ac4a590395a7ba3da6969786e682099641851b.jpg" width="840" loading="lazy" alt="인터랙티브 플로팅 네온 아일랜드"></a>
-
-완성도 높은 Three.js 및 Vite 인터랙티브 3D 장면을 위한 작성자 제공 프롬프트입니다. 절차적으로 생성한 플로팅 아일랜드에 잔디, 암석 절벽, 네온 트리, 파티클, 대기 안개, 시네마틱 조명, 느린 회전, 마우스로 제어하는 카메라 패럴랙스를 구현합니다. 게시물에서는 동일한 프롬프트를 두 모델에서 비교했다고 설명합니다.
-
-**프롬프트**
-
-```text
-Three.js, JavaScript, Vite를 사용해 아름답고 인터랙티브한 3D 장면을 제작하세요.
-
-콘셉트: 플로팅 네온 아일랜드
-
-어두운 우주 공간에 작은 플로팅 아일랜드가 떠 있는 장면을 만드세요.
-
-요구 사항:
-절차적 지오메트리로 만든 플로팅 아일랜드로, 위쪽에는 잔디를 배치하고 측면은 암석으로 표현하세요.
-중앙에는 애니메이션과 이미시브 리프를 적용한 빛나는 네온 트리를 배치하세요.
-아일랜드 주변에는 작고 빛나는 파티클이 떠다니게 하세요.
-은은한 대기 안개가 있는 별 가득한 배경을 구현하세요.
-사실적인 조명과 그림자, 앰비언트 오클루전, 블룸 효과를 적용하세요.
-아일랜드가 부드럽고 자연스럽게 천천히 회전하도록 애니메이션을 구현하세요.
-은은한 패럴랙스가 느껴지도록 마우스로 카메라를 제어하세요.
-제목 “마지막 섬”과 간단한 안내 문구 “드래그하여 탐색하세요.”를 표시하는 미니멀 UI를 추가하세요.
-데스크톱과 모바일에서 모두 작동하는 반응형 레이아웃을 구현하세요.
-
-비주얼 방향
-완성도 높은 시네마틱 게임풍 미학을 목표로 하세요. 어두운 네이비 배경, 시안과 퍼플 네온 포인트, 부드러운 대기 조명을 사용하세요.
-
-기술 제약
-Three.js와 Vite를 사용하세요.
-모든 지오메트리를 절차적으로 생성하세요. 외부 3D 모델이나 유료 에셋은 사용하지 마세요.
-코드를 깔끔하고 체계적으로 구성하세요.
-최신 브라우저에서 장면이 원활하게 실행되도록 하세요.
-필요한 모든 설정 및 실행 안내를 포함하세요.
-
-우선순위: 비주얼 품질, 부드러운 애니메이션, 일관된 아트 디렉션. 평범한 데모처럼 보이지 않게 하세요. 인디 게임 속 작은 세계처럼 느껴지도록 제작하세요.
-
-제작 방법만 설명하지 말고, 완성된 실행 가능한 프로젝트를 구현하세요.
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/floating-neon-island-interactive-3d-scene) · [원본 게시물](https://x.com/itsfazley/status/2108574052294017509) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2108649845405929924"></a>
-
-### Castle Jelly 인터랙티브 WebGPU 디오라마
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/castle-jelly-interactive-webgpu-diorama"><img src="../assets/previews/45f0f466b9571f31fc1af32aac463458c2b6038abc7e828a5fc2e20652a38ce2.jpg" width="840" loading="lazy" alt="Castle Jelly 인터랙티브 WebGPU 디오라마"></a>
-
-작성자가 동일한 프롬프트로 GPT-6 Astra와 Claude를 비교한 인증 댓글에 이 프롬프트를 제공했습니다. 동화 속 절벽 성, 여러 층의 캔디 바위 지형, 폭포 물리, 항해하는 갤리온선, 불꽃놀이·다리 움직임·동전·파도·시간대를 조작할 수 있는 터치 컨트롤이 포함된 인터랙티브 WebGPU 젤리 호수 디오라마를 요청하는 내용입니다.
-
-**프롬프트**
-
-```text
-"Castle Jelly"라는 이름의 단일 파일 WebGPU "머티리얼 스터디" 페이지를 제작하세요. 제 젤리 디오라마 시리즈(Pirate Jelly / Island Jelly)와 같은 스타일로 구성합니다. 종이 공방의 테이블 위에 놓인, 흔들리는 젤리 호수 블록 형태의 정사각형 디오라마이며, 절단면에는 캔디 지층이 보입니다. 오른쪽에는 유리 컨트롤 패널을 배치하고, 왼쪽 하단에는 "How to play" 문구를 표시하세요. 이탤릭 세리프 마스트헤드에는 "Castle / Jelly."를 사용하고, UI는 영어로 표시합니다. 모바일에서는 하단 시트 레이아웃을 사용하세요.
-디오라마: 절벽 위에 세워진 동화 속 성. 블록의 뒤쪽 왼편에는 고원이 있고, 그 앞면은 캔디 줄무늬 바위로 이루어진 깎아지른 절벽입니다. 블록의 절단면과 어울리는 레이어 케이크 형태의 지층을 이루며 호수 아래에는 너덜지대가 펼쳐집니다. SDF와 서피스 넷츠로 메시를 생성하고, 위를 향한 면에는 이끼를 입히세요. 잔디밭에는 크림색 성을 배치합니다. 성에는 둥근 탑, 광택 있는 분홍·라일락·파란색 원뿔 지붕, 금색 장식 꼭대기, 펄럭이는 페넌트, 흉벽, 대연회장, 아치형 창문(낮에는 어두운 유리, 밤에는 등불이 비치는 창), 도개교가 달린 성문, 문 옆의 화로, 젤리 소나무, 꽃이 핀 덤불, 갈대가 있습니다. 샘에서 솟아난 강물이 성문을 지나 도개교 아래로 흐른 뒤 가장자리에서 폭포가 되어 젤리 호수로 아치형으로 떨어집니다. 폭포수는 젤리 내부에서도 계속 이어져 흐트러지는 물기둥을 만들고, 거품은 아래로 끌려 내려갔다가 다시 떠오르며, 밝은 물살의 실줄기가 호수 바닥을 따라 흐릅니다. 폭포가 수면을 세차게 두드리며 천수파, 거품, 물보라, 물안개를 만들어내게 하세요. 작은 왕실 갤리온선(파란 선체, 흰 돛, 왕관 깃발)이 호수를 빙빙 돌며 항해합니다.
-상호작용: 불꽃놀이(탑에서 로켓이 발사되고, 색색의 불꽃이 성과 호수를 밝힘. 밤에는 자동으로 실행), 다리 내리기/올리기, 왕실 경례(배가 발포하고 물보라가 일어남), 소원 동전(폭포 아래 웅덩이에 던지기). 탑·성문·화로·배를 탭하고, 물을 드래그해 파도를 만들고, 블록을 기울이고, 동전과 공을 던지고, 소나무를 휘어 보세요. 슬라이더: 탄성, 폭포(유량), 파도 감쇠, 시간대(정오 → 일몰 → 별이 뜨는 밤). 테마: 빙하, 로즈, 라일락. 그림자, 코스틱, 젤리를 통과하는 굴절, 고정 스텝 물리를 구현하세요.
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/castle-jelly-interactive-webgpu-diorama) · [원본 게시물](https://x.com/vib3coded/status/2108649989098594707) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2108711089827647965"></a>
-
-### Gaussian Splat용 Photoshop
-
-[duck engineer](https://x.com/equacc) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/photoshop-like-gaussian-splat-editor"><img src="../assets/previews/76060816d4af306e2fa9a9994188e7d8176886fc50cb4249ef1dd048624cf6a5.jpg" width="840" loading="lazy" alt="Gaussian Splat용 Photoshop"></a>
-
-Gaussian Splat을 위한 인터랙티브한 Photoshop 스타일 에디터를 요청하는 내용입니다. 작성자는 어느 날 저녁 Astra에 이 프로젝트를 요청했다고 말합니다.
-
-**프롬프트**
-
-```text
-Gaussian Splat용 Photoshop을 만들어 보자. https://t.co/y592QAHMZH만으로는 충분하지 않으니까.
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/photoshop-like-gaussian-splat-editor) · [원본 게시물](https://x.com/equacc/status/2108711089827647965) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2108912938656407888"></a>
-
-### 크롬 구체 위의 인터랙티브 3D 천 시뮬레이션
-
-[EvoLink.ai](https://x.com/EvoLinkAi) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/interactive-cloth-simulation-chrome-sphere"><img src="../assets/previews/9ad6950acc582fada95a4d2b581046313eebc4abdc1ca173922e7e6900310540.jpg" width="840" loading="lazy" alt="크롬 구체 위의 인터랙티브 3D 천 시뮬레이션"></a>
-
-EvoLink.ai가 작성자 댓글로 게시한 브라우저 기반 인터랙티브 3D 천 시뮬레이션 프롬프트입니다. 산호빛 레드 새틴 천이 물리적으로 낙하해 크롬 구체를 덮도록 설정하며, 4개부터 4,096개 쿼드까지 6단계의 메시 밀도를 정확히 표시하고, 결정론적으로 재생되는 24초 쇼케이스와 천을 직접 드래그하는 조작 기능을 포함합니다.
-
-**프롬프트**
-
-```text
-AI 코딩 모델을 시각적으로 비교할 수 있는 완성도 높은 인터랙티브 3D 천 시뮬레이션을 제작하세요.
-
-핵심 장면은 정사각형 천 조각이 고정된 크롬 구체 위로 떨어지는 모습입니다. 천 메시를 점점 더 촘촘하게 바꾸면서 동일한 낙하를 반복하고, 변형이 어떻게 달라지는지 보여 주세요.
-
-Three.js와 TypeScript/JavaScript를 사용해 실제로 작동하는 브라우저 애플리케이션을 제작하세요. 현재 작업 공간에서 구현하고 실행하세요. 프로젝트를 자율적으로 완성하고, 종료하기 전에 테스트와 문제 수정을 진행하세요.
-
-비주얼 방향
-
-프리미엄하면서도 묘하게 만족스러운 3D 애니메이션을 목표로 하세요. 크고 명확하게 보이는 하나의 피사체, 아름다운 원단, 설득력 있는 접촉감, 절제된 스튜디오 조명을 사용하세요.
-
-화면비 16:9 구도를 사용하세요. 완성된 녹화 영상은 세로형 9:16 영상 안에 다른 녹화 영상 2개와 함께 배치되므로, 휴대폰 화면의 3분의 1 크기로 축소해도 모든 요소를 읽을 수 있어야 합니다.
-
-장면:
-- 무광의 짙은 차콜색 바닥 위에 고정된 매끈한 크롬 구체.
-- 구체 위에 수평으로 떠 있는 짙은 산호빛 레드 새틴 천.
-- 천의 한 변 길이는 구체 지름의 약 2.6배로 설정해 가장자리가 구체 주변으로 늘어질 수 있게 하세요.
-- 넓고 부드러운 키 라이트, 은은한 필 라이트, 미묘한 림 라이트.
-- 크롬 표면이 잘 읽히도록 넓게 퍼지는 스튜디오 반사.
-- 부드러운 접촉 그림자와 눈에 보이는 주름.
-- 절제된 어두운 배경과 천, 구체, 바닥 사이의 강한 분리감.
-
-천은 고무, 액체, 포일 또는 플라스틱이 아니라 직조된 새틴처럼 보여야 합니다. 미묘한 텍스처와 절제된 광택을 사용하세요. 앞뒷면을 모두 올바르게 렌더링하세요.
-
-구체의 위쪽과 늘어진 천 가장자리가 보이는, 고정된 약간 높은 3/4 카메라 앵글을 선택하세요. 처음 천이 떨어질 공간을 충분히 남기되 피사체는 크게 유지하세요.
-
-자동 쇼케이스 중에는 카메라를 회전하지 마세요. 장식용 대시보드, 브랜딩, 모델명, 인트로 스플래시 화면, 불필요한 텍스트를 넣지 마세요.
-
-실제 천 시뮬레이션
-
-실시간 물리 시뮬레이션을 사용하세요. 위치 기반 또는 확장 위치 기반 동역학 솔버가 적합하지만, 안정성과 성능을 확보할 수 있는 구현을 선택하세요.
-
-움직임은 중력, 제약 조건, 충돌 처리에서 발생해야 합니다.
-
-다음과 같은 방식은 사용하지 마세요:
-- 미리 녹화한 영상으로 천을 대체하는 방식.
-- 시뮬레이션 대신 셰이더 웨이브나 미리 만든 버텍스 애니메이션을 사용하는 방식.
-- 미리 계산한 드레이핑 형태를 향해 버텍스를 애니메이션하는 방식.
-- 메시와 무관한 임의의 면 수를 표시하는 방식.
-- 저해상도 라벨을 표시하면서 고해상도 천으로 교체하는 방식.
-
-다음 기능을 구현하세요:
-- 중력.
-- 늘어남을 억제하는 구조적 제약.
-- 전단 저항.
-- 굽힘 저항.
-- 댐핑.
-- 안정적인 구체 및 바닥 충돌 처리.
-- 천이 떠 보이지 않으면서 눈에 보이는 관통을 방지하는 작은 충돌 여유 거리.
-- 렌더링 프레임 속도와 무관하게 일관된 시뮬레이션 타이밍.
-
-천을 놓았을 때 완전히 자유롭게 움직이도록 하세요. 모서리를 고정하지 마세요.
-
-모든 메시 밀도에서 동일한 물리적 크기와 목표 재질 속성을 사용하세요. 메시 간격을 고려해 질량과 제약 조건을 설정하여, 메시 밀도 변경으로 전체 질량이나 원단의 강성이 임의로 바뀌지 않게 하세요.
-
-모든 단계에서 동일하고 결정론적인 초기 설정을 사용하세요. 매력적인 비대칭 주름을 만들기 위해 구체를 기준으로 작은 고정 오프셋이나 회전을 적용하는 것은 허용되지만, 모든 실행에서 동일하게 유지하세요.
-
-천이 구체를 뚫고 지나가지 않도록 하는 것을 최우선으로 하세요. 낮은 메시 해상도에서는 버텍스만 검사하는 것으로 부족합니다. 버텍스가 모두 구체 바깥에 있어도 에지나 트라이앵글이 구체와 교차할 수 있습니다. 가능한 범위에서 이 문제도 처리하고, 카메라 배치로 실패를 숨기지 마세요.
-
-저해상도 메시가 거칠게 보이는 것은 허용하세요. 고해상도에서는 인위적으로 ‘개선’하지 말고, 더 세밀한 변형이 자연스럽게 드러나게 하세요.
-
-메시 해상도 및 정확한 라벨링
-
-다음 정사각형 시뮬레이션 그리드를 사용하세요:
-
-2 × 2 셀 = 4 쿼드
-4 × 4 셀 = 16 쿼드
-8 × 8 셀 = 64 쿼드
-16 × 16 셀 = 256 쿼드
-32 × 32 셀 = 1,024 쿼드
-64 × 64 셀 = 4,096 쿼드
-
-각 쿼드는 두 개의 트라이앵글로 렌더링하세요.
-
-녹화 화면에 표시되는 큰 라벨은 다음과 같아야 합니다:
-“4 FACES”
-“16 FACES”
-“64 FACES”
-“256 FACES”
-“1,024 FACES”
-“4,096 FACES”
-
-작고 일관된 서브타이틀을 포함하세요:
-“quad grid”
-
-확장 컨트롤에는 정확한 쿼드, 트라이앵글, 버텍스 수를 표시하세요. 활성 메시에서 값을 계산해야 합니다.
-
-표시 해상도를 왜곡하는 숨은 서브디비전을 추가하지 마세요. 셰이딩은 스무스하게 처리해도 되지만, 천에 보이는 지오메트리는 선택한 그리드와 일치해야 합니다.
-
-자동 쇼케이스 — 정확히 24초
-
-결정론적 시퀀스를 시작하는 “Showcase” 버튼을 추가하세요.
-
-6개 단계로 구성하며, 각 단계는 정확히 4초 동안 진행하세요:
-
-1. 4 faces
-2. 16 faces
-3. 64 faces
-4. 256 faces
-5. 1,024 faces
-6. 4,096 faces
-
-각 단계에서 다음 순서로 진행하세요:
-- 처음 0.25초: 천을 동일한 공중 초기 위치로 리셋하고 변경된 수치를 표시합니다.
-- 다음 3.75초: 천을 놓고 낙하 및 드레이핑을 시뮬레이션합니다.
-- 로딩 화면이나 긴 전환 없이 즉시 다음 단계로 리셋합니다.
-
-필요한 리소스를 미리 생성하거나 준비하여 해상도 전환 시 눈에 띄는 일시 정지가 발생하지 않게 하세요.
-
-전체 과정에서 카메라, 조명, 천 색상, 오브젝트 위치, 시뮬레이션 시간 배율을 동일하게 유지하세요.
-
-프레임 속도를 유지하기 위해 고해상도에서 시뮬레이션을 느리게 하지 마세요. 대신 솔버를 최적화하세요.
-
-마지막에는 최종 장면을 유지하고 인터랙션을 허용하세요. 한 번의 클릭으로 다시 재생할 수 있게 하세요.
-
-INTERACTION
-
-자동 쇼케이스 외에는 다음 기능을 지원하세요:
-- 모든 메시 해상도 선택.
-- 천 낙하 및 리셋.
-- 일시 정지 및 재개.
-- 은은한 와이어프레임 오버레이 켜기/끄기.
-- 마우스나 터치로 천을 잡고 드래그하기.
-- 천을 놓아 일반 시뮬레이션 재개.
-
-드래그하는 동안에는 천 전체를 순간이동시키지 말고, 잡은 영역에만 일시적으로 제약을 적용하세요. 시뮬레이션이 안정적으로 유지되도록 드래그 범위를 제한하세요.
-
-해상도를 변경하면 천을 깔끔하게 교체하고 상태를 리셋해야 합니다.
-
-비활성 상태에서는 컨트롤과 커서를 숨기고 장면과 작은 면 수 라벨만 남기는 녹화 모드를 제공하세요. 모든 단계에서 라벨은 정확히 같은 위치에 있어야 합니다.
-
-메인 장면은 반응형으로 만들고 안정적인 16:9 캡처 레이아웃을 제공하세요. 스크롤바와 콘텐츠 잘림을 피하세요.
-
-엔지니어링 및 성능
-
-작업 공간에서 사용할 수 있는 도구와 의존성을 사용하세요. 프로시저럴 머티리얼과 환경 조명은 허용하지만, 불안정한 외부 에셋 URL에 의존하지 마세요.
-
-데스크톱에서 60fps로 부드럽게 재생하고, 최고 해상도에서 최소 30fps를 목표로 하세요. 가능하다면 실제 브라우저에서 성능을 측정하세요. 측정하지 않은 프레임 속도를 주장하지 마세요.
-
-고정 시뮬레이션 타임스텝, 적절한 서브스텝, 효율적인 데이터 구조를 사용하세요. 프레임마다 불필요하게 메모리를 할당하지 마세요.
-
-다음 상황을 처리하세요:
-- 쇼케이스를 반복해서 시작하는 경우.
-- 시뮬레이션 중 리셋하는 경우.
-- 인터랙션 중 해상도를 변경하는 경우.
-- 캔버스 바깥에서 포인터를 놓는 경우.
-- 창 크기를 변경하는 경우.
-- 교체된 지오메트리와 이벤트 핸들러를 정리하는 경우.
-
-성능 문제가 발생하면 시각적 품질을 낮추기 전에 최적화하세요. 요청된 메시 해상도를 조용히 낮추지 마세요.
-
-PRIORITIES
-
-1. 작동하는 천 물리와 구체와의 설득력 있는 접촉.
-2. 아름답고 잘 읽히는 천과 조명.
-3. 안정적으로 동기화되는 24초 쇼케이스.
-4. 부드러운 성능.
-5. 최소한의 기능성 컨트롤.
-
-범위를 명확하게 유지하세요. 관련 없는 UI나 추가 장면을 만드는 데 시간을 쓰지 마세요.
-
-VALIDATION
-
-완료하기 전에 다음을 진행하세요:
-- 애플리케이션을 실행합니다.
-- 모든 메시 수치를 확인합니다.
-- 전체 쇼케이스를 실행합니다.
-- 저해상도 충돌과 고해상도 주름을 모두 점검합니다.
-- 리셋, 다시 재생, 와이어프레임, 드래그를 테스트합니다.
-- 16:9 녹화 구도를 확인합니다.
-- 브라우저 도구를 사용할 수 있다면 브라우저 오류를 점검합니다.
-- 발견한 문제를 수정합니다.
-
-브라우저를 시각적으로 확인할 수 없다면, 확인했다고 주장하지 말고 그 사실을 명확히 밝히세요.
-
-마지막에 다음 내용을 짧게 요약하세요:
-- 앱을 실행하는 방법.
-- 쇼케이스와 녹화 모드를 시작하는 방법.
-- 테스트한 항목.
-- 남아 있는 제한 사항.
-
-구현 계획만 제시하지 말고, 실제로 작동하는 애플리케이션을 제공하세요.
-
-@noclipepe에서 영감을 받음
-
-에이전트에서 Haiku 5.5 API를 사용하세요:
-
-https://t.co/BmU7fO6uOJ
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/interactive-cloth-simulation-chrome-sphere) · [원본 게시물](https://x.com/EvoLinkAi/status/2108912941328154844) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2108976915449012592"></a>
-
-### Three.js로 구현한 마리오 캐릭터
-
-[eliancode](https://x.com/eliancodex) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/mario-character-threejs-model"><img src="../assets/previews/e698e6d30c93446fff510a2eb8e96ba3792afc5d8fdca299bb1f222dc12f6fd9.png" width="840" loading="lazy" alt="Three.js로 구현한 마리오 캐릭터"></a>
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/mario-character-threejs-model"><img src="../assets/previews/3a86573361bba61c5eb7c7f4c34e3c92f4cd1d5bc816d311437cc79f274b2174.jpg" width="840" loading="lazy" alt="Three.js로 구현한 마리오 캐릭터"></a>
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/mario-character-threejs-model"><img src="../assets/previews/e3038c4dfabfc061f9357a587d3e0b5668dab44637d713225f0448bdd5067348.jpg" width="840" loading="lazy" alt="Three.js로 구현한 마리오 캐릭터"></a>
-
-외부 에셋 없이 하나의 독립형 HTML 파일에서 Three.js로 마리오를 3D 캐릭터로 재현하기 위한 프롬프트입니다. 원문 작성자는 이를 GPT-6 Luna High와 Grok 4.7 High를 비교할 때 사용한 프롬프트로 소개합니다.
-
-**프롬프트**
-
-```text
-게임이 아닌 캐릭터로서의 마리오를 Three.js로 재현하세요. 단일 HTML 파일로 작성하고 외부 에셋은 사용하지 마세요.
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/mario-character-threejs-model) · [원본 게시물](https://x.com/eliancodex/status/2108976915449012592) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2108981890493358527"></a>
-
-### 실감 나는 인터랙티브 3D 고속도로 자동차 장면
-
-[sgarlen](https://x.com/sgarlen01) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/interactive-realistic-highway-car-scene"><img src="../assets/previews/cc06e0cb614b7c3e46b27123aa4704e11465367098809d2570d81eb5ffba6124.jpg" width="840" loading="lazy" alt="실감 나는 인터랙티브 3D 고속도로 자동차 장면"></a>
-
-원 작성자가 GPT Astra와 Opus 5.5를 동일한 프롬프트로 비교할 때 사용한 한 줄짜리 프롬프트 원문입니다. 고속으로 달리는 자동차가 등장하는 실감 나는 인터랙티브 3D 고속도로 장면을 요청합니다. 게시물에 기재된 출력 세부 정보는 프롬프트에 포함되지 않습니다.
-
-**프롬프트**
-
-```text
-고속으로 달리는 자동차의 실감 나는 3D 고속도로 장면을 만들고, 인터랙티브하게 구현해 주세요
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/interactive-realistic-highway-car-scene) · [원본 게시물](https://x.com/sgarlen01/status/2108981890493358527) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2109015574177075610"></a>
-
-### Tidepool Jelly 인터랙티브 3D 해안 생태계
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/tidepool-jelly-interactive-3d-ecosystem"><img src="../assets/previews/2c30633f7bcda16b7c0efd2c6c9e3641f6e6fbed39460f26df37eb304ca7831c.jpg" width="840" loading="lazy" alt="Tidepool Jelly 인터랙티브 3D 해안 생태계"></a>
-
-인터랙티브한 3D 젤리 조수 웅덩이 생태계를 제작하기 위한 작성자 게시 프롬프트입니다. 조수가 움직이는 해안 절개 단면을 부유하는 형태로 구성하고, 반응형 물, 젤리 같은 해양 생물, 생물 카드, 카메라 컨트롤과 조절 가능한 환경 설정을 포함합니다. 원문 게시물에 따르면 동일한 프롬프트를 ChatGPT-6 Astra와 Claude Opus 5.5에서 비교했습니다.
-
-**프롬프트**
-
-```text
-“Tidepool Jelly”를 제작하세요. 모든 것이 부드럽고 말랑하며 반투명한 젤리로 만들어진 듯한 인터랙티브 3D 미니어처 해안 생태계입니다.
-따뜻한 오프화이트 배경 앞에 떠 있는 해안선의 단면을 위에서 내려다보는 형태로 보여 주세요. 지표 아래에는 층층이 쌓인 모래와 암석을 배치하고, 얕은 청록색 물, 바위로 둘러싸인 조수 웅덩이, 둥근 자갈, 조개껍데기, 해안 식물 군락을 포함하세요. 오비트 및 줌 컨트롤을 지원하는 직교 카메라를 사용하세요.
-장면의 중심은 물이어야 합니다. 설득력 있는 파도, 퍼져 나가는 물결, 반사, 굴절, 수중 코스틱, 젖은 해안선을 구현하세요. 조수가 차오르고 빠지는 애니메이션으로 웅덩이가 물로 채워졌다가 비워지도록 하세요. 물 위를 클릭하거나 드래그하면 해당 지점에 국소적인 물결이 생기고 자연스럽게 사라지게 하세요.
-웅덩이에 애니메이션 젤리 해양 생물을 배치하세요. 작은 게, 불가사리, 말미잘, 달팽이, 홍합, 새우, 작은 물고기를 포함합니다. 종마다 고유한 움직임과 행동을 부여하세요. 게는 바위 주변을 종종걸음으로 이동하고, 말미잘은 물살에 따라 흔들리며, 달팽이는 천천히 기어가고, 물고기는 느슨한 무리를 지어 헤엄쳐야 합니다. 움직일 때 몸이 부드럽게 흔들리고 변형되도록 하세요.
-사용자가 생물을 클릭하면 카메라가 해당 생물에 초점을 맞추고 간결한 종 카드가 나타나도록 하세요. 가볍게 상호작용하면 말랑하게 눌리거나 변형되었다가 원래 형태로 부드럽게 돌아오도록 하세요.
-다음 항목을 포함한 깔끔하고 미니멀한 컨트롤 패널을 추가하세요.
-조수 높이 및 자동 조수 주기
-파도 세기 및 물의 투명도
-젤리의 말랑한 정도
-낮과 밤 조명
-종별 표시/숨김 토글
-일시정지, 초기화, 생태계 무작위 생성 버튼
-밤에는 물과 일부 생물에 은은한 생물 발광을 적용하세요.
-세련된 에디토리얼 타이포그래피와 넉넉한 여백, 절제된 UI 스타일을 사용하세요. “Tidepool Jelly” 제목은 왼쪽 상단에, 컨트롤은 오른쪽에 배치하세요. 화면에서는 장면이 가장 큰 비중을 차지해야 합니다.
-Three.js와 필요한 경우 커스텀 셰이더를 사용해 완전히 작동하는 브라우저 경험을 구축하세요. 아름다운 물 표현, 설득력 있는 생물 움직임, 촉감이 느껴지는 젤리 머티리얼과 부드러운 성능을 우선하세요. 모든 컨트롤이 작동해야 합니다. 정적인 목업, 플레이스홀더 에셋, 지나치게 큰 인터페이스 요소는 사용하지 마세요.
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/tidepool-jelly-interactive-3d-ecosystem) · [원본 게시물](https://x.com/vib3coded/status/2109016138030141473) · [사례 목록으로](#all-prompts)
-
----
-
-<a id="2109060292667982172"></a>
-
-### 몽환적인 Three.js 및 WebGPU 3D 비주얼
-
-[ashe](https://x.com/ashebytes) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/ko/3d-prompts/trippy-threejs-webgpu-3d-visual"><img src="../assets/previews/600ddd83a61a53793dd2a19a4c2e1ee377ae17c60e440f66cf9dfcb8b65193d8.jpg" width="840" loading="lazy" alt="몽환적인 Three.js 및 WebGPU 3D 비주얼"></a>
-
-Astra 또는 Opus 5.5를 대상으로 Three.js와 WebGPU로 환상적이고 유쾌한 3D 비주얼을 만들어 달라고 요청하는 프롬프트 추천 게시물입니다. 이 게시물은 이를 일반적인 시각화 프롬프트로 소개하며, 링크된 Navier–Stokes 설명 영상에 실제로 사용된 입력이라고 확정하지는 않습니다.
-
-**프롬프트**
-
-```text
-Three.js와 WebGPU를 사용해 네 3D 역량을 보여 줄 수 있는 정말 몽환적인 비주얼을 만들어 줄래? 떠오르는 환상적이고 유쾌한 것이라면 무엇이든 좋아... https://t.co/QLGn7mQK6h에 넣어도 돼.
-```
-
-[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/trippy-threejs-webgpu-3d-visual) · [원본 게시물](https://x.com/ashebytes/status/2109060292667982172) · [사례 목록으로](#all-prompts)
 
 ---
 
@@ -3968,6 +3513,242 @@ Blender로 8.8초 길이, 초당 30프레임의 가로형 우주 단편을 제�
 
 ---
 
+<a id="2130726088431288410"></a>
+
+### 코드로 Blender에서 만드는 녹슨 몬스터 트럭
+
+[JasonMich](https://x.com/JasonMichalas) · 2026-12-09
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/rusty-monster-truck-blender-model"><img src="../assets/previews/8c2c0d4bdf2cec847e6c98739fb68d89579ca1456a5fdb08d6728876e4313691.jpg" width="840" loading="lazy" alt="코드로 Blender에서 만드는 녹슨 몬스터 트럭"></a>
+
+코드를 사용해 Blender에서 녹슨 몬스터 트럭을 제작하는 프롬프트입니다. 원문에서는 GPT-6.2 Astra와 Sonnet 5.5를 비교할 때 사용한 동일한 프롬프트로 소개합니다.
+
+**프롬프트**
+
+```text
+코드로 Blender에서 녹슨 몬스터 트럭을 제작하세요
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/rusty-monster-truck-blender-model) · [원본 게시물](https://x.com/JasonMichalas/status/2130726088431288410) · [사례 목록으로](#all-prompts)
+
+---
+
+<a id="2130744517254840757"></a>
+
+### Three.js로 크리스털 구 만들기
+
+[Orion](https://x.com/0xOrionVega) · 2026-12-09
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/threejs-crystal-ball-model"><img src="../assets/previews/e7bb457569d7a8655a4550b0d235b0a38d9b2db80f2f40fb856e403054f369de.jpg" width="840" loading="lazy" alt="Three.js로 크리스털 구 만들기"></a>
+
+Three.js로 이미지를 전혀 사용하지 않고 크리스털 구를 제작하는 프롬프트입니다. 작성자는 Astra와 Opus를 비교할 때 사용한 동일한 프롬프트라고 설명합니다.
+
+**프롬프트**
+
+```text
+three.js로 크리스털 구를 만들고, 이미지는 전혀 사용하지 마세요
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/threejs-crystal-ball-model) · [원본 게시물](https://x.com/0xOrionVega/status/2130744517254840757) · [사례 목록으로](#all-prompts)
+
+---
+
+<a id="2130756367539642684"></a>
+
+### 해 질 무렵의 에펠탑
+
+[Hollin](https://x.com/thehollin) · 2026-12-09
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/eiffel-tower-dusk-3d-scene"><img src="../assets/previews/396a1d783e77b96380c1a89675f751ab2bb21139f3e12def7ba88b83303f1558.jpg" width="840" loading="lazy" alt="해 질 무렵의 에펠탑"></a>
+
+해 질 무렵의 에펠탑을 제작하는 프롬프트입니다. 이 게시물은 콘셉트 렌더를 비교한 것으로, 벤치마크가 아닙니다.
+
+**프롬프트**
+
+```text
+해 질 무렵의 에펠탑을 만들어 주세요
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/eiffel-tower-dusk-3d-scene) · [원본 게시물](https://x.com/thehollin/status/2130756367539642684) · [사례 목록으로](#all-prompts)
+
+---
+
+<a id="2130857209626288251"></a>
+
+### 새턴 V 로켓 발사
+
+[Lumen](https://x.com/lumenxbt) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/saturn-v-rocket-launch-animation"><img src="../assets/previews/13b46f90519810f7e8ed338f9bc45df005fb6cc930f26385c60265cfe5c02b75.jpg" width="840" loading="lazy" alt="새턴 V 로켓 발사"></a>
+
+새턴 V 로켓 발사를 요청하는 프롬프트입니다. Astra 6.3과 Opus 5.6의 결과를 비교할 때 사용한 것과 동일한 프롬프트로 소개된 게시물입니다.
+
+**프롬프트**
+
+```text
+새턴 V 로켓을 발사하세요
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/saturn-v-rocket-launch-animation) · [원본 게시물](https://x.com/lumenxbt/status/2130857209626288251) · [사례 목록으로](#all-prompts)
+
+---
+
+<a id="2131046061464809754"></a>
+
+### 크리스마스 밤, 집으로 향하는 빨간 슈퍼카
+
+[Spacerrrr](https://x.com/MechM4N) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/christmas-night-supercar-driving-scene"><img src="../assets/previews/f93504e0f2d80da9a5578a2f0a616c46dc87aaf25c45f796682c4e175039e85d.jpg" width="840" loading="lazy" alt="크리스마스 밤, 집으로 향하는 빨간 슈퍼카"></a>
+
+크리스마스 밤에 빨간 슈퍼카가 집으로 향하는 모습을 담은 짧은 Three.js 장면 프롬프트입니다.
+
+**프롬프트**
+
+```text
+크리스마스 밤에 집으로 향하는 빨간 슈퍼카. Three.js, 20초
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/christmas-night-supercar-driving-scene) · [원본 게시물](https://x.com/MechM4N/status/2131046061464809754) · [사례 목록으로](#all-prompts)
+
+---
+
+<a id="2131063895494140111"></a>
+
+### 크리스마스 밤, 집으로 향하는 빨간 슈퍼카
+
+[𝗦𝗺𝗮𝗿𝘁𝗰𝗼𝗶𝗻 🃟](https://x.com/smartcoin69) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/christmas-night-supercar-driving-movie"><img src="../assets/previews/c2a072a0a5cc6ab2acb4daf5178afe91790be5e30343b65e43cd19a3460fd006.jpg" width="840" loading="lazy" alt="크리스마스 밤, 집으로 향하는 빨간 슈퍼카"></a>
+
+크리스마스 밤에 집으로 향하는 빨간 슈퍼카를 담은 20초 분량의 Three.js 영상입니다. 제작자는 이와 동일한 프롬프트를 ChatGPT-6.3 Astra와 Opus 5.6에 모두 입력했다고 밝혔습니다.
+
+**프롬프트**
+
+```text
+크리스마스 밤에 집으로 향하는 빨간 슈퍼카, Three.js, 20초
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/christmas-night-supercar-driving-movie) · [원본 게시물](https://x.com/smartcoin69/status/2131063895494140111) · [사례 목록으로](#all-prompts)
+
+---
+
+<a id="2131091336187216242"></a>
+
+### 6자유도 데스크톱 로봇 팔 CAD 어셈블리
+
+[adam.new](https://adam.new/) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/six-degree-robot-arm-step-model"><img src="../assets/previews/1099dc011fe3fdf68d3aaaca957216ced34ed3569dd14d9cb2a8062c7e1450b4.jpg" width="840" loading="lazy" alt="6자유도 데스크톱 로봇 팔 CAD 어셈블리"></a>
+
+AdamBench 설계 브리프는 직렬 스마트 서보를 기반으로 완전한 6자유도 데스크톱 로봇 팔 어셈블리를 생성하도록 모델에 지시합니다. 각 관절은 서보 양쪽에서 지지되는 실제 회전 조인트 인터페이스여야 하며, 완성된 모델은 STEP 파일로 제공해야 합니다.
+
+**프롬프트**
+
+```text
+직렬 스마트 서보로 구성된 완전한 6자유도 데스크톱 로봇 팔을 어셈블리로 모델링해 주세요. 모든 관절은 서보 양쪽에서 지지되는 실제 회전 조인트 인터페이스여야 합니다. 최종 모델은 STEP 파일로 제공해 주세요.
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/six-degree-robot-arm-step-model) · [원본 게시물](https://adam.new/research/adambench) · [사례 목록으로](#all-prompts)
+
+---
+
+<a id="2131126673433317873"></a>
+
+### 실제로 재료를 갈아주는 블렌더
+
+[Mentat](https://x.com/0xMentaat) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/functional-blender-appliance-model"><img src="../assets/previews/27e6bad15d9ac1f3bdb08598e8012fc5b06c374f995a3f2dd613da7a2c027a75.jpg" width="840" loading="lazy" alt="실제로 재료를 갈아주는 블렌더"></a>
+
+실제로 재료를 갈 수 있도록 설계된 블렌더를 모델링하는 프롬프트입니다.
+
+**프롬프트**
+
+```text
+실제로 재료를 갈 수 있는 블렌더를 만들어 주세요.
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/functional-blender-appliance-model) · [원본 게시물](https://x.com/0xMentaat/status/2131126673433317873) · [사례 목록으로](#all-prompts)
+
+---
+
+<a id="2131139175646728357"></a>
+
+### Crazy Jetski Rider: 3D 제트스키 레이싱 게임
+
+[Mento](https://x.com/meent0) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/jetski-racing-game-threejs"><img src="../assets/previews/dc103979e8c2618cd7a4af128e3fb1859012922dfb3900c61c29122f9254fbac.jpg" width="840" loading="lazy" alt="Crazy Jetski Rider: 3D 제트스키 레이싱 게임"></a>
+
+3인칭 카메라, 물결과 반사가 표현된 물, 물보라, 부스트 게이트, 점프 링, 부유 장애물, 조작 및 부스트 컨트롤, 램프 트릭, 점수와 배율 HUD, 결승선, 재시작 버튼을 포함한 단일 파일 Three.js 제트스키 레이싱 게임 프롬프트입니다.
+
+**프롬프트**
+
+```text
+three.js를 사용해 "Crazy Jetski Rider"라는 3D 제트스키 레이싱 게임을 단일 HTML 파일로 제작하세요.
+
+- 제트스키 뒤쪽을 비추는 3인칭 카메라, 물결과 반사, 물보라가 표현된 물
+- 부스트 게이트, 통과해서 점프하는 링, 부유 장애물이 있는 트랙
+- 방향키 또는 WASD로 조작하고, 스페이스바로 부스트하며, 램프에서 점프해 간단한 트릭을 수행
+- HUD: 점수, 속도, 깔끔한 주행을 이어 갈수록 증가하는 배율, 화면에 표시되는 트릭 이름
+- 결승선에 도착하면 최종 점수와 재시작 버튼을 표시하고 레벨 종료
+- 노트북에서 부드러운 60fps로 실행
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/jetski-racing-game-threejs) · [원본 게시물](https://x.com/meent0/status/2131419901793325421) · [사례 목록으로](#all-prompts)
+
+---
+
+<a id="2131174988044484911"></a>
+
+### 인터랙티브 YBCO 양자 고정 자기부상 실험실
+
+[Alexey Fateev](https://x.com/superalesha) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/ybco-quantum-locking-maglev-lab"><img src="../assets/previews/e3f83d7de593e4f54ccd0f2edbe738bb8cdf3cf6e8e535ce1b9d55e71b84c339.jpg" width="840" loading="lazy" alt="인터랙티브 YBCO 양자 고정 자기부상 실험실"></a>
+
+인터랙티브 WebGL 초전도 실험실을 제작할 때 재사용할 수 있는 프롬프트입니다. 브라우저 기반 3D 환경에서 가열 레이저로 시편의 온도를 92K 이상으로 높여 자기 고정을 해제하고, 세 개의 자기 레일에 YBCO 결정을 고정하는 구성을 요청합니다.
+
+**프롬프트**
+
+```text
+브라우저에서 세 개의 자기 레일에 YBCO 결정을 고정하고, 가열 레이저로 온도를 92K 이상까지 올리세요:
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/ybco-quantum-locking-maglev-lab) · [원본 게시물](https://x.com/superalesha/status/2131175032990716080) · [사례 목록으로](#all-prompts)
+
+---
+
+<a id="2131356676162756814"></a>
+
+### 드래곤의 왕국을 배경으로 한 루프형 3D 팝업북 애니메이션
+
+[Mento](https://x.com/meent0) · 2026-12-11
+
+<a href="https://www.tripo3d.ai/ko/3d-prompts/dragon-realm-popup-book-animation"><img src="../assets/previews/4c024e9079efef835a94b58427246b1557fb9827898976298053957200aa61db.jpg" width="840" loading="lazy" alt="드래곤의 왕국을 배경으로 한 루프형 3D 팝업북 애니메이션"></a>
+
+three.js를 사용해 하나의 HTML 파일로 반복 재생되는 3D 팝업북 애니메이션을 제작합니다. 따뜻하고 부드러운 조명이 비추는 나무 책상 위에 책이 놓여 있고, 카메라는 천천히 회전합니다. 책이 자동으로 펼쳐지며 성, 드래곤, 배를 공격하는 크라켄, 마법의 숲, 하늘 왕국을 담은 다섯 개의 애니메이션 양면이 차례로 나타납니다. 각 장면은 솟아오르고 접히며 그림자를 드리우는 여러 겹의 종이 오브젝트로 구성하고, 모든 양면 하단에 캡션을 표시합니다. 책은 &quot;The End&quot;라고 적힌 마지막 페이지에서 닫힙니다.
+
+**프롬프트**
+
+```text
+three.js를 사용해 하나의 HTML 파일로 3D 팝업북 애니메이션을 제작합니다.
+
+- 나무 책상 위에 놓인 오래된 양장본 책, 따뜻하고 부드러운 조명, 천천히 회전하는 카메라
+- 표지에는 "The Dragon's Realm"이라고 적혀 있고 책이 저절로 펼쳐집니다
+- 총 5개의 양면으로 구성하며, 각 양면이 자동으로 넘어가면서 종이로 만든 장면이 페이지에서 펼쳐져 올라옵니다.
+  1. 성, 2. 드래곤, 3. 배를 공격하는 크라켄, 4. 마법의 숲, 5. 하늘 왕국
+- 모든 장면은 솟아오르고 접히며 그림자를 드리우는 여러 겹의 종이 오브젝트로 구성합니다
+- 각 양면 하단에 짧은 캡션을 인쇄합니다
+- 마지막 양면이 끝나면 책이 "The End"라고 적힌 마지막 페이지에서 닫힙니다
+- 부드러운 60fps로 재생되며 전체 애니메이션이 반복됩니다
+```
+
+[자세히 보기 ↗](https://www.tripo3d.ai/ko/3d-prompts/dragon-realm-popup-book-animation) · [원본 게시물](https://x.com/meent0/status/2131356768022233310) · [사례 목록으로](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### 무궁화꽃이 피었습니다: 3D 서바이벌 게임
@@ -4116,7 +3897,7 @@ Gilded Hollow에서는 어두운 이끼빛 녹색 환경과 따뜻한 금색을 
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/ko/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">공식 사이트에서 전체 사례 428개 보기 →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/ko/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">공식 사이트에서 전체 사례 439개 보기 →</a></strong></p>
 <p><sub>GitHub README가 원활하게 렌더링되도록 최신 사례 100개만 표시합니다.</sub></p>
 <br>
 </td></tr>

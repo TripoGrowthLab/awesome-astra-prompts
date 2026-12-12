@@ -28,7 +28,7 @@
 **Um ponto de partida para seu próximo jogo, cena ou mundo interativo.**
 
 
-**428 · Prompts mais recentes do Astra**
+**439 · Prompts mais recentes do Astra**
 
 ## Projetos em destaque
 
@@ -55,17 +55,6 @@
 - [Modelo 3D da Máquina do Tempo DeLorean no Blender](#2126381294569292123) · GitHub
 - [Boulevard GT retrofuturista infinito](#2127463406248534267) · GitHub
 - [Sacola de algodão com duas alças de ombro](#2129242428494225561) · GitHub
-- [Apresentação visual 3D detalhada do AH-64E Apache Guardian](#2108475056082850278)
-- [Teclado de Mel Interativo](#2108501256067285443)
-- [Experiência interativa com dados de goma de mascar em 3D](#2108505251036774875)
-- [Ilha Neon Flutuante Interativa](#2108574047948656981)
-- [Diorama interativo WebGPU Castle Jelly](#2108649845405929924)
-- [Photoshop para Gaussian Splats](#2108711089827647965)
-- [Simulação interativa de tecido 3D em uma esfera cromada](#2108912938656407888)
-- [Personagem Mario no Three.js](#2108976915449012592)
-- [Cena 3D realista e interativa de carro em uma rodovia](#2108981890493358527)
-- [Tidepool Jelly: ecossistema costeiro 3D interativo](#2109015574177075610)
-- [Visual 3D psicodélico com Three.js e WebGPU](#2109060292667982172)
 - [Jogo sandbox de direção em mundo aberto com visual low-poly](#2109153428635267345)
 - [Modelo de goblin no Blender com animação de caminhada](#2109268147068862675)
 - [Estudo de materiais WebGPU: pinguim de pelúcia](#2109288662319919127)
@@ -148,6 +137,17 @@
 - [Diorama de um onsen japonês em uma noite de neve no Three.js](#2129698429505056914)
 - [Diorama de um Beco de Lámen na Chuva com 3D Gaussian Splatting](#2129700726393770299)
 - [Diorama 3D fotorrealista da piscina na cobertura do Marina Bay Sands](#2129724380074705193)
+- [Monster truck enferrujado no Blender com código](#2130726088431288410)
+- [Criar uma bola de cristal com Three.js](#2130744517254840757)
+- [Torre Eiffel ao Entardecer](#2130756367539642684)
+- [Lançamento do foguete Saturn V](#2130857209626288251)
+- [Supercarro vermelho voltando para casa na noite de Natal](#2131046061464809754)
+- [Supercarro vermelho voltando para casa na noite de Natal](#2131063895494140111)
+- [Montagem CAD de braço robótico de mesa com seis graus de liberdade](#2131091336187216242)
+- [Um liquidificador que realmente mistura](#2131126673433317873)
+- [Piloto Radical de Jet Ski: Jogo de Corrida de Jet Ski em 3D](#2131139175646728357)
+- [Laboratório interativo de levitação magnética por travamento quântico com YBCO](#2131174988044484911)
+- [Animação 3D em loop de livro pop-up do Reino do Dragão](#2131356676162756814)
 - [Sinal vermelho, sinal verde: jogo de sobrevivência 3D](#red-light-green-light)
 - [Golden Miner: jogo de mineração 3D com 24 níveis](#golden-miner)
 
@@ -266,461 +266,6 @@ uma sacola de algodão com duas alças de ombro
 ```
 
 [Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/cotton-tote-bag-shoulder-straps) · [Publicação original](https://github.com/NVlabs/USDCraft) · [Código-fonte](https://github.com/NVlabs/USDCraft) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2108475056082850278"></a>
-
-### Apresentação visual 3D detalhada do AH-64E Apache Guardian
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/ah-64e-apache-guardian-3d-presentation"><img src="../assets/previews/fd8142675f34e3f821c50b1c40d77c14511da5856c49286395ea2a89c2ace83d.jpg" width="840" loading="lazy" alt="Apresentação visual 3D detalhada do AH-64E Apache Guardian"></a>
-
-Uma publicação comparativa afirma que o mesmo prompt foi executado com GPT-6 Astra e Claude Opus 5.5. O prompt solicita uma apresentação visual 3D detalhada de um helicóptero AH-64E Apache Guardian.
-
-**Prompt**
-
-```text
-Crie uma apresentação visual 3D detalhada de um AH-64E Apache Guardian
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/ah-64e-apache-guardian-3d-presentation) · [Publicação original](https://x.com/maker_evan/status/2108475056082850278) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2108501256067285443"></a>
-
-### Teclado de Mel Interativo
-
-[Harry Jackson](https://x.com/keydol123) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/interactive-honey-keyboard"><img src="../assets/previews/9bb3e9bf5252fdffa56150b6a6dfa89a3fc2d4f071253f34bd489af5d41f0f41.jpg" width="840" loading="lazy" alt="Teclado de Mel Interativo"></a>
-
-Crie um teclado interativo feito de mel. A publicação principal identifica este como o mesmo prompt usado na comparação do aplicativo GPT-6 Astra vinculado.
-
-**Prompt**
-
-```text
-Crie um teclado interativo feito de mel.
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/interactive-honey-keyboard) · [Publicação original](https://x.com/keydol123/status/2108501256067285443) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2108505251036774875"></a>
-
-### Experiência interativa com dados de goma de mascar em 3D
-
-[Maker Evan](https://x.com/maker_evan) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/interactive-3d-gummy-dice-experience"><img src="../assets/previews/21e4b35516b67133cef39cd3c41d552c7db21e89fe63f222b52f28809e0cf961.jpg" width="840" loading="lazy" alt="Experiência interativa com dados de goma de mascar em 3D"></a>
-
-Uma experiência interativa com dados de goma de mascar em 3D, executada no navegador. O autor principal afirma que o mesmo prompt foi usado com GPT-6 Astra e Claude Opus 5.5.
-
-**Prompt**
-
-```text
-Crie no navegador uma experiência interativa com dados de goma de mascar em 3D
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/interactive-3d-gummy-dice-experience) · [Publicação original](https://x.com/maker_evan/status/2108505251036774875) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2108574047948656981"></a>
-
-### Ilha Neon Flutuante Interativa
-
-[Fazley](https://x.com/itsfazley) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/floating-neon-island-interactive-3d-scene"><img src="../assets/previews/c4e9c93bb51b2459443d30da91ac4a590395a7ba3da6969786e682099641851b.jpg" width="840" loading="lazy" alt="Ilha Neon Flutuante Interativa"></a>
-
-Um prompt fornecido pelo autor para criar uma cena 3D interativa completa com Three.js e Vite: uma ilha flutuante gerada proceduralmente, com grama, laterais rochosas, uma árvore neon, partículas, neblina atmosférica, iluminação cinematográfica, rotação lenta e paralaxe da câmera controlada pelo mouse. A publicação afirma que o mesmo prompt foi comparado em dois modelos.
-
-**Prompt**
-
-```text
-Crie uma cena 3D interativa e visualmente impressionante usando Three.js, JavaScript e Vite.
-
-Conceito: uma ilha neon flutuante
-
-Crie uma pequena ilha flutuante suspensa em um ambiente espacial escuro.
-
-Requisitos:
-Uma ilha flutuante feita com geometria procedural, com grama na parte superior e laterais rochosas.
-Uma árvore neon brilhante no centro, com folhas emissivas animadas.
-Pequenas partículas brilhantes flutuando ao redor da ilha.
-Um fundo repleto de estrelas, com uma neblina atmosférica sutil.
-Iluminação realista, sombras, oclusão de ambiente e efeitos de bloom.
-A ilha deve girar lentamente, com uma animação suave e natural.
-Movimento da câmera controlado pelo mouse, com paralaxe sutil.
-Uma UI minimalista exibindo o título “A ÚLTIMA ILHA” e uma instrução curta: “Arraste para explorar.”
-Layout responsivo que funcione em desktops e dispositivos móveis.
-
-Direção visual
-Busque uma estética refinada, cinematográfica e inspirada em jogos. Use um fundo azul-marinho escuro, detalhes neon em ciano e roxo e uma iluminação atmosférica suave.
-
-Restrições técnicas
-Use Three.js com Vite.
-Gere toda a geometria proceduralmente. Não use modelos 3D externos nem assets pagos.
-Mantenha o código limpo e organizado.
-Garanta que a cena funcione sem travamentos em um navegador moderno.
-Inclua todas as instruções necessárias para a configuração.
-
-Prioridade: qualidade visual, animação fluida e uma direção de arte coesa. Evite uma demo com aparência genérica. Faça com que pareça um pequeno mundo de um jogo indie.
-
-Crie o projeto completo e executável, em vez de apenas explicar como criá-lo.
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/floating-neon-island-interactive-3d-scene) · [Publicação original](https://x.com/itsfazley/status/2108574052294017509) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2108649845405929924"></a>
-
-### Diorama interativo WebGPU Castle Jelly
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-09
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/castle-jelly-interactive-webgpu-diorama"><img src="../assets/previews/45f0f466b9571f31fc1af32aac463458c2b6038abc7e828a5fc2e20652a38ce2.jpg" width="840" loading="lazy" alt="Diorama interativo WebGPU Castle Jelly"></a>
-
-O autor forneceu este prompt em um comentário verificado para a comparação entre GPT-6 Astra e Claude usando o mesmo prompt. Ele solicita um diorama interativo WebGPU de um lago de gelatina, com um castelo de conto de fadas sobre um penhasco, terreno de rocha doce em camadas, física de cachoeira, um galeão à vela e controles acionáveis para fogos de artifício, movimento da ponte, moedas, ondas e horário do dia.
-
-**Prompt**
-
-```text
-Crie uma página de estudo de materiais WebGPU em um único arquivo chamada "Castle Jelly", no estilo da minha série de dioramas de gelatina (Pirate Jelly / Island Jelly): um bloco quadrado de lago de gelatina instável sobre uma mesa em um estúdio de papel, com as faces cortadas revelando camadas de doce, cabeçalho serifado em itálico "Castle / Jelly.", painel de controle de vidro à direita, linha "How to play" no canto inferior esquerdo, interface em inglês e layout de bottom sheet para dispositivos móveis.
-O diorama: um castelo de conto de fadas sobre um penhasco. A parte posterior esquerda do bloco é um platô cuja frente é uma parede íngreme de rocha listrada como doce (camadas de bolo que combinam com as faces cortadas do bloco, um talude sob o lago), modelada a partir de um SDF com surface nets e coberta de musgo nas áreas voltadas para cima. No gramado: um castelo creme com torres redondas, telhados cônicos brilhantes em rosa, lilás e azul, pináculos dourados, flâmulas tremulando, muralhas com ameias, um grande salão, janelas arqueadas (vidro escuro durante o dia, luz de lamparinas à noite), uma portaria com ponte levadiça, um braseiro junto ao portão, pinheiros de goma, arbustos floridos e juncos. Um rio brota de uma nascente, passa pelo portão sob a ponte levadiça e deságua pela borda como uma cachoeira que faz uma curva até o lago de gelatina — e continua dentro da gelatina: uma pluma que se desfaz, bolhas que são empurradas para baixo e depois sobem, fios luminosos de correnteza correndo pelo fundo do lago. A queda d'água golpeia a superfície (ondas de águas rasas, espuma, respingos e névoa). Um pequeno galeão real (casco azul, velas brancas e estandarte com coroa) percorre o lago.
-Interações: fogos de artifício (foguetes lançados das torres, explosões coloridas que iluminam o castelo e o lago; acionados automaticamente à noite), baixar/erguer a ponte, saudação real (o navio dispara e provoca um respingo), moedas dos desejos (jogadas na piscina sob a cachoeira); toque em uma torre, no portão, no braseiro ou no navio, arraste a água para criar ondas, incline o bloco, arremesse moedas e bolas e entorte os pinheiros. Sliders: Firmeza, Cachoeira (fluxo), Amortecimento das ondas, Horário do dia (meio-dia → pôr do sol → noite com estrelas). Variações: Glacier, Rose, Lilac. Sombras, cáusticas, refração através da gelatina e física em passos fixos.
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/castle-jelly-interactive-webgpu-diorama) · [Publicação original](https://x.com/vib3coded/status/2108649989098594707) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2108711089827647965"></a>
-
-### Photoshop para Gaussian Splats
-
-[duck engineer](https://x.com/equacc) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/photoshop-like-gaussian-splat-editor"><img src="../assets/previews/76060816d4af306e2fa9a9994188e7d8176886fc50cb4249ef1dd048624cf6a5.jpg" width="840" loading="lazy" alt="Photoshop para Gaussian Splats"></a>
-
-Um pedido para criar um editor interativo, semelhante ao Photoshop, para Gaussian splats. O autor diz que pediu esse projeto à Astra em uma noite.
-
-**Prompt**
-
-```text
-ei, vamos criar um Photoshop para Gaussian splats porque https://t.co/y592QAHMZH não é suficiente
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/photoshop-like-gaussian-splat-editor) · [Publicação original](https://x.com/equacc/status/2108711089827647965) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2108912938656407888"></a>
-
-### Simulação interativa de tecido 3D em uma esfera cromada
-
-[EvoLink.ai](https://x.com/EvoLinkAi) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/interactive-cloth-simulation-chrome-sphere"><img src="../assets/previews/9ad6950acc582fada95a4d2b581046313eebc4abdc1ca173922e7e6900310540.jpg" width="840" loading="lazy" alt="Simulação interativa de tecido 3D em uma esfera cromada"></a>
-
-Um prompt publicado pela EvoLink.ai em um comentário do autor para uma simulação interativa de tecido 3D no navegador. Ele especifica um tecido de cetim vermelho-coral que cai fisicamente e se acomoda sobre uma esfera cromada, com seis densidades de malha identificadas honestamente, de 4 a 4.096 quads, uma demonstração determinística de 24 segundos e controles para arrastar o tecido diretamente.
-
-**Prompt**
-
-```text
-Crie uma simulação interativa de tecido 3D refinada para uma comparação visual entre modelos de codificação por IA.
-
-O elemento visual central: um pedaço quadrado de tecido cai sobre uma esfera cromada estacionária. Repita exatamente a mesma queda com malhas de tecido progressivamente mais densas, mostrando como a deformação muda.
-
-Crie uma aplicação funcional para navegador usando Three.js e TypeScript/JavaScript. Implemente e execute-a no workspace atual. Conclua o projeto de forma autônoma, teste-o e corrija os problemas antes de finalizar.
-
-DIREÇÃO VISUAL
-
-Busque uma animação 3D premium e estranhamente satisfatória: um único objeto grande e claramente visível, tecido bonito, contato convincente e iluminação de estúdio discreta.
-
-Use uma composição 16:9. A gravação final será empilhada com outras duas gravações dentro de um vídeo vertical 9:16, portanto tudo deve continuar legível quando reduzido a um terço da tela de um celular.
-
-Cena:
-- Uma esfera cromada polida e estacionária acima de um piso de carvão escuro fosco.
-- Um quadrado de tecido de cetim vermelho-coral intenso suspenso horizontalmente acima dela.
-- Comprimento lateral do tecido de aproximadamente 2,6 vezes o diâmetro da esfera, para que as bordas possam cair ao redor dela.
-- Uma luz principal grande e suave, uma luz de preenchimento suave e uma luz de recorte sutil.
-- Reflexos amplos de estúdio que tornem o cromo claramente visível.
-- Sombras de contato suaves e dobras visíveis.
-- Um fundo escuro discreto, com forte separação entre tecido, esfera e piso.
-
-O tecido deve parecer cetim tramado, não borracha, líquido, folha metálica ou plástico. Use uma textura sutil e um brilho contido. Renderize os dois lados corretamente.
-
-Escolha um ângulo de câmera fixo, em três quartos e levemente elevado, que revele o topo da esfera e as bordas pendentes do tecido. Mantenha o objeto grande, deixando espaço suficiente para a queda inicial.
-
-Não faça a câmera orbitar durante a demonstração automática. Não inclua painel decorativo, branding, nomes de modelos, tela de abertura ou texto desnecessário.
-
-SIMULAÇÃO REAL DE TECIDO
-
-Use uma simulação física em tempo real. Um solver de dinâmica baseada em posição ou de dinâmica baseada em posição estendida é apropriado, mas escolha uma implementação que você consiga tornar confiável e eficiente.
-
-O movimento deve surgir da gravidade, das restrições e do tratamento de colisões.
-
-Não faça o seguinte:
-- Substituir o tecido por um vídeo pré-gravado.
-- Usar uma onda em shader ou uma animação de vértices pronta como substituta da simulação.
-- Animar os vértices em direção a uma forma drapeada pré-calculada.
-- Exibir contagens de faces arbitrárias e não relacionadas à malha.
-- Usar um tecido de alta resolução enquanto exibe um rótulo de baixa resolução.
-
-Implemente:
-- Gravidade.
-- Restrições estruturais que resistam ao alongamento.
-- Resistência ao cisalhamento.
-- Resistência à flexão.
-- Amortecimento.
-- Colisões estáveis com a esfera e o piso.
-- Uma pequena margem de colisão que impeça interseções visíveis sem fazer o tecido flutuar.
-- Temporização consistente da simulação, independente da taxa de quadros da renderização.
-
-O tecido fica completamente livre quando solto: não prenda os cantos.
-
-Use as mesmas dimensões físicas e as mesmas propriedades-alvo do material em todas as densidades de malha. Considere o espaçamento da malha ao definir massas e restrições, para que mudar a densidade da malha não altere arbitrariamente a massa total ou a rigidez do tecido.
-
-Use a mesma configuração inicial determinística em todos os níveis. Um pequeno deslocamento ou rotação fixa em relação à esfera é aceitável para criar dobras assimétricas atraentes, mas mantenha-a idêntica em todas as execuções.
-
-Priorize impedir que o tecido atravesse a esfera. Em resoluções de malha baixas, verificar apenas os vértices não é suficiente: uma aresta ou um triângulo pode intersectar a esfera enquanto seus vértices permanecem do lado de fora. Trate isso da melhor forma prática e não esconda falhas com o posicionamento da câmera.
-
-Permita que as malhas mais grosseiras pareçam grosseiras. Resoluções mais altas devem revelar naturalmente uma deformação mais detalhada, sem uma “melhoria” fabricada.
-
-RESOLUÇÕES DA MALHA E IDENTIFICAÇÃO HONESTA
-
-Use estas grades quadradas de simulação:
-
-2 × 2 células = 4 quads
-4 × 4 células = 16 quads
-8 × 8 células = 64 quads
-16 × 16 células = 256 quads
-32 × 32 células = 1.024 quads
-64 × 64 células = 4.096 quads
-
-Cada quad é renderizado como dois triângulos.
-
-O rótulo grande da gravação deve mostrar:
-“4 FACES”
-“16 FACES”
-“64 FACES”
-“256 FACES”
-“1.024 FACES”
-“4.096 FACES”
-
-Inclua um subtítulo pequeno e consistente:
-“grade de quads”
-
-Nos controles expandidos, mostre as contagens exatas de quads, triângulos e vértices. Derive-as da malha ativa.
-
-Não adicione subdivisão oculta que deturpe a resolução exibida. O sombreamento pode ser suave, mas a geometria visível do tecido deve corresponder à grade selecionada.
-
-DEMONSTRAÇÃO AUTOMÁTICA — EXATAMENTE 24 SEGUNDOS
-
-Adicione um botão “Demonstração” que inicie uma sequência determinística.
-
-Seis etapas, exatamente quatro segundos por etapa:
-
-1. 4 faces
-2. 16 faces
-3. 64 faces
-4. 256 faces
-5. 1.024 faces
-6. 4.096 faces
-
-Para cada etapa:
-- Nos primeiros 0,25 segundo: redefina o tecido para a mesma posição inicial suspensa e exiba a contagem atualizada.
-- Nos 3,75 segundos seguintes: solte-o e simule a queda e o drapeado.
-- Redefina imediatamente para a próxima etapa, sem tela de carregamento ou transição longa.
-
-Pré-crie ou prepare os recursos necessários para que a troca de resolução não cause uma pausa perceptível.
-
-Mantenha a câmera, a iluminação, a cor do tecido, as posições dos objetos e a escala de tempo da simulação idênticas durante toda a sequência.
-
-Não desacelere a simulação em resoluções mais altas para preservar a taxa de quadros. Em vez disso, otimize o solver.
-
-No final, mantenha a última cena e permita a interação. Ofereça uma opção de replay com um clique.
-
-INTERACTION
-
-Fora da demonstração automática, ofereça suporte a:
-- Seleção de qualquer resolução de malha.
-- Soltar/redefinir o tecido.
-- Pausar/retomar.
-- Alternar uma sobreposição sutil de wireframe.
-- Pegar e arrastar o tecido com o mouse ou toque.
-- Soltar o tecido para que a simulação normal seja retomada.
-
-Arrastar deve restringir temporariamente a região agarrada, não teletransportar o tecido inteiro. Limite o arraste para manter a simulação estável.
-
-Trocar a resolução deve substituir o tecido corretamente e redefinir seu estado.
-
-Ofereça um modo de gravação que oculte os controles e o cursor quando inativo, deixando apenas a cena e o rótulo compacto da contagem de faces. O rótulo deve permanecer exatamente na mesma posição em todas as etapas.
-
-Torne a cena principal responsiva, com um layout de captura 16:9 confiável. Evite barras de rolagem e conteúdo cortado.
-
-ENGENHARIA E DESEMPENHO
-
-Use as ferramentas e dependências disponíveis no workspace. Materiais procedurais e iluminação de ambiente são bem-vindos; evite depender de URLs externas frágeis para assets.
-
-Busque uma reprodução fluida a 60 fps no desktop, com uma meta mínima de 30 fps na resolução mais alta. Meça o desempenho no navegador real, se possível. Não afirme uma taxa de quadros que não tenha sido medida.
-
-Use passos de tempo fixos para a simulação, subpassos apropriados e estruturas de dados eficientes. Evite alocações desnecessárias a cada quadro.
-
-Trate:
-- Inícios repetidos da demonstração.
-- Redefinições durante uma simulação.
-- Trocas de resolução durante a interação.
-- Liberação do ponteiro fora do canvas.
-- Redimensionamento da janela.
-- Limpeza das geometrias substituídas e dos manipuladores de eventos.
-
-Se o desempenho se tornar um problema, otimize antes de reduzir a qualidade visual. Não reduza silenciosamente a resolução de malha solicitada.
-
-PRIORITIES
-
-1. Física funcional do tecido e contato convincente com a esfera.
-2. Tecido e iluminação bonitos e legíveis.
-3. Demonstração sincronizada confiável de 24 segundos.
-4. Desempenho fluido.
-5. Controles mínimos e funcionais.
-
-Mantenha o escopo focado. Não gaste tempo criando uma interface não relacionada ou cenas extras.
-
-VALIDATION
-
-Antes de finalizar:
-- Execute a aplicação.
-- Verifique todas as contagens de malha.
-- Execute a demonstração completa.
-- Inspecione as colisões em baixa resolução e as dobras em alta resolução.
-- Teste redefinição, replay, wireframe e arraste.
-- Verifique a composição de gravação 16:9.
-- Inspecione os erros do navegador, se as ferramentas do navegador estiverem disponíveis.
-- Corrija os problemas observados.
-
-Se não puder inspecionar visualmente o navegador, informe isso claramente em vez de alegar uma verificação visual.
-
-Finalize com um breve resumo:
-- Como iniciar a aplicação.
-- Como iniciar a demonstração e o modo de gravação.
-- O que foi testado.
-- Quaisquer limitações restantes.
-
-Entregue a aplicação funcional, não apenas um plano de implementação.
-
-Inspirado por @noclipepe
-
-Use a API Haiku 5.5 no seu agente:
-
-https://t.co/BmU7fO6uOJ
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/interactive-cloth-simulation-chrome-sphere) · [Publicação original](https://x.com/EvoLinkAi/status/2108912941328154844) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2108976915449012592"></a>
-
-### Personagem Mario no Three.js
-
-[eliancode](https://x.com/eliancodex) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/mario-character-threejs-model"><img src="../assets/previews/e698e6d30c93446fff510a2eb8e96ba3792afc5d8fdca299bb1f222dc12f6fd9.png" width="840" loading="lazy" alt="Personagem Mario no Three.js"></a>
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/mario-character-threejs-model"><img src="../assets/previews/3a86573361bba61c5eb7c7f4c34e3c92f4cd1d5bc816d311437cc79f274b2174.jpg" width="840" loading="lazy" alt="Personagem Mario no Three.js"></a>
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/mario-character-threejs-model"><img src="../assets/previews/e3038c4dfabfc061f9357a587d3e0b5668dab44637d713225f0448bdd5067348.jpg" width="840" loading="lazy" alt="Personagem Mario no Three.js"></a>
-
-Um prompt para recriar o Mario como personagem 3D no Three.js em um único arquivo HTML autocontido, sem assets externos. O autor original o apresenta como o prompt usado na comparação entre GPT-6 Luna High e Grok 4.7 High.
-
-**Prompt**
-
-```text
-Recrie o Mario (o personagem, não o jogo) no Three.js. Um único arquivo HTML, sem assets externos.
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/mario-character-threejs-model) · [Publicação original](https://x.com/eliancodex/status/2108976915449012592) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2108981890493358527"></a>
-
-### Cena 3D realista e interativa de carro em uma rodovia
-
-[sgarlen](https://x.com/sgarlen01) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/interactive-realistic-highway-car-scene"><img src="../assets/previews/cc06e0cb614b7c3e46b27123aa4704e11465367098809d2570d81eb5ffba6124.jpg" width="840" loading="lazy" alt="Cena 3D realista e interativa de carro em uma rodovia"></a>
-
-Um prompt literal de uma linha, escrito pelo autor original, usado em uma comparação com o mesmo prompt entre GPT Astra e Opus 5.5. Ele solicita uma cena 3D realista e interativa de um carro em alta velocidade em uma rodovia. Os detalhes de saída listados na publicação não fazem parte do prompt.
-
-**Prompt**
-
-```text
-crie uma cena 3D realista de um carro em alta velocidade em uma rodovia e torne-a interativa
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/interactive-realistic-highway-car-scene) · [Publicação original](https://x.com/sgarlen01/status/2108981890493358527) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2109015574177075610"></a>
-
-### Tidepool Jelly: ecossistema costeiro 3D interativo
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/tidepool-jelly-interactive-3d-ecosystem"><img src="../assets/previews/2c30633f7bcda16b7c0efd2c6c9e3641f6e6fbed39460f26df37eb304ca7831c.jpg" width="840" loading="lazy" alt="Tidepool Jelly: ecossistema costeiro 3D interativo"></a>
-
-Um prompt publicado pelo autor para um ecossistema costeiro 3D interativo de poças de maré, com uma costa flutuante em corte, marés animadas, água reativa, criaturas marinhas gelatinosas, cards de espécies, controles de câmera e configurações ambientais ajustáveis. A publicação principal informa que esse mesmo prompt foi comparado entre ChatGPT-6 Astra e Claude Opus 5.5.
-
-**Prompt**
-
-```text
-Crie “Tidepool Jelly” — um ecossistema costeiro 3D em miniatura e interativo, no qual tudo parece macio, flexível e feito de gelatina translúcida.
-Mostre uma fatia elevada da costa, em corte, flutuando sobre um fundo branco quente. Inclua camadas de areia e rocha sob a superfície, água turquesa rasa, poças de maré rochosas, seixos arredondados, conchas e pequenos trechos de vegetação costeira. Use uma câmera ortográfica com controles de órbita e zoom.
-Faça da água o destaque da cena: ondas convincentes, ondulações que se espalham, reflexos, refração, cáusticas subaquáticas e uma faixa litorânea molhada. Anime uma maré que sobe e desce, enchendo e esvaziando as poças. Clicar ou arrastar pela água deve criar ondulações localizadas que desaparecem naturalmente.
-Povoe as poças com criaturas marinhas gelatinosas animadas: pequenos caranguejos, estrelas-do-mar, anêmonas-do-mar, caracóis, mexilhões, camarões e peixes pequenos. Dê a cada espécie movimentos e comportamentos distintos. Os caranguejos devem se deslocar de lado ao redor das rochas, as anêmonas devem balançar com a correnteza, os caracóis devem rastejar lentamente e os peixes devem nadar em grupos soltos. Os corpos devem oscilar e se deformar suavemente enquanto se movem.
-Permita que os usuários cliquem em uma criatura para focar a câmera nela e revelar um card compacto da espécie. Permita interações suaves que provoquem uma reação de deformação, seguida de um retorno gradual à forma original.
-Adicione um painel de controle limpo e minimalista com:
-Altura da maré e ciclo automático da maré.
-Intensidade das ondas e transparência da água.
-Flexibilidade da gelatina.
-Iluminação diurna e noturna.
-Controles de visibilidade das espécies.
-Botões para pausar, redefinir e randomizar o ecossistema.
-À noite, introduza uma bioluminescência sutil na água e em algumas criaturas.
-Use uma tipografia editorial elegante, bastante espaço em branco e um estilo de interface discreto. Posicione o título “Tidepool Jelly” no canto superior esquerdo e os controles à direita. A cena deve dominar a tela.
-Desenvolva uma experiência para navegador totalmente funcional usando Three.js e shaders personalizados quando forem úteis. Priorize uma água bonita, movimentos de criaturas convincentes, materiais gelatinosos com aparência tátil e desempenho fluido. Todos os controles devem funcionar. Evite mockups estáticos, assets de preenchimento e elementos de interface grandes demais.
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/tidepool-jelly-interactive-3d-ecosystem) · [Publicação original](https://x.com/vib3coded/status/2109016138030141473) · [Voltar aos exemplos](#all-prompts)
-
----
-
-<a id="2109060292667982172"></a>
-
-### Visual 3D psicodélico com Three.js e WebGPU
-
-[ashe](https://x.com/ashebytes) · 2026-10-10
-
-<a href="https://www.tripo3d.ai/pt/3d-prompts/trippy-threejs-webgpu-3d-visual"><img src="../assets/previews/600ddd83a61a53793dd2a19a4c2e1ee377ae17c60e440f66cf9dfcb8b65193d8.jpg" width="840" loading="lazy" alt="Visual 3D psicodélico com Three.js e WebGPU"></a>
-
-Uma recomendação de prompt publicada para o Astra ou o Opus 5.5, solicitando um visual 3D fantástico e lúdico feito com Three.js e WebGPU. A publicação apresenta isso como um prompt geral de visualização, não como a entrada confirmada para o explicador vinculado sobre Navier–Stokes.
-
-**Prompt**
-
-```text
-você consegue criar um visual realmente psicodélico para mim usando Three.js e WebGPU, para demonstrar suas capacidades 3D? qualquer coisa fantástica e lúdica que vier à mente... você pode colocá-la em https://t.co/QLGn7mQK6h
-```
-
-[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/trippy-threejs-webgpu-3d-visual) · [Publicação original](https://x.com/ashebytes/status/2109060292667982172) · [Voltar aos exemplos](#all-prompts)
 
 ---
 
@@ -3968,6 +3513,242 @@ Crie um diorama 3D cinematográfico e fotorrealista da piscina de borda infinita
 
 ---
 
+<a id="2130726088431288410"></a>
+
+### Monster truck enferrujado no Blender com código
+
+[JasonMich](https://x.com/JasonMichalas) · 2026-12-09
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/rusty-monster-truck-blender-model"><img src="../assets/previews/8c2c0d4bdf2cec847e6c98739fb68d89579ca1456a5fdb08d6728876e4313691.jpg" width="840" loading="lazy" alt="Monster truck enferrujado no Blender com código"></a>
+
+Um prompt para criar um monster truck enferrujado no Blender usando código. A fonte apresenta este como o mesmo prompt usado para comparar GPT-6.2 Astra e Sonnet 5.5.
+
+**Prompt**
+
+```text
+crie um monster truck enferrujado no Blender usando código
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/rusty-monster-truck-blender-model) · [Publicação original](https://x.com/JasonMichalas/status/2130726088431288410) · [Voltar aos exemplos](#all-prompts)
+
+---
+
+<a id="2130744517254840757"></a>
+
+### Criar uma bola de cristal com Three.js
+
+[Orion](https://x.com/0xOrionVega) · 2026-12-09
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/threejs-crystal-ball-model"><img src="../assets/previews/e7bb457569d7a8655a4550b0d235b0a38d9b2db80f2f40fb856e403054f369de.jpg" width="840" loading="lazy" alt="Criar uma bola de cristal com Three.js"></a>
+
+O prompt pede a criação de uma bola de cristal com Three.js, sem usar nenhuma imagem. O autor afirma que este foi o mesmo prompt usado na comparação entre Astra e Opus.
+
+**Prompt**
+
+```text
+Crie uma bola de cristal com Three.js, sem usar nenhuma imagem
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/threejs-crystal-ball-model) · [Publicação original](https://x.com/0xOrionVega/status/2130744517254840757) · [Voltar aos exemplos](#all-prompts)
+
+---
+
+<a id="2130756367539642684"></a>
+
+### Torre Eiffel ao Entardecer
+
+[Hollin](https://x.com/thehollin) · 2026-12-09
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/eiffel-tower-dusk-3d-scene"><img src="../assets/previews/396a1d783e77b96380c1a89675f751ab2bb21139f3e12def7ba88b83303f1558.jpg" width="840" loading="lazy" alt="Torre Eiffel ao Entardecer"></a>
+
+Um prompt para criar a Torre Eiffel ao entardecer. A publicação apresenta uma comparação entre renders conceituais, não um benchmark.
+
+**Prompt**
+
+```text
+criar a Torre Eiffel ao entardecer
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/eiffel-tower-dusk-3d-scene) · [Publicação original](https://x.com/thehollin/status/2130756367539642684) · [Voltar aos exemplos](#all-prompts)
+
+---
+
+<a id="2130857209626288251"></a>
+
+### Lançamento do foguete Saturn V
+
+[Lumen](https://x.com/lumenxbt) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/saturn-v-rocket-launch-animation"><img src="../assets/previews/13b46f90519810f7e8ed338f9bc45df005fb6cc930f26385c60265cfe5c02b75.jpg" width="840" loading="lazy" alt="Lançamento do foguete Saturn V"></a>
+
+Um prompt para gerar o lançamento de um foguete Saturn V. A publicação o apresenta como o mesmo prompt usado para comparar os resultados do Astra 6.3 e do Opus 5.6.
+
+**Prompt**
+
+```text
+lance um foguete Saturn V
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/saturn-v-rocket-launch-animation) · [Publicação original](https://x.com/lumenxbt/status/2130857209626288251) · [Voltar aos exemplos](#all-prompts)
+
+---
+
+<a id="2131046061464809754"></a>
+
+### Supercarro vermelho voltando para casa na noite de Natal
+
+[Spacerrrr](https://x.com/MechM4N) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/christmas-night-supercar-driving-scene"><img src="../assets/previews/f93504e0f2d80da9a5578a2f0a616c46dc87aaf25c45f796682c4e175039e85d.jpg" width="840" loading="lazy" alt="Supercarro vermelho voltando para casa na noite de Natal"></a>
+
+Um prompt curto de cena em Three.js que retrata um supercarro vermelho voltando para casa na noite de Natal.
+
+**Prompt**
+
+```text
+um supercarro vermelho voltando para casa na noite de Natal. Three.js, 20 segundos
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/christmas-night-supercar-driving-scene) · [Publicação original](https://x.com/MechM4N/status/2131046061464809754) · [Voltar aos exemplos](#all-prompts)
+
+---
+
+<a id="2131063895494140111"></a>
+
+### Supercarro vermelho voltando para casa na noite de Natal
+
+[𝗦𝗺𝗮𝗿𝘁𝗰𝗼𝗶𝗻 🃟](https://x.com/smartcoin69) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/christmas-night-supercar-driving-movie"><img src="../assets/previews/c2a072a0a5cc6ab2acb4daf5178afe91790be5e30343b65e43cd19a3460fd006.jpg" width="840" loading="lazy" alt="Supercarro vermelho voltando para casa na noite de Natal"></a>
+
+Um filme de 20 segundos em Three.js sobre um supercarro vermelho voltando para casa na noite de Natal. O autor afirma que esse prompt exato foi enviado tanto ao ChatGPT-6.3 Astra quanto ao Opus 5.6.
+
+**Prompt**
+
+```text
+um supercarro vermelho voltando para casa na noite de Natal, Three.js, 20 segundos
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/christmas-night-supercar-driving-movie) · [Publicação original](https://x.com/smartcoin69/status/2131063895494140111) · [Voltar aos exemplos](#all-prompts)
+
+---
+
+<a id="2131091336187216242"></a>
+
+### Montagem CAD de braço robótico de mesa com seis graus de liberdade
+
+[adam.new](https://adam.new/) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/six-degree-robot-arm-step-model"><img src="../assets/previews/1099dc011fe3fdf68d3aaaca957216ced34ed3569dd14d9cb2a8062c7e1450b4.jpg" width="840" loading="lazy" alt="Montagem CAD de braço robótico de mesa com seis graus de liberdade"></a>
+
+O briefing de design do AdamBench orienta o modelo a criar uma montagem completa de braço robótico de mesa com seis graus de liberdade, construída com servos inteligentes seriais. Cada junta deve ser uma interface revoluta real, apoiada nos dois lados do servo, e o modelo final deve ser entregue como arquivo STEP.
+
+**Prompt**
+
+```text
+Modele um braço robótico de mesa completo com seis graus de liberdade como uma montagem, construído com servos inteligentes seriais. Cada junta deve ser uma interface revoluta real, apoiada nos dois lados do servo. Entregue o modelo final como arquivo STEP.
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/six-degree-robot-arm-step-model) · [Publicação original](https://adam.new/research/adambench) · [Voltar aos exemplos](#all-prompts)
+
+---
+
+<a id="2131126673433317873"></a>
+
+### Um liquidificador que realmente mistura
+
+[Mentat](https://x.com/0xMentaat) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/functional-blender-appliance-model"><img src="../assets/previews/27e6bad15d9ac1f3bdb08598e8012fc5b06c374f995a3f2dd613da7a2c027a75.jpg" width="840" loading="lazy" alt="Um liquidificador que realmente mistura"></a>
+
+Um prompt de modelagem no Blender para criar um liquidificador que realmente mistura.
+
+**Prompt**
+
+```text
+Crie um liquidificador que realmente mistura.
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/functional-blender-appliance-model) · [Publicação original](https://x.com/0xMentaat/status/2131126673433317873) · [Voltar aos exemplos](#all-prompts)
+
+---
+
+<a id="2131139175646728357"></a>
+
+### Piloto Radical de Jet Ski: Jogo de Corrida de Jet Ski em 3D
+
+[Mento](https://x.com/meent0) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/jetski-racing-game-threejs"><img src="../assets/previews/dc103979e8c2618cd7a4af128e3fb1859012922dfb3900c61c29122f9254fbac.jpg" width="840" loading="lazy" alt="Piloto Radical de Jet Ski: Jogo de Corrida de Jet Ski em 3D"></a>
+
+Prompt para um jogo de corrida de jet ski em Three.js, contido em um único arquivo, com câmera em terceira pessoa, água ondulada e reflexiva, respingos, portões de boost, argolas para saltar, obstáculos flutuantes, controles de direção e boost, manobras em rampas, HUD de pontuação e multiplicador, linha de chegada e botão de reiniciar.
+
+**Prompt**
+
+```text
+Crie um jogo de corrida de jet ski em 3D chamado "Crazy Jetski Rider" em um único arquivo HTML usando three.js.
+
+- câmera em terceira pessoa atrás do jet ski, água com ondas, reflexos e respingos
+- uma pista com portões de boost, argolas para saltar e obstáculos flutuantes
+- use as teclas de seta ou WASD para pilotar, espaço para ativar o boost, salte pelas rampas e faça manobras simples
+- HUD: pontuação, velocidade e multiplicador que aumenta em sequências sem erros; o nome da manobra aparece na tela
+- o nível termina em uma linha de chegada com sua pontuação final e um botão de reiniciar
+- 60 FPS estáveis em um laptop
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/jetski-racing-game-threejs) · [Publicação original](https://x.com/meent0/status/2131419901793325421) · [Voltar aos exemplos](#all-prompts)
+
+---
+
+<a id="2131174988044484911"></a>
+
+### Laboratório interativo de levitação magnética por travamento quântico com YBCO
+
+[Alexey Fateev](https://x.com/superalesha) · 2026-12-10
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/ybco-quantum-locking-maglev-lab"><img src="../assets/previews/e3f83d7de593e4f54ccd0f2edbe738bb8cdf3cf6e8e535ce1b9d55e71b84c339.jpg" width="840" loading="lazy" alt="Laboratório interativo de levitação magnética por travamento quântico com YBCO"></a>
+
+Um prompt reutilizável para um laboratório interativo de supercondutividade em WebGL. Ele solicita um cristal de YBCO preso sobre três trilhos magnéticos, com um laser de aquecimento que eleva a amostra acima de 92 K e desfaz o travamento magnético em uma experiência 3D no navegador.
+
+**Prompt**
+
+```text
+Prenda o cristal de YBCO sobre três trilhos e aqueça-o acima de 92 K com o laser de aquecimento no navegador:
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/ybco-quantum-locking-maglev-lab) · [Publicação original](https://x.com/superalesha/status/2131175032990716080) · [Voltar aos exemplos](#all-prompts)
+
+---
+
+<a id="2131356676162756814"></a>
+
+### Animação 3D em loop de livro pop-up do Reino do Dragão
+
+[Mento](https://x.com/meent0) · 2026-12-11
+
+<a href="https://www.tripo3d.ai/pt/3d-prompts/dragon-realm-popup-book-animation"><img src="../assets/previews/4c024e9079efef835a94b58427246b1557fb9827898976298053957200aa61db.jpg" width="840" loading="lazy" alt="Animação 3D em loop de livro pop-up do Reino do Dragão"></a>
+
+Crie uma animação 3D em loop de um livro pop-up em um único arquivo HTML com three.js. O livro fica sobre uma escrivaninha de madeira, sob uma iluminação suave e quente, enquanto a câmera faz uma órbita lenta. Ele se abre automaticamente e apresenta cinco aberturas animadas com um castelo, um dragão, um kraken atacando um navio, uma floresta encantada e um reino celeste. Cada cena usa recortes de papel em camadas que se elevam, dobram e projetam sombras, com legendas em todas as aberturas. O livro se fecha em uma página final com a inscrição &quot;The End&quot;.
+
+**Prompt**
+
+```text
+Crie uma animação 3D de um livro pop-up em um único arquivo HTML usando three.js.
+
+- um livro antigo de capa dura sobre uma escrivaninha de madeira, com iluminação suave e quente e uma câmera que faz uma órbita lenta
+- a capa traz a inscrição "O Reino do Dragão" e o livro se abre sozinho
+- 5 aberturas, cada uma vira automaticamente e sua cena de papel se desdobra para cima a partir da página:
+  1. o castelo, 2. o dragão, 3. o kraken atacando um navio, 4. a floresta encantada, 5. o reino celeste
+- cada cena é construída com recortes de papel em camadas que se elevam, dobram e projetam sombras
+- uma pequena legenda impressa na parte inferior de cada abertura
+- depois da última abertura, o livro se fecha em uma página final com a inscrição "The End"
+- 60 fps constantes, com toda a animação em loop
+```
+
+[Ver detalhes ↗](https://www.tripo3d.ai/pt/3d-prompts/dragon-realm-popup-book-animation) · [Publicação original](https://x.com/meent0/status/2131356768022233310) · [Voltar aos exemplos](#all-prompts)
+
+---
+
 <a id="red-light-green-light"></a>
 
 ### Sinal vermelho, sinal verde: jogo de sobrevivência 3D
@@ -4116,7 +3897,7 @@ Compare visualmente o título, a partida normal, cada região, o mapa, as melhor
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/pt/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver todos os 428 exemplos no site oficial →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/pt/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Ver todos os 439 exemplos no site oficial →</a></strong></p>
 <p><sub>Para manter a renderização do README do GitHub fluida, mostramos aqui apenas os 100 exemplos mais recentes.</sub></p>
 <br>
 </td></tr>
