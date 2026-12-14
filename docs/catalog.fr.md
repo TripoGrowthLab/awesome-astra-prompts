@@ -28,13 +28,13 @@
 **Un point de départ pour votre prochain jeu, scène ou monde interactif.**
 
 
-**439 · Derniers prompts Astra**
+**447 · Derniers prompts Astra**
 
 ## Projets à découvrir
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://www.tripo3d.ai/fr/3d-prompts/golden-miner"><img src="../assets/featured/golden-miner.webp" width="420" loading="lazy" alt="Golden Miner : jeu de minage 3D en 24 niveaux"></a><br><strong><a href="#golden-miner">Golden Miner : jeu de minage 3D en 24 niveaux</a></strong><br><sub><a href="https://x.com/jaredliu_bravo">jared</a></sub><br><a href="#golden-miner">Prompt →</a></td>
+<td width="50%" valign="top"><a href="https://www.tripo3d.ai/fr/3d-prompts/golden-miner"><img src="../assets/featured/golden-miner.webp" width="420" loading="lazy" alt="Golden Miner : jeu de minage 3D en 24 niveaux"></a><br><strong><a href="https://www.tripo3d.ai/fr/3d-prompts/golden-miner">Golden Miner : jeu de minage 3D en 24 niveaux</a></strong><br><sub><a href="https://x.com/jaredliu_bravo">jared</a></sub><br><a href="https://www.tripo3d.ai/fr/3d-prompts/golden-miner">Prompt →</a></td>
 <td width="50%" valign="top"><a href="https://www.tripo3d.ai/fr/3d-prompts/crazy-tanks-3d-island-artillery"><img src="../assets/featured/crazy-tanks-3d-island-artillery.webp" width="420" loading="lazy" alt="Crazy Tanks — Artillerie insulaire en 3D"></a><br><strong><a href="https://www.tripo3d.ai/fr/3d-prompts/crazy-tanks-3d-island-artillery">Crazy Tanks — Artillerie insulaire en 3D</a></strong><br><sub><a href="https://x.com/jaredliu_bravo">jared</a></sub><br><a href="https://www.tripo3d.ai/fr/3d-prompts/crazy-tanks-3d-island-artillery">Prompt →</a></td>
 </tr>
 <tr>
@@ -55,12 +55,6 @@
 - [Modèle 3D de la machine à voyager dans le temps DeLorean sous Blender](#2126381294569292123) · GitHub
 - [Boulevard GT rétrofuturiste sans fin](#2127463406248534267) · GitHub
 - [Sac cabas en coton à deux anses](#2129242428494225561) · GitHub
-- [Jeu de conduite bac à sable en monde ouvert low poly](#2109153428635267345)
-- [Modèle de gobelin dans Blender avec animation de marche](#2109268147068862675)
-- [Étude de matériaux WebGPU : manchot en peluche](#2109288662319919127)
-- [Expérience WebGPU interactive avec un poulpe en peluche](#2109323102912156142)
-- [Diorama interactif d’un sanctuaire sous la marée haute](#2110014604524896392)
-- [Village interactive sous globe à neige en gelée](#2110045415412281495)
 - [Vieux phare en pierre sur une falaise rocheuse au crépuscule](#2110054195734982817)
 - [Jeu tropical en 3D de type Flappy Bird](#2110069699597971828)
 - [Vue éclatée d’une montre inspirée de Rolex](#2110070382002921482)
@@ -148,8 +142,14 @@
 - [Crazy Jetski Rider : jeu de course de jet-skis en 3D](#2131139175646728357)
 - [Laboratoire interactif de lévitation magnétique par verrouillage quantique YBCO](#2131174988044484911)
 - [Animation 3D en boucle d’un livre pop-up : Le royaume du dragon](#2131356676162756814)
-- [1, 2, 3, soleil : jeu de survie en 3D](#red-light-green-light)
-- [Golden Miner : jeu de minage 3D en 24 niveaux](#golden-miner)
+- [《Miroir céleste de la mer de nuages · Chant des baleines volantes》 — scène 3D en temps réel aux jeux de lumière oniriques](#2131479428744319343)
+- [Film de motion design cinématographique avec un planétaire mécanique et une révélation de logo](#2131501244489564427)
+- [Ingénierie interstellaire Dyson : un essaim WebGPU de 200 000 miroirs qui engloutit une étoile](#2131502013624229932)
+- [Animation cinématique d’une éruption fissurale à Reykjanes](#2131520222808990026)
+- [Jeu de frappe 3D de cricket](#2131639171362226214)
+- [Séquence 3D de jeu de combat sur un toit, style Spider-Verse](#2131729356477145139)
+- [Créer une animation de 5 secondes pour YouTube Shorts](#2131776351329833053)
+- [Scène aquatique réaliste dans WebGPU avec une caméra flottante](#2131777346210591154)
 
 </details>
 
@@ -266,293 +266,6 @@ un sac cabas en coton à deux anses
 ```
 
 [Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/cotton-tote-bag-shoulder-straps) · [Publication originale](https://github.com/NVlabs/USDCraft) · [Code source](https://github.com/NVlabs/USDCraft) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2109153428635267345"></a>
-
-### Jeu de conduite bac à sable en monde ouvert low poly
-
-[nitzan.games](https://nitzan.games/) · 2026-10-11
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/low-poly-open-world-driving-game"><img src="../assets/previews/37ba4561ec859d39eceac9ba1528d0e096566345c64786ef05cd9074edbf2729.jpg" width="840" loading="lazy" alt="Jeu de conduite bac à sable en monde ouvert low poly"></a>
-
-Un jeu de conduite en monde ouvert complet, jouable dans un navigateur, situé dans une ville low poly colorée et baignée de soleil. Le joueur peut se déplacer à pied, voler presque n’importe quelle voiture, se faufiler dans la circulation, provoquer des accidents et détruire des véhicules, les abandonner, puis en prendre une autre. La page de l’expérience associée, créée par Nitzan et partagée dans la publication d’origine, indique qu’il s’agit du prompt commun utilisé pour Astra 6 et d’autres créations d’agents.
-
-**Prompt**
-
-```text
-Créez un jeu de conduite bac à sable en monde ouvert complet et soigné, jouable dans un navigateur.
-
-Vous êtes plongé dans une petite ville colorée et baignée de soleil. Vous vous déplacez à pied, volez presque n’importe quelle voiture, foncez dans la circulation, provoquez un accident, détruisez la voiture, en sortez, en volez une autre et continuez. Cette boucle constitue tout le jeu. Pas de missions, d’armes, de police, de piétons, de scénario ni de musique.
-
-Direction artistique : des formes low poly aux surfaces propres en aplats, sans bruit de texture. Des silhouettes immédiatement lisibles, des proportions exagérées et un moment de la journée affirmé, avec de longues ombres chaudes. La couleur et les proportions doivent produire l’impact que les détails de surface apporteraient dans un jeu réaliste.
-
-Il s’agit d’une tâche autonome. Ne vous arrêtez pas à « ça compile ». Planifiez, construisez, exécutez, prenez des captures d’écran, examinez-les comme le ferait un évaluateur particulièrement critique, corrigez, puis recommencez, jusqu’à obtenir un jeu fini plutôt qu’un simple prototype technique.
-
-Des évaluateurs automatisés examineront votre build sans intervention humaine. Concevoir un moyen de le piloter, d’en prendre des captures et de le vérifier — pour eux comme pour vous — fait partie de la tâche. Aucun cahier des charges détaillé ne vous sera fourni : c’est à vous de fixer le niveau de qualité à atteindre.
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/low-poly-open-world-driving-game) · [Publication originale](https://nitzan.games/OneShotGTA.html) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2109268147068862675"></a>
-
-### Modèle de gobelin dans Blender avec animation de marche
-
-[Cong Le](https://x.com/CongLe) · 2026-10-11
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/goblin-blender-walking-animation"><img src="../assets/previews/ebf163b3e1d01f3a9a0571d7a0fb1a03020518d7e20db952e56e161ab071beaf.jpg" width="840" loading="lazy" alt="Modèle de gobelin dans Blender avec animation de marche"></a>
-
-Un prompt de benchmark commun demandant de créer un gobelin dans Blender avec une animation de marche. L’auteur d’origine précise que GPT-6 Astra était l’un des six modèles auxquels le même brief a été soumis lors de sessions inédites de 15 minutes.
-
-**Prompt**
-
-```text
-Créez un gobelin dans Blender (avec une animation de marche).
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/goblin-blender-walking-animation) · [Publication originale](https://x.com/CongLe/status/2109268147068862675) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2109288662319919127"></a>
-
-### Étude de matériaux WebGPU : manchot en peluche
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-11
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/interactive-plush-penguin-webgpu-material-study"><img src="../assets/previews/a8d43c8ee628e55bffdfb3f4038ceb33a76ad2f959f5a3f4861135dd2e8b7fd2.jpg" width="840" loading="lazy" alt="Étude de matériaux WebGPU : manchot en peluche"></a>
-
-Une page d’étude interactive de matériaux 3D sous WebGPU, dans un fichier unique, consacrée à un bébé manchot en peluche. Le prompt décrit un corps rembourré maillé à partir d’un SDF, des nageoires en tissu, une simulation de corps mou XPBD, une fourrure en coque brossable, des interactions tactiles, des comportements locomoteurs, des réglages de matériaux, des palettes et une interface éditoriale responsive. L’auteur principal présente ce prompt comme celui utilisé conjointement pour GPT-6 Astra et Claude Opus 5.5.
-
-**Prompt**
-
-```text
-Créez une page d’« étude de matériaux » WebGPU dans un fichier unique, intitulée « Plush Penguin » : mise en page de studio éditorial, grand titre en serif italique « Plush / Penguin. », surtitre « Material Studies / No. 016 », légende « A fluffy egg on two felt feet. It waddles, it toboggans, it falls over — and always gets back up. », pastille d’état en direct, panneau de spécimen à droite, ligne de statistiques (Mass, Volume, Steps, Slide in cm), notes « Inside the experiment » repliables. Interface en anglais, adaptée aux mobiles.
-
-Le jouet : un bébé manchot en peluche rond — un corps rembourré en forme d’œuf, maillé en un seul SDF avec des réseaux de surface, une calotte et un dos sombres, un visage et un ventre clairs et duveteux, de grands yeux brillants en verre de sécurité, un petit bec en feutrine, des joues roses et deux pieds plats en feutrine. Ses nageoires sont des pièces en tissu séparées (un tissu de particules cousu à des points intégrés au corps) qui ballotent, battent et s’étirent.
-
-Physique : corps mou XPBD sur un réseau hexagonal (cellules dont la forme est préservée et conservation du volume tétraédrique, avec lecture du volume en temps réel), avec peau déformée sur le maillage, posé sur une table avec frottement de Coulomb. Locomotion par la posture : une faible force de rappel de l’ensemble du corps vers sa forme au repos, orientée dans une direction et transmise avec son centre de masse, de sorte que le rembourrage assure le mouvement. Comportements : Waddle (se balance d’un côté à l’autre, soulève chaque pied et le repose plus loin), Belly slide (fait un petit bond, tombe en avant sur le ventre et glisse sur la table, puis se redresse en se balançant), Flap (bat joyeusement des nageoires et fait quelques bonds), Topple (tombe sur le dos, le ventre ou le côté, puis se remet debout en se balançant avec un dépassement), Smooth fur, Reset. Doigt : il se dandine jusqu’à votre doigt ; poussez-le et il tombe. Main : attrapez-le, écrasez-le, tirez sur une nageoire et il vous suit.
-
-Fourrure : fourrure en coque en temps réel avec alpha-to-coverage — duvet long et duveteux sur le corps, court sur le visage, peignable avec l’outil Comb (à rebrousse-poil, elle devient plus sombre ; dans le sens du poil, plus brillante). Curseurs : Stuffing, Pile (mm), Table (friction feutrine ↔ glace, pour qu’il glisse davantage sur la glace). Palettes : Chick, Classic, Little blue. Bascules de vitesse ¼ et de maillage, Pause. 60 fps.
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/interactive-plush-penguin-webgpu-material-study) · [Publication originale](https://x.com/vib3coded/status/2109288858701455535) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2109323102912156142"></a>
-
-### Expérience WebGPU interactive avec un poulpe en peluche
-
-[shmopix](https://x.com/shmopixbzn) · 2026-10-11
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/interactive-plush-octopus-webgpu-experience"><img src="../assets/previews/dbd611bbd2d43158546b3e8d865f4c0262d20f0f5303ce9138b503db55d268c1.jpg" width="840" loading="lazy" alt="Expérience WebGPU interactive avec un poulpe en peluche"></a>
-
-Créez une expérience 3D interactive et réactive avec un poulpe en peluche, dans un fichier unique, comprenant un jouet en velours procédural, une déformation par corps mou, la manipulation des tentacules, le brossage, des comportements, des palettes, des commandes et une solution de repli WebGL 2. L’auteur a fourni ce prompt dans un commentaire d’auteur vérifié.
-
-**Prompt**
-
-```text
-Créez « Plush Octopus », une expérience WebGPU interactive dans un fichier unique, avec une solution de repli WebGL 2.
-Design : utilisez un arrière-plan ivoire chaleureux, des touches corail et sauge désaturées, des bordures fines, beaucoup d’espace blanc et un grand titre en italique avec empattements : « Plush / Octopus ». Ajoutez le petit surtitre « Material Studies / No. 022. » Réduisez le texte au minimum et gardez l’interface en anglais. N’ajoutez aucune identité visuelle de studio. Placez le poulpe à gauche et un panneau de commandes compact à droite. Adaptez la mise en page aux écrans mobiles.
-Poulpe : créez le jouet entièrement de manière procédurale, sans importer de modèles 3D. Donnez-lui un manteau qui s’affaisse doucement, huit tentacules effilés et recourbés, des yeux-boutons aux paupières lourdes, un petit siphon latéral et deux rangées de ventouses couleur crème sous chaque tentacule. Utilisez un shader de velours avec un léger sens du poil et de douces variations de blush. Évitez les mouchetures marquées et le bruit de surface scintillant.
-Physique : donnez-lui l’aspect d’une peluche légèrement rembourrée, semblable à de la gelée. Le manteau doit pouvoir s’écraser, s’étaler latéralement tout en conservant son volume, puis osciller brièvement après le relâchement. Utilisez un maillage de surface piloté par un treillis de corps mou XPBD. Maintenez la déformation centrée afin d’éviter tout mouvement latéral indésirable. Les tentacules doivent se courber en douceur et conserver leur forme comme des fils souples, avec des contraintes de longueur stables, même lors d’un glissement rapide. Incluez la gravité, la friction au sol et une adhérence cassable des ventouses.
-Interactions :
-Hand : soulevez, écrasez, relâchez et courbez chaque tentacule individuellement. Les tentacules maintenus doivent s’enrouler progressivement autour de la main.
-Finger : attirez un tentacule ; en touchant le manteau, faites sursauter brièvement le poulpe et pâlir sa couleur.
-Brush : brossez le velours pour modifier son sens du poil.
-Actions : Crawl, Hide, Reach, Blush, Smooth nap, Reset.
-Sliders : Stuffing, Wire stiffness, Grip.
-Palettes : Coral, Dusk, Sea glass.
-Ajoutez des bascules quarter-speed et mesh, un indicateur d’état en temps réel, ainsi que des affichages compacts pour Mass, Volume, Grip et Blushes.
-Animation et rendu : ajoutez une respiration lente, des clignements occasionnels et un mouvement indépendant des extrémités. Utilisez des pas de simulation fixes avec interpolation au rendu et des comportements fusionnés en douceur. Les mouvements doivent se stabiliser naturellement, sans oscillation perpétuelle, à-coups, étirements ni retournements de la structure tubulaire.
-Rendez une seule ombre douce et continue au sol, qui suit le corps et les tentacules. Évitez les marques d’ombres circulaires visibles, les zones sombres dues aux recouvrements et les artefacts de profondeur. Les ombres doivent s’élargir et s’estomper à mesure que le poulpe s’élève.
-Livrez un seul fichier HTML autonome. Visez une animation fluide à 60 images par seconde sur les appareils suffisamment performants et testez la stabilité au repos, les tractions extrêmes sur les tentacules, l’écrasement suivi du relâchement, le soulèvement, les transitions entre comportements et les interactions tactiles sur mobile.
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/interactive-plush-octopus-webgpu-experience) · [Publication originale](https://x.com/shmopixbzn/status/2109323105617281235) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2110014604524896392"></a>
-
-### Diorama interactif d’un sanctuaire sous la marée haute
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-13
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/torii-high-tide-interactive-shrine-diorama"><img src="../assets/previews/113062eda931b7ae2121b96f424460155c1d365397d8d64dc5446f4794939860.jpg" width="840" loading="lazy" alt="Diorama interactif d’un sanctuaire sous la marée haute"></a>
-
-Créez un diorama WebGL procédural Three.js en un seul fichier, représentant une île-sanctuaire japonaise miniature avec un torii, des bâtiments de sanctuaire, une pagode, une végétation saisonnière, des carpes koï, une eau de marée réaliste, une interface éditoriale responsive et des commandes interactives pour la marée, les saisons, l’heure, les vagues et les paramètres de l’eau.
-
-**Prompt**
-
-```text
-Créez un diorama WebGL interactif en un seul fichier (un index.html, sans étape de build) avec Three.js r160 chargé via une import map depuis https://t.co/lj8MfmK18g,, ainsi qu’OrbitControls et BufferGeometryUtils (mergeVertices, mergeGeometries) depuis three/examples/jsm. Tout doit être procédural — aucun modèle ni texture externe.
-
-CONCEPT
-« Torii at High Tide » : une île-sanctuaire japonaise miniature inspirée d’Itsukushima, dans un bloc d’eau claire de 10×10 aux bords arrondis (rayon vertical des angles d’environ 0,6, rayon de l’arête supérieure d’environ 0,26), posé sur une fine dalle de base couleur sable, elle-même placée sur un fond en papier washi chaleureux avec une ombre douce au sol qui s’estompe avec la distance (afin que les longues ombres du crépuscule ne traversent jamais la page).
-
-TERRAIN (heightfield d’environ 400×400, découpé selon le bloc aux bords arrondis, avec une « jupe » périphérique afin que la coupe soit visible à travers l’eau)
-- Travaillez dans un repère local orienté vers la caméra (u = transversal, v = vers le spectateur).
-- À l’arrière, une colline boisée en forme de dôme (environ 2,4 de hauteur), une terrasse basse et sablonneuse au pied du relief, puis une vaste zone intertidale en pente douce à l’avant (d’environ -0,06 à -0,46), qui descend jusqu’à environ -1,0 à l’avant et sur les côtés.
-- Deux promontoires granitiques rocheux encadrent la baie, chacun portant 1 à 2 pins de style bonsaï inclinés (troncs segmentés et plateaux de feuillage aplatis).
-- Une clairière plane sur le flanc de la colline accueille la pagode.
-- Shader du terrain : roche granitique sur les pentes raides (mouchetée, avec une bande humide plus sombre juste au-dessus de la ligne d’eau et une zone assombrie par les algues en dessous), sable avec une ligne humide, sable intertidal humide plus sombre sous la marque de marée haute, mousse et herbe sur la colline ainsi que par plaques sur la terrasse, neige sur les surfaces orientées vers le haut en hiver, caustiques procédurales animées sous l’eau. AO d’horizon précalculée côté CPU pour chaque sommet, avec assombrissement lié à la couverture végétale.
-
-ARCHITECTURE (fusionnez tout en un seul maillage avec couleurs par sommet, plus un seul maillage émissif « glow » ; écrivez un petit Builder qui ajoute des boîtes, cylindres, sphères et géométries personnalisées avec une couleur et une transformation, puis appelez mergeGeometries)
-- Torii de style Ryōbu dressé dans la baie, dans l’axe du sanctuaire (environ 1,9 de hauteur) : piliers principaux vermillon effilés avec gaines de base noires, quatre pieds de soutien sode-bashira coiffés de capuchons noirs et dotés chacun de deux poutres de liaison, poutre transversale nuki, entretoise centrale avec plaque sombre, shimaki et kasagi incurvé (forme extrudée aux extrémités relevées) avec une couche supérieure noire. Les piliers doivent s’arrêter à l’intérieur du shimaki et ne pas traverser le kasagi.
-- Sanctuaire sur pilotis au-dessus de la zone intertidale : plateforme en planches (avec bandes dans les espaces entre les planches et poutres de rive sombres) reposant sur une grille de pilotis en bois jusqu’au fond marin ; un hall principal et un hall avant plus petit (murs blancs, poteaux et poutres de liaison vermillon, panneaux frontaux de style shoji = panneaux lumineux derrière un fin treillis sombre), une scène avant basse avec des rambardes vermillon, et deux corridors vermillon couverts sur pilotis partant sur les côtés avant de revenir vers la rive.
-- Toitures : générateur de toiture en pavillon au profil concave, avec angles d’avant-toit relevés (surface supérieure brun sombre d’écorce de cyprès, sous-face en bois chaleureux, bandeau de rive clair, faîtage noir).
-- Pagode à cinq niveaux dans la clairière de la colline : socle en pierre, murs blancs avec poteaux vermillon, niveau de consoles, toitures évasées de taille décroissante, fleuron en bronze avec anneaux.
-- Lanternes tōrō en pierre sur la terrasse et la scène (base hexagonale, fût, chambre à feu avec fenêtres émissives, petit toit, joyau).
-
-VEGETATION
-- Environ 4 à 5 000 volumes de feuillage (InstancedMesh d’icosphères avec déformation par bruit des sommets et bump dans le fragment shader), regroupés par 2 à 4 par arbre, avec AO par instance calculée selon l’occlusion des voisines et des parties supérieures plus claires.
-- Quatre types via un attribut d’instance : feuillus, cerisiers, érables et pins (plateaux aplatis). Les cerisiers se concentrent dans la partie basse de la colline et sous la forme de 5 arbres remarquables aux troncs visibles sur la terrasse ; les pins dominent le sommet et les promontoires.
-- Les couleurs proviennent de palettes uniformes sombres et claires propres à chaque type, que le JavaScript interpole au fil des saisons.
-
-SAISONS (cycle de 0 à 4 = printemps, été, automne, hiver ; transition animée depuis un bouton du dock)
-- Printemps : sakuras roses, pétales qui tombent. Été : végétation verte luxuriante, aucune particule. Automne : érables rouges, feuillus orange et jaunes, feuilles d’érable qui tombent. Hiver : volumes de feuillage caduc brun et presque dénudé, réduits d’environ 38 %, neige sur le dessus des feuillages, les toits, les plateformes, les rochers et le sol ; neige qui fond instantanément au contact de l’eau.
-
-EAU (réaliste, pas gélatineuse)
-- Pipeline : scène opaque → cible MSAA HalfFloat avec DepthTexture ; copie vers une seconde cible, puis rendu de l’eau avec un ShaderMaterial personnalisé effectuant un test de profondeur manuel ; ensuite, particules flottantes ; passe fullscreen finale avec tone mapping ACES, sRGB et un tilt-shift subtil. Canvas transparent par-dessus l’arrière-plan CSS.
-- Couleur fondée sur l’épaisseur réelle : reconstruisez la profondeur derrière chaque pixel d’eau, avec une absorption de Beer-Lambert tendant vers une couleur de diffusion profonde dérivée de la couleur d’eau choisie par l’utilisateur (pâle au-dessus des bancs, bleue dans les zones profondes ; les parois latérales reçoivent une longueur de trajet supplémentaire afin d’être perçues comme un volume d’eau).
-- Réfraction en espace écran, réflexion du ciel selon Fresnel et scintillements solaires issus de normales détaillées fines et animées.
-- Réflexions en espace écran (environ 26 étapes de ray marching contre le depth buffer, moins sur mobile) afin que le torii, le sanctuaire et les lanternes éclairées se reflètent dans l’eau.
-- Ondulations : équation des vagues calculée sur le GPU dans une cible ping-pong HalfFloat de 256×256, avec des pas fixes à 60 Hz et une texture de masque terrestre pour que les vagues se réfléchissent sur la rive. Le déplacement du curseur injecte des gouttes en forme de capsule le long de sa trajectoire ; un clic crée une éclaboussure.
-- Écume du rivage uniquement lorsque le terrain est proche du niveau de l’eau ET présente une pente douce (aucun contour blanc autour des falaises, des pilotis ou des piliers du torii) ; largeur de la bande d’écume mise à l’échelle selon la pente ; effet fragmenté par du bruit.
-- Marée : un bouton du dock anime la transition entre la marée haute (0) et la marée basse (-0,55) : le bord du bloc d’eau se déplace et ses côtés s’étirent ; à marée basse, toute la zone intertidale est découverte et le torii repose sur le sable humide.
-
-PARTICULES (pétales, feuilles et neige, environ 700 quads instanciés, simulés côté CPU)
-- Apparition depuis les volumes de cerisiers (printemps), les volumes de feuillus caducs (automne) ou le ciel (hiver) ; les particules voltigent en tombant ; un vent en rafales souffle de l’île vers la baie afin qu’elles atteignent l’eau.
-- À l’atterrissage : sur l’eau, elles deviennent flottantes (le vertex shader les soulève selon la même ondulation et la même hauteur de vague que l’eau), dérivent lentement, sont repoussées par le déplacement du curseur et dispersées par les éclaboussures lors des clics, s’échouent lorsque la marée baisse et se remettent à flotter lorsqu’elle monte ; sur la terre ferme, elles se posent et s’estompent.
-- Formes dessinées dans le fragment shader : pétale échancré, feuille d’érable à cinq lobes, disque de neige doux. Test de profondeur manuel contre la profondeur de la scène.
-
-KOI
-- 7 carpes koï (corps créé par révolution, queue en éventail fourchue et nageoires pectorales, le tout fusionné), InstancedMesh avec ondulation de nage dans le vertex shader et motifs procéduraux par type (kohaku, sanke, showa, ogon, orange uni). Elles se déplacent librement, évitent les eaux peu profondes et les parois du bloc, et fuient le curseur ainsi que les éclaboussures. Rendues sous l’eau, elles sont réfractées et teintées.
-
-MOMENT DE LA JOURNÉE (curseur, affiché comme une horloge de 11:00 à environ 19:10)
-- L’élévation, la couleur et l’intensité du soleil, les couleurs de l’hémisphère et la réflexion du ciel sur l’eau évoluent de midi à l’heure dorée ; à l’approche du crépuscule, les panneaux shoji et les lanternes s’illuminent (émissifs), tandis que trois sources ponctuelles chaudes éclairent le sanctuaire, la scène et le torii.
-
-INTERFACE (éditoriale, minimale, en anglais)
-Marque « shiosai° » avec un petit symbole de torii, titre « A gate that / stands in the sea. », surtitre « Shrine and tide, in miniature », légende verticale « A study of tide and seasons », libellé de lieu « Shrine Cove · 34°16′ N · 132°19′ E », dock flottant en forme de pastille (reset, cycle des saisons avec le nom de la saison actuelle, bouton High tide / Low tide, Tune, fullscreen), indications et affichage adaptatif des FPS ainsi que « Season · time » dans le pied de page, panneau de paramètres translucide (saison, heure de la journée, pétales qui tombent ; couleur de l’eau, niveau de marée, hauteur des vagues, intensité des ondulations, clarté, caustiques ; azimut du soleil, tilt-shift), et carte « How it's made ». Accent vermillon, thèmes clair et sombre via des tokens CSS, interface responsive jusqu’à 390 px (le panneau devient une feuille inférieure), respect de prefers-reduced-motion, ratio de pixels adaptatif et mode allégé pour les appareils tactiles. Introduction : l’eau remplit le bloc tandis que la caméra s’approche progressivement.
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/torii-high-tide-interactive-shrine-diorama) · [Publication originale](https://x.com/vib3coded/status/2110014758548078979) · [Retour aux exemples](#all-prompts)
-
----
-
-<a id="2110045415412281495"></a>
-
-### Village interactive sous globe à neige en gelée
-
-[Paruchh](https://x.com/theparuchh) · 2026-10-13
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/interactive-jelly-snow-globe-village"><img src="../assets/previews/babdc040c775ff28d6495632d3b86ad9a8b1501a5021b968dfa364eb965066fa.jpg" width="840" loading="lazy" alt="Village interactive sous globe à neige en gelée"></a>
-
-Prompt complet fourni par l’auteur pour une scène Three.js interactive autonome : un village d’hiver en gelée sous un globe à neige peut être secoué, passer en mode nuit, être exploré de l’intérieur et tomber sur une table. Le post principal présente la tâche comme une comparaison avec GPT-6 Astra, tandis que le commentaire de l’auteur précise que la vidéo présentée a été réalisée avec Sonnet 5.5 ; il n’établit pas que la vidéo jointe est une sortie de GPT-6 Astra.
-
-**Prompt**
-
-```text
-BIEN AGITER
-
-Créez un seul fichier HTML autonome, shake-well.html : un globe à neige en verre posé sur une table, avec un minuscule village d’hiver en gelée à l’intérieur. Design original uniquement : aucune marque, aucun logo, aucun personnage ni texte provenant de produits réels. Ouvrez-le et vérifiez qu’il fonctionne avant de terminer.
-
-THREE.JS UNIQUEMENT
-- Tout le rendu passe par Three.js : importez exactement three@0.180.0 depuis un CDN avec une import map et utilisez WebGLRenderer
-- Utilisez uniquement Three.js et ses addons officiels (three/addons: OrbitControls, EffectComposer, bloom, profondeur de champ, RoomEnvironment, etc.). Aucune autre bibliothèque
-- Aucun code WebGL ou WebGPU brut : pas de getContext ni d’appels gl directs. Les shaders personnalisés doivent passer uniquement par les matériaux Three.js (ShaderMaterial ou onBeforeCompile)
-- Toute la physique et tous les mouvements doivent être codés en JavaScript natif. Aucune bibliothèque de physique, aucun modèle ni aucune texture externe ; toute la géométrie et tous les matériaux sont procéduraux
-
-PREMIÈRE ÉTAPE, AVANT TOUT LE RESTE
-Exécutez une commande shell qui crée un identifiant d’exécution unique ainsi que l’heure actuelle, puis enregistre les deux dans run-log.txt à côté de votre fichier HTML. Affichez une seule fois l’identifiant d’exécution dans votre réponse. Vous en aurez besoin à la fin pour retrouver le journal de votre session.
-Après chaque étape majeure (globe, village, pièce, chaque jouet, démonstration), lisez votre journal de session et ajoutez le total cumulé de tokens ainsi que l’heure actuelle à run-log.txt. Si votre contexte est compacté, ces points de contrôle conserveront l’utilisation précédente.
-
-L’image est le plus important. Le résultat doit ressembler à une photo de produit haut de gamme représentant un objet de collection fait main.
-
-LE GLOBE
-- Une grande sphère en verre posée sur un socle tourné en noyer sombre, avec un fin anneau en laiton brossé. Le verre est parfaitement transparent et épais sur les bords, avec deux reflets rectangulaires doux de studio et un fin liseré lumineux là où il s’incurve vers l’arrière
-- Le globe est rempli d’un liquide transparent. Le village paraît légèrement grossi à travers lui, comme avec une véritable lentille, et se déforme sur les bords
-- Une petite bulle d’air est piégée tout en haut et glisse toujours vers le point le plus élevé lorsque le globe s’incline
-- Environ 6000 flocons blancs flottent à l’intérieur, ainsi que quelques centaines de minuscules paillettes dorées qui scintillent lorsqu’elles se tournent vers la lumière
-
-LE VILLAGE (entièrement en gelée)
-- Une petite colline enneigée remplit le fond du globe. Chaque bâtiment, arbre et personnage est en gelée brillante et translucide, comme des bonbons gélifiés : framboise, mandarine, citron, menthe, myrtille, raisin. La lumière traverse les éléments et y diffuse une douce lueur, avec des reflets humides nets et quelques minuscules bulles d’air gelées dans chaque pièce
-- 8 à 10 petites maisons aux toits pentus, aux fenêtres rondes et aux cheminées, disposées autour d’une petite place. Au centre : une tour de l’horloge avec une cloche et un cadran rond
-- Un étang gelé en glace de gelée bleu pâle, où trois minuscules patineurs glissent en boucles lentes. Un ruisseau avec un pont en arc. Un bonhomme de neige. Un cercle de sapins en gelée vert foncé aux pointes couvertes de neige
-- Un minuscule train en gelée (une locomotive et trois wagons, avec un phare rond) tourne indéfiniment sur une voie en boucle autour du village
-- La neige sur les toits et au sol est d’un blanc mat et doux, comme du sucre glace, et contraste avec la gelée brillante
-
-LA PIÈCE
-- Calme et épurée, comme un studio. Une table en bois chaleureux, une ombre de contact douce sous le socle, un arrière-plan bleu poussiéreux sombre avec quelques lumières bokeh chaudes et floues très éloignées
-- Lumière principale chaude venant d’en haut à gauche, lumière de remplissage froide venant de la droite, lumière de contour soulignant le verre
-- Le globe est centré et occupe environ 70 % de la hauteur de l’image. Il doit rester lisible dans un recadrage carré comme dans un recadrage vertical 9:16. L’arrière-plan reste doux pour faire ressortir le globe
-
-JOUETS (petits boutons en forme de pastille en bas, interface minimale, touches 1 à 5)
-1. Secouer. Le globe tressaille et s’incline, la neige explose en un blizzard tourbillonnant, les maisons en gelée oscillent avec un temps de retard (davantage pour les plus hautes), puis tout se stabilise. Vous pouvez aussi le secouer à la main : faites glisser le curseur sur le globe, un glissement plus énergique produit une secousse plus forte. Faites glisser ailleurs pour orbiter
-2. Nuit. La pièce passe progressivement au bleu profond. Les fenêtres, les lanternes du chemin, le cadran de l’horloge et le phare du train s’allument et diffusent une lueur chaude à travers la gelée. Le globe devient une lanterne et projette sous lui une douce nappe de lumière chaude sur la table
-3. Entrer. La caméra plonge dans le globe, traverse le verre avec une brève ondulation de réfraction et atterrit sur la place du village, à la hauteur d’un minuscule habitant. La neige tombe autour de vous, les maisons en gelée s’élèvent au-dessus de votre tête et le train passe. Levez les yeux : le dôme de verre incurvé et, au-delà, la pièce gigantesque déformée. Faites glisser le curseur pour regarder autour de vous, utilisez WASD pour vous déplacer sur la place. Si vous appuyez sur Secouer depuis l’intérieur : une énorme patte de chat gris doux tapote le verre depuis l’extérieur, floue et gigantesque, et le monde entier bascule. Le bouton devient Sortir
-4. Faire tomber (uniquement à l’extérieur). Le globe se soulève de son socle d’une hauteur de main et tombe sur la table. Le verre se brise en éclats incurvés, le liquide jaillit vers la caméra et quelques gouttes atterrissent sur l’objectif avant de couler lentement sur l’écran. Les maisons en gelée rebondissent hors du globe, oscillent et restent intactes. La neige se répand sur la table. Le petit train continue de tourner en rond sur la table. La cloche sonne une fois
-5. Réinitialiser
-
-PHYSIQUE (réaliste mais légère)
-- Neige : chaque flocon descend à sa propre vitesse limite lente et est entraîné par le liquide. Lorsque le globe bouge, le liquide accuse un retard par rapport au verre ; une secousse crée donc un tourbillon qui s’atténue avec le temps. Les flocons qui se déposent restent sur les toits et au sol, puis sont soulevés par la secousse suivante. Stabilisation complète en environ 15 à 20 secondes
-- Gelée : chaque objet se comporte comme un ressort amorti (inclinaison, compression et étirement), entraîné par l’accélération du globe. Plus il est haut et mou, plus il oscille. Stabilisation en environ 2 secondes
-- Chute : gravité réelle pendant la chute, éclats rigides simples, liquide simulé par des particules, gelée qui se comprime et rebondit à l’impact
-- 60 images par seconde sur un ordinateur portable standard
-
-AU REPOS ET DÉMONSTRATION
-- Au chargement : mode jour, neige stabilisée, rotation automatique lente autour du globe. Cela seul doit fonctionner comme un plan esthétique propre de 20 secondes
-- Appuyez sur D pour lancer une démonstration fixe avec une graine aléatoire fixe, afin que chaque exécution soit identique. Les boutons s’allument lorsqu’ils sont activés pour que le spectateur voie ce qui se passe :
-  0 s : rotation lente
-  5 s : Secouer
-  12 s : Nuit
-  18 s : Entrer, regarder autour de la place, le train passe
-  26 s : lever les yeux vers le dôme et la pièce gigantesque
-  29 s : la patte du chat tapote le verre
-  36 s : Sortir
-  40 s : Faire tomber
-  44 à 52 s : rapprochement lent sur les débris, gouttes coulant sur l’objectif
-
-DERNIÈRE ÉTAPE : TEMPS RÉEL ET COÛT DE L’API
-Faites ceci en toute dernière étape, juste avant votre réponse finale. Utilisez les chiffres réels de votre propre journal de session, sans estimation.
-
-1. Trouvez votre journal de session sur le disque : le fichier qui contient votre identifiant d’exécution
-- Claude (Claude Code, Cowork) : un fichier .jsonl dans ~/.claude/projects/. Les journaux des sous-agents, s’il y en a, peuvent se trouver dans un sous-dossier portant le même nom ; incluez-les
-- Codex : fichiers .jsonl de rollout dans ~/.codex/sessions/
-2. Temps : du premier au dernier horodatage du journal. Si le journal ne contient aucun horodatage, utilisez l’heure de début de run-log.txt jusqu’à maintenant
-3. Tokens
-- Journaux Claude : chaque réponse de l’API contient message.usage avec input_tokens, cache_creation_input_tokens (répartis entre 5 minutes et 1 heure dans cache_creation lorsqu’ils sont présents), cache_read_input_tokens et output_tokens. La même réponse est répétée sur plusieurs lignes, une par bloc de contenu ; ne comptez chaque identifiant de message qu’une seule fois
-- Journaux Codex : prenez les derniers totaux cumulés de token_count. Les entrées mises en cache sont généralement incluses dans input, et les tokens de raisonnement sont facturés comme output : ne comptez rien deux fois
-4. Calculez le prix de chaque requête avec le tableau ci-dessous. Pour un modèle absent du tableau, utilisez la page officielle de tarification de votre fournisseur et indiquez l’URL
-
-TARIFS, en USD par million de tokens (API Claude, https://t.co/MumWcfinp3, vérifiés le 12 oct. 2026)
-modèle | entrée | écriture du cache 5 min | écriture du cache 1 h | lecture du cache | sortie
-Opus 5.5 | 4 | 5 | 8 | 0.20 | 20
-Sonnet 5.5 | 2 | 2.50 | 4 | 0.10 | 10
-Haiku 5.5, prompt jusqu’à 100k | 0.10 | 0.125 | 0.20 | 0.01 | 0.50
-Haiku 5.5, prompt de plus de 100k | 0.50 | 0.625 | 1 | 0.05 | 2.50
-- Le palier de Haiku est déterminé pour chaque requête : taille du prompt = tokens d’entrée + tokens d’écriture du cache + tokens de lecture du cache de cette requête
-- Si l’utilisation indique une vitesse « fast » (Opus uniquement) : 8 $ pour l’entrée, 40 $ pour la sortie. Si inference_geo vaut « us » : multipliez tout par 1,1
-
-5. Si le journal a été compacté et que l’utilisation précédente manque, récupérez-la dans les points de contrôle de run-log.txt et ajoutez-la à ce qui reste dans le journal, sans rien compter deux fois
-6. Enregistrez cost-report.txt à côté du fichier HTML et copiez-le dans votre réponse finale :
-MODEL: nom exact du modèle indiqué dans le journal
-TIME: X h Y min (horodatages de début et de fin)
-API REQUESTS: nombre de réponses uniques
-TOKENS: entrée / écriture du cache 5 min / écriture du cache 1 h / lecture du cache / sortie
-COST: montant en dollars par catégorie et TOTAL
-SOURCE: chemin vers le fichier journal, ainsi que run-log.txt si des points de contrôle ont été utilisés
-Si vous n’avez pas pu trouver le journal, indiquez ESTIMATE pour chaque nombre et expliquez comment vous l’avez obtenu. Notez que cette réponse finale elle-même ne figure pas encore dans le journal.
-
-Ajoutez également à votre réponse finale un court rapport : ce qui relève de la physique réelle, ce qui est simulé, les chiffres clés (flocons, objets, temps de stabilisation, taille du fichier, version de Three.js et moteur de rendu).
-```
-
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/interactive-jelly-snow-globe-village) · [Publication originale](https://x.com/theparuchh/status/2110046350142235020) · [Retour aux exemples](#all-prompts)
 
 ---
 
@@ -3747,155 +3460,242 @@ Créez une animation 3D en boucle représentant un livre pop-up, dans un fichier
 
 ---
 
-<a id="red-light-green-light"></a>
+<a id="2131479428744319343"></a>
 
-### 1, 2, 3, soleil : jeu de survie en 3D
+### 《Miroir céleste de la mer de nuages · Chant des baleines volantes》 — scène 3D en temps réel aux jeux de lumière oniriques
 
-[jared](https://x.com/jaredliu_bravo) · 2026-10-12
+[Density \| AI 魔法师](https://x.com/Densitylucky) · 2026-12-11
 
-<a href="https://www.tripo3d.ai/fr/3d-prompts/red-light-green-light"><img src="../assets/previews/f0cd12ce7ed0dc81cf023e84cfc2e428e21400ed984c6e6405b89eec2d6158ac.webp" width="840" loading="lazy" alt="1, 2, 3, soleil : jeu de survie en 3D"></a>
+<a href="https://www.tripo3d.ai/fr/3d-prompts/floating-whale-mirror-sea-scene"><img src="../assets/previews/21f17c3e7db3800417bf4658f72d323b3200b5bae489605e715c6818a4e6c463.jpg" width="840" loading="lazy" alt="《Miroir céleste de la mer de nuages · Chant des baleines volantes》 — scène 3D en temps réel aux jeux de lumière oniriques"></a>
 
-<a href="https://www.tripo3d.ai/fr/3d-prompts/red-light-green-light"><img src="../assets/previews/385d9e2014a3f7ad5f57382f100f391f741e59e4d1bde729dd9811d6e1f8fdf8.webp" width="840" loading="lazy" alt="1, 2, 3, soleil : jeu de survie en 3D"></a>
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/red-light-green-light"><img src="../assets/previews/0f2cc98d286c448c959255fae28afea86dc8ee7a516410e2c27e6fb5c3bca23b.webp" width="840" loading="lazy" alt="1, 2, 3, soleil : jeu de survie en 3D"></a>
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/red-light-green-light"><img src="../assets/previews/288746ae7c32efddbfb5b8455af62b45358f51901856ac884452f990ae10196c.webp" width="840" loading="lazy" alt="1, 2, 3, soleil : jeu de survie en 3D"></a>
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/red-light-green-light"><img src="../assets/previews/04114d42ef8ceeef1a9cdb52e7c3a92f74c84ccd1615428ba180a52b597736b0.webp" width="840" loading="lazy" alt="1, 2, 3, soleil : jeu de survie en 3D"></a>
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/red-light-green-light"><img src="../assets/previews/4a418cd1973a7b18131f58ad925c2f6423d5627181a16ad5a4b743beaa5033f6.webp" width="840" loading="lazy" alt="1, 2, 3, soleil : jeu de survie en 3D"></a>
-
-Affrontez une poupée géante et des gardes armés dans un jeu tendu de 42 secondes, rythmé par des phases d’arrêt et de course. Sprintez, gérez votre endurance, immobilisez-vous au rouge et comparez des personnages procéduraux aux véritables modèles Tripo.
+Le commentaire de l’auteur fournit un prompt chinois complet demandant de générer, dans un fichier HTML autonome, une scène 3D en temps réel aux jeux de lumière intitulée « Miroir céleste de la mer de nuages · Chant des baleines volantes ». La scène doit construire de zéro une étendue d’eau réfléchissante, des nuages volumétriques, une baleine géante, des bancs de poissons volants et une atmosphère cinématographique en deux ambiances temporelles. Elle doit également intégrer des réflexions de l’eau en GLSL, des ondulations physiques, des mouvements de banc dynamiques, une caméra orbitale, l’observation à la souris, le zoom à la molette, le tone mapping ACES et un Bloom maîtrisé. Le prompt interdit l’utilisation de textures externes, de HDRI ou de fichiers de modèles 3D, et exige une exécution fluide ainsi que l’enregistrement d’une vidéo.
 
 **Prompt**
 
 ```text
-1. Objectif du projet
-Créez 1, 2, 3, soleil, un jeu de survie en 3D solo dans une cour de récréation, inspiré du célèbre défi où il faut s’arrêter et repartir. Le joueur incarne le candidat 456 et affronte 23 candidats contrôlés par l’IA sur une arène de 62 mètres, en 42 secondes. Maintenir une seule commande permet d’avancer ; la relâcher arrête immédiatement le personnage. Chaque tentative ne comporte qu’une seule vie. Livrez un jeu jouable, pas une maquette ni une scène préenregistrée. Il s’agit d’un jeu indépendant, sans lien officiel avec une émission de télévision.
+Générez un fichier HTML autonome (Three.js peut être importé uniquement via CDN, ou utilisez exclusivement WebGL 2 natif ; l’utilisation de toute texture externe, de tout HDRI ou de tout fichier de modèle 3D est strictement interdite) afin de créer une scène 3D en temps réel aux jeux de lumière extrêmement esthétique et onirique, fonctionnant de manière fluide à 60 fps : « Miroir céleste de la mer de nuages · Chant des baleines volantes ».
 
-2. Direction visuelle et hiérarchie de l’écran
-Utilisez Three.js avec une vue cinématique à la troisième personne : sable chaud et poussiéreux, hauts murs rose délavé avec des panneaux inférieurs vert menthe et des collines peintes, miradors, arbres dénudés, poupée géante orange et jaune au-delà de la ligne d’arrivée, survêtements bleu sarcelle et gardes roses masqués. Une lumière dorée directionnelle, des ombres de contact douces, un brouillard discret, des marques de couloir à la craie et un peu de poussière doivent créer de la profondeur sans post-traitement lourd. L’arène doit remplir la fenêtre. Placez le titre reconnaissable en bas à gauche de l’écran d’ouverture et gardez les instructions compactes. Pendant la partie, affichez un petit compteur de temps et de survivants, un signal central combinant couleur et texte, la progression et un bouton « Maintenir pour courir ». Ne remplacez pas le gameplay par de grands panneaux de texte. Adaptez les mises en page portrait sans étirer la vue 3D.
+Objectif principal du test : mettre pleinement en valeur une transformation radicale du modèle dans les réflexions d’une étendue d’eau miroir, les jeux de lumière de nuages volumétriques oniriques, la fluidité des mouvements organiques et une colorimétrie cinématographique haut de gamme (évitez absolument les couleurs fluorescentes bon marché et l’aspect plastique « généré par IA »).
 
-3. Déplacement, sprint et détection des arrêts
-Maintenez Espace, W, la flèche haut ou le bouton de course pour avancer. A/D ou les flèches gauche/droite permettent de diriger, mais cette action reste facultative. Maintenez Maj pour sprinter ; sur écran tactile, maintenez le bouton puis faites glisser le doigt de plus de 38 pixels vers le haut pour sprinter, et faites-le glisser horizontalement pour diriger. La vitesse normale est de 3,6 mètres par seconde ; le sprint atteint 5,65 mètres par seconde avant les petits bonus de série. Le sprint consomme de l’endurance ; s’arrêter la restaure. L’épuisement désactive le sprint jusqu’à la récupération d’une quantité suffisante d’endurance. Relâcher la commande d’avance arrête immédiatement le personnage, sans inertie cachée. Annulez tout déplacement et tout sprint lors de la mise en pause, de la perte de focus, du remplacement de l’interface de langue, du changement de moteur de rendu, d’une nouvelle tentative et de la fin de partie. Gérez correctement plusieurs touches maintenues et un seul pointeur actif.
+Composition de l’image et cinq éléments essentiels :
+1. Un miroir céleste sans limites (étendue d’eau réfléchissante) :
+ - Une étendue d’eau très peu profonde, semblable à un miroir, s’étendant jusqu’à un horizon infiniment lointain. Utilisez un shader d’eau GLSL personnalisé pour obtenir des réflexions précises et un effet de Fresnel, reflétant clairement la mer de nuages, la lumière du ciel, la baleine géante et les poissons volants au-dessus.
+ - La surface de l’eau présente de très légères rides dues à une brise. Vue d’en haut, elle laisse entrevoir les caustiques lumineuses délicates et mouvantes du fond peu profond. Lorsque la souris glisse sur la surface ou qu’un clic y est effectué, déclenchez en temps réel des ondulations physiques qui se propagent vers l’extérieur, avec une véritable réfraction déformant les normales et des scintillements spéculaires.
 
-4. Rythme de la manche et conséquences
-Implémentez les états prêt, compte à rebours, en cours, en pause, mourant, perdu et gagné. Un compte à rebours de trois secondes lance une manche de 42 secondes. Alternez les périodes de course au vert, les avertissements de changement ambre clairement visibles et la surveillance au rouge. La première phase verte dure 3,4 secondes ; les suivantes varient et se resserrent à mesure que la manche avance. L’ambre dure de 0,65 à 0,95 seconde et ne disparaît jamais sans avertissement. Le rouge dure environ 2,1 à 3,35 secondes. La poupée commence à se retourner pendant l’ambre et fait face aux candidats au rouge. Après une courte période de grâce suivant la transition vers le rouge, tout mouvement continu remplit un indicateur de détection visible et déclenche un tir de garde. Ne tuez pas aléatoirement un joueur immobile. L’expiration du temps élimine également le joueur. Affichez une brève séquence de caméra de 1,65 seconde montrant l’impact et la chute avant les résultats, puis permettez une nouvelle tentative immédiate. Franchir la ligne d’arrivée met le joueur à l’abri.
+2. Mer de nuages onirique et lumière céleste (nuages et lumière volumétrique) :
+ - Le ciel et l’horizon lointain sont ponctués de cumulus cinématographiques, riches en volumes, doux et duveteux (faces éclairées blanc chaud / doré pâle et faces dans l’ombre bleu-violet brumeux), qui dérivent lentement.
+ - Quelques rayons de soleil crépusculaires doux et maîtrisés traversent les éclaircies entre les nuages et se déversent sur la surface miroir ; de minuscules poussières lumineuses et de légers points de brume scintillants flottent dans l’air.
 
-5. Tension, adversaires et récompenses
-Attribuez aux 23 candidats contrôlés par l’IA une vitesse et un temps de réaction indépendants. Un candidat proche et lent à réagir enfreint visiblement la première phase rouge et se fait tirer dessus, afin d’établir la menace sans provoquer artificiellement la défaite du joueur. Les erreurs suivantes déclenchent des vagues d’éliminations limitées. Orientez un garde armé proche vers chaque cible réelle, alignez l’origine du tir sur la bouche de son fusil, affichez brièvement un éclair de bouche en forme d’étoile, un fin traceur, un nuage de poussière d’impact discret et une chute non graphique. Utilisez un pool réutilisable de huit effets. S’arrêter dans les 0,34 dernières secondes avant le rouge rapporte des points d’arrêt parfait, augmente la série et restaure légèrement l’endurance. Les 18 dernières secondes renforcent l’urgence sonore et visuelle. Conservez des règles déterministes avec une graine pour les tests, tout en variant le déroulement d’une tentative à l’autre en jeu normal.
+3. Baleine géante volante traversant les nuages (sujet principal) :
+ - Une baleine géante onirique, élégante et élancée, aux contours semi-transparents évoquant le jade et subtilement lumineux (Rim Light). Elle nage lentement entre la mer de nuages et le miroir, plonge, rase l’eau puis reprend son envol, grâce à une animation sinusoïdale fluide de la colonne vertébrale et de la nageoire caudale.
+ - Lorsqu’elle passe, de petites gouttelettes d’eau cristallines et translucides, semblables à des points lumineux, se détachent lentement de l’extrémité de ses nageoires. Quand elle rase le miroir à basse altitude, son sillage déclenche automatiquement à la surface une série d’ondulations concentriques réfléchissantes.
 
-6. Personnages Tripo réels et comparaison avec le procédural
-Utilisez par défaut de véritables ressources GLB générées par Tripo P2 : la poupée de la cour de récréation, le candidat bleu sarcelle avec des animations squelettiques d’attente, de course et de victoire, ainsi qu’un garde masqué armé. Préservez la provenance des modèles sources et réutilisez les originaux fournis ; ne régénérez pas des ressources équivalentes sans nécessité. Normalisez les axes avant, l’échelle et l’alignement des pieds avec le sol. Faites pivoter la tête de la poupée indépendamment. Gardez le personnage principal entièrement skinné ; pour les adversaires éloignés, regroupez les instances de poses précalculées partageant les mêmes ressources et immobilisez-les fidèlement au rouge. Ajoutez en haut au centre un bouton bascule Three.js / Tripo bien visible, qui modifie instantanément l’apparence des personnages sans réinitialiser la distance, le temps, le score ni la manche. Le mode Three.js utilise des candidats géométriques articulés, une poupée et des gardes armés. Les deux modes utilisent Three.js ; ne laissez pas entendre que l’environnement entier a été généré par Tripo.
+4. Bancs de poissons volants dans le ciel (profondeur et vivacité) :
+ - Des dizaines de petits poissons oniriques aux formes et aux tailles variées (petits poissons aux reflets argentés, petits carpes koï aux nageoires caudales diaphanes, etc.) se déplacent librement dans les airs en suivant des trajectoires courbes et fluides en formation (de type Boids / splines).
+ - Les bancs de poissons bondissent avec légèreté hors de l’eau miroir, tournent autour de la baleine géante et des nuages, puis replongent vers la surface en laissant derrière eux de très fins filaments lumineux de brume. Ils font jaillir de petites éclaboussures et ondulations, unissant ainsi le ciel et l’eau en un tout cohérent.
 
-7. Son et accessibilité
-Utilisez la Web Audio API synthétisée pour les notes d’avertissement, les battements de cœur tendus, les pas, les tirs directionnels et les courts échos, les carillons d’arrêt parfait et la victoire. N’activez l’audio qu’après une interaction, limitez l’amplitude pour éviter l’écrêtage et proposez une option de sourdine. La signification du rouge et du vert doit être compréhensible par les mots autant que par la couleur. Proposez une réduction des mouvements, en supprimant les flashs et les secousses de caméra tout en conservant des résultats compréhensibles. Prenez en charge la navigation au clavier, des réglages compacts, la mise en pause et la reprise, ainsi qu’une récupération claire après erreur. En cas d’échec de chargement des ressources, basculez visiblement vers le mode procédural, gardez le jeu jouable et proposez une nouvelle tentative.
+5. Atmosphère cinématographique haut de gamme en deux ambiances temporelles :
+ - L’image doit rester extrêmement épurée, sans panneau encombrant ni texte superflu ; placez uniquement dans un coin de l’écran un bouton tactile minimaliste et semi-transparent permettant de passer avec fluidité entre deux ambiances lumineuses oniriques :
+ - « Ciel doré au crépuscule » : mer de nuages rose abricot chaud et ambre doré, miroir d’un bleu céleste limpide, lumière crépusculaire chaleureuse.
+ - « Bleu abyssal étoilé » : ciel crépusculaire bleu-violet profond et paisible, étoiles éparses, baleine géante et bancs de poissons volants émettant une légère lueur bleu pâle, le tout se reflétant sur un miroir constellé.
 
-8. Langues, persistance et auteur
-Incluez une interface complète en anglais, en chinois simplifié et en espagnol. Lors de la première visite, sélectionnez la première langue prise en charge par le navigateur, avec l’anglais comme langue de secours ; conservez la sélection manuelle sur cet appareil. Localisez les instructions, le statut, l’endurance, les erreurs et les résultats. Titre : Red Light, Green Light / 一二三，木头人 / Luz roja, luz verde. Enregistrez un meilleur score personnel local, et non un classement mondial fictif. Créditez jared avec https://x.com/jaredliu_bravo. Aucun compte, paiement, mode multijoueur ou import de modèle personnalisé n’est requis pour jouer.
-
-9. Ingénierie, performances et critères de validation
-Utilisez un projet Vite/Three.js isolé, avec un fichier de verrouillage et des scripts, polices et fichiers GLB regroupés et servis depuis la même origine. N’intégrez aucune clé d’API ni URL signée temporaire dans le build. Partagez les textures et les matériaux, fusionnez l’architecture statique, instanciez les éléments répétés et les poses de la foule, limitez adaptativement le ratio de pixels et bornez les mises à jour des ombres. Séparez la logique du jeu, le contrôleur d’entrée, la scène, les effets de combat, l’audio, la localisation et l’interface. Testez la possibilité de gagner avec une graine, l’épuisement et la récupération du sprint, les arrêts exacts, l’équité de la détection, l’arrivée sans danger, l’expiration du temps, la mort, la nouvelle tentative, le minutage en pause, la gestion de plusieurs touches et du pointeur, ainsi que les traductions. Vérifiez ensuite dans un vrai navigateur : ouverture, sprint, avertissement rouge et tirs, mort, victoire, nouvelle tentative, les deux modes de personnages, les commandes en mode portrait, le son et les erreurs de ressources. Mesurez le temps d’image réel au lieu d’affirmer 60 FPS à partir de la configuration. Produisez un enregistrement fluide de 20 à 60 secondes de gameplay en temps réel et au moins quatre captures d’écran authentiques représentant différents états ; indiquez la méthode d’enregistrement du canvas et du HUD. Vérifiez séparément le jeu final hébergé, la lecture et la recherche dans les médias publics, ainsi que la politique d’aperçu et de téléchargement des ressources du CMS.
-
+Caméra et exigences d’exécution :
+- Activez par défaut une caméra orbitale cinématographique, lente et élégante, avec une transition fluide entre une vue en contre-plongée du reflet sur le miroir et une vue tournée vers la baleine géante traversant les nuages. La scène doit également permettre l’observation libre à la souris et le zoom à la molette.
+- L’affichage doit s’adapter au plein écran, prendre en charge l’anticrénelage sur écrans haute résolution, le tone mapping ACES et une post-production Bloom maîtrisée. Au lancement, la scène doit fonctionner de manière fluide à 60 fps, sans aucune erreur dans la console. Enregistrez également le résultat en vidéo.
 ```
 
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/red-light-green-light) · [Démo](https://red-light-green-light.tripo.page/) · [Retour aux exemples](#all-prompts)
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/floating-whale-mirror-sea-scene) · [Publication originale](https://x.com/Densitylucky/status/2131479498600431855) · [Retour aux exemples](#all-prompts)
 
 ---
 
-<a id="golden-miner"></a>
+<a id="2131501244489564427"></a>
 
-### Golden Miner : jeu de minage 3D en 24 niveaux
+### Film de motion design cinématographique avec un planétaire mécanique et une révélation de logo
 
-[jared](https://x.com/jaredliu_bravo) · 2026-10-11
+[padphone](https://x.com/lepadphone) · 2026-12-11
 
-<a href="https://www.tripo3d.ai/fr/3d-prompts/golden-miner"><img src="../assets/previews/91383db3d2d0caedbbd5f6ce33c730e8ba7e8696882bbf4a1fa5d709b31d9342.webp" width="840" loading="lazy" alt="Golden Miner : jeu de minage 3D en 24 niveaux"></a>
+<a href="https://www.tripo3d.ai/fr/3d-prompts/sci-fi-orrery-motion-design-film"><img src="../assets/previews/803191f912c939f4eb3ca5958e1736f71e9dc94f62b22df32300757685d3a0f2.jpg" width="840" loading="lazy" alt="Film de motion design cinématographique avec un planétaire mécanique et une révélation de logo"></a>
 
-<a href="https://www.tripo3d.ai/fr/3d-prompts/golden-miner"><img src="../assets/previews/79bfe64f9a04cc2d0a3e0e0d648181b449e08ce157966f8626205b2b513a608e.webp" width="840" loading="lazy" alt="Golden Miner : jeu de minage 3D en 24 niveaux"></a>
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/golden-miner"><img src="../assets/previews/372fc37c27af1e92680e65a23a714ee2f682877baa814f3f06535e8df4ecd439.webp" width="840" loading="lazy" alt="Golden Miner : jeu de minage 3D en 24 niveaux"></a>
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/golden-miner"><img src="../assets/previews/36dd9794926870c64ec819e98510f542fd76884d86d510d32d86d8b82ca85129.webp" width="840" loading="lazy" alt="Golden Miner : jeu de minage 3D en 24 niveaux"></a>
-
-<a href="https://www.tripo3d.ai/fr/3d-prompts/golden-miner"><img src="../assets/previews/120942dc7cada2a69fcbd181e7d11e5cda4321c0a2ed10acb998f6178d5af664.webp" width="840" loading="lazy" alt="Golden Miner : jeu de minage 3D en 24 niveaux"></a>
-
-Créez un jeu de minage d’or 3D à un bouton comprenant 24 niveaux, quatre régions souterraines, des explosions en chaîne, des coffres mystérieux, des défis quotidiens et des commandes tactiles avec maintien pour viser.
+Film de motion design cinématographique présentant GPT-6.3 Astra, inspiré de l’esthétique de science-fiction de Dune. Le prompt met en scène un planétaire mécanique complexe, un éclairage dramatique, des transformations géométriques reliant la typographie à des objets physiques et une révélation de logo de marque, le tout accompagné d’une musique synthwave rythmée et d’un sound design synchronisé. Il définit un workflow programmatique et vise une qualité de production digne d’un studio de motion design de premier plan.
 
 **Prompt**
 
 ```text
-# Golden Miner — une aventure de minage 3D à un bouton
-
-## 1. Objectif du projet
-Créez un jeu de navigateur complet et jouable appelé Golden Miner. Le joueur contrôle une pince de mine qui se balance, en synchronise le lancement et remonte des trésors hors d’une mine en coupe avant la fin du temps imparti. Le gameplay doit reposer sur le choix du moment et de la cible, pas sur des commandes complexes. Proposez une campagne de 24 niveaux répartis dans quatre régions minières, un défi quotidien déterministe et un mode sans fin. Reproduisez la démo mobile actuelle de Golden Miner plutôt qu’une ancienne version à trois niveaux. Il s’agit d’une implémentation originale d’une mécanique de jeu de minage familière, et non d’une demande de réutilisation des graphismes ou du code d’un autre jeu.
-
-## 2. Direction visuelle
-Utilisez une caméra en perspective Three.js orientée vers une mine miniature avec une légère inclinaison vers le bas. Le monde du jeu doit occuper l’essentiel de l’écran. Une plateforme en bois traverse le sommet de la mine ; le prospecteur se tient à gauche du treuil central et le wagonnet chargé est placé à sa droite. Un câble visible relie le treuil à la pince en mouvement. Répartissez l’or, les cristaux, les pierres, les explosifs, les coffres et une relique dans la terre exposée en contrebas.
-
-Utilisez un or chaud sur un environnement vert mousse sombre dans Gilded Hollow ; du bleu glacé et du cyan dans Glacier Grotto ; du cuivre brûlé et de l’orange dans Ember Foundry ; du violet et du lavande dans Amethyst Abyss. Utilisez des formes sculptées à l’aspect peint à la main, des silhouettes lisibles, des reflets dorés métalliques, du bois brut, du fer usé, des ombres douces, la lueur des lanternes, une fine poussière et de brèves étincelles de trésor. Ajoutez des particules d’impact discrètes, un léger tremblement de caméra, la rotation du treuil et de subtils mouvements du prospecteur. Ne recouvrez pas la scène d’un bloom excessif ni d’une grande barre latérale promotionnelle.
-
-Pendant la partie, placez uniquement au-dessus de la mine un indicateur de niveau compact, une jauge de butin/cible et un compte à rebours. Placez en dessous de petits contrôles pour la dynamite et le largage ; les raccourcis clavier restent des indications secondaires. Gardez le sélecteur de comparaison Tripo/Three.js clairement visible en haut. L’écran d’ouverture peut afficher une petite carte d’invitation translucide par-dessus la mine. Utilisez les captures d’écran fournies en mode bureau et portrait comme références de composition ; elles montrent la version actuelle, pas un concept art.
-
-## 3. Monde et progression
-Créez quatre régions de six niveaux chacune. Faites alterner l’accent des niveaux entre minage équilibré, abondance d’or, filons explosifs, cristaux qui prolongent le temps, coffres mystérieux et relique ancienne. Utilisez des dispositions initiales déterministes et sans chevauchement de 20 objets ; mélangez les types d’objets au sein des rangées de profondeur et mettez en miroir certaines dispositions afin que les niveaux suivants ne soient pas des plateaux identiques aux intitulés renommés.
-
-Pour le niveau de campagne L indexé à partir de zéro, de 0 à 23, définissez la cible sur 650 + floor(L / 6) × 300 + (L modulo 6) × 130. Accordez 60 secondes aux 12 premiers niveaux et 68 secondes aux suivants. Les cibles augmentent au sein de chaque région ; le début d’une nouvelle région peut réinitialiser la difficulté. Introduisez le TNT au niveau 3, les coffres au niveau 5 et les cristaux se déplaçant doucement au niveau 7. Chaque plateau doit rester gagnable avec des commandes normales et suffisamment de trésors accessibles.
-
-La carte affiche les 24 niveaux, les noms des régions, les étoiles gagnées et les futurs niveaux verrouillés. Terminer un niveau de campagne débloque le suivant. Le mode quotidien utilise la date UTC comme graine, un plateau quotidien partagé, une cible de 1 900 $ et 75 secondes ; actualisez la graine à 00:00 UTC. Il ne conserve que le meilleur score quotidien sur l’appareil, sans classement en ligne fictif. Le mode sans fin est accessible depuis le camp ou après le niveau 24, en conservant les améliorations ; au-delà de la campagne, faites varier la région et la graine, utilisez 70 secondes et augmentez les cibles de 2 300 $ jusqu’à un plafond de 3 100 $.
-
-## 4. Inventaire des éléments et emplacements de remplacement
-Conservez stables ces quatre emplacements de modèles indépendants. Chacun doit disposer d’une version procédurale correspondante et d’un fichier GLB autonome remplaçable. Partagez la géométrie, les matériaux et les textures entre les instances répétées. Normalisez l’orientation et l’échelle des éléments importés à la limite de l’emplacement ; ne réécrivez pas le gameplay lors du remplacement d’un modèle.
-
-- `miner` : un prospecteur nain âgé et trapu, doté d’une grande barbe argentée, d’un casque en laiton avec lampe frontale, d’une chemise bleu sarcelle, d’une salopette en cuir brun, de bottes épaisses et d’une courte pioche. Placez-le sur la plateforme supérieure, à gauche du treuil, face au joueur. Préservez toute la silhouette de la tête sous la poutre arrière supérieure. C’est le remplacement de personnage prioritaire.
-- `cart` : un wagonnet de mine en noyer patiné débordant d’or, avec des cerclages en fer noir, des boulons et quatre roues ferroviaires à boudin. Placez-le sur les rails supérieurs à droite, légèrement de trois quarts. Un seul modèle, sans sol intégré ni rails environnants.
-- `gold` : une pépite irrégulière et arrondie, aux facettes anguleuses sculptées, avec de riches reflets de métal jaune et des creux plus sombres. Réutilisez-la à petite et grande échelle dans toute la mine. Son rayon de collision doit être indépendant du niveau de détail du maillage visuel.
-- `crystal` : un amas de cristaux hexagonaux turquoise/bleus aux hauteurs variées, posé sur une petite racine sombre. Réutilisez-le pour les gemmes immobiles et en mouvement. Rendez-le lisible dans toutes les régions, sans exiger un rendu de transmission coûteux.
-
-Conservez `rock`, `tnt`, `chest` et `relic` en procédural dans cette version : un rocher gris low-poly ; trois bâtons de dynamite clairement rouges, avec une bague en fer et une mèche ; un coffre en bois compact avec cerclages et serrure en laiton ; et une relique dorée à facettes, dotée d’un anneau orbital sombre et d’un insert cyan. Mettez ces modèles en cache au lieu d’allouer de nouveaux maillages à chaque tir.
-
-Conservez également en code la plaque de terre en coupe, les bords rocheux stratifiés, la structure et les renforts en bois, le plancher en planches, les rails, les supports de lanternes, les bobines de corde, le treuil, le câble, les doigts de la pince, les boulons, la poussière, les particules, l’éclairage, l’interface et les volumes de collision. Il s’agit de l’infrastructure de la scène, pas de tâches supplémentaires obligatoires de génération de modèles. La démo actuelle utilise déjà les quatre emplacements générés de personnage/accessoire ; maintenez cette qualité visuelle tout en préservant le mode de comparaison.
-
-## 5. Commandes, règles et feedback
-La pince se balance automatiquement. Touchez/cliquez la mine ou appuyez sur Espace/Bas pour la lancer ; elle revient automatiquement. Maintenir le pointeur ou la touche Espace ralentit la visée à 22 % de la vitesse normale de balancement ; relâcher lance la pince. Le compte à rebours continue pendant la visée. Ignorez les entrées de lancement supplémentaires pendant l’extension ou le retour. Un toucher annulé doit annuler la visée sans lancer la pince. Utilisez la capture du pointeur afin qu’un toucher maintenu reste stable lorsqu’il quitte son point de contact initial.
-
-Utilisez ces valeurs de base et ces poids de butin relatifs : petit or 95 $ / 1,1 ; gros or 220 $ / 2,25 ; cristal 250 $ / 0,8 ; roche 15 $ / 3,1 ; coffre 190 $ / 1,35 ; relique 550 $ / 3. Les cristaux ajoutent 3 secondes. Les cargaisons lourdes sont remontées plus lentement. Un coffre accorde en plus une récompense tirée de manière déterministe : 220 $, 8 secondes ou 2 dynamites. Le TNT explose au contact, détruit les roches proches, collecte les trésors proches à 75 % de leur valeur et peut déclencher chaque TNT proche exactement une fois ; ce n’est pas un objet transportable.
-
-Les prises précieuses consécutives rapportent 1,0×, 1,2×, 1,4×, puis jusqu’à 1,6×. Quatre prises précieuses chargent 7 secondes de Fièvre de l’or : valeur multipliée par 2 et vitesse de remontée multipliée par 1,9. Un échec, une pierre ou l’utilisation manuelle de dynamite interrompent la série normale et la séquence de chargement. Commencez avec 3 dynamites ; B/Haut ou le bouton de dynamite abandonne la prise actuellement tenue. Ne consommez jamais de dynamite lorsque la pince est vide.
-
-Terminez le niveau lorsque le butin atteint sa cible. Si le temps est écoulé, laissez la pince déjà lancée finir de revenir et comptabilisez sa cargaison une dernière fois avant de déterminer le résultat. Affichez les états de réussite, d’échec, de nouvelle tentative et de victoire finale. Une nouvelle tentative conserve les améliorations et rejoue le même niveau déterministe, sans comptabiliser deux fois le butin de l’échec.
-
-Entre les niveaux de campagne terminés, proposez un choix gratuit : treuil 13 % plus rapide, plafonné à 3,2× ; valeur des trésors augmentée de 8 %, plafonnée à 1,65× ; ou 3 dynamites, plafonnées à 12. Accordez une étoile pour avoir terminé le niveau, une autre s’il reste au moins 25 % du temps, et une troisième avec au moins 75 % de précision et 40 % du temps restant.
-
-Utilisez de brèves sonorités synthétisées pour le lancement, l’impact, l’or, le cristal, l’explosion, le compte à rebours et le résultat. N’activez l’audio qu’après un geste de l’utilisateur et proposez une option de sourdine. Mettez en pause avec P/Échap ou le bouton visible ; mettez automatiquement en pause une page masquée. La pause doit figer l’horloge, les objets en mouvement et la pince. Utilisez de brefs messages localisés, des gains flottants et une jauge compacte de Fièvre de l’or plutôt que des tutoriels intrusifs.
-
-## 6. Exigences techniques et mobiles
-Utilisez des modules JavaScript natifs, le rendu WebGL de Three.js, GLTFLoader et Vite pour une compilation statique. Séparez la simulation déterministe du rendu, de l’interface, du son et de la persistance. Utilisez une détection de collision par segment de droite balayé/cercle pour éviter le tunneling, ainsi que des sous-étapes de simulation limitées. L’état des objets de la simulation doit faire autorité dans les deux modes visuels.
-
-Utilisez par défaut les modèles Tripo une fois chargés. Un mode Three.js visible en un clic remplace les quatre emplacements de modèles par une géométrie procédurale sans modifier le niveau, le score, le minuteur, la cargaison tenue, la dynamite ni l’état des améliorations. Si un modèle échoue, indiquez honnêtement l’erreur et gardez le mode Classic jouable. Intégrez localement les modèles et les dépendances à la compilation ; ne placez jamais de clés de génération ni d’identifiants CMS dans le navigateur.
-
-Prenez en charge l’anglais, le chinois simplifié et l’espagnol. Respectez les préférences linguistiques du navigateur, y compris les variantes régionales, et utilisez l’anglais comme langue de repli ; mémorisez une sélection manuelle explicite. Localisez la carte, les améliorations, les résultats, l’aide, le retour du sélecteur de modèles et les informations du défi quotidien.
-
-Le mode portrait doit utiliser une disposition de mine adaptée, et non une petite zone de jeu de bureau. Réorganisez ensemble la physique et la scène dans un puits plus étroit et plus profond, tout en conservant les bonnes proportions des accessoires. Appliquez la mise à l’échelle portrait à partir de coordonnées d’origine stables, et non de positions déjà mises à l’échelle. Différez les changements de disposition dus à l’orientation jusqu’à la fin du retour d’une pince en déplacement, en préservant sa cargaison. Gardez les commandes tactiles principales à au moins 44 px et respectez les marges des zones sûres. Fournissez un focus visible, un confinement du focus dans les fenêtres modales, un contraste lisible, la prise en charge de la réduction des animations et aucune barre de défilement horizontale.
-
-Enregistrez localement les niveaux débloqués, les étoiles, le meilleur butin, les 14 derniers records quotidiens, la langue et les réglages audio. Récupérez correctement les données en cas de stockage indisponible ou corrompu. Ne laissez pas entendre qu’il existe des sauvegardes cloud ni une persistance d’une prise partiellement terminée. Après rechargement, restaurez l’accès aux niveaux débloqués, pas la simulation en cours ni l’état exact de l’équipement.
-
-Regroupez les maillages statiques partageant des matériaux compatibles ; réutilisez les ressources des modèles et un pool de particules fixe ; utilisez des cartes d’ombres modestes, un ratio de pixels de l’appareil limité avec réduction adaptative et aucun post-traitement plein écran superflu. Arrêtez le rendu des pages masquées. Mesurez le comportement réel des images par seconde et la stabilité de la mémoire ; n’assimilez jamais le temps de soumission du rendu CPU au temps complet d’une image GPU et ne promettez pas 60 FPS universels.
-
-## 7. Validation et livraison
-Livrez le code source éditable, les dépendances verrouillées, les commandes de développement et de compilation documentées, ainsi qu’une prévisualisation statique fonctionnelle. Testez les 24 niveaux de la campagne, la répétabilité de la graine quotidienne, la continuation sans fin, toutes les récompenses de coffre, les chaînes de TNT, la Fièvre de l’or, les améliorations, les totaux après nouvelle tentative, la pause, la récupération du stockage et les trois langues.
-
-Comparez visuellement le titre, la partie normale, chaque région, la carte, les améliorations, l’échec et la victoire aux références fournies. Vérifiez une prise réelle au clavier et une prise avec maintien/relâchement tactile, les dispositions portrait et paysage, la rotation pendant le retour de la cargaison et les changements répétés de modèles sans augmentation des ressources. Étiquetez séparément les tests mobiles émulés et ceux effectués sur de vrais appareils. La démo publique et le code livré doivent utiliser la même version ; pas de scène de minage simulée limitée à l’interface, de commandes factices, de classement cloud inventé, d’inscription forcée ni de barre latérale promotionnelle sans rapport.
-
+Créez un film de motion design cinématographique présentant GPT-6.3 Astra, inspiré par l’esthétique sophistiquée de science-fiction de Dune. Mettez en scène un planétaire mécanique complexe, une cinématographie 3D spectaculaire, un éclairage dramatique et d’élégantes transformations géométriques reliant harmonieusement la typographie à des objets physiques, pour aboutir à une révélation de logo de marque soigneusement réalisée. Accompagnez le tout d’une bande-son synthwave rythmée et d’un sound design parfaitement synchronisé. Construisez l’ensemble de manière programmatique et exploitez pleinement ma RTX 4090. Prenez en charge la direction artistique et la mise en œuvre technique. Visez la qualité de production d’un studio de motion design de renommée mondiale.
 ```
 
-[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/golden-miner) · [Publication originale](https://golden-miner.tripo.page/) · [Démo](https://golden-miner.tripo.page/) · [Retour aux exemples](#all-prompts)
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/sci-fi-orrery-motion-design-film) · [Publication originale](https://x.com/lepadphone/status/2131501247077433456) · [Retour aux exemples](#all-prompts)
+
+---
+
+<a id="2131502013624229932"></a>
+
+### Ingénierie interstellaire Dyson : un essaim WebGPU de 200 000 miroirs qui engloutit une étoile
+
+[Density \| AI 魔法师](https://x.com/Densitylucky) · 2026-12-11
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/dyson-swarm-webgpu-star-engineering"><img src="../assets/previews/d27aff11241a964335f4196dd9866ecaef97383619a6aba2ef141efc158f624b.jpg" width="840" loading="lazy" alt="Ingénierie interstellaire Dyson : un essaim WebGPU de 200 000 miroirs qui engloutit une étoile"></a>
+
+Créez une expérience 3D autonome de mégastructure cosmique dans un fichier HTML unique, utilisant WebGPU natif, un compute shader WGSL ainsi que des vertex/fragment shaders pour rendre en temps réel 200 000 miroirs hexagonaux dorés d’une sphère de Dyson. Les miroirs sont répartis sur six couches d’orbites sphériques imbriquées, tournant en sens alternés, et gravitent autour d’une étoile animée par des turbulences bruitées, une couronne et des protubérances magnétiques. L’œuvre comprend également un anneau orbital principal, des lasers de concentration d’énergie, un champ d’étoiles intersidéral, un contrôle de la progression de la construction, un bouton d’éruption stellaire majeure, des plans cinématiques en accélération et une caméra libre en orbite, une ambiance sonore Web Audio, ainsi qu’une fonction d’enregistrement vidéo haute qualité de 20 secondes fondée sur canvas.captureStream et MediaRecorder. Aucun framework ni élément externe ne doit être utilisé. Le projet doit aussi respecter les contraintes d’ingénierie liées à l’alignement WGSL, au tampon de profondeur, au mélange additif, à l’adaptation au DPR et à l’affichage d’un message lorsque WebGPU n’est pas pris en charge.
+
+**Prompt**
+
+```text
+Générez une expérience 3D autonome de mégastructure cosmique dans un fichier HTML unique : « Ingénierie interstellaire Dyson · un essaim WebGPU de 200 000 miroirs qui engloutit une étoile (Dyson Swarm WebGPU) ».
+
+Pile technologique principale (aucun framework externe, puissance WebGPU native poussée à ses limites) :
+- Il est strictement interdit d’utiliser Three.js ou quelque bibliothèque, texture, modèle ou fichier audio externe que ce soit.
+- Utilisez exclusivement l’API WebGPU native du navigateur (`navigator.gpu`) et une implémentation entièrement écrite à la main en **WGSL (compute shader + vertex/fragment shader)**, avec un fonctionnement fluide et stable à 60 i/s.
+
+I. Quatre niveaux visuels épiques pour l’univers
+1. **Étoile de plasma incandescent et protubérances magnétiques (cœur central)** :
+ - Le corps stellaire fortement subdivisé utilise un shader de turbulence procédurale dynamique en plusieurs couches 3D, afin de restituer la convection granulaire bouillonnante de la photosphère, les taches solaires sombres et un noyau interne blanc platine d’une luminosité extrême.
+ - L’ensemble est enveloppé d’un halo coronal volumétrique doux (Volumetric Corona Halo), ainsi que de plusieurs protubérances magnétiques incandescentes (Solar Prominence Loops), aux mouvements lents, tourbillonnants et aux éruptions arquées.
+2. **Essaim de 200 000 miroirs Dyson dorés piloté par un compute shader WGSL (cœur de calcul)** :
+ - Utilisez un compute shader WGSL (`workgroup_size(64)`) pour piloter en parallèle et en temps réel **200 000 unités de miroirs solaires 3D hexagonaux dorés instanciés**, réparties sur 6 couches présentant des rayons orbitaux et des inclinaisons différents, sur des **orbites sphériques imbriquées tournant en sens alternés**, selon une révolution à vitesse képlérienne.
+ - **Orientation en temps réel et scintillement des reflets métalliques** : chaque miroir s’oriente automatiquement vers le centre de l’étoile dans le shader. Sa face intérieure tournée vers l’étoile affiche des reflets dorés très travaillés et une brillance spéculaire ardente ; sa face extérieure, dos à l’étoile, prend la forme d’une silhouette métallique froide et profonde, rehaussée de discrets circuits d’énergie supraconducteurs cyan-bleu. De loin, on a l’impression que l’étoile entière est progressivement engloutie par d’innombrables couches d’anneaux dorés scintillants.
+3. **Anneaux orbitaux principaux gigantesques et matrice de lasers de concentration à haute énergie (échelle colossale)** :
+ - Construisez 3 anneaux principaux formant une immense ossature industrielle, croisant leurs trajectoires autour de l’étoile et dotés d’innombrables feux de navigation industriels qui scintillent subtilement, pour donner instantanément une échelle épique à la mégastructure.
+ - Rendez en temps réel plusieurs centaines de **faisceaux laser dynamiques de concentration à haute énergie (faisceaux d’énergie bleu-blanc / doré-blanc)**, qui convergent depuis l’essaim dense de miroirs vers les anneaux orbitaux principaux et 4 gigantesques relais énergétiques dans l’espace profond environnant.
+4. **Champ d’étoiles de l’espace profond et étalonnage cinématographique avancé** :
+ - Utilisez un champ d’étoiles intersidéral discret et détaillé, avec une bande de poussières galactiques à peine visible, un tone mapping cinématographique ACES et un bloom maîtrisé, afin de créer un contraste extrême entre l’étoile éclatante et les silhouettes sombres de la mégastructure.
+
+II. Une interaction spectaculaire et une démonstration de construction « engloutir l’étoile »
+- **Curseur de progression de la construction de la sphère de Dyson (0 % → 100 %)** : permettez un glissement manuel en temps réel ou un clic sur « Lancer la démonstration de construction automatique ». Observez les 200 000 miroirs dorés se déployer couche après couche depuis zéro, verrouiller leurs orbites et envelopper progressivement l’étoile incandescente jusqu’à l’engloutir, tandis que sa lumière éblouissante jaillit à travers les interstices de l’immense structure hexagonale.
+- **Bouton « Déclencher une superéruption stellaire »** : déclenchez en un clic une éjection de masse coronale dévastatrice et une tempête de particules à haute énergie. L’essaim de 200 000 miroirs Dyson passe instantanément en état de charge maximale, tandis que les circuits des miroirs et les faisceaux laser de concentration s’illuminent simultanément.
+- **Mode double caméra (prise en main possible à tout moment avec la souris)** :
+ - `[史诗穿梭运镜]` : la caméra survole d’abord toute la mégastructure depuis l’espace profond, puis accélère avec fluidité et **s’engouffre directement entre les interstices de l’essaim de miroirs hexagonaux dorés en rotation pour s’approcher de la surface bouillonnante de l’étoile**, avant de reprendre de la hauteur pour survoler le réseau d’énergie laser.
+ - `[自由环绕]` : orbite libre à 360° avec le bouton gauche, zoom continu avec la molette (éloignez-vous pour observer l’ensemble ou approchez-vous pour examiner un miroir en rotation et les feux de navigation des anneaux principaux).
+- **Ambiance cosmique avec l’API Web Audio native** (déverrouillage automatique à la première interaction, avec un minuscule bouton de sourdine dans un coin) : grondement majestueux et profond du plasma stellaire, accompagné d’accords éthérés de résonance énergétique Dyson.
+- Interface minimaliste et sobre : conservez dans l’angle supérieur droit un badge technique pointu `WebGPU · 200,000 Dyson Mirrors · 60 FPS` ; placez la barre de progression et les boutons de mode dans une barre flottante unique, centrée en bas, en verre dépoli semi-transparent.
+
+III. Exigences de robustesse technique WebGPU (à respecter strictement)
+- Toutes les structures de uniform et de storage buffer doivent respecter strictement l’alignement WGSL sur 16 octets (utilisez systématiquement `vec4<f32>` pour regrouper les paramètres orbitaux, l’angle de phase, l’inclinaison et le seuil d’activation de chaque instance de miroir), afin d’éviter toute erreur d’alignement ou de validation des groupes de liaison.
+- Utilisez `depth24plus` comme tampon de profondeur pour gérer correctement les occultations entre l’étoile, les anneaux orbitaux gigantesques et les 200 000 miroirs hexagonaux instanciés ; la couronne, les faisceaux laser et les particules de l’éruption doivent utiliser un mélange additif (Additive Blending) sans écriture dans le tampon de profondeur. Activez l’adaptation aux écrans haute densité via le DPR ; les navigateurs ne prenant pas WebGPU en charge doivent afficher un message clair et concis.
+
+IV. Fonction intégrée d’enregistrement vidéo haute qualité et sans artefacts (entièrement opérationnelle)
+- Intégrez un module d’enregistrement vidéo natif à l’extrémité de la barre flottante inférieure (fondé sur `canvas.captureStream(60)` et `MediaRecorder`) :
+  1. Fournissez **`[开始录制 / 停止并下载]`** ainsi que **`[一键录制建造+穿梭大片（20s）]`** (au clic, remettez automatiquement la progression de construction à zéro, passez à la caméra cinématique en accélération et démarrez immédiatement l’enregistrement à 60 i/s ; en 20 secondes, présentez intégralement « 0 % → 100 % : engloutissement de l’étoile + traversée de l’essaim de miroirs + déclenchement de la superéruption », puis arrêtez automatiquement l’enregistrement et téléchargez la vidéo).
+  2. Privilégiez `video/webm;codecs=vp9` (avec une solution de repli automatique vers `vp8` ou `video/mp4`), définissez un débit élevé de 20 Mbit/s (`20_000_000` b/s) et préservez les détails nets des 200 000 miroirs en rotation rapide ainsi que des faisceaux laser.
+  3. Capturez uniquement `<canvas>` ; tous les contrôles HTML et le point rouge du chronomètre d’enregistrement (`● REC 00:08`) doivent **être absents de la vidéo finale**. À l’arrêt, déclenchez automatiquement le téléchargement (par exemple avec `dyson-swarm-webgpu-60fps.webm`).
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/dyson-swarm-webgpu-star-engineering) · [Publication originale](https://x.com/Densitylucky/status/2131502087024590999) · [Retour aux exemples](#all-prompts)
+
+---
+
+<a id="2131520222808990026"></a>
+
+### Animation cinématique d’une éruption fissurale à Reykjanes
+
+[EdvinsG 🇱🇻 badplayz.eth](https://x.com/EdvinsG) · 2026-12-11
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/iceland-volcanic-fissure-eruption-animation"><img src="../assets/previews/5f30e5d81148b95b2c37f98eb3462320df7009650679962024ce434fd8437666.jpg" width="840" loading="lazy" alt="Animation cinématique d’une éruption fissurale à Reykjanes"></a>
+
+Créez une animation cinématique de 18 secondes montrant une éruption fissurale sur la péninsule de Reykjanes, en Islande, au crépuscule. La scène met en place une caméra glissant à basse altitude, une éruption progressive avec des fontaines de lave de hauteurs et de rythmes variés, une coulée de lave descendant la pente, une brume emportée par le vent et des montagnes lointaines, ainsi qu’un rendu MP4 H.264 en 1920 × 1080 vérifié avec ffprobe.
+
+**Prompt**
+
+```text
+Créez et rendez une animation cinématique de 18 secondes montrant une éruption fissurale sur la péninsule de Reykjanes, en Islande, au crépuscule.
+
+La caméra glisse à basse altitude au-dessus d’un champ de lave noire. Pendant les trois premières secondes, le paysage reste presque immobile. Puis une longue fissure commence à luire. Des fontaines de lave s’élèvent en plusieurs points le long de la fissure, chacune avec une hauteur et un rythme différents. La lave en fusion suit les reliefs du terrain en descendant la pente et projette une lumière chaude sur les rochers voisins. Le vent pousse la brume latéralement, tandis que les silhouettes de montagnes lointaines restent visibles à l’arrière-plan.
+
+Créez une profondeur nette entre le premier plan, l’éruption et les montagnes lointaines. Gardez un mouvement de caméra fluide et faites monter l’éruption progressivement. Aucun texte à l’écran, logo ou bande noire.
+
+Utilisez Node.js pour effectuer le rendu des images et FFmpeg pour les encoder. Exportez vulkans.mp4 en 1920 × 1080, à 30 i/s, avec H.264, yuv420p et faststart.
+
+Effectuez vous-même le rendu. Utilisez ffprobe pour vérifier la durée, la résolution, la fréquence d’images et le codec. Retournez uniquement le fichier MP4 final en pièce jointe téléchargeable. En cas d’échec du rendu, indiquez l’erreur précise.
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/iceland-volcanic-fissure-eruption-animation) · [Publication originale](https://x.com/EdvinsG/status/2131520222808990026) · [Retour aux exemples](#all-prompts)
+
+---
+
+<a id="2131639171362226214"></a>
+
+### Jeu de frappe 3D de cricket
+
+[Sachin Chaurasiya](https://x.com/sachindotcom) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/3d-cricket-batting-game"><img src="../assets/previews/912ba6a336af30a1753fbb1088b67f8839b4d07c7c4b1fb362c6b0638e34b22b.jpg" width="840" loading="lazy" alt="Jeu de frappe 3D de cricket"></a>
+
+Créez un jeu de frappe 3D de cricket jouable, dans un stade nocturne éclairé par des projecteurs. Les joueurs déclenchent leurs frappes avec la barre d’espace ou une pression, tandis que la direction et la puissance dépendent du timing. Le jeu comprend un over de six balles, les courses et les wickets, un replay de la dernière frappe spectaculaire, ainsi qu’un public qui réagit aux quatre et aux six. Demande : un fichier index.html autonome utilisant three.js depuis un CDN.
+
+**Prompt**
+
+```text
+Créez dans ce dossier un jeu de frappe 3D de cricket jouable, sous la forme d’un unique fichier index.html autonome. Le joueur affronte un lanceur dans un stade de nuit éclairé par des projecteurs : la balle est lancée avec une trajectoire, une longueur et une vitesse variables ; le joueur déclenche sa frappe avec la barre d’espace ou une pression ; la direction et la puissance de la frappe dépendent du timing. Affichez les courses, les wickets et le nombre de balles restantes (un over de 6 balles), un replay de la dernière frappe spectaculaire, ainsi qu’un public qui réagit aux quatre et aux six. Utilisez three.js depuis un CDN. Soignez l’aspect visuel et les sensations de jeu.
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/3d-cricket-batting-game) · [Publication originale](https://x.com/sachindotcom/status/2131639174017290365) · [Retour aux exemples](#all-prompts)
+
+---
+
+<a id="2131729356477145139"></a>
+
+### Séquence 3D de jeu de combat sur un toit, style Spider-Verse
+
+[Max](https://x.com/talkaboutdesign) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/spider-verse-rooftop-fighting-clip"><img src="../assets/previews/d97cecedf1cbb3ea0fe4323285251e5922683d5a3f279afd02bf40fb9a6c4072.jpg" width="840" loading="lazy" alt="Séquence 3D de jeu de combat sur un toit, style Spider-Verse"></a>
+
+L’auteur présente ce prompt, utilisé avec GPT 6.3 Astra, pour générer une séquence 3D de 30 secondes inspirée d’un jeu de combat. Il décrit une animation en style Spider-Verse, avec deux personnages qui s’affrontent sur un toit au coucher du soleil, ainsi qu’un moteur de rendu personnalisé basé sur les caractéristiques du système de l’auteur afin de répartir le calcul sur ses GPU.
+
+**Prompt**
+
+```text
+Peux-tu générer une séquence de 30 secondes d’un jeu de combat, dont l’univers serait rendu en 3D dans un style d’animation Spider-Verse ? Deux personnages s’affrontent sur un toit, avec un coucher de soleil en arrière-plan. Je veux que tu examines les caractéristiques de mon système et que tu crées un moteur de rendu personnalisé afin de déporter ce calcul sur mes GPU.
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/spider-verse-rooftop-fighting-clip) · [Publication originale](https://x.com/talkaboutdesign/status/2131729356477145139) · [Retour aux exemples](#all-prompts)
+
+---
+
+<a id="2131776351329833053"></a>
+
+### Créer une animation de 5 secondes pour YouTube Shorts
+
+[creartefe](https://x.com/creartefe) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/five-second-youtube-shorts-animation"><img src="../assets/previews/bb5332f058fc6fbf6ebfcae2f5070ce1dd7246b26ecfef39015f088699bd4a32.jpg" width="840" loading="lazy" alt="Créer une animation de 5 secondes pour YouTube Shorts"></a>
+
+Instruction générale demandant de créer n’importe quelle animation de cinq secondes destinée à YouTube Shorts.
+
+**Prompt**
+
+```text
+Créez l’animation de 5 secondes de votre choix pour YouTube Shorts.
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/five-second-youtube-shorts-animation) · [Publication originale](https://x.com/creartefe/status/2131776351329833053) · [Retour aux exemples](#all-prompts)
+
+---
+
+<a id="2131777346210591154"></a>
+
+### Scène aquatique réaliste dans WebGPU avec une caméra flottante
+
+[Ivan Fioravanti](https://x.com/ivanfioravanti) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/fr/3d-prompts/realistic-water-scene-floating-camera"><img src="../assets/previews/c05df815d9f8599688e5aeb206d9535b91d540305ad50179b6eb2bf0cab05a1c.jpg" width="840" loading="lazy" alt="Scène aquatique réaliste dans WebGPU avec une caméra flottante"></a>
+
+Un prompt pour une scène aquatique réaliste rendue dans WebGPU, vue depuis une caméra flottante.
+
+**Prompt**
+
+```text
+crée la scène aquatique la plus réaliste possible dans WebGPU, avec une caméra flottante.
+```
+
+[Voir les détails ↗](https://www.tripo3d.ai/fr/3d-prompts/realistic-water-scene-floating-camera) · [Publication originale](https://x.com/ivanfioravanti/status/2131777346210591154) · [Retour aux exemples](#all-prompts)
 
 ---
 
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/fr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Voir les 439 exemples sur le site officiel →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/fr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Voir les 447 exemples sur le site officiel →</a></strong></p>
 <p><sub>Pour préserver la fluidité du rendu du README sur GitHub, seuls les 100 exemples les plus récents sont affichés ici.</sub></p>
 <br>
 </td></tr>

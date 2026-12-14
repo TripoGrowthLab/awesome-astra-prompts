@@ -28,13 +28,13 @@
 **Khởi đầu cho trò chơi, cảnh 3D hoặc thế giới tương tác tiếp theo của bạn.**
 
 
-**439 · Prompt Astra mới nhất**
+**447 · Prompt Astra mới nhất**
 
 ## Dự án nổi bật
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://www.tripo3d.ai/vi/3d-prompts/golden-miner"><img src="../assets/featured/golden-miner.webp" width="420" loading="lazy" alt="Golden Miner: Game khai thác vàng 3D 24 cấp độ"></a><br><strong><a href="#golden-miner">Golden Miner: Game khai thác vàng 3D 24 cấp độ</a></strong><br><sub><a href="https://x.com/jaredliu_bravo">jared</a></sub><br><a href="#golden-miner">Prompt →</a></td>
+<td width="50%" valign="top"><a href="https://www.tripo3d.ai/vi/3d-prompts/golden-miner"><img src="../assets/featured/golden-miner.webp" width="420" loading="lazy" alt="Golden Miner: Game khai thác vàng 3D 24 cấp độ"></a><br><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/golden-miner">Golden Miner: Game khai thác vàng 3D 24 cấp độ</a></strong><br><sub><a href="https://x.com/jaredliu_bravo">jared</a></sub><br><a href="https://www.tripo3d.ai/vi/3d-prompts/golden-miner">Prompt →</a></td>
 <td width="50%" valign="top"><a href="https://www.tripo3d.ai/vi/3d-prompts/crazy-tanks-3d-island-artillery"><img src="../assets/featured/crazy-tanks-3d-island-artillery.webp" width="420" loading="lazy" alt="Crazy Tanks — Pháo binh đảo 3D"></a><br><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/crazy-tanks-3d-island-artillery">Crazy Tanks — Pháo binh đảo 3D</a></strong><br><sub><a href="https://x.com/jaredliu_bravo">jared</a></sub><br><a href="https://www.tripo3d.ai/vi/3d-prompts/crazy-tanks-3d-island-artillery">Prompt →</a></td>
 </tr>
 <tr>
@@ -55,12 +55,6 @@
 - [Mô hình cỗ máy thời gian DeLorean trong Blender](#2126381294569292123) · GitHub
 - [Đại lộ GT viễn tưởng cổ điển bất tận](#2127463406248534267) · GitHub
 - [Túi tote bằng cotton có hai quai đeo vai](#2129242428494225561) · GitHub
-- [Game sandbox lái xe thế giới mở low-poly](#2109153428635267345)
-- [Mô hình Goblin trong Blender với hoạt ảnh đi bộ](#2109268147068862675)
-- [Nghiên cứu vật liệu WebGPU: Chim cánh cụt bông](#2109288662319919127)
-- [Trải nghiệm WebGPU tương tác với bạch tuộc nhồi bông](#2109323102912156142)
-- [Diorama đền thờ tương tác: Torii lúc triều cường](#2110014604524896392)
-- [Làng tuyết trong quả cầu tuyết thạch dẻo tương tác](#2110045415412281495)
 - [Ngọn hải đăng đá cũ trên vách đá cheo leo lúc chạng vạng](#2110054195734982817)
 - [Game nhiệt đới 3D phong cách Flappy Bird](#2110069699597971828)
 - [Mô hình tách rời của một chiếc đồng hồ lấy cảm hứng từ Rolex](#2110070382002921482)
@@ -148,8 +142,14 @@
 - [Crazy Jetski Rider: Game đua mô tô nước 3D](#2131139175646728357)
 - [Phòng thí nghiệm Maglev khóa lượng tử YBCO tương tác](#2131174988044484911)
 - [Hoạt ảnh sách pop-up 3D lặp: The Dragon's Realm](#2131356676162756814)
-- [Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D](#red-light-green-light)
-- [Golden Miner: Game khai thác vàng 3D 24 cấp độ](#golden-miner)
+- [《Biển mây – Lời thì thầm của cá voi bay》— Cảnh 3D thời gian thực với ánh sáng điện ảnh, tựa gương trời mộng ảo](#2131479428744319343)
+- [Phim thiết kế chuyển động khoa học viễn tưởng đậm chất điện ảnh với mô hình cơ học mô phỏng hệ Mặt Trời và màn xuất hiện logo](#2131501244489564427)
+- [Kỹ thuật liên sao Dyson: WebGPU và 200.000 gương nuốt chửng ngôi sao](#2131502013624229932)
+- [Hoạt ảnh điện ảnh về vụ phun trào khe nứt núi lửa Reykjanes](#2131520222808990026)
+- [Trò chơi đánh cricket 3D](#2131639171362226214)
+- [Clip game đối kháng 3D trên sân thượng theo phong cách Spider-Verse](#2131729356477145139)
+- [Tạo hoạt ảnh 5 giây cho YouTube Shorts](#2131776351329833053)
+- [Cảnh nước chân thực trong WebGPU với camera lơ lửng](#2131777346210591154)
 
 </details>
 
@@ -266,293 +266,6 @@ một túi tote bằng cotton có hai quai đeo vai
 ```
 
 [Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/cotton-tote-bag-shoulder-straps) · [Bài đăng gốc](https://github.com/NVlabs/USDCraft) · [Mã nguồn](https://github.com/NVlabs/USDCraft) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2109153428635267345"></a>
-
-### Game sandbox lái xe thế giới mở low-poly
-
-[nitzan.games](https://nitzan.games/) · 2026-10-11
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/low-poly-open-world-driving-game"><img src="../assets/previews/37ba4561ec859d39eceac9ba1528d0e096566345c64786ef05cd9074edbf2729.jpg" width="840" loading="lazy" alt="Game sandbox lái xe thế giới mở low-poly"></a>
-
-Một game lái xe thế giới mở hoàn chỉnh trên trình duyệt, lấy bối cảnh thành phố low-poly đầy màu sắc dưới ánh nắng. Người chơi có thể đi bộ, lấy bất kỳ chiếc xe nào, lái nhanh qua dòng xe cộ, đâm và phá hỏng xe, bỏ xe rồi lấy một chiếc khác. Trang thử nghiệm được liên kết, do Nitzan thực hiện và bài đăng gốc chia sẻ, xác định đây là prompt chung được dùng cho Astra 6 và các bản dựng tác nhân khác.
-
-**Prompt**
-
-```text
-Xây dựng một game sandbox lái xe thế giới mở hoàn chỉnh, trau chuốt trên trình duyệt.
-
-Bạn được đưa vào một thành phố nhỏ, đầy màu sắc và ngập nắng. Bạn đi bộ, đánh cắp gần như bất kỳ chiếc xe nào nhìn thấy, phóng quá nhanh qua dòng xe cộ, đâm xe, phá hỏng xe, bước ra, đánh cắp một chiếc khác rồi tiếp tục. Vòng lặp đó chính là toàn bộ trò chơi. Không có nhiệm vụ, vũ khí, cảnh sát, người đi bộ, cốt truyện hay âm nhạc.
-
-Định hướng hình ảnh: các hình khối low-poly với bề mặt phẳng, sạch, đổ bóng phẳng và không có nhiễu kết cấu bề mặt. Silhouette rõ ràng, dễ nhận biết; tỷ lệ được cường điệu hóa; một thời điểm trong ngày nhất quán với những bóng đổ dài, ấm. Màu sắc và tỷ lệ đảm nhiệm vai trò mà chi tiết bề mặt sẽ đảm nhiệm trong một game chân thực.
-
-Đây là một tác vụ tự động. Đừng dừng lại ở mức “chạy được”. Hãy lập kế hoạch, xây dựng, chạy, chụp ảnh màn hình, đánh giá chúng như một người kiểm duyệt khó tính, sửa lỗi và lặp lại — cho đến khi sản phẩm thể hiện đúng một game hoàn thiện, không phải bản mẫu kỹ thuật.
-
-Các công cụ đánh giá tự động sẽ kiểm tra bản dựng của bạn mà không có người giám sát. Xây dựng cách để chạy game, chụp ảnh và kiểm tra game — cho họ cũng như cho chính bạn — là một phần của tác vụ. Sẽ không có checklist nào được cung cấp; chính bạn phải đặt ra tiêu chuẩn chất lượng.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/low-poly-open-world-driving-game) · [Bài đăng gốc](https://nitzan.games/OneShotGTA.html) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2109268147068862675"></a>
-
-### Mô hình Goblin trong Blender với hoạt ảnh đi bộ
-
-[Cong Le](https://x.com/CongLe) · 2026-10-11
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/goblin-blender-walking-animation"><img src="../assets/previews/ebf163b3e1d01f3a9a0571d7a0fb1a03020518d7e20db952e56e161ab071beaf.jpg" width="840" loading="lazy" alt="Mô hình Goblin trong Blender với hoạt ảnh đi bộ"></a>
-
-Prompt benchmark dùng chung, yêu cầu tạo một goblin trong Blender kèm hoạt ảnh đi bộ. Tác giả gốc cho biết GPT-6 Astra là một trong sáu mô hình được cung cấp cùng một đề bài trong các phiên làm việc mới kéo dài 15 phút.
-
-**Prompt**
-
-```text
-Tạo một goblin trong Blender (kèm hoạt ảnh đi bộ).
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/goblin-blender-walking-animation) · [Bài đăng gốc](https://x.com/CongLe/status/2109268147068862675) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2109288662319919127"></a>
-
-### Nghiên cứu vật liệu WebGPU: Chim cánh cụt bông
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-11
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-plush-penguin-webgpu-material-study"><img src="../assets/previews/a8d43c8ee628e55bffdfb3f4038ceb33a76ad2f959f5a3f4861135dd2e8b7fd2.jpg" width="840" loading="lazy" alt="Nghiên cứu vật liệu WebGPU: Chim cánh cụt bông"></a>
-
-Trang nghiên cứu vật liệu 3D tương tác bằng WebGPU cho một chú chim cánh cụt con bằng bông, gói gọn trong một tệp. Prompt này mô tả thân nhồi bông tạo lưới bằng SDF, vây bằng vải, vật lý thân mềm XPBD, lớp lông vỏ có thể chải, tương tác cảm ứng, hành vi di chuyển, các điều khiển vật liệu, bảng màu và giao diện biên tập đáp ứng. Tác giả gốc giới thiệu đây là prompt dùng chung cho GPT-6 Astra và Claude Opus 5.5.
-
-**Prompt**
-
-```text
-Xây dựng một trang “nghiên cứu vật liệu” bằng WebGPU, gói gọn trong một tệp, có tên “Plush Penguin”: bố cục studio phong cách biên tập, tiêu đề serif nghiêng cỡ lớn “Plush / Penguin.”, dòng dẫn “Material Studies / No. 016”, chú thích “A fluffy egg on two felt feet. It waddles, it toboggans, it falls over — and always gets back up.”, chip trạng thái trực tiếp, bảng mẫu ở bên phải, hàng số liệu (Mass, Volume, Steps, Slide in cm), cùng phần ghi chú có thể thu gọn “Inside the experiment”. Giao diện bằng tiếng Anh, hoạt động tốt trên thiết bị di động.
-
-Đồ chơi: một chú chim cánh cụt con bằng bông, tròn trịa — thân nhồi bông hình quả trứng được tạo thành một lưới SDF duy nhất với các lưới bề mặt, phần mũ và lưng màu tối, mặt và bụng bông xù màu nhạt, đôi mắt kính an toàn bóng loáng, chiếc mỏ nhỏ bằng nỉ, má hồng và hai bàn chân nỉ phẳng. Vây của nó là các mảnh vải riêng biệt (vải hạt được khâu vào những điểm gắn nằm trong thân), có thể rũ xuống, vỗ và kéo giãn.
-
-Vật lý: thân mềm XPBD trên mạng lục giác (các ô khớp hình dạng kết hợp với bảo toàn thể tích tứ diện, hiển thị thể tích theo thời gian thực), được bọc theo lưới và đứng trên một mặt bàn có ma sát Coulomb. Di chuyển theo tư thế: một lực kéo nhẹ toàn thân về hình dạng nghỉ được chuyển thành hướng di chuyển và truyền theo trọng tâm, để phần bông nhồi tạo ra chuyển động. Hành vi: Waddle (lắc sang hai bên, nhấc từng chân rồi đặt xuống phía trước), Belly slide (nhảy nhẹ, đổ người về phía trước xuống bụng rồi trượt trên mặt bàn, sau đó lắc người đứng dậy), Flap (vỗ cánh vui vẻ và nhảy vài lần), Topple (ngã ngửa, ngã sấp hoặc ngã sang bên rồi tự lắc đứng thẳng, có vượt quá đà), Smooth fur, Reset. Finger: nó sẽ lạch bạch đi đến ngón tay của bạn; đẩy nó và nó sẽ ngã. Hand: nhấc nó lên, bóp nó, kéo một bên vây và nó sẽ đi theo.
-
-Lông: lông vỏ thời gian thực với alpha-to-coverage — lớp lông tơ dài, bông xù trên thân và ngắn hơn trên mặt, có thể chải bằng công cụ Comb (chải ngược chiều lông thì tối hơn, chải xuôi thì bóng hơn). Thanh trượt: Stuffing, Pile (mm), Table (ma sát nỉ ↔ băng, để nó trượt xa hơn trên băng). Bảng màu: Chick, Classic, Little blue. Tùy chọn tốc độ ¼ và lưới, Pause. 60 fps.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/interactive-plush-penguin-webgpu-material-study) · [Bài đăng gốc](https://x.com/vib3coded/status/2109288858701455535) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2109323102912156142"></a>
-
-### Trải nghiệm WebGPU tương tác với bạch tuộc nhồi bông
-
-[shmopix](https://x.com/shmopixbzn) · 2026-10-11
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-plush-octopus-webgpu-experience"><img src="../assets/previews/dbd611bbd2d43158546b3e8d865f4c0262d20f0f5303ce9138b503db55d268c1.jpg" width="840" loading="lazy" alt="Trải nghiệm WebGPU tương tác với bạch tuộc nhồi bông"></a>
-
-Tạo trải nghiệm 3D tương tác với bạch tuộc nhồi bông, phản hồi tốt và nằm trong một tệp duy nhất, gồm đồ chơi nhung tạo theo quy trình, biến dạng vật thể mềm, thao tác với các xúc tu, chải lông, hành vi, bảng màu, điều khiển và chế độ dự phòng WebGL 2. Tác giả đã cung cấp prompt này trong một bình luận đã được xác minh.
-
-**Prompt**
-
-```text
-Xây dựng “Plush Octopus”, một trải nghiệm WebGPU tương tác trong một tệp duy nhất, có chế độ dự phòng WebGL 2.
-Thiết kế: Dùng nền màu ngà ấm, các điểm nhấn san hô trầm và xanh sage, đường viền mảnh, khoảng trắng thoáng và tiêu đề serif in nghiêng cỡ lớn: “Plush / Octopus.” Thêm dòng giới thiệu nhỏ “Material Studies / No. 022.” Giữ lượng chữ ở mức tối thiểu và giao diện bằng tiếng Anh. Không dùng nhận diện thương hiệu của studio. Đặt bạch tuộc ở bên trái và bảng điều khiển gọn ở bên phải. Bố cục phải thích ứng với thiết bị di động.
-Bạch tuộc: Tạo toàn bộ đồ chơi theo quy trình—không dùng mô hình 3D nhập vào. Tạo phần thân mềm rũ nhẹ, tám xúc tu thuôn dần và cuộn cong, đôi mắt nút với mí sụp, một ống siphon nhỏ ở bên hông và hai hàng giác hút màu kem bên dưới mỗi xúc tu. Dùng shader nhung mềm với lớp lông có hướng nhẹ và các gợn ửng màu dịu. Tránh các đốm gắt hoặc nhiễu bề mặt chớp nháy.
-Vật lý: Tạo cảm giác như một món đồ nhồi bông hơi căng, mềm dẻo như thạch. Phần thân phải có thể bị ép dẹt, bè sang hai bên nhưng vẫn bảo toàn thể tích, rồi lắc nhẹ trong thời gian ngắn sau khi thả. Dùng lưới bề mặt được điều khiển bởi lattice vật thể mềm XPBD. Giữ biến dạng tập trung để không tạo ra chuyển động ngang ngoài ý muốn. Các xúc tu phải uốn mượt và giữ dáng như dây mềm, với ràng buộc chiều dài ổn định ngay cả khi kéo nhanh. Bao gồm trọng lực, ma sát với sàn và độ bám có thể bị phá vỡ của các giác hút.
-Tương tác:
-Bàn tay: Nhấc, ép dẹt, thả và uốn từng xúc tu. Các xúc tu đang được giữ sẽ từ từ quấn quanh bàn tay.
-Ngón tay: Thu hút một xúc tu; chạm vào phần thân khiến bạch tuộc giật mình và nhợt màu trong chốc lát.
-Bàn chải: Vuốt lớp nhung để thay đổi hướng lông.
-Thao tác: Crawl, Hide, Reach, Blush, Smooth nap, Reset.
-Thanh trượt: Stuffing, Wire stiffness, Grip.
-Bảng màu: Coral, Dusk, Sea glass.
-Thêm nút chuyển tốc độ một phần tư và nút bật/tắt lưới, chỉ báo trạng thái trực tiếp cùng các thông số gọn cho Mass, Volume, Grip và Blushes.
-Hoạt ảnh và kết xuất: Thêm chuyển động thở chậm, chớp mắt thỉnh thoảng và chuyển động độc lập ở đầu xúc tu. Dùng các bước mô phỏng cố định, nội suy khi kết xuất và các hành vi được trộn mượt. Chuyển động phải tự nhiên ổn định, không lắc liên tục, giật cục, kéo giãn hoặc lật khung ống.
-Kết xuất một vùng bóng mềm, liền mạch trên sàn, bám theo thân và các xúc tu. Ngăn các dấu bóng tròn dễ thấy, các mảng tối do chồng lấn và lỗi chiều sâu. Bóng phải mở rộng và nhạt dần khi bạch tuộc nhấc lên.
-Xuất một tệp HTML tự chứa duy nhất. Hướng đến tốc độ mượt 60 fps trên các thiết bị đủ mạnh và kiểm tra độ ổn định khi chờ, kéo xúc tu đến giới hạn, ép-dẹt rồi thả, nhấc lên, chuyển đổi hành vi và thao tác trên thiết bị di động.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/interactive-plush-octopus-webgpu-experience) · [Bài đăng gốc](https://x.com/shmopixbzn/status/2109323105617281235) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2110014604524896392"></a>
-
-### Diorama đền thờ tương tác: Torii lúc triều cường
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-13
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/torii-high-tide-interactive-shrine-diorama"><img src="../assets/previews/113062eda931b7ae2121b96f424460155c1d365397d8d64dc5446f4794939860.jpg" width="840" loading="lazy" alt="Diorama đền thờ tương tác: Torii lúc triều cường"></a>
-
-Tạo một diorama WebGL Three.js dạng procedural, gói trong một tệp duy nhất, mô phỏng một đảo đền thờ Nhật Bản thu nhỏ với cổng torii, các tòa đền, tháp năm tầng, thảm thực vật theo mùa, cá koi, mặt nước thủy triều chân thực, giao diện biên tập đáp ứng và các điều khiển tương tác cho mực triều, mùa, thời gian, sóng và thiết lập mặt nước.
-
-**Prompt**
-
-```text
-Xây dựng một diorama WebGL tương tác trong một tệp duy nhất (một index.html, không cần bước build), dùng Three.js r160 được nạp qua import map từ https://t.co/lj8MfmK18g, cùng OrbitControls và BufferGeometryUtils (mergeVertices, mergeGeometries) từ three/examples/jsm. Mọi thứ đều được tạo procedural — không dùng mô hình hay kết cấu bề mặt bên ngoài.
-
-CONCEPT
-"Torii lúc triều cường": một đảo đền thờ Nhật Bản thu nhỏ lấy cảm hứng từ Itsukushima, nằm trong khối nước trong suốt kích thước 10×10 với các cạnh bo tròn (bán kính góc đứng khoảng 0.6, bán kính mép trên khoảng 0.26), đặt trên một đế mỏng màu cát, trên nền giấy washi màu ấm với bóng sàn mềm dần biến mất theo khoảng cách (để bóng dài lúc chạng vạng không kéo vệt ngang trang).
-
-ĐỊA HÌNH (heightfield khoảng 400×400, cắt theo khối bo tròn, có “skirt” ở biên để mặt cắt vẫn nhìn thấy xuyên qua nước)
-- Làm việc trong hệ tọa độ cục bộ hướng về camera (u = ngang, v = hướng về người xem).
-- Một ngọn đồi hình vòm phủ rừng ở phía sau (cao khoảng 2.4), một sân đền cát thấp dưới chân đồi, rồi một bãi triều rộng thoải dần ở phía trước (từ khoảng -0.06 xuống -0.46), hạ xuống khoảng -1.0 ở phía trước và hai bên.
-- Hai mũi đất granite nhiều đá bao quanh vịnh, mỗi mũi có 1–2 cây thông kiểu bonsai nghiêng mình (thân phân đoạn + tán dẹt theo từng tầng).
-- Một khoảng đất phẳng bên sườn đồi dành cho tháp năm tầng.
-- Shader địa hình: đá granite trên các sườn dốc (lốm đốm, dải ướt sẫm màu ngay trên mực nước, phần bên dưới sẫm màu vì tảo), cát có vệt ướt, cát bãi triều ướt sẫm màu hơn bên dưới mốc triều cường, rêu/cỏ trên đồi và thành từng mảng trên sân đền, tuyết trên các bề mặt hướng lên vào mùa đông, caustics procedural động dưới nước. AO đường chân trời được bake trên CPU theo từng đỉnh, kết hợp làm tối theo độ che phủ của tán cây.
-
-KIẾN TRÚC (gộp mọi thứ thành một mesh có màu theo đỉnh + một mesh “glow” phát sáng; viết một Builder nhỏ để thêm hộp, hình trụ, hình cầu/hình học tùy chỉnh với màu và phép biến đổi, sau đó dùng mergeGeometries)
-- Cổng torii kiểu Ryōbu đứng trong vịnh trên trục của đền (cao khoảng 1.9): hai trụ chính màu son thuôn dần với lớp bọc chân màu đen, bốn chân sode-bashira đỡ cổng có chóp đen và mỗi chân có hai dầm nối, dầm nuki giằng ngang, thanh chống trung tâm với biển tối màu, shimaki và kasagi cong (hình đùn với hai đầu vểnh lên) phủ một lớp đen bên trên. Các trụ phải kết thúc bên trong shimaki, không xuyên qua kasagi.
-- Đền dựng trên cọc phía trên bãi triều: sàn ván (có dải khe giữa các ván và dầm mép tối màu) trên lưới cọc gỗ kéo xuống đáy biển; một chính điện và một tiền điện nhỏ hơn (tường trắng, trụ và dầm giằng màu son, các tấm mặt trước kiểu shoji = tấm phát sáng phía sau lớp song mảnh tối màu), một sân thấp phía trước với lan can màu son, cùng hai hành lang có mái màu son trên cọc chạy ngang rồi vòng trở lại bờ.
-- Mái: bộ tạo mái bốn phía với biên dạng lõm và các góc hiên hất lên (mặt trên màu nâu vỏ bách tối, mặt dưới gỗ ấm, diềm viền màu nhạt, chóp nóc màu đen).
-- Tháp năm tầng trên khoảng đất trống của đồi: bệ đá, tường trắng với trụ màu son, tầng đấu củng, các mái xòe nhỏ dần theo chiều cao, chóp đồng có các vòng.
-- Đèn đá tōrō trên sân đền và sân trước (đế lục giác, thân, hộp lửa với cửa sổ phát sáng, mái nhỏ, viên ngọc).
-
-VEGETATION
-- Khoảng 4–5 nghìn khối tán cây (InstancedMesh gồm các icosphere có biến dạng nhiễu theo đỉnh + bump trong fragment shader), gom thành 2–4 khối cho mỗi cây, AO theo từng instance dựa trên sự che khuất của cây lân cận, phần ngọn sáng hơn.
-- Bốn loại thông qua thuộc tính instance: cây lá rộng, anh đào, phong, thông (tán dẹt). Cây anh đào tập trung ở phần thấp của đồi và gồm 5 cây điểm nhấn có thân nhìn thấy trên sân đền; thông chiếm ưu thế trên đỉnh đồi và các mũi đất.
-- Màu sắc lấy từ các uniform bảng màu tối/sáng theo từng loại, được JS phối trộn qua các mùa.
-
-MÙA (chu kỳ 0..4 = xuân, hạ, thu, đông; chuyển cảnh động từ nút trên dock)
-- Mùa xuân: hoa anh đào hồng, cánh hoa rơi. Mùa hè: xanh tươi rậm rạp, không có hạt. Mùa thu: phong đỏ, cây lá rộng cam/vàng, lá phong rơi. Mùa đông: các khối cây lá rụng màu nâu trơ cành hơn, thu nhỏ khoảng 38%, tuyết trên ngọn tán, mái, sàn, đá và mặt đất; tuyết rơi rồi tan ngay trên mặt nước.
-
-MẶT NƯỚC (chân thực, không giống thạch rau câu)
-- Quy trình: cảnh đục → render target HalfFloat có MSAA với DepthTexture; sao chép sang target thứ hai, sau đó vẽ mặt nước bằng ShaderMaterial tùy chỉnh thực hiện kiểm tra độ sâu thủ công; tiếp đến là các hạt nổi; cuối cùng là pass toàn màn hình với tone mapping ACES, sRGB và hiệu ứng tilt-shift nhẹ. Canvas trong suốt phủ lên nền CSS.
-- Màu sắc dựa trên độ dày thực: tái dựng độ sâu phía sau mỗi pixel mặt nước, hấp thụ theo Beer–Lambert hướng tới màu tán xạ sâu được suy ra từ màu nước người dùng (nhạt trên bãi triều, xanh ở vùng sâu; các vách bên có độ dài đường truyền lớn hơn để thể hiện chúng là một thể tích nước).
-- Khúc xạ trong không gian màn hình, phản chiếu bầu trời theo Fresnel, ánh lấp lánh mặt trời từ các pháp tuyến chi tiết nhỏ chuyển động.
-- Phản chiếu trong không gian màn hình (khoảng 26 bước ray-march dựa trên depth buffer, ít hơn trên thiết bị di động) để cổng torii, đền và đèn sáng phản chiếu trên mặt nước.
-- Gợn sóng: phương trình sóng GPU trên render target HalfFloat ping-pong 256×256, bước cố định 60 Hz, texture mặt nạ đất liền để sóng phản xạ khỏi bờ. Chuyển động con trỏ tạo các giọt hình viên nang dọc theo đường đi; một cú nhấp tạo tia nước bắn.
-- Bọt ven bờ chỉ xuất hiện khi địa hình gần mực nước VÀ có độ dốc thoải (không tạo viền trắng quanh vách đá, cọc hay trụ torii); độ rộng dải bọt được điều chỉnh theo độ dốc và bị nhiễu phá vỡ.
-- Thủy triều: một nút gạt trên dock chuyển động giữa triều cường (0) và triều rút (-0.55): mép khối nước di chuyển và các mặt bên giãn ra; khi triều rút, toàn bộ bãi triều lộ ra và cổng torii đứng trên cát ướt.
-
-HẠT (cánh hoa / lá / tuyết, khoảng 700 quad instanced, mô phỏng trên CPU)
-- Sinh ra từ các khối tán anh đào (mùa xuân), khối tán cây lá rụng (mùa thu) hoặc bầu trời (mùa đông); chúng chao lượn khi rơi; gió giật thổi từ đảo về phía vịnh để đưa chúng ra mặt nước.
-- Khi chạm đất: trên mặt nước, chúng chuyển thành vật thể nổi (vertex shader nâng chúng theo đúng độ cao gợn + sóng của mặt nước), trôi chậm, bị đẩy bởi chuyển động con trỏ và cuốn đi bởi tia nước do cú nhấp tạo ra, mắc lại khi triều rút, nổi trở lại khi triều dâng; trên đất liền, chúng nằm yên và mờ dần.
-- Hình dạng được vẽ trong fragment shader: cánh hoa khuyết, lá phong năm thùy, đĩa tuyết mềm. Kiểm tra độ sâu thủ công dựa trên depth của cảnh.
-
-KOI
-- 7 cá koi (thân tạo bằng lathe + đuôi quạt chẻ đôi + vây ngực, đã gộp), InstancedMesh với chuyển động uốn khi bơi trong vertex shader và hoa văn procedural theo từng loại (kohaku, sanke, showa, ogon, cam trơn). Chúng bơi lang thang, tránh vùng nước nông và thành khối, chạy khỏi con trỏ và các tia nước. Được render bên dưới mặt nước để bị khúc xạ và nhuộm màu.
-
-THỜI GIAN TRONG NGÀY (thanh trượt, hiển thị như đồng hồ từ 11:00 đến khoảng 19:10)
-- Độ cao, màu sắc và cường độ mặt trời, màu sắc bán cầu cùng phản chiếu bầu trời trên mặt nước thay đổi từ giữa trưa đến giờ vàng; khi gần chạng vạng, các tấm shoji và đèn phát sáng (emissive), đồng thời ba đèn điểm ấm chiếu sáng ngôi đền, sân trước và cổng torii.
-
-GIAO DIỆN (biên tập, tối giản, tiếng Anh)
-Thương hiệu "shiosai°" với biểu tượng torii nhỏ, tiêu đề "A gate that / stands in the sea.", dòng dẫn "Shrine and tide, in miniature", chú thích dọc "A study of tide and seasons", nhãn địa điểm "Shrine Cove · 34°16′ N · 132°19′ E", dock nổi dạng viên thuốc (reset, chu kỳ mùa với tên mùa hiện tại, nút gạt High tide / Low tide, Tune, fullscreen), gợi ý và chỉ số FPS thích ứng cùng thông tin "Season · time" ở chân trang, bảng cài đặt dạng kính (mùa, thời gian trong ngày, cánh hoa rơi; màu nước, mực triều, độ cao sóng, cường độ gợn, độ trong, caustics; phương vị mặt trời, tilt-shift), và thẻ "How it's made". Điểm nhấn màu son, giao diện sáng và tối qua các token CSS, đáp ứng tới 390 px (bảng chuyển thành sheet ở cạnh dưới), tôn trọng prefers-reduced-motion, tỷ lệ pixel thích ứng và chế độ nhẹ hơn cho thiết bị cảm ứng. Mở đầu: mặt nước lấp đầy khối trong khi camera từ từ tiến vào.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/torii-high-tide-interactive-shrine-diorama) · [Bài đăng gốc](https://x.com/vib3coded/status/2110014758548078979) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2110045415412281495"></a>
-
-### Làng tuyết trong quả cầu tuyết thạch dẻo tương tác
-
-[Paruchh](https://x.com/theparuchh) · 2026-10-13
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-jelly-snow-globe-village"><img src="../assets/previews/babdc040c775ff28d6495632d3b86ad9a8b1501a5021b968dfa364eb965066fa.jpg" width="840" loading="lazy" alt="Làng tuyết trong quả cầu tuyết thạch dẻo tương tác"></a>
-
-Prompt hoàn chỉnh do tác giả cung cấp cho một quả cầu tuyết tương tác Three.js độc lập: ngôi làng mùa đông bằng thạch dẻo có thể lắc, chuyển sang chế độ ban đêm, khám phá từ bên trong và thả xuống bàn. Bài đăng gốc đặt nhiệm vụ trong bối cảnh so sánh GPT-6 Astra, còn bình luận của tác giả chỉ nêu rõ video được tạo bằng Sonnet 5.5; không có cơ sở để khẳng định video đính kèm là đầu ra của GPT-6 Astra.
-
-**Prompt**
-
-```text
-LẮC KỸ
-
-Tạo một tệp HTML độc lập duy nhất, shake-well.html: một quả cầu tuyết bằng kính đặt trên bàn, bên trong là ngôi làng mùa đông tí hon làm từ thạch dẻo. Chỉ dùng thiết kế nguyên bản: không dùng thương hiệu, logo, nhân vật hoặc chữ từ sản phẩm có thật. Mở tệp và kiểm tra để đảm bảo tệp chạy được trước khi hoàn tất.
-
-CHỈ DÙNG THREE.JS
-- Toàn bộ phần kết xuất phải đi qua Three.js: import chính xác three@0.180.0 từ CDN bằng import map và sử dụng WebGLRenderer
-- Chỉ dùng Three.js và các addon chính thức của thư viện (three/addons: OrbitControls, EffectComposer, bloom, depth of field, RoomEnvironment, v.v.). Không dùng thư viện nào khác
-- Không viết mã WebGL hoặc WebGPU thô: không dùng getContext, không gọi gl trực tiếp. Chỉ dùng shader tùy chỉnh thông qua material của Three.js (ShaderMaterial hoặc onBeforeCompile)
-- Toàn bộ vật lý và chuyển động phải do bạn tự viết bằng JavaScript thuần. Không dùng thư viện vật lý, mô hình hoặc kết cấu bề mặt bên ngoài; toàn bộ hình học và vật liệu phải được tạo theo thủ tục
-
-BƯỚC ĐẦU TIÊN, TRƯỚC MỌI THỨ
-Chạy một lệnh shell để tạo ID phiên duy nhất và thời gian hiện tại, rồi lưu cả hai vào run-log.txt cạnh tệp HTML. In ID phiên đúng một lần trong câu trả lời. Bạn sẽ cần ID này ở cuối để tìm nhật ký phiên của chính mình.
-Sau mỗi bước lớn (quả cầu, ngôi làng, căn phòng, từng món đồ chơi, bản demo), hãy đọc nhật ký phiên và nối tổng số token lũy kế cùng thời gian hiện tại vào run-log.txt. Nếu ngữ cảnh bị rút gọn, các mốc kiểm tra này sẽ lưu lại phần sử dụng trước đó.
-
-Hình ảnh là ưu tiên hàng đầu. Sản phẩm phải trông như ảnh chụp quảng cáo cao cấp của một món đồ sưu tầm thủ công.
-
-QUẢ CẦU
-- Một quả cầu kính lớn đặt trên đế gỗ óc chó sẫm màu tiện tròn, có vòng đồng thau chải mảnh. Kính hoàn toàn trong suốt và dày ở các mép, với hai vệt phản sáng hình chữ nhật mềm như trong studio và một viền sáng mảnh tại vùng kính cong khuất dần
-- Quả cầu chứa đầy chất lỏng trong suốt. Ngôi làng nhìn qua quả cầu được phóng đại nhẹ như qua thấu kính thật và bị bẻ cong ở các mép
-- Một bong bóng khí nhỏ mắc ở điểm cao nhất và luôn trượt về vị trí cao nhất khi quả cầu nghiêng
-- Khoảng 6000 bông tuyết trắng lơ lửng bên trong, cùng vài trăm hạt kim tuyến vàng nhỏ lấp lánh khi xoay về phía ánh sáng
-
-NGÔI LÀNG (toàn bộ làm bằng thạch dẻo)
-- Một ngọn đồi tuyết nhỏ phủ kín đáy quả cầu. Mọi tòa nhà, cây cối và nhân vật đều là thạch dẻo trong mờ bóng loáng, giống kẹo dẻo: đỏ mâm xôi, cam quýt, vàng chanh, xanh bạc hà, xanh việt quất, tím nho. Ánh sáng xuyên qua và phát sáng dịu bên trong, tạo các điểm phản sáng ướt sắc nét cùng vài bong bóng khí đông lạnh tí hon trong mỗi chi tiết
-- 8 đến 10 ngôi nhà nhỏ có mái dốc, cửa sổ tròn và ống khói, bố trí quanh một quảng trường nhỏ. Ở trung tâm là tháp đồng hồ có chuông và mặt đồng hồ tròn
-- Một ao băng bằng thạch dẻo xanh lam nhạt đã đóng băng, có ba vận động viên trượt băng tí hon lướt theo các vòng chậm. Một con suối với cây cầu vòm. Một người tuyết. Một vòng cây thông thạch dẻo xanh đậm phủ đầu tuyết trắng
-- Một đoàn tàu thạch dẻo tí hon (đầu máy và ba toa, đèn pha tròn) chạy mãi trên đường ray vòng quanh ngôi làng
-- Tuyết trên mái nhà và mặt đất mềm, trắng mờ như đường bột, tạo tương phản với thạch dẻo bóng loáng
-
-CĂN PHÒNG
-- Bình yên và gọn gàng, mang phong cách studio. Mặt bàn gỗ ấm màu, bóng đổ tiếp xúc mềm bên dưới đế, phông nền xanh lam bụi tối với vài đốm sáng bokeh ấm, out-focus ở xa phía sau
-- Đèn chính ấm từ phía trên bên trái, đèn bù lạnh từ bên phải, đèn viền làm nổi đường bao của kính
-- Quả cầu nằm chính giữa và chiếm khoảng 70% chiều cao khung hình. Hình ảnh phải hiển thị tốt khi cắt vuông và khi cắt dọc 9:16. Hậu cảnh luôn mềm để làm nổi bật quả cầu
-
-ĐỒ CHƠI (các nút dạng viên thuốc nhỏ ở dưới cùng, UI tối giản, phím 1 đến 5)
-1. Lắc. Quả cầu giật và nghiêng, tuyết bùng lên thành một trận bão xoáy, các ngôi nhà thạch dẻo lắc trễ một nhịp (những ngôi cao lắc mạnh hơn), rồi mọi thứ lắng xuống. Bạn cũng có thể lắc bằng tay: kéo trên quả cầu, kéo mạnh hơn sẽ tạo cú lắc mạnh hơn. Kéo ở nơi khác để xoay quanh quỹ đạo
-2. Ban đêm. Căn phòng chuyển dần sang xanh lam sẫm. Cửa sổ, đèn lồng dọc lối đi, mặt đồng hồ và đèn pha tàu bật sáng, phát ánh sáng ấm xuyên qua thạch dẻo. Quả cầu biến thành một chiếc đèn lồng và hắt một vùng sáng ấm dịu xuống mặt bàn bên dưới
-3. Vào bên trong. Máy quay lao vào quả cầu, xuyên qua kính với một gợn khúc xạ ngắn rồi hạ xuống quảng trường làng ở độ cao của một cư dân tí hon. Tuyết rơi quanh bạn, những ngôi nhà thạch dẻo vươn cao phía trên, đoàn tàu chạy ngang qua. Nhìn lên: mái vòm kính cong và phía ngoài là căn phòng khổng lồ bị biến dạng. Kéo để nhìn xung quanh, dùng WASD để đi quanh quảng trường. Khi đang ở bên trong, nhấn Lắc: một bàn chân mèo xám mềm khổng lồ chạm vào kính từ bên ngoài, mờ và đồ sộ, khiến cả thế giới chao đảo. Nút này chuyển thành Ra ngoài
-4. Thả (chỉ dùng khi ở bên ngoài). Quả cầu nhấc khỏi đế lên cao bằng chiều cao một bàn tay rồi rơi xuống bàn. Kính vỡ thành các mảnh cong, chất lỏng bắn tung tóe về phía máy quay, một vài giọt bám lên ống kính và từ từ chảy xuống màn hình. Các ngôi nhà thạch dẻo bật ra, lắc lư nhưng vẫn nguyên vẹn. Tuyết tràn khắp mặt bàn. Đoàn tàu tí hon vẫn chạy vòng tròn trên bàn. Chuông reo một lần
-5. Đặt lại
-
-VẬT LÝ (chân thực nhưng nhẹ)
-- Tuyết: mỗi bông rơi với vận tốc giới hạn chậm riêng và bị chất lỏng cuốn theo. Chất lỏng trễ lại so với kính khi quả cầu chuyển động, vì vậy cú lắc tạo ra một dòng xoáy tắt dần theo thời gian. Các bông tuyết rơi xuống mái nhà và mặt đất sẽ nằm yên ở đó, rồi được nhấc lên lại ở lần lắc tiếp theo. Lắng hoàn toàn trong khoảng 15 đến 20 giây
-- Thạch dẻo: mỗi vật thể là một lò xo giảm chấn (nghiêng, co và kéo giãn) được điều khiển bởi gia tốc của quả cầu. Vật càng cao và càng mềm thì lắc càng mạnh. Lắng trong khoảng 2 giây
-- Thả: dùng trọng lực thực cho cú rơi, các mảnh vỡ cứng đơn giản, chất lỏng dưới dạng hạt, thạch dẻo co lại và nảy lên khi va chạm
-- 60 fps trên máy tính xách tay thông thường
-
-CHỜ VÀ DEMO
-- Khi tải: ban ngày, tuyết đã lắng, camera tự động xoay chậm quanh quả cầu. Chỉ riêng chế độ này cũng phải hoạt động như một cảnh giới thiệu sản phẩm đẹp mắt dài 20 giây
-- Nhấn D để chạy một bản demo cố định với seed ngẫu nhiên cố định, để mọi lần chạy đều giống hệt nhau. Các nút sáng lên khi được nhấn để người xem thấy điều gì xảy ra:
-  0 giây: xoay chậm
-  5 giây: Lắc
-  12 giây: Ban đêm
-  18 giây: Vào bên trong, nhìn quanh quảng trường, đoàn tàu chạy qua
-  26 giây: nhìn lên mái vòm và căn phòng khổng lồ
-  29 giây: bàn chân mèo chạm vào kính
-  36 giây: Ra ngoài
-  40 giây: Thả
-  44 đến 52 giây: từ từ tiến gần xác quả cầu, các giọt nước chảy xuống ống kính
-
-BƯỚC CUỐI: THỜI GIAN THỰC VÀ CHI PHÍ API
-Thực hiện việc này ở bước cuối cùng, ngay trước câu trả lời cuối. Dùng số liệu thực từ nhật ký phiên của chính bạn, không ước tính.
-
-1. Tìm nhật ký phiên trên ổ đĩa: tệp có chứa ID phiên của bạn
-- Claude (Claude Code, Cowork): tệp .jsonl trong ~/.claude/projects/. Nhật ký của các tác vụ phụ, nếu có, có thể nằm trong thư mục con cùng tên; hãy đưa chúng vào
-- Codex: các tệp rollout .jsonl trong ~/.codex/sessions/
-2. Thời gian: tính từ dấu thời gian đầu tiên đến dấu thời gian cuối cùng trong nhật ký. Nếu nhật ký không có dấu thời gian, dùng thời gian bắt đầu trong run-log.txt đến hiện tại
-3. Token
-- Nhật ký Claude: mọi phản hồi API đều có message.usage với input_tokens, cache_creation_input_tokens (tách thành 5 phút và 1 giờ trong cache_creation nếu có), cache_read_input_tokens và output_tokens. Cùng một phản hồi được lặp lại trên nhiều dòng, mỗi dòng tương ứng với một content block, vì vậy chỉ tính mỗi message id một lần
-- Nhật ký Codex: lấy tổng token_count lũy kế cuối cùng. Input được lưu trong bộ nhớ đệm thường đã nằm trong input, còn token suy luận được tính vào output: không tính trùng bất kỳ mục nào
-4. Tính giá cho từng request theo bảng dưới đây. Với model không có trong bảng, dùng trang giá chính thức của nhà cung cấp và đưa URL vào
-
-GIÁ, USD trên một triệu token (Claude API, https://t.co/MumWcfinp3, kiểm tra ngày 12 tháng 10 năm 2026)
-model | input | ghi bộ nhớ đệm 5 phút | ghi bộ nhớ đệm 1 giờ | đọc bộ nhớ đệm | output
-Opus 5.5 | 4 | 5 | 8 | 0.20 | 20
-Sonnet 5.5 | 2 | 2.50 | 4 | 0.10 | 10
-Haiku 5.5, prompt tối đa 100k | 0.10 | 0.125 | 0.20 | 0.01 | 0.50
-Haiku 5.5, prompt trên 100k | 0.50 | 0.625 | 1 | 0.05 | 2.50
-- Bậc giá của Haiku được quyết định cho từng request: kích thước prompt = số token input + token ghi bộ nhớ đệm + token đọc bộ nhớ đệm của request đó
-- Nếu usage hiển thị tốc độ "fast" (chỉ Opus): input 8 USD, output 40 USD. Nếu inference_geo là "us": nhân mọi giá trị với 1.1
-
-5. Nếu nhật ký đã bị rút gọn và thiếu thông tin sử dụng trước đó, lấy thông tin đó từ các mốc kiểm tra trong run-log.txt rồi cộng vào phần còn lại trong nhật ký, không tính trùng bất kỳ mục nào
-6. Lưu cost-report.txt cạnh tệp HTML và dán nội dung vào câu trả lời cuối:
-MODEL: tên model chính xác lấy từ nhật ký
-TIME: X giờ Y phút (dấu thời gian bắt đầu và kết thúc)
-API REQUESTS: số phản hồi duy nhất
-TOKENS: input / ghi bộ nhớ đệm 5 phút / ghi bộ nhớ đệm 1 giờ / đọc bộ nhớ đệm / output
-COST: chi phí theo từng hạng mục và TỔNG
-SOURCE: đường dẫn đến tệp nhật ký, cộng thêm run-log.txt nếu đã dùng các mốc kiểm tra
-Nếu không tìm thấy nhật ký, đánh dấu mọi con số là ESTIMATE và giải thích cách bạn tính. Lưu ý rằng chính câu trả lời cuối này chưa có trong nhật ký.
-
-Ngoài ra, trong câu trả lời cuối hãy có một báo cáo ngắn: phần vật lý nào là thật, phần nào được giả lập, các con số chính (số bông tuyết, số vật thể, thời gian lắng, kích thước tệp, phiên bản Three.js và renderer).
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/interactive-jelly-snow-globe-village) · [Bài đăng gốc](https://x.com/theparuchh/status/2110046350142235020) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
@@ -3759,155 +3472,242 @@ Xây dựng một hoạt ảnh sách pop-up 3D dưới dạng một tệp HTML d
 
 ---
 
-<a id="red-light-green-light"></a>
+<a id="2131479428744319343"></a>
 
-### Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D
+### 《Biển mây – Lời thì thầm của cá voi bay》— Cảnh 3D thời gian thực với ánh sáng điện ảnh, tựa gương trời mộng ảo
 
-[jared](https://x.com/jaredliu_bravo) · 2026-10-12
+[Density \| AI 魔法师](https://x.com/Densitylucky) · 2026-12-11
 
-<a href="https://www.tripo3d.ai/vi/3d-prompts/red-light-green-light"><img src="../assets/previews/f0cd12ce7ed0dc81cf023e84cfc2e428e21400ed984c6e6405b89eec2d6158ac.webp" width="840" loading="lazy" alt="Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D"></a>
+<a href="https://www.tripo3d.ai/vi/3d-prompts/floating-whale-mirror-sea-scene"><img src="../assets/previews/21f17c3e7db3800417bf4658f72d323b3200b5bae489605e715c6818a4e6c463.jpg" width="840" loading="lazy" alt="《Biển mây – Lời thì thầm của cá voi bay》— Cảnh 3D thời gian thực với ánh sáng điện ảnh, tựa gương trời mộng ảo"></a>
 
-<a href="https://www.tripo3d.ai/vi/3d-prompts/red-light-green-light"><img src="../assets/previews/385d9e2014a3f7ad5f57382f100f391f741e59e4d1bde729dd9811d6e1f8fdf8.webp" width="840" loading="lazy" alt="Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D"></a>
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/red-light-green-light"><img src="../assets/previews/0f2cc98d286c448c959255fae28afea86dc8ee7a516410e2c27e6fb5c3bca23b.webp" width="840" loading="lazy" alt="Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D"></a>
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/red-light-green-light"><img src="../assets/previews/288746ae7c32efddbfb5b8455af62b45358f51901856ac884452f990ae10196c.webp" width="840" loading="lazy" alt="Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D"></a>
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/red-light-green-light"><img src="../assets/previews/04114d42ef8ceeef1a9cdb52e7c3a92f74c84ccd1615428ba180a52b597736b0.webp" width="840" loading="lazy" alt="Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D"></a>
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/red-light-green-light"><img src="../assets/previews/4a418cd1973a7b18131f58ad925c2f6423d5627181a16ad5a4b743beaa5033f6.webp" width="840" loading="lazy" alt="Đèn đỏ, đèn xanh: Trò chơi sinh tồn 3D"></a>
-
-Đua với búp bê khổng lồ và những lính gác có vũ trang trong trò chơi dừng–chạy nghẹt thở kéo dài 42 giây. Bứt tốc, quản lý thể lực, đứng im khi đèn đỏ và so sánh các nhân vật tạo theo quy tắc với mô hình Tripo thật.
+Phần bình luận của tác giả cung cấp một prompt tiếng Trung hoàn chỉnh, yêu cầu tạo cảnh 3D thời gian thực với ánh sáng điện ảnh 《Biển mây – Lời thì thầm của cá voi bay》 dưới dạng HTML một tệp độc lập. Cảnh cần tự xây dựng từ đầu mặt nước phản chiếu như gương, mây thể tích, cá voi khổng lồ, đàn cá bay và bầu không khí điện ảnh ở hai thời điểm trong ngày; đồng thời triển khai phản xạ mặt nước bằng GLSL, gợn sóng vật lý, chuyển động đàn linh hoạt, chuyển động camera quanh chủ thể, quan sát bằng chuột, thu phóng bằng con lăn, ACES Tone Mapping và Bloom tiết chế. Prompt không cho phép sử dụng texture, HDRI hoặc tệp mô hình 3D bên ngoài, đồng thời yêu cầu chạy mượt và ghi lại thành video.
 
 **Prompt**
 
 ```text
-1. Mục tiêu dự án
-Xây dựng Red Light, Green Light, một trò chơi sinh tồn 3D một người chơi trong sân chơi, lấy cảm hứng từ thử thách dừng–chạy quen thuộc. Người chơi là thí sinh 456, đua với 23 thí sinh AI cục bộ trong đấu trường dài 62 mét và hoàn thành trong 42 giây. Giữ một phím hoặc nút duy nhất để tiến lên; thả ra là dừng ngay lập tức. Mỗi lượt chỉ có một mạng. Hãy tạo trò chơi có thể chơi được, không phải bản mô phỏng hay cảnh quay dựng sẵn. Đây là trò chơi độc lập, không phải sản phẩm liên kết chính thức với chương trình truyền hình.
+Hãy tạo một tệp HTML độc lập (chỉ được phép đưa Three.js vào qua CDN hoặc hoàn toàn sử dụng WebGL 2 thuần; nghiêm cấm mọi texture, HDRI hoặc tệp mô hình 3D bên ngoài), xây dựng một cảnh 3D thời gian thực với ánh sáng điện ảnh cực kỳ mộng ảo, chạy mượt ở 60fps: 《Biển mây · Lời thì thầm của cá voi bay》.
 
-2. Định hướng hình ảnh và phân cấp màn hình
-Dùng Three.js với góc nhìn điện ảnh từ ngôi thứ ba: cát ấm màu bụi, tường hồng phai cao với các mảng chân tường xanh bạc hà và đồi vẽ trang trí, tháp canh, cây trơ cành, búp bê khổng lồ màu cam–vàng phía sau vạch đích, các bộ đồ thể thao màu xanh teal và lính gác đeo mặt nạ màu hồng. Ánh sáng vàng định hướng, bóng tiếp xúc mềm, sương mù vừa phải, vạch làn bằng phấn và một lớp bụi thưa tạo chiều sâu mà không cần hậu kỳ nặng. Đấu trường phải lấp đầy khung nhìn. Đặt tiêu đề dễ nhận biết ở góc dưới bên trái màn hình mở đầu và giữ phần hướng dẫn ngắn gọn. Khi chơi, hiển thị bộ đếm thời gian/số người còn sống nhỏ gọn, tín hiệu màu và chữ ở trung tâm, tiến độ cùng một nút nhấn-giữ để chạy. Không thay thế phần chơi bằng các bảng chữ quá lớn. Điều chỉnh bố cục dọc mà không kéo giãn khung nhìn 3D.
+Mục tiêu kiểm thử cốt lõi: thể hiện toàn diện bước tiến vượt bậc của mô hình trong phản xạ mặt nước như gương, ánh sáng và bóng đổ của mây thể tích mộng ảo, chuyển động tự nhiên mượt mà cùng tông màu điện ảnh cao cấp (kiên quyết tránh màu huỳnh quang rẻ tiền và cảm giác nhựa mang “chất AI”).
 
-3. Di chuyển, bứt tốc và phán định dừng
-Giữ Space, W, phím mũi tên lên hoặc nút chạy để di chuyển. A/D hoặc mũi tên trái/phải dùng để điều hướng nhưng không bắt buộc. Giữ Shift để bứt tốc; trên màn hình cảm ứng, giữ nút rồi vuốt lên hơn 38 pixel để bứt tốc, đồng thời kéo ngang để điều hướng. Tốc độ thường là 3,6 mét/giây; tốc độ bứt tốc là 5,65 mét/giây trước các phần thưởng chuỗi nhỏ. Bứt tốc làm tiêu hao thể lực; dừng lại sẽ hồi thể lực. Khi kiệt sức, không thể bứt tốc cho đến khi thể lực hồi đủ. Thả lệnh tiến sẽ dừng ngay lập tức, không có quán tính ẩn. Hủy mọi chuyển động/bứt tốc khi tạm dừng, mất tiêu điểm, thay giao diện ngôn ngữ, chuyển kiểu renderer, chơi lại và ở trạng thái kết thúc. Theo dõi chính xác nhiều phím được nhấn đồng thời và một con trỏ đang hoạt động.
+Bố cục khung hình và năm yếu tố cốt lõi:
+1. Gương trời vô tận (mặt nước phản chiếu như gương):
+ - Một vùng nước nông, phẳng như gương, trải dài đến đường chân trời vô tận; sử dụng shader mặt nước GLSL tùy chỉnh để tạo phản xạ gương độ chính xác cao và hiệu ứng Fresnel, phản chiếu rõ mây trời, ánh sáng bầu trời, cá voi khổng lồ và đàn cá bay phía trên.
+ - Mặt nước có những gợn sóng li ti rất mềm do gió nhẹ; từ góc nhìn hướng xuống có thể thấp thoáng thấy ánh caustics tinh tế lay động dưới đáy vùng nước nông. Khi chuột di qua hoặc nhấp vào mặt nước, lập tức tạo ra các gợn sóng vật lý lan tỏa ra ngoài, kèm hiện tượng biến dạng khúc xạ theo pháp tuyến chân thực và ánh sáng specular lấp lánh.
 
-4. Nhịp độ và hệ quả của ván chơi
-Triển khai các trạng thái sẵn sàng, đếm ngược, đang chơi, tạm dừng, hấp hối, thua và thắng. Đếm ngược ba giây bắt đầu một ván kéo dài 42 giây. Luân phiên các khoảng chạy màu xanh lá, cảnh báo chuyển màu hổ phách hiển thị rõ ràng và giai đoạn giám sát màu đỏ. Khoảng xanh đầu tiên kéo dài 3,4 giây; các khoảng xanh sau thay đổi và ngắn dần khi ván tiến triển. Màu hổ phách kéo dài 0,65–0,95 giây và không bao giờ biến mất mà không cảnh báo. Màu đỏ kéo dài khoảng 2,1–3,35 giây. Búp bê bắt đầu quay trong giai đoạn hổ phách và đối mặt với các thí sinh khi đèn đỏ. Sau một khoảng ân hạn ngắn khi đèn đỏ chuyển trạng thái, chuyển động tiếp diễn sẽ làm đầy chỉ báo phát hiện hiển thị trên màn hình và kích hoạt phát súng của lính gác. Không được ngẫu nhiên hạ người chơi đang đứng yên. Hết giờ cũng loại người chơi. Hiển thị chuỗi camera trúng đạn/ngã ngắn 1,65 giây trước khi hiện kết quả, sau đó cho chơi lại ngay lập tức. Vượt qua vạch đích là an toàn.
+2. Biển mây mộng ảo và ánh sáng bầu trời (mây và ánh sáng thể tích):
+ - Bầu trời và đường chân trời xa được phủ bởi những cụm mây điện ảnh nhiều lớp, bồng bềnh và mềm mại (mặt nhận sáng màu trắng ấm/vàng nhạt + mặt bóng đổ xanh lam tím dịu), chậm rãi trôi dạt.
+ - Một vài tia sáng Tyndall mềm mại, tiết chế xuyên qua kẽ mây rồi rọi xuống mặt gương; trong không khí lơ lửng những hạt bụi phát sáng cực nhỏ cùng các điểm sáng sương nước.
 
-5. Căng thẳng, đối thủ và phần thưởng
-Cho 23 thí sinh AI có tốc độ và thời gian phản ứng độc lập. Một thí sinh phản ứng chậm ở gần phải vi phạm ngay lần đèn đỏ đầu tiên và bị bắn, qua đó thể hiện mối đe dọa mà không dàn dựng việc người chơi thua. Những sai lầm về sau kích hoạt các đợt loại trừ có giới hạn. Hướng một lính gác có vũ trang ở gần về phía từng mục tiêu thực tế, căn điểm xuất phát của phát bắn với nòng súng, hiển thị chớp lóe hình ngôi sao ngắn ở đầu nòng, vệt đạn mảnh, bụi va chạm nhẹ và cảnh ngã không mang tính đồ họa. Dùng pool hiệu ứng có thể tái sử dụng gồm tám vị trí. Dừng trong 0,34 giây cuối trước khi đèn đỏ sẽ nhận điểm dừng hoàn hảo, tăng chuỗi và hồi một ít thể lực. 18 giây cuối làm tăng cảm giác gấp gáp về âm thanh/hình ảnh. Giữ các quy tắc xác định bằng seed để kiểm thử, nhưng trong lúc chơi bình thường hãy thay đổi theo từng lượt.
+3. Cá voi bay khổng lồ xuyên mây (nhân vật chính):
+ - Một cá voi khổng lồ thanh thoát, thân dài, mang chất liệu ngọc bán trong suốt với viền phát sáng nhẹ (Rim Light), bơi chậm rãi, bổ nhào, sà sát mặt nước rồi lại vút lên giữa biển mây và mặt gương; chuyển động dựa trên hoạt ảnh dạng sóng sin mượt mà của cột sống và vây đuôi.
+ - Khi cá voi bơi qua, những hạt sáng giọt nước nhỏ trong veo như pha lê chậm rãi rơi xuống từ đầu vây; khi sà thấp qua mặt gương, dòng chảy phía sau sẽ tự động tạo thành từng vòng gợn sóng phản chiếu lan ra trên mặt nước bên dưới.
 
-6. Nhân vật Tripo thật và so sánh với nhân vật tạo theo quy tắc
-Mặc định dùng các tài sản GLB thật do Tripo P2 tạo: búp bê sân chơi, thí sinh màu teal với các clip xương idle/chạy/chiến thắng và một lính gác đeo mặt nạ có vũ trang. Giữ nguyên nguồn gốc của mô hình và tái sử dụng các bản gốc được cung cấp; không cần thiết thì không tạo lại tài sản tương đương. Chuẩn hóa trục hướng về phía trước, tỷ lệ và căn chỉnh bàn chân với mặt sàn. Xoay đầu búp bê độc lập. Giữ nhân vật chính được skin đầy đủ; xử lý theo lô các đối thủ ở xa bằng các instance tư thế đã bake dùng chung và bảo đảm chúng đứng im chính xác khi đèn đỏ. Cung cấp nút chuyển đổi Three.js / Tripo nổi bật ở chính giữa phía trên để thay đổi diện mạo nhân vật ngay lập tức mà không đặt lại khoảng cách, thời gian, điểm số hay ván chơi. Chế độ Three.js dùng các thí sinh, búp bê và lính gác có vũ trang được tạo từ hình học có khớp nối. Cả hai chế độ đều dùng Three.js; không được khiến người dùng hiểu rằng toàn bộ môi trường do Tripo tạo ra.
+4. Đàn cá bay trên trời (tạo chiều sâu linh hoạt):
+ - Hàng chục chú cá nhỏ mộng ảo với hình dáng và kích thước khác nhau (cá ánh bạc phát sáng nhẹ, cá koi nhỏ với vây đuôi mỏng như voan, v.v.) tự do bơi lượn trên không theo các đường cong chuyển động đàn mượt mà (tương tự Boids / quỹ đạo spline).
+ - Đàn cá nhẹ nhàng nhảy lên khỏi mặt nước gương, bay lượn quanh cá voi khổng lồ và những đám mây; vệt chuyển động kéo theo những sợi sáng sương nước cực nhạt, rồi bổ nhào trở lại mặt nước, tạo ra các tia nước nhỏ và gợn sóng, khiến bầu trời và mặt nước hòa làm một.
 
-7. Âm thanh và khả năng tiếp cận
-Dùng Web Audio tổng hợp cho âm cảnh báo, nhịp tim căng thẳng, tiếng bước chân, tiếng súng định hướng và tiếng vọng ngắn, âm báo dừng hoàn hảo và âm thanh chiến thắng. Chỉ mở khóa âm thanh sau khi người dùng tương tác, giới hạn biên độ để tránh clipping và cung cấp tùy chọn tắt tiếng. Ý nghĩa đỏ/xanh phải được thể hiện bằng cả từ ngữ lẫn màu sắc. Cung cấp chế độ giảm chuyển động, tắt chớp sáng/rung camera nhưng vẫn giữ kết quả dễ hiểu. Hỗ trợ thao tác bằng bàn phím, phần cài đặt gọn, tạm dừng/tiếp tục và khôi phục lỗi rõ ràng. Khi tài sản bị lỗi, phải hiển thị rõ việc chuyển sang chế độ tạo theo quy tắc, giữ cho trò chơi vẫn chơi được và cung cấp tùy chọn thử lại.
+5. Bầu không khí điện ảnh cao cấp ở hai thời điểm:
+ - Khung hình cực kỳ tối giản, không có bảng điều khiển cồng kềnh hay chữ thừa; chỉ đặt một nút cảm ứng tối giản, bán trong suốt ở góc màn hình để chuyển mượt mà giữa hai thời điểm ánh sáng tuyệt đẹp:
+ - “Hoàng hôn vàng trên trời quang”: biển mây màu hồng mơ và hổ phách vàng ấm, mặt gương xanh trời trong veo, ánh sáng Tyndall ấm áp.
+ - “Sắc xanh vực sao”: bầu trời chạng vạng xanh lam tím sâu thẳm và tĩnh lặng, những vì sao li ti, cá voi khổng lồ và đàn cá bay phát ra ánh xanh nhạt nhẹ, phản chiếu trên mặt gương ánh sao.
 
-8. Ngôn ngữ, lưu trữ và tác giả
-Bao gồm giao diện đầy đủ bằng tiếng Anh, tiếng Trung giản thể và tiếng Tây Ban Nha. Ở lần truy cập đầu tiên, chọn ngôn ngữ trình duyệt được hỗ trợ đầu tiên, nếu không có thì dùng tiếng Anh; lưu lựa chọn thủ công trên thiết bị này. Bản địa hóa hướng dẫn, trạng thái, thể lực, lỗi và kết quả. Tiêu đề: Red Light, Green Light / 一二三，木头人 / Luz roja, luz verde. Lưu kỷ lục cá nhân trên thiết bị, không tạo bảng xếp hạng toàn cầu giả. Ghi công jared với https://x.com/jaredliu_bravo. Không cần đăng ký, thanh toán, chơi nhiều người hay tải mô hình tùy chỉnh để chơi.
-
-9. Kỹ thuật, hiệu năng và tiêu chí nghiệm thu
-Dùng dự án Vite/Three.js độc lập với lockfile và các script/font/GLB cùng nguồn được đóng gói. Không đưa API key hoặc URL ký tạm thời vào bản build. Chia sẻ texture/vật liệu, gộp kiến trúc tĩnh, dùng instance cho các đạo cụ lặp lại và tư thế đám đông, điều chỉnh linh hoạt pixel ratio và giới hạn số lần cập nhật bóng. Tách riêng logic trò chơi, bộ điều khiển đầu vào, scene, hiệu ứng chiến đấu, âm thanh, bản địa hóa và UI. Kiểm thử khả năng thắng với seed, cạn/hồi thể lực khi bứt tốc, dừng chính xác, tính công bằng của phát hiện, về đích an toàn, hết giờ/chết/chơi lại, thời gian khi tạm dừng, quyền sở hữu nhiều phím/con trỏ và bản dịch. Sau đó xác minh trên trình duyệt thật: mở trò chơi, bứt tốc, cảnh báo đèn đỏ và phát súng, chết, thắng, chơi lại, cả hai chế độ nhân vật, điều khiển dọc, âm thanh và lỗi tài nguyên. Đo thời gian khung hình thực tế thay vì tuyên bố 60 FPS chỉ dựa trên cấu hình. Tạo một bản ghi gameplay thời gian thực mượt dài 20–60 giây và ít nhất bốn ảnh chụp màn hình trạng thái thực; công khai phương thức ghi canvas/HUD. Xác minh riêng trò chơi đã triển khai cuối cùng, khả năng phát/tua trên phương tiện công khai và chính sách xem trước/tải xuống tài sản trong CMS.
-
+Tiêu chuẩn camera và vận hành:
+- Mặc định bật chuyển động camera điện ảnh chậm rãi, thanh lịch, xoay quanh chủ thể (chuyển tiếp mượt giữa góc nhìn phản chiếu trên mặt gương thấp và góc nhìn ngước lên cá voi khổng lồ xuyên qua mây), đồng thời hỗ trợ kéo chuột để tự do quan sát và dùng con lăn để thu phóng.
+- Tự thích ứng toàn màn hình, khử răng cưa cho màn hình độ phân giải cao, ACES Tone Mapping và hậu kỳ Bloom tiết chế; mở lên là chạy mượt ở 60fps, không có bất kỳ lỗi nào trong console. Đồng thời ghi lại thành video.
 ```
 
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/red-light-green-light) · [Bản demo](https://red-light-green-light.tripo.page/) · [Về danh sách ví dụ](#all-prompts)
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/floating-whale-mirror-sea-scene) · [Bài đăng gốc](https://x.com/Densitylucky/status/2131479498600431855) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
-<a id="golden-miner"></a>
+<a id="2131501244489564427"></a>
 
-### Golden Miner: Game khai thác vàng 3D 24 cấp độ
+### Phim thiết kế chuyển động khoa học viễn tưởng đậm chất điện ảnh với mô hình cơ học mô phỏng hệ Mặt Trời và màn xuất hiện logo
 
-[jared](https://x.com/jaredliu_bravo) · 2026-10-11
+[padphone](https://x.com/lepadphone) · 2026-12-11
 
-<a href="https://www.tripo3d.ai/vi/3d-prompts/golden-miner"><img src="../assets/previews/91383db3d2d0caedbbd5f6ce33c730e8ba7e8696882bbf4a1fa5d709b31d9342.webp" width="840" loading="lazy" alt="Golden Miner: Game khai thác vàng 3D 24 cấp độ"></a>
+<a href="https://www.tripo3d.ai/vi/3d-prompts/sci-fi-orrery-motion-design-film"><img src="../assets/previews/803191f912c939f4eb3ca5958e1736f71e9dc94f62b22df32300757685d3a0f2.jpg" width="840" loading="lazy" alt="Phim thiết kế chuyển động khoa học viễn tưởng đậm chất điện ảnh với mô hình cơ học mô phỏng hệ Mặt Trời và màn xuất hiện logo"></a>
 
-<a href="https://www.tripo3d.ai/vi/3d-prompts/golden-miner"><img src="../assets/previews/79bfe64f9a04cc2d0a3e0e0d648181b449e08ce157966f8626205b2b513a608e.webp" width="840" loading="lazy" alt="Golden Miner: Game khai thác vàng 3D 24 cấp độ"></a>
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/golden-miner"><img src="../assets/previews/372fc37c27af1e92680e65a23a714ee2f682877baa814f3f06535e8df4ecd439.webp" width="840" loading="lazy" alt="Golden Miner: Game khai thác vàng 3D 24 cấp độ"></a>
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/golden-miner"><img src="../assets/previews/36dd9794926870c64ec819e98510f542fd76884d86d510d32d86d8b82ca85129.webp" width="840" loading="lazy" alt="Golden Miner: Game khai thác vàng 3D 24 cấp độ"></a>
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/golden-miner"><img src="../assets/previews/120942dc7cada2a69fcbd181e7d11e5cda4321c0a2ed10acb998f6178d5af664.webp" width="840" loading="lazy" alt="Golden Miner: Game khai thác vàng 3D 24 cấp độ"></a>
-
-Xây dựng game khai thác vàng 3D một nút với 24 cấp độ, bốn vùng hang động, các vụ nổ liên hoàn, rương bí ẩn, thử thách hằng ngày và điều khiển cảm ứng giữ để ngắm.
+Phim thiết kế chuyển động đậm chất điện ảnh giới thiệu GPT-6.3 Astra, lấy cảm hứng từ mỹ học khoa học viễn tưởng của Dune. Prompt yêu cầu một mô hình cơ học mô phỏng hệ Mặt Trời tinh vi, ánh sáng kịch tính, các phép biến đổi hình học kết nối chữ với những vật thể thực, cùng màn xuất hiện logo thương hiệu; tất cả kết hợp với nhạc synthwave giàu nhịp điệu và thiết kế âm thanh đồng bộ. Phim sử dụng quy trình thực hiện bằng lập trình và hướng đến chất lượng sản xuất cấp studio.
 
 **Prompt**
 
 ```text
-# Golden Miner — chuyến phiêu lưu khai thác 3D một nút
-
-## 1. Mục tiêu dự án
-Xây dựng một game trình duyệt hoàn chỉnh, có thể chơi được, mang tên Golden Miner. Người chơi điều khiển một móng vuốt khai mỏ đung đưa, canh thời điểm phóng và kéo kho báu ra khỏi mỏ cắt lớp trước khi hết giờ. Trọng tâm là quyết định về thời điểm và mục tiêu, không phải thao tác phức tạp. Phát hành chiến dịch 24 cấp độ qua bốn vùng khai mỏ, một thử thách hằng ngày có tính xác định và một chế độ vô tận. Tái hiện bản demo Golden Miner hiện tại trên thiết bị di động trước, thay vì phiên bản cũ chỉ có ba cấp độ. Đây là bản triển khai nguyên bản của một cơ chế game khai mỏ quen thuộc, không phải yêu cầu tái sử dụng hình ảnh hay mã nguồn của game khác.
-
-## 2. Định hướng hình ảnh
-Sử dụng camera phối cảnh Three.js hướng vào một mỏ thu nhỏ với góc nghiêng nhẹ xuống dưới. Thế giới game phải chiếm phần lớn màn hình. Một sàn gỗ chống ngang phía trên mỏ; người đào vàng đứng bên trái tời trung tâm, còn xe goòng chất đầy quặng nằm bên phải. Một sợi cáp nhìn thấy rõ nối tời với móng vuốt đang chuyển động. Vàng, tinh thể, đá, thuốc nổ, rương và một thánh tích được phân bố trong phần đất lộ ra bên dưới.
-
-Dùng màu vàng ấm trên nền xanh rêu tối ở Gilded Hollow; xanh băng và cyan ở Glacier Grotto; đồng cháy và cam ở Ember Foundry; tím violet và tím lavender ở Amethyst Abyss. Sử dụng các hình khối được điêu khắc, mang vẻ như vẽ tay, với silhouette dễ đọc, điểm nhấn vàng kim loại, gỗ thô, sắt sờn, bóng mềm, ánh đèn lồng, bụi thưa và các tia lấp lánh kho báu ngắn. Thêm hạt hiệu ứng va chạm vừa phải, rung camera nhẹ, chuyển động xoay của tời và chuyển động tinh tế của người đào vàng. Không phủ cảnh bằng bloom quá mức hoặc sidebar marketing lớn.
-
-Trong lúc chơi, chỉ đặt chỉ báo cấp độ nhỏ gọn, thanh đo kho báu/mục tiêu và đồng hồ đếm ngược phía trên mỏ. Đặt nút thuốc nổ và thả nhỏ bên dưới; phím tắt chỉ là gợi ý phụ. Giữ công tắc so sánh Tripo/Three.js hiển thị rõ ở phía trên cùng. Màn hình mở đầu có thể dùng một thẻ mời trong suốt nhỏ phủ lên mỏ. Dùng ảnh chụp màn hình desktop và dọc đính kèm làm tài liệu tham khảo bố cục; đó là ảnh của phiên bản hiện tại, không phải concept art.
-
-## 3. Thế giới và tiến trình
-Tạo bốn vùng, mỗi vùng sáu cấp độ. Luân phiên trọng tâm cấp độ giữa khai mỏ cân bằng, nhiều vàng, vỉa thuốc nổ, tinh thể cộng thêm thời gian, rương bí ẩn và thánh tích cổ đại. Dùng cách sắp xếp có seed với bố cục ban đầu gồm 20 vật phẩm không chồng lấn; xáo trộn loại vật phẩm trong các hàng theo độ sâu và đối xứng một số bố cục đã chọn để các cấp độ sau không trở thành những bàn chơi giống hệt nhau chỉ đổi tên.
-
-Với cấp độ chiến dịch L đánh số từ 0 đến 23, đặt mục tiêu là 650 + floor(L / 6) × 300 + (L modulo 6) × 130. Cho 12 cấp độ đầu 60 giây và các cấp độ sau 68 giây. Mục tiêu tăng dần trong từng vùng; khi bắt đầu vùng mới, độ khó có thể được đặt lại. Giới thiệu TNT từ cấp độ 3, rương từ cấp độ 5 và tinh thể chuyển động nhẹ từ cấp độ 7. Đảm bảo mọi bàn chơi đều có thể thắng bằng thao tác bình thường và có đủ kho báu dễ tiếp cận.
-
-Bản đồ hiển thị đủ 24 cấp độ, tên vùng, số sao kiếm được và các cấp độ tương lai đang khóa. Hoàn thành một cấp độ chiến dịch sẽ mở khóa cấp tiếp theo. Chế độ hằng ngày dùng ngày UTC làm seed, một bàn chơi hằng ngày dùng chung, mục tiêu $1,900 và 75 giây; làm mới seed lúc 00:00 UTC. Chế độ này chỉ có thành tích tốt nhất hằng ngày lưu trên thiết bị, không có bảng xếp hạng trực tuyến hư cấu. Chế độ vô tận có thể truy cập từ trại hoặc sau cấp độ 24, đồng thời giữ nguyên các nâng cấp; sau chiến dịch, thay đổi vùng và seed, dùng 70 giây và tăng mục tiêu từ $2,300 lên mức trần $3,100.
-
-## 4. Danh mục asset và các slot thay thế
-Giữ ổn định bốn slot model độc lập này. Mỗi slot cần một phiên bản procedural tương ứng và một GLB tự chứa có thể thay thế. Chia sẻ hình học, vật liệu và kết cấu bề mặt giữa các instance lặp lại. Chuẩn hóa hướng và tỷ lệ của model nhập vào ngay tại ranh giới slot; không viết lại gameplay khi thay model.
-
-- `miner`: một người lùn đào vàng lớn tuổi, thấp đậm, có bộ râu bạc lớn, mũ bảo hộ bằng đồng thau gắn đèn đội đầu, áo xanh teal, quần yếm da nâu, ủng nặng và cuốc ngắn. Đặt nhân vật trên sàn phía trên, bên trái tời, quay mặt về phía người chơi. Giữ nguyên silhouette đầy đủ của đầu bên dưới xà trên phía sau. Đây là slot nhân vật cần ưu tiên thay thế cao nhất.
-- `cart`: một xe goòng bằng gỗ óc chó phong hóa, chất đầy vàng, có đai sắt đen, bu-lông và bốn bánh xe ray có vành. Đặt xe trên đường ray phía trên bên phải, hơi xoay theo góc ba phần tư. Chỉ dùng một model, không gắn sẵn nền đất hay đường ray xung quanh.
-- `gold`: một cục vàng dạng hạt không đều, bo tròn, có các mặt góc cạnh được điêu khắc, điểm nhấn kim loại vàng đậm và các khe tối màu. Tái sử dụng ở nhiều tỷ lệ nhỏ và lớn trong khắp mỏ. Bán kính va chạm phải độc lập với độ chi tiết của lưới hiển thị.
-- `crystal`: một cụm tinh thể lục giác turquoise/xanh lam sắc nhọn, có độ cao khác nhau, mọc trên một phần gốc tối màu nhỏ. Tái sử dụng cho cả đá quý đứng yên và chuyển động. Đảm bảo cụm tinh thể dễ nhìn trong mọi vùng mà không cần render transmission tốn kém.
-
-Giữ `rock`, `tnt`, `chest` và `relic` ở dạng procedural trong phiên bản này: một tảng đá xám low-poly; ba thỏi thuốc nổ đỏ rõ ràng có đai sắt và dây cháy; một chiếc rương gỗ nhỏ gọn có đai và khóa bằng đồng thau; và một thánh tích vàng nhiều mặt với vòng quỹ đạo tối màu cùng chi tiết cyan. Cache các template này thay vì cấp phát mesh mới cho mỗi lần bắn.
-
-Đồng thời giữ phiến đất cắt lớp, các mép đá phân tầng, khung và thanh giằng gỗ, sàn ván, đường ray, phụ kiện đèn lồng, cuộn dây thừng, tời, cáp, ngón móng vuốt, bu-lông, bụi, hạt hiệu ứng, ánh sáng, HUD và proxy va chạm do code điều khiển. Đây là hạ tầng cảnh, không phải các nhiệm vụ bắt buộc tạo thêm model. Bản demo hiện tại đã dùng bốn slot nhân vật/đạo cụ được tạo; hãy duy trì chất lượng hình ảnh đó đồng thời giữ chế độ so sánh.
-
-## 5. Điều khiển, luật chơi và phản hồi
-Móng vuốt tự động đung đưa. Chạm/nhấp vào mỏ hoặc nhấn Space/Down để phóng; móng vuốt sẽ tự động quay về. Giữ con trỏ hoặc Space sẽ làm chậm tốc độ ngắm xuống còn 22% tốc độ đung đưa bình thường; thả ra để phóng. Đồng hồ đếm ngược vẫn chạy trong lúc ngắm. Bỏ qua các lệnh phóng bổ sung khi móng vuốt đang vươn ra hoặc quay về. Thao tác chạm bị hủy phải hủy việc ngắm mà không phóng. Dùng pointer capture để thao tác chạm giữ tiếp tục ổn định khi ngón tay rời khỏi điểm tiếp xúc ban đầu.
-
-Dùng các giá trị cơ bản và trọng số kéo tương đối sau: vàng nhỏ $95 / 1.1; vàng lớn $220 / 2.25; tinh thể $250 / 0.8; đá $15 / 3.1; rương $190 / 1.35; thánh tích $550 / 3. Tinh thể cộng thêm 3 giây. Hàng nặng được kéo về chậm hơn. Rương còn trao một phần thưởng được seed: $220, 8 giây hoặc 2 thuốc nổ. TNT phát nổ khi va chạm, phá hủy đá xung quanh, thu kho báu lân cận với 75% giá trị và có thể kích hoạt TNT gần đó chính xác một lần cho mỗi quả; TNT không phải vật phẩm có thể mang về.
-
-Các lần bắt kho báu có giá trị liên tiếp nhận hệ số 1.0×, 1.2×, 1.4×, sau đó tối đa 1.6×. Bốn lần bắt có giá trị sẽ nạp 7 giây Gold Fever: giá trị 2× và tốc độ kéo về 1.9×. Bắt trượt, bắt đá hoặc dùng thuốc nổ thủ công sẽ phá chuỗi thông thường và chuỗi nạp. Bắt đầu với 3 thuốc nổ; B/Up hoặc nút thuốc nổ sẽ loại bỏ kho báu đang được giữ. Không bao giờ tiêu hao thuốc nổ khi móng vuốt đang trống.
-
-Hoàn thành cấp độ khi kho báu kéo về đạt mục tiêu. Nếu hết thời gian, cho phép móng vuốt đã phóng hoàn tất hành trình quay về và tính kho báu một lần trước khi quyết định kết quả. Hiển thị các trạng thái thành công, thất bại, chơi lại và chiến thắng cuối cùng. Chơi lại sẽ giữ nguyên nâng cấp và phát lại cùng cấp độ có seed, không tính kho báu thất bại hai lần.
-
-Giữa các cấp độ chiến dịch đã hoàn thành, cung cấp một lựa chọn miễn phí: tời nhanh hơn 13%, tối đa 3.2×; giá trị kho báu cao hơn 8%, tối đa 1.65×; hoặc 3 thuốc nổ, tối đa 12. Trao một sao khi hoàn thành, thêm một sao nếu còn ít nhất 25% thời gian và sao thứ ba nếu độ chính xác bắt đạt ít nhất 75% đồng thời còn 40% thời gian.
-
-Dùng âm thanh tổng hợp ngắn cho phóng, va chạm, vàng, tinh thể, vụ nổ, đếm ngược và kết quả. Chỉ mở khóa âm thanh sau thao tác của người dùng và cung cấp nút tắt tiếng. Tạm dừng bằng P/Escape hoặc nút hiển thị; tự động tạm dừng khi trang bị ẩn. Tạm dừng phải đóng băng đồng hồ, vật phẩm chuyển động và móng vuốt. Dùng thông báo ngắn đã bản địa hóa, số tiền thưởng nổi và thanh Gold Fever nhỏ gọn thay vì hướng dẫn xâm lấn.
-
-## 6. Yêu cầu kỹ thuật và di động
-Dùng các module JavaScript thuần, render WebGL bằng Three.js, GLTFLoader và Vite để build tĩnh. Tách mô phỏng xác định khỏi render, UI, âm thanh và lưu trữ. Dùng va chạm đoạn thẳng/quỹ đạo quét để ngăn hiện tượng xuyên vật thể, cùng các bước mô phỏng có giới hạn. Trạng thái vật phẩm của mô phỏng phải là nguồn dữ liệu chính xác trong cả hai chế độ hình ảnh.
-
-Mặc định dùng model Tripo sau khi tải xong. Chế độ Three.js hiển thị bằng một nút sẽ thay bốn slot model bằng hình học procedural mà không thay đổi cấp độ, điểm số, bộ đếm giờ, kho báu đang giữ, thuốc nổ hay trạng thái nâng cấp. Nếu model lỗi, hãy thông báo trung thực và giữ cho Classic vẫn chơi được. Đóng gói model và dependency cục bộ cùng bản build; tuyệt đối không đưa key tạo sinh hoặc thông tin xác thực CMS vào trình duyệt.
-
-Hỗ trợ tiếng Anh, tiếng Trung giản thể và tiếng Tây Ban Nha. Khớp với tùy chọn ngôn ngữ của trình duyệt, bao gồm các biến thể theo khu vực, và quay về tiếng Anh khi không có bản phù hợp; ghi nhớ lựa chọn thủ công rõ ràng của người dùng. Bản địa hóa bản đồ, nâng cấp, kết quả, trợ giúp, phản hồi khi chuyển model và thông tin thử thách hằng ngày.
-
-Màn hình dọc là bố cục mỏ được điều chỉnh riêng, không phải canvas desktop thu nhỏ. Reflow vật lý và cảnh cùng nhau thành một giếng mỏ hẹp, sâu hơn, đồng thời giữ đúng tỷ lệ đạo cụ. Áp dụng tỷ lệ dọc từ các tọa độ gốc ổn định, không dùng các vị trí đã bị scale trước đó. Trì hoãn thay đổi bố cục do xoay thiết bị cho đến khi móng vuốt đang di chuyển hoàn tất hành trình quay về, giữ nguyên kho báu. Kích thước các điều khiển cảm ứng chính tối thiểu 44px và tôn trọng safe-area inset. Cung cấp trạng thái focus rõ ràng, giới hạn focus trong modal, độ tương phản dễ đọc, hỗ trợ giảm chuyển động và không để tràn ngang.
-
-Lưu cục bộ các cấp độ đã mở khóa, số sao, kho báu tốt nhất, 14 kỷ lục tốt nhất hằng ngày gần nhất, ngôn ngữ và cài đặt âm thanh. Khôi phục an toàn khi bộ nhớ không khả dụng hoặc bị hỏng. Không ám chỉ có lưu trên cloud hay lưu trạng thái của kho báu đang kéo dở. Tải lại chỉ khôi phục quyền truy cập vào các cấp độ đã mở khóa, không khôi phục chính xác mô phỏng đang chạy hay trạng thái trang bị.
-
-Gộp các mesh tĩnh dùng vật liệu tương thích; tái sử dụng tài nguyên model và pool hạt cố định; dùng shadow map vừa phải, giới hạn device-pixel ratio với khả năng giảm thích ứng và không dùng post-processing toàn màn hình không cần thiết. Dừng render khi trang bị ẩn. Đo hành vi frame thực tế và độ ổn định bộ nhớ; không bao giờ đánh đồng thời gian gửi lệnh render của CPU với toàn bộ thời gian frame GPU hoặc hứa hẹn 60 FPS trên mọi thiết bị.
-
-## 7. Nghiệm thu và bàn giao
-Bàn giao source có thể chỉnh sửa, dependency đã khóa, lệnh phát triển/build được ghi rõ và bản preview tĩnh hoạt động. Kiểm thử 24 cấp độ chiến dịch, khả năng lặp lại của seed hằng ngày, phần tiếp nối vô tận, mọi phần thưởng từ rương, chuỗi TNT, Gold Fever, nâng cấp, tổng điểm khi chơi lại, tạm dừng, khôi phục bộ nhớ và cả ba ngôn ngữ.
-
-So sánh trực quan tiêu đề, lúc chơi bình thường, từng vùng, bản đồ, nâng cấp, thất bại và chiến thắng với tài liệu tham khảo được cung cấp. Xác minh thao tác bắt thật bằng bàn phím và thao tác giữ/thả cảm ứng, bố cục dọc và ngang, xoay thiết bị khi đang kéo kho báu về và việc chuyển model nhiều lần mà không làm tăng tài nguyên. Ghi nhãn riêng các bài kiểm thử di động giả lập và trên thiết bị thật. Giữ demo công khai và mã bàn giao cùng một phiên bản; không có cảnh khai mỏ chỉ mô phỏng UI, điều khiển placeholder, bảng xếp hạng cloud bịa đặt, bắt buộc đăng ký hoặc sidebar marketing không liên quan.
-
+Tạo một phim thiết kế chuyển động đậm chất điện ảnh giới thiệu GPT-6.3 Astra, lấy cảm hứng từ mỹ học khoa học viễn tưởng tinh tế của Dune. Thể hiện một mô hình cơ học mô phỏng hệ Mặt Trời tinh vi, ngôn ngữ điện ảnh 3D ấn tượng, ánh sáng kịch tính và những phép biến đổi hình học thanh lịch kết nối liền mạch chữ với các vật thể thực, kết thúc bằng màn xuất hiện logo thương hiệu được chế tác chỉn chu. Kết hợp với nhạc nền synthwave giàu nhịp điệu và thiết kế âm thanh đồng bộ chính xác. Xây dựng toàn bộ bằng lập trình và tận dụng tối đa RTX 4090 của tôi. Chủ động quyết định định hướng nghệ thuật và cách triển khai kỹ thuật. Hướng đến chất lượng sản xuất ngang tầm một studio thiết kế chuyển động hàng đầu thế giới.
 ```
 
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/golden-miner) · [Bài đăng gốc](https://golden-miner.tripo.page/) · [Bản demo](https://golden-miner.tripo.page/) · [Về danh sách ví dụ](#all-prompts)
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/sci-fi-orrery-motion-design-film) · [Bài đăng gốc](https://x.com/lepadphone/status/2131501247077433456) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131502013624229932"></a>
+
+### Kỹ thuật liên sao Dyson: WebGPU và 200.000 gương nuốt chửng ngôi sao
+
+[Density \| AI 魔法师](https://x.com/Densitylucky) · 2026-12-11
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/dyson-swarm-webgpu-star-engineering"><img src="../assets/previews/d27aff11241a964335f4196dd9866ecaef97383619a6aba2ef141efc158f624b.jpg" width="840" loading="lazy" alt="Kỹ thuật liên sao Dyson: WebGPU và 200.000 gương nuốt chửng ngôi sao"></a>
+
+Tạo trải nghiệm siêu cấu trúc vũ trụ 3D trong một tệp HTML độc lập duy nhất, sử dụng WebGPU nguyên bản, WGSL Compute Shader cùng Vertex/Fragment Shader để kết xuất theo thời gian thực 200.000 gương Dyson vàng hình lục giác. Các gương được phân bố trên quỹ đạo gồm sáu lớp vỏ cầu lồng nhau, xoay ngược chiều xen kẽ, và quay quanh một ngôi sao với nhiễu loạn dạng xoáy, vành nhật hoa cùng các vòng nhật hoa từ trường. Tác phẩm còn có vòng trục quỹ đạo, laser hội tụ năng lượng, biển sao không gian sâu, điều khiển tiến độ xây dựng, nút siêu bùng phát, camera xuyên không gian hoành tráng và camera tự do xoay quanh, không gian âm thanh Web Audio, cùng tính năng quay video 20 giây bitrate cao dựa trên canvas.captureStream và MediaRecorder. Không sử dụng thư viện hay tài nguyên bên ngoài; đồng thời phải đáp ứng các ràng buộc kỹ thuật như căn chỉnh WGSL, bộ đệm độ sâu, hòa trộn cộng, tương thích DPR và thông báo khi WebGPU không được hỗ trợ.
+
+**Prompt**
+
+```text
+Hãy tạo một kỳ quan siêu cấu trúc vũ trụ 3D trong một tệp HTML độc lập duy nhất: «Kỹ thuật liên sao Dyson · WebGPU và 200.000 gương nuốt chửng ngôi sao (Dyson Swarm WebGPU)».
+
+Ngăn xếp công nghệ cốt lõi (không dùng thư viện bên ngoài, khai thác tối đa năng lực WebGPU nguyên bản):
+- Nghiêm cấm sử dụng Three.js hoặc bất kỳ thư viện, texture, mô hình hay tệp âm thanh bên ngoài nào.
+- Sử dụng 100% API WebGPU nguyên bản của trình duyệt (`navigator.gpu`) và triển khai hoàn toàn bằng **WGSL (Compute Shader + Vertex/Fragment Shader)** tự viết, duy trì tốc độ 60fps ổn định và mượt mà.
+
+I. Bốn lớp hình ảnh vũ trụ mang tầm sử thi
+1. **Ngôi sao plasma rực cháy và các vòng nhật hoa từ trường (lõi trung tâm)**:
+ - Phần thân ngôi sao có độ phân giải cao sử dụng shader nhiễu loạn động đa lớp 3D, tái hiện lớp quang quyển sôi sục với các tế bào đối lưu dạng hạt, vết đen Mặt Trời tối màu và lõi bạch kim trắng sáng rực.
+ - Bao quanh là quầng sáng nhật hoa thể tích mềm mại (Volumetric Corona Halo) cùng nhiều vòng nhật hoa từ trường nóng rực (Solar Prominence Loops) cuộn chậm và phun trào theo hình cung.
+2. **Mạng gương Dyson vàng 200.000 tấm (20 vạn tấm), vận hành bằng WGSL Compute Shader (lõi tính toán)**:
+ - Sử dụng WGSL Compute Shader (`workgroup_size(64)`) để điều khiển song song theo thời gian thực **200.000 mô-đun gương năng lượng Mặt Trời 3D hình lục giác được instancing**, phân bố trên **các quỹ đạo vỏ cầu lồng nhau, xoay ngược chiều xen kẽ**, với 6 lớp có bán kính và góc nghiêng quỹ đạo khác nhau, chuyển động theo vận tốc Kepler.
+ - **Tự động hướng theo thời gian thực và ánh kim loại lấp lánh**: Mỗi gương tự động hướng về tâm ngôi sao trong shader; mặt trong hướng về ngôi sao hiển thị phản xạ ánh kim mạ vàng giàu chi tiết cùng ánh phản chiếu nóng rực, còn mặt ngoài quay lưng với ngôi sao mang bóng kim loại lạnh tối sâu, điểm xuyết các mạch năng lượng siêu dẫn màu xanh lam pha lục nhạt. Nhìn từ xa, toàn bộ ngôi sao như bị vô số lớp vòng sao vàng lấp lánh nuốt chửng.
+3. **Vòng trục quỹ đạo khổng lồ và ma trận laser hội tụ năng lượng cao (cảm giác quy mô siêu cấu trúc)**:
+ - Xây dựng 3 vòng trục khung công nghiệp khổng lồ giao nhau và bao quanh ngôi sao (với vô số đèn cảnh báo công nghiệp nhỏ nhấp nháy, lập tức tạo cảm giác về tỷ lệ siêu cấu trúc mang tầm sử thi).
+ - Kết xuất theo thời gian thực hàng trăm **tia laser hội tụ năng lượng cao động (tia năng lượng xanh-trắng / vàng-trắng)** bật tắt liên tục, hội tụ từ mạng gương dày đặc về các vòng trục quỹ đạo và 4 trạm chuyển tiếp năng lượng khổng lồ trong không gian sâu bên ngoài.
+4. **Biển sao không gian sâu và tông màu điện ảnh cao cấp**:
+ - Biển sao không gian sâu tinh tế, tiết chế cùng dải bụi Ngân Hà cực nhạt; bật ánh xạ tông màu điện ảnh ACES và Bloom vừa phải để tạo tương phản sáng-tối mạnh mẽ giữa ngôi sao chói sáng và bóng đen của siêu cấu trúc.
+
+II. Tương tác ấn tượng và màn trình diễn xây dựng «nuốt chửng ngôi sao»
+- **Thanh trượt tiến độ xây dựng Dyson (0% → 100%)**: Cho phép kéo thủ công theo thời gian thực hoặc nhấp vào «Tự động trình diễn xây dựng», quan sát 200.000 gương vàng lần lượt mở ra từ con số 0, từng lớp khóa vào quỹ đạo, từng bước bao bọc và nuốt chửng ngôi sao rực cháy; ánh sáng chói lòa của ngôi sao xuyên qua vô số khe hở trong siêu cấu trúc hình lục giác.
+- **Nút «Kích hoạt siêu bùng phát sao»**: Chỉ với một lần nhấp, tạo ra vụ phóng vật chất nhật hoa dữ dội và bão hạt năng lượng cao; toàn bộ mạng gương Dyson 200.000 tấm lập tức chuyển sang trạng thái sạc đầy, các mạch trên gương và tia laser hội tụ đồng thời bừng sáng.
+- **Chế độ camera kép (có thể tiếp quản bằng chuột bất kỳ lúc nào)**:
+ - `[史诗穿梭运镜]`: Camera nhìn xuống toàn bộ siêu cấu trúc từ không gian sâu rất xa, sau đó tăng tốc mượt mà suốt hành trình, **bay xuyên trực tiếp qua các khe giữa mạng gương lục giác vàng đang xoay để áp sát bề mặt ngôi sao sôi sục**, rồi nâng cao góc nhìn xuống mạng lưới năng lượng laser.
+ - `[自由环绕]`: Nút trái xoay tự do 360°, con lăn thu phóng vô cấp (có thể lùi xa để xem toàn cảnh hoặc đến gần để quan sát từng gương đang xoay và đèn cảnh báo trên vòng trục).
+- **Không gian âm thanh vũ trụ bằng Web Audio API nguyên bản** (tự động mở khóa sau lần tương tác đầu tiên, kèm một công tắc tắt tiếng cực nhỏ ở góc): tiếng plasma trầm hùng của ngôi sao hòa cùng hợp âm cộng hưởng năng lượng Dyson siêu thực.
+- Giao diện tối giản, tiết chế: giữ huy hiệu kỹ thuật chuyên sâu ở góc trên bên phải `WebGPU · 200,000 Dyson Mirrors · 60 FPS`; thanh nổi kính mờ bán trong suốt một dòng ở chính giữa phía dưới, chứa thanh tiến độ và các nút chế độ.
+
+III. Yêu cầu về độ ổn định kỹ thuật WebGPU (bắt buộc tuân thủ nghiêm ngặt)
+- Mọi struct Uniform và Storage Buffer phải tuân thủ nghiêm ngặt căn chỉnh 16 byte của WGSL (thống nhất sử dụng `vec4<f32>` để đóng gói tham số quỹ đạo, góc pha, góc nghiêng và ngưỡng kích hoạt của từng instance gương), tránh mọi lỗi căn chỉnh hoặc kiểm tra bind group.
+- Sử dụng `depth24plus` bộ đệm độ sâu để xử lý chính xác quan hệ che khuất trước-sau giữa ngôi sao, các vòng quỹ đạo khổng lồ và 200.000 gương lục giác instancing; nhật hoa, tia laser và hạt bùng phát sử dụng hòa trộn cộng (Additive Blending) với ghi độ sâu bị tắt; bật tương thích DPR cho màn hình độ phân giải cao; trình duyệt không hỗ trợ WebGPU phải hiển thị thông báo ngắn gọn.
+
+IV. Tính năng quay video sạch, bitrate cao tích hợp sẵn (phải hoạt động đầy đủ)
+- Tích hợp mô-đun quay video nguyên bản ở cuối thanh nổi phía dưới (dựa trên `canvas.captureStream(60)` và `MediaRecorder`):
+  1. Cung cấp **`[开始录制 / 停止并下载]`** và **`[一键录制建造+穿梭大片（20s）]`** (sau khi nhấp, tự động đưa tiến độ xây dựng về 0, chuyển sang chuyển động camera xuyên không gian hoành tráng và lập tức bắt đầu quay ở 60fps; trong 20 giây, trình bày trọn vẹn «0%→100% nuốt chửng ngôi sao + bay xuyên mạng gương + siêu bùng phát» rồi tự động dừng và tải xuống).
+  2. Ưu tiên sử dụng `video/webm;codecs=vp9` (tự động tương thích và hạ cấp xuống `vp8` hoặc `video/mp4`), đặt bitrate cao 20Mbps (`20_000_000` bps), đảm bảo chi tiết sắc nét của 200.000 gương xoay tốc độ cao và các tia laser không bị nhòe.
+  3. Chỉ ghi lại khung hình `<canvas>`; toàn bộ thanh điều khiển HTML và chấm hẹn giờ quay màu đỏ (`● REC 00:08`) **không được xuất hiện trong video thành phẩm**; sau khi dừng, tự động kích hoạt tải xuống (chẳng hạn `dyson-swarm-webgpu-60fps.webm`).
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/dyson-swarm-webgpu-star-engineering) · [Bài đăng gốc](https://x.com/Densitylucky/status/2131502087024590999) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131520222808990026"></a>
+
+### Hoạt ảnh điện ảnh về vụ phun trào khe nứt núi lửa Reykjanes
+
+[EdvinsG 🇱🇻 badplayz.eth](https://x.com/EdvinsG) · 2026-12-11
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/iceland-volcanic-fissure-eruption-animation"><img src="../assets/previews/5f30e5d81148b95b2c37f98eb3462320df7009650679962024ce434fd8437666.jpg" width="840" loading="lazy" alt="Hoạt ảnh điện ảnh về vụ phun trào khe nứt núi lửa Reykjanes"></a>
+
+Tạo hoạt ảnh điện ảnh dài 18 giây về vụ phun trào khe nứt núi lửa trên bán đảo Reykjanes của Iceland lúc chạng vạng. Hoạt ảnh có máy quay lướt thấp, vụ phun trào diễn tiến dần với các cột dung nham có độ cao đa dạng, dòng dung nham chảy xuống dốc, sương mù bị gió thổi ngang và những ngọn núi ở xa; xuất bản kết xuất MP4 H.264 1920 × 1080 và xác minh bằng ffprobe.
+
+**Prompt**
+
+```text
+Tạo và kết xuất hoạt ảnh điện ảnh dài 18 giây về vụ phun trào khe nứt núi lửa trên bán đảo Reykjanes của Iceland lúc chạng vạng.
+
+Máy quay lướt thấp trên một cánh đồng dung nham đen. Trong ba giây đầu, cảnh quan gần như đứng yên. Sau đó, một khe nứt dài bắt đầu phát sáng. Các cột dung nham phun lên từ nhiều điểm dọc theo khe nứt, mỗi cột có độ cao và nhịp điệu khác nhau. Dung nham nóng chảy men theo địa hình và chảy xuống dốc, tỏa ánh sáng ấm lên những tảng đá gần đó. Gió thổi sương mù dạt sang một bên, phía sau là những bóng núi ở xa.
+
+Tạo chiều sâu rõ ràng giữa tiền cảnh, khu vực phun trào và những ngọn núi ở xa. Giữ chuyển động máy quay mượt mà và để vụ phun trào tăng dần. Không chèn chữ, logo hoặc dải đen trên màn hình.
+
+Dùng Node.js để kết xuất các khung hình và FFmpeg để mã hóa. Xuất tệp vulkans.mp4 ở 1920 × 1080, 30 fps, sử dụng H.264, yuv420p và faststart.
+
+Tự chạy quá trình kết xuất. Dùng ffprobe để xác minh thời lượng, độ phân giải, tốc độ khung hình và codec. Chỉ trả về tệp MP4 hoàn chỉnh dưới dạng tệp đính kèm có thể tải xuống. Nếu kết xuất thất bại, hãy báo lỗi cụ thể.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/iceland-volcanic-fissure-eruption-animation) · [Bài đăng gốc](https://x.com/EdvinsG/status/2131520222808990026) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131639171362226214"></a>
+
+### Trò chơi đánh cricket 3D
+
+[Sachin Chaurasiya](https://x.com/sachindotcom) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/3d-cricket-batting-game"><img src="../assets/previews/912ba6a336af30a1753fbb1088b67f8839b4d07c7c4b1fb362c6b0638e34b22b.jpg" width="840" loading="lazy" alt="Trò chơi đánh cricket 3D"></a>
+
+Tạo một trò chơi đánh cricket 3D có thể chơi được, lấy bối cảnh tại một sân vận động ban đêm rực sáng dưới hệ thống đèn chiếu. Người chơi canh thời điểm đánh bằng phím cách hoặc thao tác chạm; hướng và lực đánh phụ thuộc vào thời điểm thực hiện. Trò chơi có một over gồm sáu bóng, điểm chạy và wicket, tính năng phát lại cú đánh lớn gần nhất, cùng khán giả phản ứng khi có cú bốn hoặc cú sáu. Yêu cầu trò chơi nằm gọn trong một tệp index.html độc lập, sử dụng three.js từ CDN.
+
+**Prompt**
+
+```text
+Xây dựng một trò chơi đánh cricket 3D có thể chơi được trong một tệp index.html độc lập duy nhất tại thư mục này. Người chơi đánh bóng đối đầu với bowler trong một sân vận động ban đêm có đèn chiếu: bóng được ném với đường bóng, độ dài và tốc độ thay đổi; người chơi canh cú đánh bằng phím cách hoặc thao tác chạm; hướng và lực đánh phụ thuộc vào thời điểm thực hiện. Hiển thị số điểm chạy, số wicket và số bóng còn lại (một over gồm 6 bóng), tính năng phát lại cú đánh lớn gần nhất, cùng khán giả phản ứng khi có cú bốn hoặc cú sáu. Sử dụng three.js từ CDN. Hãy tạo giao diện và cảm giác chơi thật chỉn chu.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/3d-cricket-batting-game) · [Bài đăng gốc](https://x.com/sachindotcom/status/2131639174017290365) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131729356477145139"></a>
+
+### Clip game đối kháng 3D trên sân thượng theo phong cách Spider-Verse
+
+[Max](https://x.com/talkaboutdesign) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/spider-verse-rooftop-fighting-clip"><img src="../assets/previews/d97cecedf1cbb3ea0fe4323285251e5922683d5a3f279afd02bf40fb9a6c4072.jpg" width="840" loading="lazy" alt="Clip game đối kháng 3D trên sân thượng theo phong cách Spider-Verse"></a>
+
+Tác giả giới thiệu đây là prompt được sử dụng với GPT 6.3 Astra để dựng một clip 3D dài 30 giây về một game đối kháng. Prompt yêu cầu phong cách hoạt hình Spider-Verse, hai nhân vật giao chiến trên sân thượng lúc hoàng hôn và một trình kết xuất tùy chỉnh dựa trên thông số hệ thống của tác giả để phân tải tác vụ sang GPU.
+
+**Prompt**
+
+```text
+Bạn có thể dựng một clip dài 30 giây về một game đối kháng, trong đó thế giới được kết xuất theo phong cách hoạt hình Spider-Verse ở dạng 3D không? Hai nhân vật giao chiến trên sân thượng, phía sau là cảnh hoàng hôn. Tôi muốn bạn xem thông số hệ thống của tôi và tạo một trình kết xuất tùy chỉnh để có thể phân tải tác vụ này sang các GPU của tôi.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/spider-verse-rooftop-fighting-clip) · [Bài đăng gốc](https://x.com/talkaboutdesign/status/2131729356477145139) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131776351329833053"></a>
+
+### Tạo hoạt ảnh 5 giây cho YouTube Shorts
+
+[creartefe](https://x.com/creartefe) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/five-second-youtube-shorts-animation"><img src="../assets/previews/bb5332f058fc6fbf6ebfcae2f5070ce1dd7246b26ecfef39015f088699bd4a32.jpg" width="840" loading="lazy" alt="Tạo hoạt ảnh 5 giây cho YouTube Shorts"></a>
+
+Hướng dẫn tổng quát để tạo bất kỳ hoạt ảnh nào dài 5 giây dành cho YouTube Shorts.
+
+**Prompt**
+
+```text
+Tạo bất kỳ hoạt ảnh 5 giây nào bạn muốn cho YouTube Shorts.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/five-second-youtube-shorts-animation) · [Bài đăng gốc](https://x.com/creartefe/status/2131776351329833053) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131777346210591154"></a>
+
+### Cảnh nước chân thực trong WebGPU với camera lơ lửng
+
+[Ivan Fioravanti](https://x.com/ivanfioravanti) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/realistic-water-scene-floating-camera"><img src="../assets/previews/c05df815d9f8599688e5aeb206d9535b91d540305ad50179b6eb2bf0cab05a1c.jpg" width="840" loading="lazy" alt="Cảnh nước chân thực trong WebGPU với camera lơ lửng"></a>
+
+Prompt tạo cảnh nước chân thực được kết xuất bằng WebGPU, quan sát qua camera lơ lửng.
+
+**Prompt**
+
+```text
+tạo cảnh nước chân thực nhất có thể trong WebGPU, với camera lơ lửng.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/realistic-water-scene-floating-camera) · [Bài đăng gốc](https://x.com/ivanfioravanti/status/2131777346210591154) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 439 ví dụ trên trang chính thức →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 447 ví dụ trên trang chính thức →</a></strong></p>
 <p><sub>Để README trên GitHub hiển thị mượt mà, chỉ 100 ví dụ mới nhất được trình bày tại đây.</sub></p>
 <br>
 </td></tr>
