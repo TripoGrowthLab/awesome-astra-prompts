@@ -25,3 +25,7 @@ Explore the linked projects and check their own licenses before reuse.
 ## [NVlabs/USDCraft](https://github.com/NVlabs/USDCraft)
 
 - [Cotton tote bag with two shoulder straps](catalog.en.md#2129242428494225561) · [NVlabs](https://github.com/NVlabs)
+
+## [RezAIT00/breakwater](https://github.com/RezAIT00/breakwater)
+
+- [لعبة FPS بواقعية فائقة مع تريلر MP4](catalog.en.md#2131784895093707209) · [RezAIT00](https://x.com/RezAIT00)

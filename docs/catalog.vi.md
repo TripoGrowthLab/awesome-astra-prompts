@@ -28,7 +28,7 @@
 **Khởi đầu cho trò chơi, cảnh 3D hoặc thế giới tương tác tiếp theo của bạn.**
 
 
-**447 · Prompt Astra mới nhất**
+**467 · Prompt Astra mới nhất**
 
 ## Dự án nổi bật
 
@@ -55,26 +55,7 @@
 - [Mô hình cỗ máy thời gian DeLorean trong Blender](#2126381294569292123) · GitHub
 - [Đại lộ GT viễn tưởng cổ điển bất tận](#2127463406248534267) · GitHub
 - [Túi tote bằng cotton có hai quai đeo vai](#2129242428494225561) · GitHub
-- [Ngọn hải đăng đá cũ trên vách đá cheo leo lúc chạng vạng](#2110054195734982817)
-- [Game nhiệt đới 3D phong cách Flappy Bird](#2110069699597971828)
-- [Mô hình tách rời của một chiếc đồng hồ lấy cảm hứng từ Rolex](#2110070382002921482)
-- [Mô hình Ogre trong Blender kèm hoạt ảnh đi bộ](#2110139804805693469)
-- [Mô phỏng tương tác 3D về chuột gaming](#2110371046071382042)
-- [Mô phỏng quỹ đạo xoắn ốc 3D của Hệ Mặt Trời chuyển động trong Dải Ngân Hà](#2110380365269639613)
-- [Trang web hồ cá koi 3D tương tác](#2111817735181332826)
-- [Cảnh đêm với tháp đồng hồ steampunk trong three.js](#2112137926922686800)
-- [Hoạt ảnh cơn bão trong chai theo phong cách điện ảnh](#2112552671890874585)
-- [Đồng hồ skeleton cao cấp 3D](#2112556579153178940)
-- [Bão Bắc Đại Tây Dương — Mô phỏng đại dương và hải đăng 3D chân thực](#2112916773838454922)
-- [Mô hình 3D hình nộm tập luyện bằng rơm, sẵn sàng cho game](#2113321027325300784)
-- [Chalk Square: game bốn ô 3D phong cách pixel art](#2113602050172785117)
-- [THẾ GIỚI LƠ LỬNG — khu đảo 3D tương tác](#2113627142772899916)
-- [Trò chơi Minecraft trên trình duyệt với cổng End hoạt động](#2113722581610033330)
-- [Sân bay pixel-art tương tác Windsock Field](#2113849897438834851)
-- [Cảnh 3D thủ tục phức tạp với Three.js](#2113900384695755129)
-- [Đồ chơi chim cánh cụt lông xù tương tác được tạo bằng hình học thủ tục](#2113978820302708888)
-- [Lâu đài cổ tích lấy cảm hứng từ Disney trên đảo đá](#2114049877189480835)
-- [Chiến thuyền Hy Lạp cổ đại mang phong cách điện ảnh trong Blender](#2114056027641413870)
+- [Game FPS siêu chân thực kèm trailer MP4](#2131784895093707209) · GitHub
 - [Mô hình ngựa thành Troy điện ảnh trong Blender](#2114060132610957601)
 - [Dựng Tháp Eiffel](#2114080244046954999)
 - [Tàu hơi nước 3D cũ kỹ, chi tiết cao](#2114092197595201850)
@@ -150,6 +131,25 @@
 - [Clip game đối kháng 3D trên sân thượng theo phong cách Spider-Verse](#2131729356477145139)
 - [Tạo hoạt ảnh 5 giây cho YouTube Shorts](#2131776351329833053)
 - [Cảnh nước chân thực trong WebGPU với camera lơ lửng](#2131777346210591154)
+- [Tab Gravity: Đồ chơi vật lý tương tác trên trình duyệt](#2131804764879175837)
+- [Trình mô phỏng thị trấn giả tưởng theo phong cách diorama tinh xảo](#2131821994635325513)
+- [Tái hiện Sigiriya cổ đại ở Sri Lanka với hoạt ảnh điện ảnh](#2131841432574886272)
+- [Cảnh xuồng giữa giông bão chân thực bằng Three.js với sấm sét không gian](#2131841529488556365)
+- [Hoạt ảnh giải thích đồng hồ cơ trong một tệp HTML duy nhất](#2131854418337558901)
+- [Xe thể thao màu đỏ tiến vào thành phố trong đêm Giáng sinh](#2131857809289466362)
+- [Thuyền buồm cướp biển ba cột buồm giữa cơn bão dữ dội](#2131862597431664771)
+- [Phim hoạt hình khoa học viễn tưởng 《Dự án Nam Thiên Môn · Lăng Tiêu》](#2131888346712646123)
+- [Video chân thực về bờ hồ lúc hoàng hôn, thực hiện bằng C++ và Metal](#2131894163415421082)
+- [Trò chơi khám phá địa hình hiểm trở chân thực](#2132133602838131064)
+- [Mô hình tiểu cảnh chợ nổi nhiệt đới bằng Three.js](#2132144641176986071)
+- [Trò chơi trình duyệt: Ngôi nhà biết đi ấm cúng](#2132146567935111453)
+- [Glacier Mail: Sa bàn 3D tạo hình thủ tục với đoàn tàu chuyển động](#2132153622163288400)
+- [Hoạt ảnh chân thực về tế bào miễn dịch ăn vi khuẩn](#2132171050947682309)
+- [Những người trục vớt chuông: Phim ngắn điện ảnh chân thực như ảnh về đại dương lơ lửng](#2132172459340398768)
+- [Cảnh drone rượt đuổi điện ảnh qua thành phố ướt trong Blender](#2132187064946905258)
+- [Trình mô phỏng phá dỡ tòa nhà bằng chất nổ](#2132260848588444095)
+- [Phim tài liệu kỹ thuật về máy quét quang khắc EUV](#2132461422005108867)
+- [Website portfolio phòng 3D phong cách thập niên 90](#2132463438530052572)
 
 </details>
 
@@ -269,730 +269,23 @@ một túi tote bằng cotton có hai quai đeo vai
 
 ---
 
-<a id="2110054195734982817"></a>
+<a id="2131784895093707209"></a>
 
-### Ngọn hải đăng đá cũ trên vách đá cheo leo lúc chạng vạng
+### Game FPS siêu chân thực kèm trailer MP4
 
-[JOH](https://x.com/JeurgenHubatsch) · 2026-10-13
+[RezAIT00](https://x.com/RezAIT00) · 2026-12-12
 
-<a href="https://www.tripo3d.ai/vi/3d-prompts/old-stone-lighthouse-dusk-threejs-scene"><img src="../assets/previews/3372900a7318c2aced864caf8be0878a49c17159a768534b8e64e91940397b0d.jpg" width="840" loading="lazy" alt="Ngọn hải đăng đá cũ trên vách đá cheo leo lúc chạng vạng"></a>
+<a href="https://www.tripo3d.ai/vi/3d-prompts/realistic-fps-game-trailer"><img src="../assets/previews/69ee615cd853566d0b1643efe3826cd00fb0fb1c77149ec61c56b87f778d7b4c.jpg" width="840" loading="lazy" alt="Game FPS siêu chân thực kèm trailer MP4"></a>
 
-Prompt một lần do tác giả bài đăng chia sẻ cho cả Gemini 4 Argon và GPT-6 Astra. Prompt yêu cầu tạo một cảnh Three.js trong một tệp index.html, với ngọn hải đăng đá cũ lúc chạng vạng, chùm sáng xoay, nhà người gác hải đăng, lối mòn quanh co, sóng vỗ vào đá và những chú mòng biển.
-
-**Prompt**
-
-```text
-ngọn hải đăng đá cũ trên vách đá cheo leo lúc chạng vạng, chùm sáng xoay, nhà người gác hải đăng, lối mòn quanh co, sóng vỗ vào đá, mòng biển. một tệp index.html, Three.js
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/old-stone-lighthouse-dusk-threejs-scene) · [Bài đăng gốc](https://x.com/JeurgenHubatsch/status/2110054584769302982) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2110069699597971828"></a>
-
-### Game nhiệt đới 3D phong cách Flappy Bird
-
-[Ivana](https://x.com/ivanainai) · 2026-10-13
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/tropical-3d-flappy-bird-game"><img src="../assets/previews/2d1e98836fad59895d992542f572247007587970c4d4b7ee9b0435c7be18449a.jpg" width="840" loading="lazy" alt="Game nhiệt đới 3D phong cách Flappy Bird"></a>
-
-Prompt Three.js/WebGL hoàn chỉnh để tạo một game 3D phong cách Flappy Bird, góc nhìn ngang, có thể chơi được trong một tệp HTML duy nhất. Prompt này quy định môi trường ven biển nhiệt đới đầy màu sắc, chú chim vàng chuyển động độc đáo, cách tạo ống có tính quyết định, các giá trị vật lý cố định, điều khiển thủ công, tính điểm, va chạm, cơ chế chơi lại và chế độ Auto Demo.
+Yêu cầu được trích từ một bài đăng liên quan của người trình bày: tạo một game FPS siêu chân thực và sản xuất trailer ở định dạng MP4. Nội dung không nêu cơ chế chơi hay chi tiết bối cảnh.
 
 **Prompt**
 
 ```text
-Xây dựng một game 3D phong cách Flappy Bird hoàn chỉnh, có thể chơi được, trong MỘT tệp HTML đầy đủ và có thể sao chép-dán, sử dụng Three.js/WebGL.
-
-Tạo một chú chim và môi trường nguyên bản, nhiều màu sắc. Game phải đẹp khi chụp màn hình và cho cảm giác điều khiển nhạy khi chơi.
-
-Chỉ trả về toàn bộ HTML bên trong MỘT khối mã html có hàng rào. Mã phải bắt đầu bằng <!DOCTYPE html> và kết thúc bằng </html>. Bao gồm toàn bộ CSS và JavaScript. Không cung cấp phần giải thích, đoạn mã rời hoặc tệp bổ sung.
-
-ĐỊNH HƯỚNG HÌNH ẢNH
-
-Tạo một thế giới ven biển nhiệt đới tươi sáng, rực rỡ với biển màu xanh ngọc, ánh nắng ấm áp, mây trắng mềm mại, các hòn đảo ở xa và chiều sâu khí quyển tinh tế.
-
-Giữ tiền cảnh sắc nét và bão hòa màu. Sắp xếp hậu cảnh có chiều sâu thị sai nhẹ nhàng, đồng thời để chú chim và chướng ngại vật luôn dễ quan sát.
-
-Nhân vật chính là một chú chim 3D màu vàng óng đáng yêu, có mỏ cam, đôi mắt biểu cảm, đôi cánh nhỏ chuyển động và các lông đuôi được tạo hình riêng. Hãy khiến nhân vật có cảm giác như được thiết kế cẩn thận cho một game.
-
-Tạo chuyển động vỗ cánh, chuyển động cơ thể nhẹ và thay đổi mượt mà góc thân khi bay lên hoặc rơi xuống.
-
-Chướng ngại vật là các ống màu xanh ngọc lục bảo bóng loáng, có vành bo tròn lớn, độ dày rõ ràng, bóng đổ thuyết phục và vùng bắt sáng đẹp. Chúng phải thể hiện rõ là các vật thể đặc, với một khoảng trống có thể bay qua.
-
-Sử dụng ánh sáng tinh tế, hình học mượt mà, bóng đổ mềm và hiệu ứng phản chiếu vừa phải. Duy trì độ tương phản mạnh giữa chú chim vàng, các ống xanh lá và môi trường xanh dương.
-
-Màn hình mở đầu phải ngay lập tức hiển thị thế giới hoàn chỉnh, chú chim và một số ống. Giữ giao diện nhỏ gọn, sạch sẽ.
-
-GAMEPLAY
-
-Sử dụng mặt phẳng chơi góc nhìn ngang với hình học 3D và chiều sâu thực. Giữ camera cố định để dễ phán đoán các khoảng trống và va chạm.
-
-Nhấp chuột, chạm màn hình hoặc nhấn Space sẽ khiến chú chim vỗ cánh bay lên. Trọng lực kéo chim xuống giữa các lần vỗ cánh.
-
-Các ống di chuyển về phía chú chim với tốc độ không đổi. Mỗi cặp có một khoảng trống ở độ cao khác nhau. Cộng chính xác một điểm khi chim bay thành công qua một cặp ống.
-
-Va vào ống, mặt đất hoặc ranh giới phía trên của khu vực chơi sẽ kết thúc lượt chơi. Hiển thị phản hồi va chạm ngắn gọn, rõ ràng và một bảng Game Over với điểm cuối cùng cùng nút Restart hoạt động.
-
-Restart phải đặt lại chú chim, các ống, điểm số, chuỗi chướng ngại vật và trạng thái mô phỏng mà không tải lại trang.
-
-Sử dụng chính xác các tham số gameplay sau:
-
-Vị trí chim: x = -4.5.
-Bán kính va chạm của chim: 0.35 đơn vị thế giới.
-Ranh giới dọc của khu vực chơi: y = -5.4 và +5.4.
-Trọng lực: 18 đơn vị thế giới trên giây bình phương, hướng xuống.
-Mỗi lần vỗ cánh đặt vận tốc hướng lên thành 6.8 đơn vị thế giới trên giây.
-Tốc độ di chuyển của ống: 3 đơn vị thế giới trên giây.
-Độ rộng ống: 1.2 đơn vị thế giới.
-Kích thước khoảng trống theo chiều dọc: 3.4 đơn vị thế giới.
-Khoảng cách theo chiều ngang giữa các cặp ống: 5.5 đơn vị thế giới.
-Tâm khoảng trống thay đổi trong khoảng y = -2 đến +2.
-
-Sử dụng bước thời gian mô phỏng cố định và kiểm tra va chạm tương ứng với thân chim hiển thị cùng hình học của ống.
-
-Tạo chiều cao chướng ngại vật theo cách có tính quyết định bằng một bộ sinh số ngẫu nhiên có seed riêng, bắt đầu với seed 42. Restart phải tạo lại đúng cùng một chuỗi chướng ngại vật. Tính ngẫu nhiên mang tính trang trí không được ảnh hưởng đến chuỗi này.
-
-TỰ ĐỘNG TRÌNH DIỄN
-
-Cung cấp ba điều khiển nhỏ: Play, Auto Demo và Restart.
-
-Auto Demo phải tự động chơi chính game thực tế. Bộ điều khiển chỉ được phép thực hiện cùng một thao tác vỗ cánh mà người chơi có thể sử dụng.
-
-Chế độ này phải sử dụng cùng trọng lực, chướng ngại vật, cơ chế phát hiện va chạm và cách tính điểm như khi chơi thủ công. Không được di chuyển trực tiếp chú chim, vô hiệu hóa va chạm hoặc khiến chim bất tử.
-
-Hướng đến một màn trình diễn mượt mà, dễ theo dõi, kéo dài ít nhất 20 giây. Nếu bộ điều khiển thất bại, hãy hiển thị trạng thái Game Over thực tế.
-
-Nhấn D sẽ đặt lại game và bắt đầu Auto Demo từ đầu.
-
-Cung cấp nút chuyển đổi Hide UI để ẩn menu và các nút nhưng vẫn giữ điểm số. Tính năng này dành cho việc quay màn hình sạch, không có giao diện thừa.
-
-YÊU CẦU KỸ THUẬT
-
-Cung cấp một tệp HTML có thể mở trực tiếp trong trình duyệt máy tính mà không cần cài đặt hay bước build. Có thể import Three.js từ CDN được ghim phiên bản.
-
-Tạo toàn bộ asset hiển thị bằng code. Không sử dụng model nhập ngoài, tệp hình ảnh, sprite Flappy Bird nguyên bản hoặc font bên ngoài.
-
-Thiết kế chủ yếu cho viewport vuông 1080 × 1080, đồng thời hỗ trợ thay đổi kích thước linh hoạt. Giữ chú chim và các chướng ngại vật đang tiến đến luôn hiển thị trong suốt lượt chơi.
-
-Hướng đến khả năng kết xuất sắc nét và chuyển động mượt ở 60 fps. Tạm dừng mô phỏng khi tab trình duyệt bị ẩn để lúc quay lại không xảy ra bước nhảy đột ngột.
-
-Nếu có công cụ trình duyệt, hãy kiểm tra kết quả đã kết xuất và thử thao tác vỗ cánh thủ công, tính điểm, va chạm với ống, va chạm với ranh giới, Restart và Auto Demo.
-
-Ưu tiên hình ảnh đẹp, điều khiển nhạy, va chạm chính xác và một game thực sự có thể chơi được.
-
-Chỉ trả về toàn bộ HTML trong một khối mã html có hàng rào.
+TẠO MỘT GAME FPS, MỌI THỨ ĐỀU SIÊU CHÂN THỰC, sau đó tạo một trailer MP4 đẹp mắt
 ```
 
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/tropical-3d-flappy-bird-game) · [Bài đăng gốc](https://x.com/ivanainai/status/2110073220946592038) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2110070382002921482"></a>
-
-### Mô hình tách rời của một chiếc đồng hồ lấy cảm hứng từ Rolex
-
-[bluumik](https://x.com/bluumik) · 2026-10-13
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/exploded-rolex-inspired-watch-visualization"><img src="../assets/previews/6badd28d27f4e05ffd6d091bcfa30bbc3b2893133cd9f742b643ffc31d3ba969.jpg" width="840" loading="lazy" alt="Mô hình tách rời của một chiếc đồng hồ lấy cảm hứng từ Rolex"></a>
-
-Một prompt được bluumik giới thiệu, chính là yêu cầu gồm bảy từ được đưa cho GPT-6 và Opus 5.5. Prompt này yêu cầu tạo hình ảnh trực quan về một chiếc đồng hồ ở dạng tách rời; bài đăng mô tả kết quả của GPT-6 là một trang web tương tác màu xanh lục đậm, nơi các bộ phận đồng hồ tách ra và lơ lửng trong không trung.
-
-**Prompt**
-
-```text
-Mô hình tách rời của một chiếc đồng hồ lấy cảm hứng từ Rolex.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/exploded-rolex-inspired-watch-visualization) · [Bài đăng gốc](https://x.com/bluumik/status/2110070382002921482) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2110139804805693469"></a>
-
-### Mô hình Ogre trong Blender kèm hoạt ảnh đi bộ
-
-[Cong Le](https://x.com/CongLe) · 2026-10-13
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/ogre-blender-model-walking-animation"><img src="../assets/previews/dfe08b35c0bb14d6207937da3d095b4c3d91c31026c0dc3a716d1aa7d94ce047.jpg" width="840" loading="lazy" alt="Mô hình Ogre trong Blender kèm hoạt ảnh đi bộ"></a>
-
-Bản mô tả có thể tái sử dụng để tạo Ogre trong Blender cùng hoạt ảnh đi bộ. Tác giả gốc cho biết đã sử dụng chính bản mô tả này trong các phiên làm việc mới kéo dài 15 phút trên năm mô hình AI, bao gồm GPT-6 Astra.
-
-**Prompt**
-
-```text
-Tạo Ogre trong Blender (kèm hoạt ảnh đi bộ).
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/ogre-blender-model-walking-animation) · [Bài đăng gốc](https://x.com/CongLe/status/2110139804805693469) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2110371046071382042"></a>
-
-### Mô phỏng tương tác 3D về chuột gaming
-
-[shmopix](https://x.com/shmopixbzn) · 2026-10-14
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-3d-gaming-mouse-explainer"><img src="../assets/previews/7975840d72a0c7bfef77c1000d3d0bce5eb9c93d12a1561634196c27b0496a1f.jpg" width="840" loading="lazy" alt="Mô phỏng tương tác 3D về chuột gaming"></a>
-
-Tác giả gốc gắn nhãn phần văn bản được trích dẫn là prompt và giới thiệu một mô phỏng tương tác 3D về chuột Superlight. Yêu cầu là minh họa cách chuột gaming hoạt động, từ tay người dùng đến máy tính.
-
-**Prompt**
-
-```text
-cho tôi xem chuột gaming hoạt động như thế nào, từ tay tôi đến máy tính
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/interactive-3d-gaming-mouse-explainer) · [Bài đăng gốc](https://x.com/shmopixbzn/status/2110371046071382042) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2110380365269639613"></a>
-
-### Mô phỏng quỹ đạo xoắn ốc 3D của Hệ Mặt Trời chuyển động trong Dải Ngân Hà
-
-[AI TANUKI（AIたぬき）](https://x.com/ecsamuraigold) · 2026-10-14
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/solar-system-3d-screw-orbit-simulation"><img src="../assets/previews/719c9ba50a1f92cffa6f8f55c5fec029b60b306f3cdbe3947405f33246eb6986.jpg" width="840" loading="lazy" alt="Mô phỏng quỹ đạo xoắn ốc 3D của Hệ Mặt Trời chuyển động trong Dải Ngân Hà"></a>
-
-Prompt này yêu cầu tạo một hoạt ảnh 3D tương tác trong một tệp HTML duy nhất, mô phỏng Mặt Trời tiến về phía trước trong Dải Ngân Hà cùng 8 hành tinh quay quanh trên một mặt phẳng hoàng đạo nghiêng khoảng 60° so với hướng chuyển động. Prompt cũng chỉ định các vệt xoắn ốc của từng hành tinh, bầu trời sao, đường dẫn quỹ đạo, màn hình dạng sóng nhìn từ bên cạnh, HUD hiển thị tốc độ và số vòng quay, cùng các thao tác điều khiển camera và phát lại. Tác giả đã thử chủ đề này với nhiều model khác nhau rồi đăng prompt trong phần bình luận.
-
-**Prompt**
-
-```text
-Hãy tạo một hoạt ảnh 3D mô phỏng Mặt Trời di chuyển trong Dải Ngân Hà với tốc độ khoảng 220 km/s và 8 hành tinh của Hệ Mặt Trời quay quanh Mặt Trời theo dạng xoắn ốc trong không gian 3D, đồng thời cho phép xem bản xem trước trong Artifacts bằng một tệp HTML duy nhất (HTML5 Canvas hoặc Three.js).
-
-【Yêu cầu về trực quan hóa và mô hình vật lý】
-1. Chuyển động của Mặt Trời và độ nghiêng của mặt phẳng hoàng đạo (quan trọng)
-   - Mặt Trời phải liên tục tiến về phía trước trong Dải Ngân Hà dọc theo vector hướng chuyển động (trục có mũi tên màu vàng kim).
-   - Mặt phẳng quỹ đạo của các hành tinh (mặt phẳng hoàng đạo) phải cùng tiến về phía trước với Mặt Trời trong khi vẫn giữ nguyên một mặt phẳng nghiêng khoảng 60° so với hướng chuyển động của Mặt Trời (các hành tinh không bị kéo chậm lại phía sau Mặt Trời theo dạng hình nón, mà luôn vừa quay quanh trên cùng mặt phẳng nghiêng với Mặt Trời vừa tiến về phía trước, tạo thành quỹ đạo xoắn ốc như cái mở nút chai trong không gian 3D).
-   - Tại vị trí hiện tại của Mặt Trời, hiển thị bán trong suốt vòng dẫn hướng của mặt phẳng hoàng đạo nghiêng khoảng 60° (các đường tròn quỹ đạo của từng hành tinh) cùng các trục chữ thập.
-
-2. 8 hành tinh và quỹ đạo xoắn ốc 3D (quỹ đạo dạng vít)
-   - Hiển thị 8 hành tinh: Sao Thủy, Sao Kim, Trái Đất (＋Mặt Trăng), Sao Hỏa, Sao Mộc, Sao Thổ (＋vành đai), Sao Thiên Vương và Sao Hải Vương.
-   - Thiết lập cân bằng chu kỳ dựa trên các định luật Kepler: các hành tinh phía trong có chu kỳ quỹ đạo ngắn hơn và tạo thành đường xoắn có bước nhỏ, còn các hành tinh phía ngoài tạo thành đường xoắn thoải hơn với bước lớn hơn.
-   - Giữ lại trong không gian các vệt xoắn ốc 3D rực rỡ nối những vị trí trước đó của từng hành tinh (dải ruy-băng hoặc đường nét mờ dần về phía đuôi).
-   - Hiển thị nhãn tiếng Nhật bên cạnh từng hành tinh (太陽, 水星, 金星, 地球, 火星, 木星, 土星, 天王星, 海王星).
-   - Đặt các ngôi sao chuyển động (starfield) và các vòng dẫn hướng chiều sâu hình trụ ở hậu cảnh để truyền tải cảm giác đang di chuyển trong không gian thiên hà.
-
-3. Bố cục màn hình và các panel UI (giao diện tối, bố cục 16:9)
-   - Khu vực bên trái đến trung tâm (khung nhìn 3D chính):
-     - Ở góc trên bên trái, hiển thị tiêu đề “Hệ Mặt Trời chuyển động trong Dải Ngân Hà: Mô phỏng quỹ đạo xoắn ốc 3D” và phụ đề “Các hành tinh quay quanh trên mặt phẳng hoàng đạo nghiêng khoảng 60° đuổi theo Mặt Trời đang di chuyển với tốc độ khoảng 220 km/s, tạo thành quỹ đạo xoắn ốc trong không gian 3D”.
-     - Ở góc dưới bên trái, hiển thị huy hiệu giải thích “Điểm cần lưu ý: Các hành tinh không bị kéo chậm lại phía sau Mặt Trời. Vì cùng tiến về phía trước với Mặt Trời trên cùng một mặt phẳng (mặt phẳng hoàng đạo) nghiêng khoảng 60° so với hướng chuyển động, chúng tạo thành quỹ đạo xoắn ốc giống cái mở nút chai (dạng vít) khi quan sát trong toàn bộ không gian 3D.”
-   - Khu vực bên phải (panel thông tin HUD):
-     - Phía trên: Tạo khung màn hình phụ “Dạng sóng xoắn nhìn từ bên cạnh (hình chiếu cạnh)” và vẽ theo thời gian thực dạng sóng hình sin mà các hành tinh tạo ra khi dao động lên xuống so với trục chuyển động của Mặt Trời (đường ngang).
-     - Ở giữa: Hiển thị bộ đếm theo thời gian thực cho “Tốc độ quay quanh Dải Ngân Hà của Mặt Trời: khoảng 220 km/s” và “Quãng đường di chuyển trong không gian thiên hà (đơn vị triệu km, quy đổi theo số năm Trái Đất)”.
-     - Phía dưới: Với từng trong 8 hành tinh, hiển thị chấm màu, tên (tiếng Nhật và tiếng Anh), tốc độ quỹ đạo trung bình thực tế (từ 47,4 km/s của Sao Thủy đến 5,4 km/s của Sao Hải Vương), tổng số vòng đã quay (〇〇 vòng) và thanh tiến trình của vòng hiện tại.
-
-4. Điều khiển tương tác
-   - Cho phép xoay tự do góc nhìn camera 3D bằng cách kéo chuột và phóng to/thu nhỏ bằng con lăn (camera luôn bám theo Mặt Trời đang tiến về phía trước).
-   - Thêm nút phát/tạm dừng, thanh trượt tốc độ mô phỏng và nút đặt lại góc nhìn camera.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/solar-system-3d-screw-orbit-simulation) · [Bài đăng gốc](https://x.com/ecsamuraigold/status/2110381109494354145) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2111817735181332826"></a>
-
-### Trang web hồ cá koi 3D tương tác
-
-[Harry Jackson](https://x.com/keydol123) · 2026-10-18
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-3d-koi-pond-website"><img src="../assets/previews/e4e7df34ede661a5265b6197b50151548e235aa852f375ad1af8c25b80141059.jpg" width="840" loading="lazy" alt="Trang web hồ cá koi 3D tương tác"></a>
-
-Một prompt mà tác giả bài đăng cho biết đã được đưa cho GPT Astra 6 và Claude Opus 5.5 cùng giải một thử thách, yêu cầu tạo một trang web hồ cá koi 3D tương tác và đẹp mắt.
-
-**Prompt**
-
-```text
-Xây dựng một trang web hồ cá koi 3D đẹp mắt, có tính tương tác.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/interactive-3d-koi-pond-website) · [Bài đăng gốc](https://x.com/keydol123/status/2111817735181332826) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2112137926922686800"></a>
-
-### Cảnh đêm với tháp đồng hồ steampunk trong three.js
-
-[AgentSky](https://x.com/agentsky_dev) · 2026-10-19
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/steampunk-clock-tower-threejs-night-scene"><img src="../assets/previews/808aee55eda00c6e97663d5af667bc2e7d186cffa4a08e6b2b80692e579b76f9.jpg" width="840" loading="lazy" alt="Cảnh đêm với tháp đồng hồ steampunk trong three.js"></a>
-
-Tác giả chia sẻ prompt này để người đọc tự chạy với GPT-6 Astra hoặc các agent được nêu tên khác. Prompt yêu cầu tạo một cảnh đêm three.js độc lập, với tháp đồng hồ steampunk nằm trên một thành phố phủ sương, khinh khí cầu bằng đồng bay vòng quanh, mặt đồng hồ hiển thị giờ hiện tại, sương mù, hệ thống chiếu sáng và camera tự động xoay quanh cảnh.
-
-**Prompt**
-
-```text
-Tạo một cảnh đêm 3D bằng three.js dưới dạng một tệp duy nhất là index.html trong thư mục hiện tại.
-
-Cảnh: một tháp đồng hồ steampunk sừng sững trên một thành phố nhỏ phủ sương vào ban đêm. Một khinh khí cầu bằng đồng có cánh quạt đang quay từ từ bay vòng quanh tòa tháp. Ánh trăng, những ô cửa sổ phát sáng ấm áp, mặt đồng hồ phát sáng với kim chỉ đúng giờ hiện tại, sương mù hoặc mây trôi dạt, cùng chuyển động camera tự động xoay chậm quanh cảnh để cảnh luôn sống động mà không cần thao tác.
-
-Quy tắc:
-- Chỉ tải three.js từ https://unpkg.com/three@0.170.0/ (ES modules thông qua import map). Không dùng tệp bên ngoài nào khác; hãy dựng mọi mô hình bằng các hình khối nguyên thủy của three.js trong mã.
-- Cảnh phải hiển thị ngay khi tải trang và tiếp tục hoạt ảnh với tốc độ khung hình mượt.
-
-Khi hoàn tất, hãy chạy máy chủ cho thư mục này ở chế độ nền để máy chủ vẫn hoạt động sau khi bạn kết thúc:
-nohup python3 -m http.server 8000 >/dev/null 2>&1 &
-Sau đó trả lời bằng một dòng cho biết bạn đã dựng gì.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/steampunk-clock-tower-threejs-night-scene) · [Bài đăng gốc](https://x.com/agentsky_dev/status/2112137931498688982) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2112552671890874585"></a>
-
-### Hoạt ảnh cơn bão trong chai theo phong cách điện ảnh
-
-[AI Fun](https://x.com/ai_funss) · 2026-10-20
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/cinematic-storm-in-a-bottle-animation"><img src="../assets/previews/0992d3d29a102ad7cff233d80f5928e79615584ab1698442e1df244a1be3efa0.jpg" width="840" loading="lazy" alt="Hoạt ảnh cơn bão trong chai theo phong cách điện ảnh"></a>
-
-Prompt Blender do tác giả gốc chia sẻ trong một bình luận đã được xác minh. Prompt này yêu cầu tạo một hoạt ảnh điện ảnh chân thực về một chai thủy tinh chứa đại dương thu nhỏ và một con tàu buồm, trong đó cơn bão hình thành rồi dần tan đi bên trong chai.
-
-**Prompt**
-
-```text
-Tạo một hoạt ảnh “cơn bão trong chai” chân thực, mang đậm chất điện ảnh, hoàn toàn từ đầu trong Blender. Một chai thủy tinh nằm nghiêng trên bàn gỗ trong một căn phòng ấm cúng, thiếu sáng. Bên trong chai là một đại dương thu nhỏ cùng một con tàu buồm nhỏ. Trong suốt hoạt ảnh, một cơn bão hình thành bên trong chai: mặt nước dâng lên thành những con sóng cuộn, mây đen tụ lại dưới lớp thủy tinh, mưa bắt đầu rơi, tia chớp lóe sáng và chiếu sáng cả căn phòng, còn con tàu nhỏ chao đảo theo sóng nhưng vẫn vượt qua được. Sau đó, cơn bão lắng xuống, mặt nước trở lại trạng thái đung đưa nhẹ nhàng.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/cinematic-storm-in-a-bottle-animation) · [Bài đăng gốc](https://x.com/ai_funss/status/2112552780707815467) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2112556579153178940"></a>
-
-### Đồng hồ skeleton cao cấp 3D
-
-[Havis \| Claude Code](https://x.com/HavisT83099) · 2026-10-20
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/luxury-skeleton-watch-3d-model"><img src="../assets/previews/4166477990fcdb73d56e07f9b4be7cf8abd3a138a2f35e078f2bb55a02eb66b2.jpg" width="840" loading="lazy" alt="Đồng hồ skeleton cao cấp 3D"></a>
-
-Yêu cầu mô hình đồng hồ skeleton cao cấp 3D với vỏ vàng, kim chuyển động theo nhịp tích tắc và các bánh răng lộ rõ đang quay phía sau mặt số.
-
-**Prompt**
-
-```text
-một chiếc đồng hồ skeleton cao cấp 3D. Vỏ vàng, kim chuyển động theo nhịp tích tắc, các bánh răng quay phía sau mặt số
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/luxury-skeleton-watch-3d-model) · [Bài đăng gốc](https://x.com/HavisT83099/status/2112556579153178940) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2112916773838454922"></a>
-
-### Bão Bắc Đại Tây Dương — Mô phỏng đại dương và hải đăng 3D chân thực
-
-[Kunal](https://x.com/kunal_twts) · 2026-10-21
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/north-atlantic-storm-ocean-lighthouse-simulation"><img src="../assets/previews/db5e62bb1faa929291477696b98bdcbb5035ad17c5438128e4fd66e80ffd97b3.jpg" width="840" loading="lazy" alt="Bão Bắc Đại Tây Dương — Mô phỏng đại dương và hải đăng 3D chân thực"></a>
-
-Một prompt thử nghiệm do tác giả bài đăng cung cấp để so sánh các mô hình. Prompt yêu cầu mô phỏng bão Bắc Đại Tây Dương 3D tương tác theo thời gian thực, với tàu đánh cá lưới kéo phản ứng theo vật lý, các lớp sóng đại dương, chùm sáng hải đăng xoay, thời tiết bão, các góc máy điện ảnh, cường độ bão có thể điều chỉnh và chế độ lái tự động khi không thao tác.
-
-**Prompt**
-
-```text
-# Prompt: Bão Bắc Đại Tây Dương — Mô phỏng đại dương và hải đăng 3D chân thực
-
-Xây dựng một mô phỏng 3D chân thực, theo thời gian thực về một cơn bão ở Bắc Đại Tây Dương lúc chạng vạng: một tàu đánh cá lưới kéo vật lộn vượt qua những con sóng khổng lồ, đi ngang qua một hải đăng trên đảo đá.
-
-**ĐẠI DƯƠNG**
-
-Tạo một vùng biển khơi thuyết phục về mặt vật lý, không phải một mặt phẳng với hiệu ứng nhiễu: các đợt sóng lớn cuộn cao từ 8 đến 12 mét, được tạo từ nhiều lớp phổ sóng (chẳng hạn sóng Gerstner hoặc sóng kiểu FFT), bên trên có những gợn sóng nhỏ hơn. Đỉnh sóng vỡ thành bọt trắng, các vệt bọt kéo dài theo hướng gió, và bụi nước bị thổi tung khỏi đỉnh sóng. Nước thể hiện màu sắc thay đổi theo độ sâu (xanh xám đậm ở hõm sóng, xanh lục bán trong suốt nơi ánh sáng xuyên qua đỉnh sóng), phản chiếu Fresnel của bầu trời giông bão và có tán xạ dưới bề mặt.
-
-**TÀU ĐÁNH CÁ LƯỚI KÉO**
-
-Một tàu đánh cá lưới kéo bằng thép dài 30 mét, thân tàu màu đỏ, buồng lái màu trắng với các cửa sổ sáng đèn, cùng cột buồm, dây chằng, lưới và đèn boong. Tàu phải chuyển động trên sóng theo đúng vật lý, chúi và lắc theo các đợt sóng lớn; mũi tàu cắm vào sóng và hất tung bọt trắng, nước xanh tràn qua boong, còn vệt sóng phía sau cuộn xoáy.
-
-**HẢI ĐĂNG**
-
-Một hải đăng bằng đá trắng và đỏ trên hòn đảo đá tối màu, lởm chởm. Đèn hải đăng xoay và chùm sáng quét rõ ràng qua màn mưa cùng bụi nước. Sóng đập mạnh vào đá rồi bắn tung lên thành những cột bọt khổng lồ.
-
-**THỜI TIẾT**
-
-Mưa nặng hạt bị gió thổi xiên, những đám mây bão thấp và tối chạy nhanh trên đầu, thỉnh thoảng có tia chớp chiếu sáng mây và mặt biển trong chốc lát, sau đó là tiếng sấm rền trong phần âm thanh nếu bạn thêm âm thanh, cùng những con chim biển chật vật bay ngược gió.
-
-**ÁNH SÁNG VÀ MÁY QUAY**
-
-Ánh sáng chạng vạng xanh xám tự nhiên, mờ tối từ bầu trời nhiều mây; chùm sáng ấm của hải đăng và đèn boong của tàu là những nguồn sáng ấm duy nhất. Sử dụng vật liệu dựa trên vật lý và màu sắc tự nhiên. Máy quay chuyển động chậm theo phong cách điện ảnh: góc máy thấp ngay trên mặt nước khi một con sóng dâng lên trước ống kính, góc máy bám đuổi phía sau tàu và góc máy rộng ghi lại cảnh tàu đi ngang qua hải đăng.
-
-**ĐIỀU KHIỂN**
-
-Dùng chuột để xoay góc nhìn, cuộn chuột để thu phóng, dùng các phím để chuyển qua các góc máy và tăng hoặc giảm cường độ bão.
-
-**YÊU CẦU TRÌNH BÀY**
-
-- Ánh sáng và màu sắc tự nhiên, hợp lý về mặt vật lý, không phủ màu nhân tạo trên toàn màn hình hoặc áp dụng chỉnh màu quá nặng.
-- Tỉ lệ và kích thước theo thế giới thực, sử dụng vật liệu dựa trên vật lý.
-- Mô phỏng bắt đầu bằng một lần nhấp vào nút bắt đầu hoặc nhấn phím Enter (có thể có màn hình bắt đầu).
-- Tự động phát: sau khi bắt đầu, nếu không có thao tác của người chơi trong 3 giây, chế độ lái tự động tích hợp sẽ tiếp quản và tự vận hành mô phỏng theo phong cách điện ảnh, để hình ảnh trông đẹp khi quay màn hình; mọi thao tác nhấn phím hoặc chuột đều trả quyền điều khiển lại cho người chơi.
-- HUD nhỏ gọn, rõ ràng trên màn hình và một gợi ý điều khiển ngắn.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/north-atlantic-storm-ocean-lighthouse-simulation) · [Bài đăng gốc](https://x.com/kunal_twts/status/2112916777244197347) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2113321027325300784"></a>
-
-### Mô hình 3D hình nộm tập luyện bằng rơm, sẵn sàng cho game
-
-[Max](https://x.com/maxt3chno) · 2026-10-22
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/straw-training-dummy-game-ready-3d-model"><img src="../assets/previews/45bfb8696293be7c212f69c0b6bd3157abd43f788fa548d3132dd42d12574f65.jpg" width="840" loading="lazy" alt="Mô hình 3D hình nộm tập luyện bằng rơm, sẵn sàng cho game"></a>
-
-Prompt Blender dựa trên ảnh tham chiếu để tạo hình nộm tập luyện bằng rơm sẵn sàng cho game, với đầu và hai tay là các đối tượng riêng có thể tách rời khi bị phá hủy, tỉ lệ thực cao 1,85 m, giới hạn số tam giác và kết cấu bề mặt, cùng đầu ra GLB, Blend và ảnh render. Tác giả cho biết đã dùng chính prompt này cho cả GPT-6 Astra và Claude Opus 5.5.
-
-**Prompt**
-
-```text
-Sử dụng Blender thông qua Blender MCP, hãy tạo mô hình 3D hình nộm tập luyện bằng rơm trong ảnh đính kèm, sẵn sàng cho game. Làm việc trực tiếp trong Blender: dựng mô hình, quan sát kết quả, so sánh với ảnh tham chiếu và chỉnh sửa. Cố gắng khớp ảnh tham chiếu sát nhất có thể về hình dáng, tỉ lệ, vật liệu và màu sắc.
-
-Yêu cầu:
-Tỉ lệ thực: tổng chiều cao khoảng 1,85 m. Đặt gốc tọa độ ở chính giữa đáy cọc.
-Tổng số lượng tối đa 15.000 tam giác.
-Kết cấu bề mặt tối đa 2048 px: màu cơ bản, normal và độ nhám. Cho phép dùng độ trong suốt cho phần rơm.
-Sẵn sàng được đưa vào một game bắn súng lấy bối cảnh đảo nhiệt đới với hình ảnh chân thực.
-
-Các bộ phận (là những đối tượng riêng có tên riêng để có thể tách rời khi bị phá hủy trong game):
-"head" (kèm vải bố bọc bên ngoài), đặt pivot ở chân cổ;
-"arm_left" và "arm_right" (cột tre được tách thành hai phần tại thân), mỗi phần có pivot tại điểm nối với thân;
-"body": tất cả các phần còn lại (cọc, thân rơm, dây thừng, khăn quàng) gộp thành một đối tượng.
-Bịt kín các bề mặt tại vị trí tiếp giáp giữa các bộ phận: không được nhìn thấy lỗ hổng khi phần đầu hoặc một cánh tay bị tháo rời.
-
-Đầu ra:
-Một tệp .glb chứa tất cả các bộ phận và kết cấu bề mặt được nhúng.
-Tệp .blend.
-Ảnh render góc chính diện và góc ba phần tư trên nền trơn để có thể so sánh kết quả với ảnh tham chiếu.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/straw-training-dummy-game-ready-3d-model) · [Bài đăng gốc](https://x.com/maxt3chno/status/2113321949090717982) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2113602050172785117"></a>
-
-### Chalk Square: game bốn ô 3D phong cách pixel art
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-23
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/chalk-square-pixel-art-3d-game"><img src="../assets/previews/2c807caf73920fff28ce7ba56647853f52db15276311b85ec6e88d7f29f8bda9.jpg" width="840" loading="lazy" alt="Chalk Square: game bốn ô 3D phong cách pixel art"></a>
-
-Game bóng đá bốn ô 3D Three.js trong một tệp duy nhất, lấy bối cảnh sân sau trên một hòn đảo lơ lửng. Game có tám trẻ em do AI điều khiển, vật lý bóng và luật chơi trên sân, các tùy chọn hiển thị pixel art, thời tiết làm phai rồi vẽ lại phấn, cùng giao diện tiếng Anh thân thiện với thiết bị di động. Tác giả gốc xác nhận đã sử dụng chính prompt này cho GPT-6 Astra và Claude Opus 5.5.
-
-**Prompt**
-
-```text
-Tạo một cảnh Three.js (r160) dạng HTML trong một tệp duy nhất có tên "Chalk Square": trò chơi bốn ô với bóng đá, diễn ra trong sân sau trên một hòn đảo lơ lửng. Đây là cảnh 3D thực, được kết xuất theo phong cách pixel art sắc nét.
-
-Kết xuất: dùng camera phối cảnh isometric trực giao (kéo để xoay theo từng bước 90°, cuộn hoặc chụm để thu phóng). Kết xuất vào một vùng đích độ phân giải thấp có texture độ sâu, sau đó phóng lớn bằng texelFetch để khớp với các pixel trên toàn màn hình. Thêm đường viền dựa trên độ sâu và lượng tử hóa mọi pixel về bảng màu cố định khoảng 60 màu trong OKLab, kèm tùy chọn dithering Bayer. Thêm nút chuyển đổi "Pixel art / Raw 3D", thanh trượt kích thước pixel và các ô chọn Palette / Dither / Outlines.
-
-Sân: mặt nhựa đường vá víu, nứt nẻ, có bó vỉa; cỏ và đất bao quanh mép đảo. Xung quanh mặt nhựa đường có:
-- một dãy gara dạng kho với cửa sơn màu, đánh số và mái bằng nhô ra phía trên;
-- một trạm biến áp bằng gạch có biển cảnh báo;
-- một cây bạch dương với ghế băng và một bà cụ ngồi trên đó;
-- xà đơn, giá phơi thảm có một tấm thảm và các bụi cây;
-- một chiếc đèn trên cột và một chiếc đèn phía trên cửa gara.
-Bồ câu đi bộ, mổ thức ăn và vỗ cánh bay lên mái khi bóng hoặc một đứa trẻ đến gần. Một con mèo trên mái gara dõi theo quả bóng bằng đầu.
-
-Phấn: một texture dữ liệu phủ lên mặt nhựa đường. Texture này chứa sân vuông 4,8 m được chia thành bốn khu vực (King, Queen, Jack, Dunce), có chữ cái và một chiếc vương miện, cùng trò nhảy lò cò và các hình vẽ nguệch ngoạc. Mỗi texel lưu vị trí của nó dọc theo nét vẽ để các đường có thể được vẽ lại theo tiến trình.
-
-Game (8 đứa trẻ, mỗi đứa có kỹ năng, sức mạnh và phong cách riêng: power / trick / safe / lob):
-- Bốn đứa chơi, bốn đứa xếp hàng chờ. King giao bóng bằng cách thả bóng xuống rồi đá sau khi bóng nảy lên.
-- Bóng phải nảy một lần trong khu vực của bạn, sau đó bạn đá bóng sang một khu vực khác. Theo luật chạm bóng hai lần, trước tiên bạn có thể đỡ bóng nhẹ để khống chế.
-- Bạn bị loại nếu: bóng rơi ra ngoài, rơi vào khu vực của chính bạn, nảy lần thứ hai hoặc (nếu được bật) rơi trên đường giữa. Nếu không, bóng chạm vạch sẽ được đánh lại.
-- Đứa bị loại đi xuống cuối hàng. Tất cả người phía sau tiến lên một khu vực, và đứa tiếp theo trong hàng vào vị trí Dunce. Một đứa trẻ nhặt bóng rồi ném cho King.
-
-Bóng và AI: vật lý bóng chân thực (trọng lực, nảy, lăn, nảy nhẹ hơn trong vũng nước và va vào tường). Mỗi người nhận bóng mô phỏng đường bay của bóng về phía trước, chọn thời điểm bóng ở độ cao bàn chân, chạy đến đứng phía sau bóng rồi đá. Các cú sút gồm cú đá mạnh, cú bổng hoặc cú chích vừa đủ qua vạch, nhắm tránh xa đứa trẻ mục tiêu; tất cả đều chọn nhắm vào King. Sai số về hướng và lực tăng khi bóng bay nhanh, thời gian tiếp xúc bị kéo dài và kỹ năng thấp hơn; đôi khi cú đá sẽ bị trượt lệch.
-
-Trẻ em: dùng rig dạng khối với IK hai xương. Các tư thế gồm chạy, khom người sẵn sàng, đá bóng ở độ cao của bóng, đỡ bóng nhẹ, cầm bóng, ném, vỗ tay, tranh cãi về quyết định và đi khom người khi vẽ phấn.
-
-Thời gian và thời tiết: Ngày / Chạng vạng / Đêm (đèn chiếu sáng sân), Khô / Mưa.
-- Mưa: các vệt mưa, nước bắn, mặt nhựa đường sẫm màu hơn, vũng nước phản chiếu sân bằng một lượt kết xuất phản chiếu, và phấn bị rửa trôi.
-- Trẻ em trú dưới mái gara. Khi mặt nhựa đường khô, hai đứa sẽ vẽ lại sân vuông và trận đấu tiếp tục.
-
-UI (tiếng Anh, giao diện sáng và tối, bố cục cho di động):
-- Bảng điểm có đèn, hiển thị số lượt bóng, đồng hồ + trạng thái, thời gian King đang giữ ngôi và kỷ lục giữ ngôi lâu nhất.
-- Thanh bên gồm: Thời gian & thời tiết (kèm thanh trạng thái mặt nhựa đường và phấn); bảng xếp hạng (King / Queen / Jack / Dunce và "Next up"); Luật (chạm Một/Hai lần; Bóng chạm vạch: Đánh lại/Ra ngoài); bảng thông báo các quyết định với "Gang up on the King" và Tạm dừng; Chế độ xem.
-- Nhấp vào một đứa trẻ trong sân vuông để mọi người cùng nhắm vào đứa đó. Thiết kế nguyên bản, không dùng thương hiệu có thật.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/chalk-square-pixel-art-3d-game) · [Bài đăng gốc](https://x.com/vib3coded/status/2113602161607069911) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2113627142772899916"></a>
-
-### THẾ GIỚI LƠ LỬNG — khu đảo 3D tương tác
-
-[SiliconFlow](https://x.com/SiliconFlowAI) · 2026-10-23
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/floating-world-interactive-3d-island"><img src="../assets/previews/b01b4446070b691a5047432574bb059724cc886cb5721670c976c7ffb37eecae.jpg" width="840" loading="lazy" alt="THẾ GIỚI LƠ LỬNG — khu đảo 3D tương tác"></a>
-
-Một prompt có thể tái sử dụng do SiliconFlow đăng, dùng để so sánh cùng một thế giới 3D tương tác Three.js giữa DeepSeek V4.1 Flash 1017 và GPT-6 Astra. Prompt yêu cầu một trải nghiệm WebGL dựng theo quy trình, gói gọn trong một tệp, với hòn đảo kỳ ảo phương Đông lơ lửng, đình, Cầu Trăng, hồ nước, thác nước, chú chó chuyển động, các góc quay camera tại những địa danh nổi bật và bộ điều khiển bầu không khí chuyển từ giờ vàng sang chạng vạng.
-
-**Prompt**
-
-```text
-Xây dựng một trải nghiệm Three.js/WebGL hoàn chỉnh trong một tệp duy nhất, có tên “FLOATING WORLD”: một khu bảo tồn đảo tiên phương Đông mang tính điện ảnh, tương tác, lơ lửng trên biển mây vô tận vào giờ vàng. Chỉ sử dụng hình học và kết cấu tạo theo quy trình; không dùng tài sản 3D bên ngoài, hình ảnh, API trả phí, nội dung giữ chỗ hoặc TODO. Three.js có thể được tải từ CDN. Xử lý linh hoạt trường hợp thiếu WebGL, thay đổi kích thước và bố cục trên thiết bị di động. Toàn bộ văn bản hiển thị phải chỉ dùng tiếng Anh—tuyệt đối không có ký tự tiếng Trung.
-
-SCENE
-Đảo trung tâm lớn với phần đáy xếp lớp bằng đá, mép phủ rêu, dây leo, vườn bậc thang và các đảo lơ lửng ở xa.
-Một lầu các hai tầng ở trung tâm, Cầu Trăng hình vòm bắc qua hồ phía trước bên phải, một hồ cỏ nhỏ hơn ở bên trái, cây thông cổ ở bên trái và hai thác nước ở mép đảo.
-Vật liệu phong phú: đá phong hóa, gỗ tối màu, ngói mái tráng men xanh teal đậm, rêu/thảm thực vật xanh lục đậm, nước và các điểm nhấn vàng tiết chế.
-Tách lớp tiền cảnh/trung cảnh/hậu cảnh rõ ràng, sương khí quyển, bóng mềm, viền sáng ấm và bloom được kiểm soát.
-Toàn bộ giàn đảo nhẹ nhàng nhấp nhô lên xuống (±0.3 đơn vị, chu kỳ 11–18 giây). Biển mây, các đảo ở xa, bầu trời và ánh sáng phải giữ ổn định.
-GRASS
-Khoảng 20.000 cụm cỏ ngắn, mỗi cụm có khoảng 8 ngọn cong. Các cụm phải chồng dày lên nhau và tạo cảm giác như một thảm cỏ xanh rừng liên tục, có chiều sâu, không phải những gai cỏ nhạt màu.
-Biến đổi chiều cao, hướng, độ bão hòa và độ sáng.
-Tạo cho địa hình một kết cấu thảm cỏ tối màu theo quy trình để không nhìn thấy đất nâu qua các khe hở.
-Không để cỏ mọc vào lầu các, cầu, hồ, suối và lối đi chính.
-PAVILION
-Lầu các phương Đông hai tầng với bệ đá, cột gỗ, lan can, bậc thềm, bàn thờ, chuông, đèn lồng ấm và hai lá cờ đỏ sẫm viền vàng.
-Cả hai mái phải có màu teal/xanh lá tráng men tối—tuyệt đối không được trắng hoặc không có kết cấu.
-Thêm các rãnh ngói dọc rõ ràng từ nóc mái đến diềm mái, kết cấu ngói nổi bật, bump mapping và các gờ ngói 3D nhô nổi thực sự.
-Giữ mái có bề mặt mờ với phản xạ specular trắng thấp. Thêm gờ mái hông tối màu, đồ trang trí góc bằng vàng và chóp mái bằng vàng.
-Chữ lồng trên cờ phải là “F” và “W” tiếng Anh, không phải ký tự tiếng Trung.
-HỒ VÀ NƯỚC
-Hồ chính nằm gần (10, 8), bán kính khoảng 5, có viền đá nhô cao và Cầu Trăng bằng đá hình vòm.
-Hồ cỏ bên trái nằm gần (5.5, 15.1), bán kính khoảng 2, có viền đá, lau sậy, đá và cỏ xung quanh.
-Cả hai hồ và toàn bộ đá ven bờ phải nằm hoàn toàn bên trong đường bao của đảo. Loại bỏ mọi phần nước/đá nhô ra ngoài và cây cầu nhỏ bổ sung; rút ngắn dòng suối.
-Che kín toàn bộ mép hai hồ bằng đá, lau sậy và cỏ—không để lộ mép nước phẳng như giấy.
-Shader nước: gợn sóng theo quy trình, phản xạ Fresnel, phản chiếu bầu trời, điểm sáng mặt trời và bọt nước tinh tế.
-Ban ngày: phản chiếu teal/xanh lá ấm. Chạng vạng: xanh chàm/xanh teal đậm, tuyệt đối không chuyển thành vàng xanh đục.
-Loại bỏ hiệu ứng lấp lánh lốm đốm xanh nhạt. Tốc độ chuyển động ban đêm chỉ khoảng 4% so với ban ngày.
-Nước phải giảm tốc mượt mà và đơn điệu từ ban ngày sang chạng vạng, không được tạm thời tăng tốc. Sử dụng đồng hồ tích lũy pha nước.
-WATERFALLS
-Thác nước bên trái ở góc khoảng 70°: hạ phần đỉnh xuống khoảng y=-2.6 và che điểm bắt đầu phía sau một vách đá lớn phủ rêu. Chỉ để lộ phần dòng chảy phía dưới.
-Thác nước bên phải ở góc khoảng 36°: nối với hồ có cầu; giữ nguyên đỉnh phần hiển thị.
-Sử dụng các vệt chảy hướng xuống, bọt nước, mép mềm và sương mù ở chân thác.
-CLOUDS
-Nâng biển mây lên khoảng y=-20.4 để bao quanh phần đáy đảo.
-Xây dựng mây trắng nhiều lớp dày đặc: dải mây gần đảo, các đám mây cuộn ở xa, dải mây thấp và sương mù.
-Mây phải trông như những cụm bông gòn chồng lên nhau, không phải các lớp giấy phẳng; không để lộ lỗ hổng ở phần giữa.
-Cụm mây phía trước bên trái: khoảng 18 cụm, che một phần đảo, bồng xốp và có thể tích.
-Bốn nhóm mây cao hơn phía trên đảo, mỗi nhóm khoảng 17–21 cụm, đa dạng về kích thước và độ sâu, xếp sát nhau.
-Toàn bộ mây phải có màu trắng/trắng ấm. Không dùng vật liệu mây xám hoặc cụm bóng đổ màu xám. Không khôi phục đám mây cũ che phủ hòn đảo bên phải.
-THẢM THỰC VẬT VÀ CHI TIẾT
-Một số cây thông/cây dáng bonsai xanh đậm; một Cây Thông Tổ Tiên lớn với thân cong queo, tán cây uy nghi, đèn lồng treo và một miếu đá nhỏ.
-Bụi cây phủ rêu, hoa dại, lau sậy, hoa súng, dây leo, đốm sáng ấm lơ lửng và một vài chú chim ở xa.
-Không có động vật nào khác ngoài chú chó màu vàng bên dưới.
-CHÚ CHÓ VÀNG
-Chú chó nhỏ màu vàng kim: chân ngắn mũm mĩm với hình dạng viên nang bo tròn và khớp hông mượt, đuôi ngắn, thân/đầu tròn, mũi, mắt, tai và lưỡi màu đen, vòng cổ đỏ, thẻ vàng.
-Tạo hoạt ảnh cho chân chạy, thân nhấp nhô, đuôi vẫy và đầu chuyển động.
-Định hướng chú chó theo đúng hướng di chuyển thực tế; tuyệt đối không để chạy ngang hoặc lùi.
-Dành cho chú chó một đồng cỏ rõ ràng, không bị vật cản, có tâm gần (-2.3, 9.2), dạng elip với rx=3.0, rz=2.0.
-Xóa đèn lồng đá gần (-5.1, 10.5) và mọi đá bước chân trong bán kính khoảng 4.6; thay các viên đá đã xóa bằng khoảng 24 cụm cỏ tối màu.
-Chú chó chọn ngẫu nhiên các mục tiêu bên trong đồng cỏ này, dừng lại rồi chọn lại—không chạy theo vòng lặp cố định. Chú chó không được rời khỏi đồng cỏ hoặc giao cắt với đá, công trình, hồ hay các bậc địa hình. Chú chó phải chuyển động theo nhịp nhấp nhô của đảo.
-CAMERA VÀ TƯƠNG TÁC
-Màn mở đầu mang tính điện ảnh kéo dài khoảng 8 giây, từ góc nhìn thấp bên hông tiến vào góc nhìn chính.
-Camera chính khoảng (44, 31, 65), hướng tới khoảng (0, 2.8, 0), FOV 43°.
-OrbitControls với damping, kéo để xoay quanh, cuộn để zoom, không pan; thêm nút đặt lại camera với chuyển động mượt.
-Ba địa danh có thể nhấp vào, với cận cảnh camera mượt mà và thẻ ngữ cảnh bằng tiếng Anh:
-Lầu các Ngọc Bích: ~(18.5, 12.2, 17.2) → (0, 7.4, -2.6), FOV 40.
-Cầu Trăng: ~(25, 10, 32) → (10, 4.2, 8), FOV 42.
-Cây Thông Tổ Tiên: ~(10, 15, 38) → (-10.5, 7, 5.4), FOV 42.
-Hiển thị nhãn khi di chuột trên các địa danh; thao tác kéo không được kích hoạt chọn.
-ÁNH SÁNG VÀ UI
-Giờ vàng: mặt trời ấm từ phía sau bên trái, bóng đổ dài, đường chân trời màu đào, mây màu kem.
-Chạng vạng: bầu trời xanh chàm, đường chân trời cam-hồng, mặt trời mờ hơn, đèn lồng sáng hơn, nước xanh chàm đậm.
-Chuyển đổi ánh sáng mượt trong 3.6 giây bằng nút chuyển đổi Atmosphere.
-Tone mapping ACES, bloom tiết chế, sương mù và bóng mềm.
-UI chỉ dùng tiếng Anh: “FLOATING WORLD”, “A Sanctuary Above the Clouds”, “The Realm of Drifting Clouds”, một huy hiệu F, nút chuyển đổi bầu không khí, điều khiển đặt lại và ba liên kết đến những nơi tĩnh lặng. Sử dụng cách kết hợp serif/sans thanh lịch với màu kem, mực và vàng.
-Không có văn bản tiếng Trung trong UI, cờ, nhãn, màn hình tải hoặc giao diện dự phòng.
-TECHNICAL
-Sử dụng CanvasTexture/shader tạo theo quy trình cho đá, cỏ, gỗ, ngói mái, cụm mây, nước, thác nước và cờ.
-Mục tiêu 60 FPS trên máy tính để bàn, responsive, giới hạn pixel ratio, tương tác hoạt động ổn định, không có lỗi runtime.
-Xuất ra một tệp HTML duy nhất, hoàn thiện và chỉn chu.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/floating-world-interactive-3d-island) · [Bài đăng gốc](https://x.com/SiliconFlowAI/status/2113627339318042713) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2113722581610033330"></a>
-
-### Trò chơi Minecraft trên trình duyệt với cổng End hoạt động
-
-[starmex](https://x.com/starmexxx) · 2026-10-23
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/browser-minecraft-game-working-end-portal"><img src="../assets/previews/6a90488e8a5e36abb4163a89e8ebb2d520f09472c068e038603b6611e99ff05f.jpg" width="840" loading="lazy" alt="Trò chơi Minecraft trên trình duyệt với cổng End hoạt động"></a>
-
-Prompt tạo một trò chơi Minecraft hoàn chỉnh trên trình duyệt, với tiến trình từ một ngôi làng qua lò rèn, các mỏ, Nether và thành trì có cổng End hoạt động.
-
-**Prompt**
-
-```text
-xây dựng một trò chơi Minecraft hoàn chỉnh trên trình duyệt
-
-làng → lò rèn → mỏ → Nether → thành trì có cổng End hoạt động
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/browser-minecraft-game-working-end-portal) · [Bài đăng gốc](https://x.com/starmexxx/status/2113722581610033330) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2113849897438834851"></a>
-
-### Sân bay pixel-art tương tác Windsock Field
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-24
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/windsock-field-interactive-pixel-art-airfield"><img src="../assets/previews/d20625221a95dbe46cbc5200bf35b1a8b8568b8048e9e4a85de555f926048fe9.jpg" width="840" loading="lazy" alt="Sân bay pixel-art tương tác Windsock Field"></a>
-
-Một prompt nguyên văn do tác giả bài đăng cung cấp cho mô hình diorama sân bay 3D pixel-art tương tác bằng Three.js. Prompt mô tả đường băng mô phỏng, đường lăn, vật lý bay của máy bay, hoạt động mặt đất, thời tiết, ánh sáng ngày/đêm cùng các điều khiển camera và giao thông tương tác. Bài đăng gốc cho biết đây là cùng một prompt được dùng trong màn so sánh Kimi K3.1 Pro với ChatGPT-6 Astra; kết quả được liên kết là một trang Kimi.
-
-**Prompt**
-
-```text
-Xây dựng một diorama sân bay pixel-art tương tác trong một tệp HTML + three.js duy nhất (r160, import map từ jsDelivr) có tên "Windsock Field": một sân bay nhỏ trên hòn đảo hình chữ nhật bo tròn lơ lửng, được render từ camera phối cảnh trực giao isometric vào vùng đích độ phân giải thấp (~480×300), phóng lớn bằng texelFetch, với đường viền dựa trên độ sâu, lượng tử hóa OKLab về bảng màu cố định 64 màu, Bayer dither tùy chọn và nút chuyển "Raw 3D" có MSAA. Mọi thứ đều được dựng từ các khối hộp; không dùng asset bên ngoài và không dùng thương hiệu có thật.
-Bố cục: đường băng 09/27 chạy ngang phía trước (đèn biên, vạch đầu đường băng, số sơn, vạch tim, điểm ngắm, PAPI, đèn tiếp cận chạy), một đường lăn một làn song song với bốn nhánh nối và vạch dừng chờ, sân đỗ với ba vị trí đỗ đầu vào trước (A1–A3), nhà ga có mặt tiền kính và mái che, tháp kiểm soát có đèn hiệu xoay, nhà chứa máy bay mái vòm, khu bồn nhiên liệu, bãi đáp trực thăng, bãi đỗ xe nhỏ, làn đường dịch vụ phía sau các vị trí đỗ, hàng rào có khán giả, cây cối và một ống gió có xích, bung theo gió và rũ xuống khi trời lặng.
-Máy bay (dùng vật lý riêng, không dùng keyframe): tốc độ bay được tính từ lực đẩy trừ lực cản, tăng độ cao làm giảm tốc độ, vào cua phối hợp (tốc độ quay = g·tanφ/v), góc ngẩng dựa trên AoA, chạy đà/cất mũi/rời mặt đất tại Vr, ngóc mũi khi hạ cánh và tiếp đất có thể nảy. Gió cuốn máy bay, vì vậy khi có gió ngang chúng bay chệch hướng rồi chỉnh thẳng lúc tiếp đất; ở chặng cuối, chúng cộng một nửa tốc độ gió ngược vào tốc độ bay.
-Sparrow (máy bay huấn luyện cánh cao): bay theo vòng chờ Upwind→Crosswind→Downwind→Base→Final, thực hiện 2–3 lần touch-and-go rồi dừng hẳn.
-Kestrel (máy bay hai động cơ hạng nhẹ, càng thu vào được): đón 3 hành khách cùng hành lý từ xe kéo hành lý, cất cánh ra ngoài màn hình, quay lại theo hướng đến để dừng hẳn rồi dỡ hành khách và hành lý.
-Bumblebee (máy bay hai tầng cánh): trình diễn khói với hai vòng lượn và một cú lăn khi bay ngang trước đám đông, sau đó nhập lại vòng bay và hạ cánh.
-Rotor 5 (trực thăng): cất lên từ bãi đáp, bay một vòng với tư thế điều khiển theo gia tốc rồi hạ cánh.
-Vận hành: khóa đường băng; chỉ cho phép cất cánh khi không có máy bay nào đang vào chặng cuối; kiểm tra ở chặng cuối ngắn và bay vòng lại nếu đường băng đang bị chiếm; bay vòng lại khi ngóc mũi quá lâu hoặc tiếp cận hụt; bay ngang thấp khi nhấp chuột. Đường lăn chỉ có một làn: mỗi máy bay giữ trước phần chiều dài theo trục x của đường lăn mà nó vẫn cần đi qua, và máy bay đến được ưu tiên; máy bay chờ tại điểm chờ được tính là chướng ngại vật cố định. Máy bay rời đường băng tại nhánh nối trống đầu tiên phía trước. Chế độ gió: From west / From east / Shifting. Gió xuôi duy trì sẽ đảo đường băng đang hoạt động: các vòng bay nhập lại (không bao giờ bay thẳng vào chặng cuối), còn máy bay đã ở trên đường lăn sẽ đi tiếp đến điểm chờ cũ, rồi đổi tuyến khi thông thoáng. Máy bay không bao giờ bay thấp hơn 3 m, trừ khi ở phía trên đường băng. Watchdog: máy bay bị kẹt trong 90 giây sẽ luồn qua.
-Hoạt động mặt đất: nhân viên điều phối cầm gậy phát tín hiệu hướng dẫn máy bay đến vào vị trí đỗ; phi công và hành khách đi bộ đến và rời cửa nhà ga. Xe tiếp nhiên liệu nạp nhiên liệu cho từng máy bay đến, đỗ cách đầu mút cánh 1,5 m. Xe kéo chở các xe đẩy hành lý đến máy bay hai động cơ. Cả hai xe van đều chạy theo vòng một chiều (hướng tây dọc mép trước sân đỗ, hướng bắc qua khoảng trống giữa các vị trí đỗ, rồi quay lại theo làn đường dịch vụ), dừng lại trước mọi cánh máy bay hoặc phần đường mà máy bay đang di chuyển sắp quét qua, và tiếp tục đi nếu chúng đã ở trong đường bay của máy bay để máy bay chờ. Máy bay xem xe van là chướng ngại vật và giữ khoảng hở đầu mút cánh.
-Thời tiết và thời gian: mưa tạo các vệt nước, vùng tối ướt và vũng nước lớn dần từ các điểm trũng, hiển thị thêm một lượt render phản chiếu cùng tia nước bắn từ bánh. Chuyển đổi Day / Dusk / Night trong 1,6 giây; ban đêm có đèn biên, vạch đầu đường băng xanh/đỏ bên đường băng đang hoạt động, đèn tiếp cận tuần tự, đèn hiệu, đèn dẫn đường và đèn chớp, đèn pha, nhà ga và cabin tháp được chiếu sáng.
-UI (tiếng Anh, giao diện sáng và tối): dòng dẫn "Pixel diorama · Airfield", tiêu đề, phần giới thiệu ngắn. Bảng thông tin nền tối với DEPARTURES / đồng hồ + dòng trạng thái chạy / ARRIVALS và dòng gió ("WIND 270° 8 KT · RWY 27"). Thanh bên phải: Time & weather (Day/Dusk/Night, Dry/Rain, thanh độ ướt đường băng), Wind (3 chế độ cùng thông tin ống gió), Traffic (trạng thái trực tiếp của từng máy bay, "Send one up", Pause), nguồn Radio gồm các cuộc gọi giữa đài kiểm soát và phi công bằng font pixel (chiều cao cố định), View (xoay trái/phải, Pixel art/Raw 3D, kích thước pixel, các nút bật/tắt palette, dither và đường viền). Nhấp vào máy bay để khởi động hoặc yêu cầu bay ngang thấp, nhấp vào ống gió để đổi hướng gió, kéo để xoay, cuộn để thu phóng. Một bảng "How it's drawn" có thể thu gọn. Trên thiết bị di động: bố cục một cột với lề trong 16px và thanh bên nằm dưới cảnh.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/windsock-field-interactive-pixel-art-airfield) · [Bài đăng gốc](https://x.com/vib3coded/status/2113850194106167681) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2113900384695755129"></a>
-
-### Cảnh 3D thủ tục phức tạp với Three.js
-
-[安伈XinAn](https://x.com/AnXin_37) · 2026-10-24
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/procedural-threejs-3d-scene-2"><img src="../assets/previews/15aaac47d06f44e31e64092f3a89b0539ddd464e163c4bfdd7b475a935b0112d.jpg" width="840" loading="lazy" alt="Cảnh 3D thủ tục phức tạp với Three.js"></a>
-
-Tác giả bài đăng cho biết đã sử dụng câu lệnh tiếng Anh ở phần mở đầu video quảng bá trước khi Kimi 3.1 Pro ra mắt, đồng thời giới thiệu kết quả thành phố 3D lơ lửng có tính tương tác và được tạo thủ tục bằng GPT Astra trong Codex như tác giả mô tả. Câu lệnh này yêu cầu xây dựng một cảnh 3D thủ tục phức tạp bằng Three.js.
-
-**Prompt**
-
-```text
-Xây dựng một cảnh 3D thủ tục phức tạp bằng Three.js.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/procedural-threejs-3d-scene-2) · [Bài đăng gốc](https://x.com/AnXin_37/status/2113900384695755129) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2113978820302708888"></a>
-
-### Đồ chơi chim cánh cụt lông xù tương tác được tạo bằng hình học thủ tục
-
-[Fazley \| AI Lab](https://x.com/itsfazley) · 2026-10-24
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/interactive-procedural-fluffy-penguin-toy"><img src="../assets/previews/ca996e23818181a4c72eb92c96df797c6b4391a4c6deaedb32d6fec933eb8218.jpg" width="840" loading="lazy" alt="Đồ chơi chim cánh cụt lông xù tương tác được tạo bằng hình học thủ tục"></a>
-
-Một bình luận của tác giả đã được xác minh cung cấp prompt cho đồ chơi chim cánh cụt 3D lông xù tương tác, được tạo hoàn toàn bằng hình học thủ tục. Prompt này yêu cầu tương tác thân mềm có thể kéo thả, hệ lông tối ưu cho GPU, chuyển động lạch bạch, ánh sáng studio và một ứng dụng Three.js, TypeScript, Vite hoạt động hoàn chỉnh, không dùng mô hình hay kết cấu bề mặt bên ngoài. Bài đăng gốc cho biết cùng một prompt đã được cung cấp cho cả Opus 5.5 và Astra 6.
-
-**Prompt**
-
-```text
-Tạo một đồ chơi chim cánh cụt 3D lông xù, đáng yêu và có tính tương tác bằng Three.js.
-
-Dựng chim cánh cụt hoàn toàn bằng hình học thủ tục. Tạo cho nó một
-cơ thể tròn màu đen và trắng, đôi cánh nhỏ, bàn chân màu cam, chiếc mỏ nhỏ,
-đôi mắt biểu cảm và hàng nghìn sợi lông được hoạt ảnh riêng lẻ.
-
-TƯƠNG TÁC:
-- Nhấp và kéo để chọc, đẩy hoặc kéo chim cánh cụt.
-- Thân mềm phải có thể bị bóp méo, lắc lư và nảy lên.
-- Chim phải ngã khi bị đẩy và cố gắng tự đứng dậy.
-- Tạo chuyển động lạch bạch đáng yêu khi đứng yên.
-- Cho lông phản ứng cục bộ với tương tác và chuyển động của con trỏ.
-
-HÌNH ẢNH:
-- Lông xù chân thực bằng các kỹ thuật tối ưu cho GPU.
-- Ánh sáng studio dịu, bóng đổ tiếp xúc và nền màu pastel gọn gàng.
-- Chuyển động mượt mà, thuyết phục về mặt vật lý.
-- Giao diện tối giản, hoàn thiện chỉn chu.
-
-Sử dụng Three.js, TypeScript và Vite. Không dùng mô hình hay kết cấu bề mặt bên ngoài.
-Tối ưu để đạt hiệu năng mượt mà theo thời gian thực.
-
-Xây dựng một ứng dụng hoạt động hoàn chỉnh, không phải bản mô phỏng giao diện. Kiểm tra các tương tác
-và sửa lỗi.
-
-Ưu tiên sự đáng yêu, cảm giác vật lý chân thực khi chạm, bộ lông chi tiết và một
-màn trình diễn hình ảnh 10 giây đáng nhớ. Tránh các tính năng không cần thiết.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/interactive-procedural-fluffy-penguin-toy) · [Bài đăng gốc](https://x.com/itsfazley/status/2113978821271523697) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2114049877189480835"></a>
-
-### Lâu đài cổ tích lấy cảm hứng từ Disney trên đảo đá
-
-[Mugi](https://x.com/reMugi3) · 2026-10-24
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/fairytale-castle-rocky-island-3d-scene"><img src="../assets/previews/8c9027c7b9e095b82dc4ee7cdec3cc8a3548c9af159654db17a0474c7c7ccf39.jpg" width="840" loading="lazy" alt="Lâu đài cổ tích lấy cảm hứng từ Disney trên đảo đá"></a>
-
-Prompt chi tiết để tạo cảnh lâu đài 3D cách điệu, hoàn thiện cao: một lâu đài cổ tích bằng đá màu ngà với các tháp mái xanh trên đảo đá, nối với bờ bằng cầu đá vòm. Bối cảnh giờ xanh được yêu cầu gồm mặt nước tĩnh lặng có phản chiếu, rừng thông, núi ở xa, các ô cửa sổ ánh hổ phách và bố cục chính diện góc ba phần tư, hơi chếch từ trên cao. Tác giả gốc cho biết prompt này đã được thử nghiệm với ChatGPT 6 cùng ba mô hình khác trong Blender.
-
-**Prompt**
-
-```text
-Tạo một lâu đài cổ tích lấy cảm hứng từ Disney trên đảo đá hình tròn, bao quanh bởi mặt nước tĩnh lặng.
-
-Sử dụng đá màu ngà ấm, một khối tháp trung tâm cao và nhiều tầng tháp nhỏ hơn. Thêm các tháp nhọn thanh mảnh với mái hình nón xanh đậm, chóp trang trí mạ vàng và những lá cờ nhỏ màu vàng. Tạo đường nét tổng thể xoay quanh một ngọn tháp trung tâm nổi bật.
-
-Bao gồm lối vào lớn dạng vòm, cửa sổ phát sáng màu hổ phách, cột trang trí, ban công và tường thành bằng đá. Giữ mặt tiền chính đối xứng, với các tòa tháp có độ cao đa dạng tạo chiều sâu phía sau.
-
-Nối lối vào với bờ bên phải bằng một cây cầu đá dài, được đỡ bởi nhiều vòm. Bố trí các đèn vàng nhỏ dọc theo lan can cầu.
-
-Bao quanh hòn đảo bằng rừng thông tối màu và những dãy núi ở xa. Đặt bối cảnh vào giờ xanh, với bầu trời xanh navy, những vì sao mờ, ánh sáng ấm và phản chiếu dịu trên mặt nước.
-
-Thể hiện toàn bộ lâu đài và cây cầu từ góc nhìn chính diện ba phần tư, hơi chếch từ trên cao. Sử dụng tỷ lệ thanh nhã và phong cách 3D cách điệu, hoàn thiện cao với các chi tiết kiến trúc sắc nét. Không có chữ, logo hoặc thành phần giao diện.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/fairytale-castle-rocky-island-3d-scene) · [Bài đăng gốc](https://x.com/reMugi3/status/2114049880750465238) · [Về danh sách ví dụ](#all-prompts)
-
----
-
-<a id="2114056027641413870"></a>
-
-### Chiến thuyền Hy Lạp cổ đại mang phong cách điện ảnh trong Blender
-
-[kairos](https://x.com/ka1r0seve) · 2026-10-24
-
-<a href="https://www.tripo3d.ai/vi/3d-prompts/ancient-greek-warship-blender-model"><img src="../assets/previews/9491fbc085f23de6e1df0b8df4103690797907ec53910315f2c400494b84db14.jpg" width="840" loading="lazy" alt="Chiến thuyền Hy Lạp cổ đại mang phong cách điện ảnh trong Blender"></a>
-
-Một prompt do tác giả bài đăng chia sẻ, dùng cùng một nhiệm vụ cho nhiều mô hình, trong đó có ChatGPT 6. Prompt yêu cầu tạo mô hình chiến thuyền Hy Lạp cổ đại bằng Python trong Blender, có thể chỉnh sửa hoàn toàn, với phần thân tàu được dựng chi tiết, hệ thống rigging, vật liệu dựa trên quy luật vật lý và môi trường biển.
-
-**Prompt**
-
-```text
-Tạo một chiến thuyền Hy Lạp cổ đại mang phong cách điện ảnh trong Blender, lấy cảm hứng từ chuyến hải hành của Odysseus và con tàu Adrestia trong Assassin’s Creed Odyssey.
-
-Dựng một mô hình 3D thực tế, có thể chỉnh sửa hoàn toàn bằng Python trong Blender. Hướng đến độ chân thực và bầu không khí như trong một bộ phim phiêu lưu lịch sử.
-
-MODEL
-Tạo thân tàu gỗ thanh thoát, thuôn dài, với mũi tàu cong và đuôi tàu nâng cao. Dựng riêng từng tấm ván thân tàu, các sườn kết cấu, ván boong, lan can, ghế chèo, mũi đâm bằng đồng và tượng trang trí ở mũi tàu. Bố trí khiên dọc hai bên mạn, cuộn dây thừng, thùng gỗ, bệ buộc dây, ròng rọc và hệ thống rigging hợp lý.
-
-Sử dụng một cột buồm chính duy nhất với cánh buồm vuông màu đỏ burgundy đang căng phồng, biểu tượng đại bàng vàng, các mảng vải được may ghép, mép gia cố và dấu hiệu hao mòn nhẹ. Giữ thiết kế mang đậm đặc trưng Hy Lạp cổ đại.
-
-MATERIALS
-Sử dụng vật liệu dựa trên quy luật vật lý: gỗ chịu thời tiết với thớ gỗ hiện rõ, đồng cũ với lớp patina tiết chế, vải buồm dệt thô và dây thừng bện. Thêm các cạnh vát chân thực cùng những khuyết điểm bề mặt tinh tế. Đảm bảo tỷ lệ và kết cấu nhất quán.
-
-CẢNH VÀ HOẠT ẢNH
-Đặt con tàu trên vùng biển màu xanh ngọc với những con sóng nhấp nhô, vệt sóng bọt phía sau, các đảo đá ở xa, màn sương khí quyển và ánh nắng ấm áp.
-```
-
-[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/ancient-greek-warship-blender-model) · [Bài đăng gốc](https://x.com/ka1r0seve/status/2114056030661251276) · [Về danh sách ví dụ](#all-prompts)
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/realistic-fps-game-trailer) · [Bài đăng gốc](https://x.com/RezAIT00/status/2131490871396663501) · [Mã nguồn](https://github.com/RezAIT00/breakwater) · [Về danh sách ví dụ](#all-prompts)
 
 ---
 
@@ -3704,10 +2997,816 @@ tạo cảnh nước chân thực nhất có thể trong WebGPU, với camera l�
 
 ---
 
+<a id="2131804764879175837"></a>
+
+### Tab Gravity: Đồ chơi vật lý tương tác trên trình duyệt
+
+[OscarXYoung](https://x.com/OscarXYoung) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/tab-gravity-browser-physics-toy"><img src="../assets/previews/78ff29b2e40fc59dd4e4b24b6da4a95b4efae4f304662538c16b205cff200eab.jpg" width="840" loading="lazy" alt="Tab Gravity: Đồ chơi vật lý tương tác trên trình duyệt"></a>
+
+Tạo Tab Gravity, một mô phỏng trình duyệt tương tác chạy ngoại tuyến với 47 tab, các chữ Astra 3D đầy màu sắc, phím tắt và thanh tìm kiếm. Khi đóng một tab, 46 tab còn lại sẽ đổ nhào theo vật lý vật rắn, kèm âm thanh va chạm. Trải nghiệm cho phép kéo và phóng các đối tượng, đảo ngược trọng lực, khôi phục bố cục và tắt âm thanh. Prompt cũng yêu cầu một vòng lặp MP4 vuông dài 10 giây, phát liền mạch, kiểm tra điều khiển trên máy tính và thiết bị di động, đồng thời bàn giao tệp HTML, video, ảnh bìa, mã nguồn và chú thích bản nháp.
+
+**Prompt**
+
+```text
+Xây dựng một trải nghiệm tương tác hoàn chỉnh có tên Tab Gravity từ prompt duy nhất này.
+
+Tạo một cửa sổ trình duyệt mô phỏng trên màn hình nền màu xanh dương. Hiển thị 47 tab đang mở trong bộ đếm tab. Trang chủ cần có các chữ 3D đầy màu sắc ghép thành “Astra”, năm phím tắt và một thanh tìm kiếm đã nhập sẵn “cách đóng 47 tab cùng lúc”.
+
+Khi tôi đóng một tab, hãy cho 46 tab còn lại đổ nhào từ thanh tab xuống trang. Sử dụng vật lý vật rắn để chúng nảy vào nhau, làm các chữ bị bật ra và dồn lại quanh thanh tìm kiếm cùng các phím tắt. Thêm hiệu ứng âm thanh tương ứng với lực của từng va chạm.
+
+Cho phép tôi chụp và phóng bất kỳ đối tượng nào bằng chuột hoặc màn hình cảm ứng, đảo ngược trọng lực, khôi phục bố cục ban đầu và tắt âm thanh. Giữ toàn bộ trình duyệt ở dạng mô phỏng. Tuyệt đối không truy cập hoặc chỉnh sửa các tab trình duyệt thực.
+
+Gói toàn bộ dependency, phông chữ và đồ họa vào một tệp HTML duy nhất có thể hoạt động ngoại tuyến.
+
+Dùng chính mô phỏng này để kết xuất một vòng lặp MP4 dài 10 giây, phát liền mạch, ở độ phân giải 1080 × 1080 và 60 fps, với âm thanh đồng bộ. Mở đầu bằng cảnh con trỏ đóng một tab. Sau đó dùng thanh tìm kiếm như một chiếc xẻng để xúc đống tab, đảo ngược trọng lực, chụp chữ “A” và phóng nó qua cửa sổ. Kết thúc bằng một lần nhấp vào Restore để trở về khung hình mở đầu.
+
+Giữ thiết kế gọn gàng. Đặt “GPT-6.3 Astra” ở góc trên bên trái và “1 prompt” ở góc trên bên phải.
+
+Trước khi bàn giao, hãy kiểm tra các điều khiển trên máy tính và thiết bị di động, kiểm tra độ đồng bộ âm thanh và xác minh vòng lặp phát liền mạch. Bao gồm tệp HTML ngoại tuyến, video, ảnh bìa, toàn bộ mã nguồn và chú thích bản nháp. Không được xuất bản bất kỳ nội dung nào.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/tab-gravity-browser-physics-toy) · [Bài đăng gốc](https://x.com/OscarXYoung/status/2131804764879175837) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131821994635325513"></a>
+
+### Trình mô phỏng thị trấn giả tưởng theo phong cách diorama tinh xảo
+
+[Still Walking](https://x.com/still_walkingsf) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/procedural-fantasy-town-simulator"><img src="../assets/previews/d102552a2feac91c86ed354573deb113914ff3a28e670bef9cd1b367960addae.jpg" width="840" loading="lazy" alt="Trình mô phỏng thị trấn giả tưởng theo phong cách diorama tinh xảo"></a>
+
+Prompt được đề xuất cho một trình mô phỏng thị trấn giả tưởng được tạo dựng theo quy trình thủ tục, mang phong cách diorama tinh xảo, với các sự kiện diễn ra, thị trấn phát triển, cư dân xây dựng mối quan hệ và các nhóm anh hùng. Nguồn giới thiệu đây là prompt của Ethan Mollick dành cho Mossmere; nội dung được chia sẻ dưới dạng đề xuất, không được xác định là đầu vào của tác giả bài đăng.
+
+**Prompt**
+
+```text
+Xây dựng một trình mô phỏng thị trấn giả tưởng, có hình thức như một diorama tinh xảo ấn tượng (nếu muốn, hãy sử dụng Blender), được tạo dựng theo quy trình thủ tục, với các sự kiện diễn ra, thị trấn phát triển, người dân xây dựng mối quan hệ và các nhóm anh hùng.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/procedural-fantasy-town-simulator) · [Bài đăng gốc](https://x.com/still_walkingsf/status/2131821994635325513) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131841432574886272"></a>
+
+### Tái hiện Sigiriya cổ đại ở Sri Lanka với hoạt ảnh điện ảnh
+
+[Dr Aki Wijesundara](https://x.com/AkshikaW) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/ancient-sigiriya-historical-3d-scene"><img src="../assets/previews/8f935c3253f41971ef3d80a1a363446f099c28da8ed6cbc24c001addc71c5935.jpg" width="840" loading="lazy" alt="Tái hiện Sigiriya cổ đại ở Sri Lanka với hoạt ảnh điện ảnh"></a>
+
+Tác giả đã được xác minh cung cấp prompt này để tái hiện Sigiriya ở Sri Lanka như diện mạo của nơi đây cách đây 1.500 năm, dựa trên bằng chứng khảo cổ học. Prompt cũng yêu cầu hoạt ảnh điện ảnh, nhạc nền và lời thuyết minh.
+
+**Prompt**
+
+```text
+Tái hiện Sigiriya ở Sri Lanka với diện mạo như cách đây 1.500 năm, dựa trên bằng chứng khảo cổ học. Thêm hoạt ảnh điện ảnh, nhạc nền và lời thuyết minh.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/ancient-sigiriya-historical-3d-scene) · [Bài đăng gốc](https://x.com/AkshikaW/status/2131841434919801002) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131841529488556365"></a>
+
+### Cảnh xuồng giữa giông bão chân thực bằng Three.js với sấm sét không gian
+
+[ramijayd](https://x.com/ramijayd) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/realistic-threejs-thunderstorm-canoe-scene"><img src="../assets/previews/6303bd7612fb2995382a15dbc7f5f1462fb0adf636f19d0f3a26681c4f150da8.jpg" width="840" loading="lazy" alt="Cảnh xuồng giữa giông bão chân thực bằng Three.js với sấm sét không gian"></a>
+
+Prompt tạo cảnh Three.js về một cơn giông bão cực kỳ chân thực, có sấm sét, một chiếc xuồng bị cuốn vào bão, một người rơi xuống nước và các hiệu ứng âm thanh môi trường. Prompt yêu cầu rõ hiệu ứng âm thanh không gian thông qua phần mô tả nguồn, đồng thời nêu rằng kết quả không được có khả năng chơi được. Bài đăng gốc ghi công @ramijayd về prompt và video.
+
+**Prompt**
+
+```text
+Trong Three.js, hãy tạo nhanh một cảnh demo game (tôi tin vào gu thẩm mỹ của bạn): một cơn giông bão cực kỳ chân thực với sấm sét và hiệu ứng âm thanh môi trường của một chiếc xuồng ở giữa cơn bão. Người đó rơi xuống nước. Tôi không muốn cảnh này có thể chơi được.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/realistic-threejs-thunderstorm-canoe-scene) · [Bài đăng gốc](https://x.com/ramijayd/status/2129750101849673916) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131854418337558901"></a>
+
+### Hoạt ảnh giải thích đồng hồ cơ trong một tệp HTML duy nhất
+
+[Agostino Grieco](https://x.com/agostino_gr) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/mechanical-watch-html-animation"><img src="../assets/previews/70f98ef2e4f1356e3ad72faf13929f790d1ba6e63d04020140da1d61b8361ec3.jpg" width="840" loading="lazy" alt="Hoạt ảnh giải thích đồng hồ cơ trong một tệp HTML duy nhất"></a>
+
+Tác giả cung cấp một prompt chính xác để tạo video hoạt họa dài 20 giây, 60fps, giải thích cách đồng hồ cơ hoạt động. Yêu cầu chỉ sử dụng một tệp HTML, mã thuần, không thư viện, không hình ảnh, không tệp âm thanh và chuyển giao âm thanh theo mốc thời gian giữa Astra và Claude Opus 5.5.
+
+**Prompt**
+
+```text
+Tạo video hoạt họa 20 giây, 60fps giải thích cách đồng hồ cơ hoạt động — trong MỘT tệp HTML duy nhất.
+
+Không dùng thư viện. Không dùng hình ảnh. Không dùng tệp âm thanh. Chỉ dùng mã.
+
+Bật âm thanh: Astra (0–10 giây) → Opus 5.5 (10–20 giây).
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/mechanical-watch-html-animation) · [Bài đăng gốc](https://x.com/agostino_gr/status/2131854418337558901) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131857809289466362"></a>
+
+### Xe thể thao màu đỏ tiến vào thành phố trong đêm Giáng sinh
+
+[zeroxai \| AI explained](https://x.com/zeroxais) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/red-sports-car-christmas-city-driving-game"><img src="../assets/previews/26cc01e8049f28925190e31da0097dd00fae02b267b110137a80ccded6b0bf20.jpg" width="840" loading="lazy" alt="Xe thể thao màu đỏ tiến vào thành phố trong đêm Giáng sinh"></a>
+
+Một prompt ngắn về chiếc xe thể thao màu đỏ đang tiến vào thành phố trong đêm Giáng sinh. Tác giả cho biết đã đưa cùng một prompt cho ChatGPT 6.3 Astra và Claude Opus 5.6; bài đăng so sánh các video đầu ra.
+
+**Prompt**
+
+```text
+xe thể thao màu đỏ, đêm Giáng sinh, lái xe vào thành phố
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/red-sports-car-christmas-city-driving-game) · [Bài đăng gốc](https://x.com/zeroxais/status/2131857809289466362) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131862597431664771"></a>
+
+### Thuyền buồm cướp biển ba cột buồm giữa cơn bão dữ dội
+
+[Astrocade](https://x.com/PlayAstrocade) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/pirate-galleon-storm-sea-threejs-scene"><img src="../assets/previews/5445566289355f3306fe368c90970782eb9681c3ec85e993c16e1cd9821ed077.jpg" width="840" loading="lazy" alt="Thuyền buồm cướp biển ba cột buồm giữa cơn bão dữ dội"></a>
+
+Cảnh three.js thời gian thực dài 12 giây, tái hiện một thuyền buồm cướp biển với những cánh buồm đỏ đang chống chọi với bão tố. Nội dung mô tả những con sóng dữ và màn nước bắn tung tóe, mây bão ngược sáng, núi non, mưa quất dữ dội, hai tia sét, một con tàu được thiết kế chi tiết và camera thấp từ từ bám theo chuyển động. Prompt yêu cầu tạo toàn bộ tài sản bằng mã, không sử dụng mô hình hoặc kết cấu bề mặt tải xuống. Tác giả giới thiệu đây là prompt để dùng thử và cho biết cả hai mô hình đều nhận cùng một prompt.
+
+**Prompt**
+
+```text
+Tạo một cảnh three.js thời gian thực dài 12 giây (1920×1080, 60 fps): một thuyền buồm cướp biển ba cột buồm với những cánh buồm đỏ đang vượt qua biển động trong cơn bão dữ dội.
+Đại dương tối và cuộn trào, với những đợt sóng lớn dập dềnh, sóng nhỏ do gió, bọt trắng, bọt biển và màn nước bắn tung tóe. Mũi tàu chúi xuống một con sóng rồi hất nước lên, trong khi đỉnh sóng tràn dọc theo mạn tàu.
+Mây bão dày đặc với một khoảng trời sáng rực ở thấp phía chân trời, tạo hiệu ứng ngược sáng cho con tàu. Núi non ở hai bên, mưa quất dữ dội.
+Hai tia sét: một tia nhỏ xuất hiện sớm, một tia lớn xuất hiện gần cuối và chiếu sáng toàn bộ cảnh.
+Con tàu được thiết kế chi tiết: thân tàu chạm khắc, các ô cửa pháo, cửa sổ đuôi tàu và đèn lồng phát sáng, đầy đủ hệ thống dây chằng buồm, cờ đầu lâu màu đen và thủy thủ trên boong.
+Camera thấp từ từ bám theo con tàu khi nó lướt ngang khung hình.
+Tạo cảnh giàu chi tiết và phức tạp về mặt hình ảnh nhất có thể, với đồ họa AAA. Mọi thứ phải được tạo bằng mã (được phép dùng Blender hoặc Python để tạo tài sản riêng), không sử dụng mô hình hoặc kết cấu bề mặt tải xuống.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/pirate-galleon-storm-sea-threejs-scene) · [Bài đăng gốc](https://x.com/PlayAstrocade/status/2131862599239340223) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131888346712646123"></a>
+
+### Phim hoạt hình khoa học viễn tưởng 《Dự án Nam Thiên Môn · Lăng Tiêu》
+
+[Feicai](https://x.com/zhu185178) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/nantianmen-plan-sci-fi-animation"><img src="../assets/previews/996d70d296dcaca4dbaabe759d50f1808ed06d65130b9f694d2c57fc2e6ecce2.jpg" width="840" loading="lazy" alt="Phim hoạt hình khoa học viễn tưởng 《Dự án Nam Thiên Môn · Lăng Tiêu》"></a>
+
+Được tác giả ghi rõ là Prompt cho video này, yêu cầu thực hiện một phim hoạt hình khoa học viễn tưởng lấy “Dự án Nam Thiên Môn” làm chủ đề, với tựa đề 《Dự án Nam Thiên Môn · Lăng Tiêu》. Nội dung gồm trung tâm chỉ huy ngầm, nhà chứa máy bay khổng lồ, giáp máy Thừa Ảnh và đội hình chiến đấu cơ không gian, từng bước hé lộ hàng không mẫu hạm vũ trụ Loan Điểu. Tác phẩm yêu cầu mô hình và môi trường chân thực ở cấp độ điện ảnh, tương tác vật lý đáng tin cậy, bố cục màn ảnh rộng 2.40:1, 24fps, phong cách hình ảnh xanh lam lạnh kết hợp vàng ấm, cùng nhạc nền và hiệu ứng âm thanh nguyên bản không có lời thoại; thời lượng đề xuất khoảng 60 giây. Tác giả giới thiệu đây là Prompt video; video đính kèm là tư liệu minh họa.
+
+**Prompt**
+
+```text
+Tạo một phim hoạt hình khoa học viễn tưởng lấy “Dự án Nam Thiên Môn”, một ý tưởng khoa học viễn tưởng về hàng không vũ trụ của Trung Quốc, làm chủ đề; hướng đến chất điện ảnh chân thực ở đẳng cấp bom tấn khoa học viễn tưởng Hollywood, với tựa đề 《Dự án Nam Thiên Môn · Lăng Tiêu》. Trước khi sản xuất, hãy nghiên cứu kỹ thế giới quan của Dự án Nam Thiên Môn, các thiết kế ý tưởng được công bố và tư liệu triển lãm liên quan; tìm hiểu sâu về hình dáng, ngôn ngữ thiết kế, tỷ lệ kích thước và đặc điểm kết cấu của các thiết bị chủ chốt như nền tảng mang máy bay vũ trụ Loan Điểu, chiến đấu cơ vũ trụ Bạch Đế, chiến đấu cơ Huyền Nữ, phương tiện cất hạ cánh thẳng đứng Tử Hỏa và giáp máy Thừa Ảnh. Trên cơ sở tôn trọng thiết kế ý tưởng gốc, hãy xử lý nghệ thuật theo hướng điện ảnh và bổ sung hợp lý những chi tiết còn thiếu trong tư liệu công khai, để mọi thiết bị có chung một ngôn ngữ thẩm mỹ công nghiệp thống nhất, đáng tin cậy và đậm chất tương lai.
+
+Toàn bộ phim lấy độ chân thực tối đa, sức tác động thị giác, cảm giác đắm chìm và quy mô sử thi làm trọng tâm, thể hiện một hệ thống công nghệ hàng không vũ trụ Trung Quốc như thể thực sự tồn tại trong thế giới tương lai. Phim có thể mở đầu bằng trung tâm chỉ huy ngầm và nhà chứa máy bay khổng lồ, luôn vận hành nhộn nhịp; sau đó đẩy nhịp qua chuỗi cảnh gồm giáp máy Thừa Ảnh thức tỉnh, các khớp cơ khí liên động, bước chân nặng nề giẫm qua vũng nước, nhân viên mặt đất điều phối, phương tiện Tử Hỏa cất cánh thẳng đứng, cận cảnh buồng lái phi công, chiến đấu cơ Bạch Đế tăng tốc rời nhà chứa, đội hình chiến đấu cơ sà thấp qua hẻm núi phủ tuyết, lộn tốc độ cao, nghiêng góc lớn, bay cắt chéo, leo thẳng đứng, xuyên qua tầng mây dày và hướng tới quỹ đạo thấp. Cuối cùng, thông qua sự tương phản về kích thước khổng lồ giữa các chiến đấu cơ và Loan Điểu, hãy từng bước hé lộ bụng tàu đồ sộ, boong tàu phức tạp, đài chỉ huy và toàn bộ đường nét của hàng không mẫu hạm vũ trụ. Cao trào thị giác diễn ra trong khung cảnh hùng vĩ của độ cong Trái Đất, đường phân định ngày đêm, ánh bình minh và đội hình hàng không vũ trụ.
+
+Mọi mô hình phải đạt độ chi tiết ở cấp độ hiệu ứng hình ảnh điện ảnh, với thiết kế nhiều lớp từ đường nét tổng thể, kết cấu trung gian đến chi tiết bề mặt vi mô. Thể hiện đầy đủ các mối ghép giáp, khớp cơ khí chính xác, hệ thống thủy lực, đường ống, đinh tán, bu-lông, nắp bảo trì, lưới tản nhiệt, cửa sổ mạn tàu, ký hiệu thân tàu, sơn cảnh báo công nghiệp và các dấu vết sử dụng nhỏ. Sử dụng vật liệu PBR độ chính xác cao, kết cấu độ phân giải cao, normal map, roughness map, metallic map, displacement map và phản xạ môi trường chân thực. Phân biệt kỹ đặc tính quang học của kim loại cấp hàng không, hợp kim mờ, giáp composite gốm, sợi carbon, lớp phủ chịu nhiệt, cao su và kính phủ nhiều lớp, để bề mặt vật thể thể hiện những biến đổi phong phú, tinh tế và phù hợp quy luật vật lý dưới các góc nhìn, điều kiện chiếu sáng và chuyển động khác nhau. Tránh cảm giác nhựa, đồ chơi, xếp hình, low-poly và nhiễu thủ tục thô ráp quá mức.
+
+Môi trường phải có không gian 3D chân thực và biến đổi động. Có thể kết hợp dữ liệu độ cao địa hình thực tế, ảnh vệ tinh, kết cấu môi trường độ chính xác cao, mây thể tích động, tán xạ khí quyển phân tầng, hệ thống thời tiết chân thực và môi trường tự nhiên thủ tục để dựng cảnh. Đảm bảo núi xa, hẻm núi, biển mây, Trái Đất, đại dương và hệ thống bão có nhiều chi tiết, thị sai tự nhiên và chuyển động độc lập; tuyệt đối không dùng ảnh nền tĩnh rồi đơn giản chồng chủ thể chuyển động lên trên. Mọi vật thể phải tạo ra tương tác vật lý đáng tin cậy với môi trường xung quanh, bao gồm phản lực trọng lượng khi giáp máy tiếp đất, rung mặt đất, tia nước và gợn sóng; luồng khí thổi xuống khi phương tiện cất cánh, bụi bị cuộn lên, sương bị xáo động, khúc xạ do sóng nhiệt, vệt lửa động cơ, ngưng tụ ở đầu cánh, nhiễu loạn khi xuyên mây và biến đổi không khí do chuyển động tốc độ cao, qua đó truyền tải chân thực về khối lượng, quán tính và sức mạnh của máy móc.
+
+Nhân vật cũng phải đạt tiêu chuẩn chân thực cao ở cấp độ điện ảnh, thể hiện tinh tế làn da khuôn mặt, ánh mắt, động tác chớp mắt, nhịp thở, biến đổi cơ bắp, chất liệu mũ bảo hiểm, phản xạ trên kính che mặt, sợi vải trang phục và chuyển động cơ thể tự nhiên. Xây dựng cảm giác quy mô gây choáng ngợp thông qua quan hệ tỷ lệ giữa nhân vật và các thiết bị khổng lồ.
+
+Thiết kế quay phim tuân theo logic điện ảnh chân thực, sử dụng bố cục màn ảnh rộng 2.40:1 và tốc độ khung hình điện ảnh 24fps; linh hoạt vận dụng góc siêu rộng, nén phối cảnh bằng ống kính tele, cận cảnh macro, góc máy thấp ngước lên, bám sát mặt đất, quay trên không, chuyển động máy vòng quanh, che tiền cảnh, chuyển nét và bám đuổi tốc độ cao. Mô phỏng trọng lượng, quán tính, màn trập, độ sâu trường ảnh, biến đổi phơi sáng và nhòe chuyển động tự nhiên của máy quay thật. Chuyển động máy phải có mục đích kể chuyện và sức căng cảm xúc rõ ràng, cân bằng giữa cảnh quy mô lớn và chi tiết tinh vi; tránh kiểu trình diễn bay đơn điệu và chuyển động máy cơ học đều đều.
+
+Sử dụng chiếu sáng toàn cục ở cấp độ điện ảnh, ray tracing, ambient occlusion, chiếu sáng gián tiếp, bóng tiếp xúc, ánh sáng thể tích và hình ảnh dải tương phản động cao. Thiết kế cẩn thận hướng sáng, quan hệ sáng tối, tương phản lạnh ấm và các lớp không gian. Xây dựng phong cách hình ảnh thống nhất bằng xanh lam lạnh sâu, xám kim loại, ánh bình minh vàng ấm tiết chế và ánh sáng công nghiệp tự nhiên. Giữ vùng tối trong trẻo, vùng sáng chuyển mềm, điểm đen chắc và dải trung gian tinh tế, phong phú; tránh hình ảnh xám đục, cháy sáng, đen bệt, quá sắc nét, flare rẻ tiền, đốm sáng giả và quá bão hòa.
+
+Sử dụng quản lý màu và hậu kỳ màu ở cấp độ điện ảnh; trên nền tảng chân thực vật lý, tăng cường tính kịch và không khí sử thi. Có thể sử dụng Blender, Cycles, mô phỏng vật lý, dựng hình thủ tục, renderer chuyên nghiệp và các kỹ thuật phù hợp khác để đạt chất lượng hình ảnh cao; tự lựa chọn quy trình sản xuất tối ưu, đồng thời nâng cao tối đa độ chính xác hình học, độ phân giải kết cấu, chất lượng ánh sáng, khử răng cưa và chất lượng lấy mẫu render.
+
+Về âm thanh, sử dụng nhạc nền kết hợp giữa giao hưởng sử thi nguyên bản và nhạc điện tử giàu cảm giác tương lai, đi cùng âm thanh vận hành cơ khí có không gian và dải động chân thực, tiếng bước chân nặng, tiếng luồng khí, tiếng động cơ gầm, tiếng thở trong buồng lái, âm vang môi trường và chấn động tần số thấp. Vận dụng hợp lý sự thay đổi khoảng cách, hướng âm thanh và những khoảng lặng ngắn để tăng cảm giác đắm chìm. Toàn bộ phim không có lời thoại và không có thuyết minh.
+
+Thời lượng đề xuất khoảng 60 giây; thời lượng cụ thể hoàn toàn phụ thuộc vào nội dung, nhịp kể chuyện và chất lượng thành phẩm cuối cùng. Mọi quyết định sáng tạo phải đặt độ chân thực, chất điện ảnh và sức biểu đạt thị giác lên ưu tiên cao nhất. Trong quá trình sản xuất, hãy liên tục đánh giá tác phẩm theo tiêu chuẩn chuyên môn của đạo diễn, đạo diễn hình ảnh, giám sát hiệu ứng hình ảnh, họa sĩ ánh sáng, nghệ sĩ vật liệu và nhà thiết kế âm thanh. Chủ động phát hiện và sửa các thiếu sót về tỷ lệ mô hình, thể hiện vật liệu, logic ánh sáng, phản hồi vật lý, chuyển cảnh, diễn xuất nhân vật, chuyển động môi trường và thiết kế âm thanh. Thực hiện nhiều vòng test render, kiểm tra từng cảnh, so sánh trước sau và tự lặp cải tiến cho đến khi toàn bộ phim đạt độ thống nhất cao về phong cách hình ảnh, mật độ chi tiết, mức độ chân thực và độ hoàn thiện điện ảnh.
+
+Mục tiêu cuối cùng là khiến khán giả có cảm giác đang xem một phân đoạn đặc sắc của bom tấn khoa học viễn tưởng Hollywood chân thực, tin rằng những thiết bị tương lai khổng lồ và tiên tiến này thực sự tồn tại, để sau khi xem xong, họ phải chân thành thốt lên: hóa ra đây chính là Dự án Nam Thiên Môn — thật choáng ngợp, hùng vĩ và đáng khao khát đến nhường nào.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/nantianmen-plan-sci-fi-animation) · [Bài đăng gốc](https://x.com/zhu185178/status/2131888346712646123) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2131894163415421082"></a>
+
+### Video chân thực về bờ hồ lúc hoàng hôn, thực hiện bằng C++ và Metal
+
+[おのふみ\| 3D×動画生成×個人開発](https://x.com/onofumi_AI) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/photorealistic-lakeside-sunset-film"><img src="../assets/previews/43da4574fb5878fa99eca56c355dbbc017d91b2c6c769bcd9bf0ae342822a71b.jpg" width="840" loading="lazy" alt="Video chân thực về bờ hồ lúc hoàng hôn, thực hiện bằng C++ và Metal"></a>
+
+Hướng dẫn xây dựng hệ thống dựng hình riêng bằng C++20 và Apple Metal từ một thư mục trống, sau đó tạo video dài 12 giây lấy bối cảnh bờ hồ lúc hoàng hôn. Video mô tả núi non, mặt hồ phản chiếu ánh nắng chiều, thuyền, khu phố bên kia hồ và hai người đi bộ trên cầu tàu, đồng thời thêm hoạt ảnh đi bộ và âm thanh môi trường. Đầu ra là MP4 H.264 ở độ phân giải 3840×1920, 30fps; quy trình cũng yêu cầu lặp lại việc dựng thử, kiểm tra hình ảnh và chỉnh sửa.
+
+**Prompt**
+
+```text
+Bạn là kỹ sư đồ họa am hiểu sâu về C++, Metal, lập trình shader và sản xuất đồ họa 3D chân thực.
+
+Trong thư mục trống đang mở, hãy xây dựng từ đầu một hệ thống dựng hình 3D riêng bằng C++ × Metal và tạo ra video chân thực đến mức khó phân biệt với cảnh quay thực tế.
+
+【Công nghệ sử dụng】
+・C++20
+・Objective-C++
+・Apple Metal
+・Metal Shading Language
+・Metal Performance Shaders
+・Python (tạo âm thanh môi trường)
+・FFmpeg (xuất video)
+
+Không sử dụng Blender, Three.js, Unreal Engine hoặc Unity; hãy xây dựng hệ thống dựng hình native tận dụng trực tiếp GPU.
+
+【Nội dung sản xuất】
+Video mang phong cách một cảnh phim, lấy bối cảnh bờ hồ lúc hoàng hôn.
+
+Hãy bố trí những dãy núi ở xa, mặt trời sắp lặn, mặt hồ phản chiếu ánh nắng chiều, thuyền nổi trên mặt nước, khu phố bên kia hồ, cầu tàu bằng gỗ, đèn đường và xe đạp.
+
+Ở góc máy toàn cảnh, hãy thể hiện hai nhân vật đang tự nhiên đi bộ trên cầu tàu.
+
+【Chất lượng hình ảnh】
+Hãy tận dụng các kỹ thuật sau để hình ảnh giống cảnh quay thực tế nhất có thể.
+
+・Dựng hình dựa trên vật lý
+・Tán xạ khí quyển và phối cảnh không khí
+・Mây thể tích
+・Mô phỏng mặt nước theo các quy luật vật lý
+・Phản xạ Fresnel
+・Phản xạ và khúc xạ theo thời gian thực
+・Bóng đổ tự nhiên và ambient occlusion
+・Chiếu sáng HDR
+・Độ sâu trường ảnh
+・Motion blur
+・Bloom tự nhiên
+・Hạt phim
+・Color grading mang phong cách điện ảnh
+・Khử răng cưa chất lượng cao
+
+Áp dụng hoạt ảnh đi bộ tự nhiên cho các nhân vật, thể hiện cả độ tiếp xúc của bàn chân với mặt đất, chuyển trọng tâm, chuyển động vung tay và sự khác biệt trong chu kỳ bước đi.
+
+Khi cần, hãy sử dụng các tài nguyên 3D hoặc dữ liệu chuyển động bên ngoài có thể xác minh giấy phép sử dụng.
+
+【Thiết lập đầu ra】
+・Thời lượng video 12 giây
+・3840×1920
+・30fps
+・Độ phân giải dựng hình nội bộ 7680×3840
+・4 lần lấy mẫu theo thời gian cho mỗi khung hình
+・Định dạng MP4
+・H.264
+・Âm thanh stereo AAC
+
+Hãy tạo cả tiếng sóng, tiếng gió, tiếng chim hót và tiếng bước chân đồng bộ với chuyển động đi bộ.
+
+【Tối ưu tốc độ xử lý】
+Trước tiên, hãy kiểm tra thông số PC và môi trường phát triển.
+
+Tận dụng xử lý song song trên GPU, bộ nhớ đệm, LOD, quản lý bộ nhớ, dựng hình ngoài màn hình và xuất qua pipe đến FFmpeg để tăng tốc độ dựng hình tối đa mà vẫn duy trì chất lượng hình ảnh.
+
+Tối ưu thiết lập dựng hình nội bộ theo hiệu năng của PC.
+
+【Quy trình sản xuất】
+1. Kiểm tra môi trường phát triển và các dependency
+2. Tạo các tệp và chương trình cần thiết
+3. Biên dịch và chạy
+4. Dựng thử
+5. Tự kiểm tra trực quan các hình ảnh đã tạo
+6. Phân tích nguyên nhân khiến hình ảnh trông giống CG
+7. Lặp lại việc chỉnh sửa và dựng hình
+8. Dựng hình cuối ở độ phân giải cao
+9. Kiểm tra toàn bộ video và sửa các điểm thiếu tự nhiên
+10. Lưu video MP4 hoàn thiện vào cả màn hình nền
+
+【Điều quan trọng】
+Đừng xem là hoàn tất chỉ vì chương trình đã chạy được một lần.
+
+Ưu tiên chất lượng hình ảnh và theo sát từng điểm có thể cải thiện bằng cách so sánh với cảnh quay thực tế.
+
+Không được kết thúc ở việc chỉ cung cấp mã nguồn; hãy thực sự tạo tệp, biên dịch, chạy, dựng hình, kiểm tra chất lượng, chỉnh sửa và xuất video.
+
+Sau khi hoàn tất, hãy báo cáo thời gian sản xuất, thời gian dựng hình, các công nghệ đã sử dụng và vị trí lưu tệp đầu ra.
+
+Ngoài ra, hãy lưu mã nguồn, tài nguyên, build script, script dựng hình và README để từ những lần sau vẫn có thể tự do thay đổi cảnh bằng hướng dẫn ngôn ngữ tự nhiên.
+
+Bạn được toàn quyền quyết định về mặt kỹ thuật. Ngoài những thông tin cần xác nhận, hãy tự chủ tiến hành sản xuất.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/photorealistic-lakeside-sunset-film) · [Bài đăng gốc](https://x.com/onofumi_AI/status/2131894163415421082) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2132133602838131064"></a>
+
+### Trò chơi khám phá địa hình hiểm trở chân thực
+
+[David Shapiro (L/0)](https://x.com/DaveShapi) · 2026-12-13
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/realistic-off-road-exploration-game"><img src="../assets/previews/f0581dfec4636ffa39b9184e06117fd7287402341affa4125e6cd9547de41811.jpg" width="840" loading="lazy" alt="Trò chơi khám phá địa hình hiểm trở chân thực"></a>
+
+Prompt tạo một trò chơi khám phá địa hình hiểm trở chân thực, lấy cảm hứng từ EXPEDITIONS: A MudRunner Game, với giới hạn thời gian hai giờ. Sau đó, tác giả bổ sung các prompt định hướng yêu cầu có chỗ vượt sông, thử thách leo dốc và vũng bùn, đồng thời giảm thiểu đường sá; đó là những prompt riêng.
+
+**Prompt**
+
+```text
+Được rồi, bạn có 2 giờ để tạo một trò chơi khám phá địa hình hiểm trở tốt nhất có thể. Hãy sử dụng bất kỳ tài nguyên nào bạn muốn (internet, Blender, GPU của tôi, tôi không quan tâm). Hãy nghĩ đến những trò chơi như EXPEDITIONS (trò chơi MudRunner), KHÔNG phải SnowRunner. Tôi không muốn vận chuyển gỗ xuyên Siberia. Ý tôi là hoạt động khám phá địa hình hiểm trở, ngoài đường. Hãy làm game tốt và chân thực nhất có thể. Bắt đầu tính giờ từ bây giờ, 7:22 sáng theo giờ địa phương.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/realistic-off-road-exploration-game) · [Bài đăng gốc](https://x.com/DaveShapi/status/2132133602838131064) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2132144641176986071"></a>
+
+### Mô hình tiểu cảnh chợ nổi nhiệt đới bằng Three.js
+
+[AlexAImaginator](https://x.com/TraffAlex) · 2026-12-13
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/tropical-river-market-threejs-diorama"><img src="../assets/previews/c3b8e11bd0ad5a48edce4d04cd6e9c0cd2a038489e0b4f9be5b6b1cd06cc8a2e.jpg" width="840" loading="lazy" alt="Mô hình tiểu cảnh chợ nổi nhiệt đới bằng Three.js"></a>
+
+Một cảnh Three.js độc lập mô phỏng khu chợ nổi nhiệt đới được chế tác thủ công vào lúc chạng vạng xanh. Prompt yêu cầu bảy thuyền buôn, những ngôi nhà sàn, một cây cầu gỗ, hình ảnh phản chiếu của đèn lồng, các nhân vật điêu khắc và phần đế được cắt bổ. Cảnh cần có chuyển động xoay chậm trên bàn xoay, một chiếc xuồng với chu kỳ chèo, chuyển động phụ tinh tế, điều khiển quỹ đạo, các tài sản tạo theo quy trình và một tệp HTML hoàn chỉnh có thể chạy ngay.
+
+**Prompt**
+
+```text
+Tạo một tệp HTML duy nhất, tự chứa (three.js qua CDN, ES modules, không cần bước build, không dùng tài nguyên bên ngoài — mọi thứ đều được tạo bằng thủ tục), hiển thị một diorama 3D cách điệu, được điêu khắc mượt mà và xoay chậm: khu chợ sông nhiệt đới vào giờ xanh, với thuyền đèn lồng và những ngôi nhà sàn. Trình bày cảnh như một mô hình sưu tầm thủ công, nhìn từ góc 3/4 gần đẳng phối cảnh, trên nền chàm tím hoàng hôn dịu, liền mạch.
+
+BỐ CỤC / ĐỊNH HƯỚNG NGHỆ THUẬT
+- Bố cục: Uốn một dòng kênh ngọc bích rộng qua khu dân cư ven sông nhỏ gọn. Đặt một cây cầu gỗ cong nhỏ ở phía sau bên phải và một vòng cung thuyền ở phía trước. Một chiếc thuyền mì màu đỏ son duy nhất, bên dưới mái che hổ phách phát sáng, là điểm nhấn sáng nhất. Để lại những khoảng nước tối giữa các vệt phản chiếu của đèn lồng.
+- Bệ và phần cắt lớp: Cắt một khối 22 x 20 xuyên qua bùn rừng ngập mặn, rễ cây lộ ra và dòng sông chảy chậm. Thể hiện một mảng nước xanh đậm chạy dọc mép gần, với một bậc nước nông ấm màu gần mỗi bờ. Đặt toàn bộ cảnh trên gỗ tối phủ sơn mài, có một đường khảm đồng thau hẹp.
+- Hình khối chủ đạo: Tạo hình bảy chiếc thuyền gỗ dài từ các đoạn thân thuôn dần, với hai đầu hất lên, sàn âm và mạn thuyền. Gán cho mỗi thuyền một hoạt động buôn bán riêng: những tháp quả có múi, bó sen hồng, rau xanh, nồi đất hoặc bát mì. Biến đổi mái che nhưng không biến mỗi thuyền thành một cầu vồng khác nhau.
+- Môi trường và kết cấu: Dọc hai bờ là năm ngôi nhà sàn hẹp, cửa chớp dạng nan, lối đi bằng ván không đều và mái ngói men màu xanh teal. Treo những chuỗi đèn lồng giấy có gân dọc trên các sợi dây võng buộc vào những cọc thực tế. Lá chuối, rễ đa và dây leo nở hoa làm mềm hình khối ở cả hai đầu.
+- Nhân vật và những chi tiết khám phá: Một đầu bếp nâng muôi trên nồi đang bốc hơi, trong khi một khách hàng với tay từ chiếc thuyền bên cạnh. Thêm một đứa trẻ cho cá ăn từ bậc thềm, một chú mèo cuộn tròn trong giỏ nông sản và hai nhạc công ngồi dưới cầu. Rải các giỏ, nút buộc neo thuyền và những chiếc đèn giấy gấp nhỏ.
+- Phong cách: Đường cong liên tục thanh thoát, mối ghép được chế tác sắc nét, các cạnh vát nhỏ bắt sáng, bề mặt sơn mờ và một vài điểm nhấn bóng có chủ đích. Dùng các tông màu trung gian bão hòa, vùng sáng ấm và vùng bóng có màu. Gom chi tiết nhỏ thành những cụm dễ đọc, chừa các khoảng yên giữa chúng. Hoàn thiện mặt sau và hai bên với chất lượng tương đương góc nhìn mở đầu.
+- Hình dáng đặc trưng: Bố trí khu chợ quanh một lạch nước rộng, tối và uốn lượn nhẹ. Dựng mỗi thân thuyền qua 16–24 đoạn cong hẹp dần liên tiếp, tách lớp vỏ trong và ngoài, rồi vuốt một vành mảnh lên mũi thuyền. Uốn mái vải giữa các điểm buộc. Để những chiếc đèn lồng lụa có gân dọc tạo các vệt phản chiếu màu mơ và hồng bị ngắt quãng trên mặt sông. Luồn những rễ đước thuôn dần bên dưới các ngôi nhà và xòe những chiếc lá gấp trên nền trời.
+
+TẠO MÔ HÌNH VÀ HOÀN THIỆN
+- Thiết kế để cận cảnh một mô hình thu nhỏ sơn thủ công. Bắt đầu từ đường viền đặc trưng của từng đối tượng, sau đó dựng các mặt cắt và mối nối. Dùng pháp tuyến đỉnh mượt trên các đường cong liên tục (flatShading: false); tách pháp tuyến tại các nếp gấp có chủ ý. Dùng 32–64 đoạn xuyên tâm cho các phần tròn nổi bật và 2–4 bước vát ở nơi cạnh bắt sáng. Thêm đủ hình học để loại bỏ các góc nhìn thấy trên đường bao cong; chỉ làm mượt một lưới thô là chưa đủ.
+- Chỉ dùng các khối hộp đơn giản cho những kết cấu thực sự thẳng. Tạo hình cho các cạnh lộ ra, khoét lõm các ô mở và tạo độ dày cho những lớp vỏ mỏng. Không dùng cảnh voxel, người placeholder dạng hình nguyên thủy, tán lá hình cầu đa giác hoặc các chồng khối rời rạc không liên quan. Điêu khắc nhân vật với tay chân thuôn dần, vai tròn, quần áo có tạo hình, đầu rõ nét và tư thế dồn trọng lượng tự nhiên.
+- Tạo chiều sâu cho bề mặt bằng các chuyển sắc màu sơn tinh tế, vùng tối tiếp xúc dịu tại các mối nối và độ nhám phù hợp với từng vật liệu. Giữ vùng sáng hẹp trên chi tiết viền đánh bóng, rộng trên lớp sơn satin và khuếch tán trên bề mặt tự nhiên. Bảo toàn màu sắc trong vùng bóng. Tránh vùng trắng cháy sáng, đường viền nặng và độ bóng nhựa đồng đều.
+- Kiểm tra khung hình mở đầu ở kích thước thumbnail và kiểm tra đường viền khi xoay đủ một vòng. Giữ một nền rõ ràng phía sau điểm nhấn đang chuyển động. Ưu tiên hình học cho đường cong, chuyển tiếp và chi tiết tiền cảnh; đơn giản hóa các mặt khuất và dùng instance cho những chi tiết lặp nhỏ thay vì làm thô các hình khối chính.
+
+ANIMATION
+- Xoay một group cha duy nhất chứa toàn bộ mô hình trưng bày, bao gồm cả bệ, quanh trục Y thẳng đứng một vòng mỗi 54 giây. Giữ camera và đèn studio đứng yên cho đến khi người xem tương tác. Tạo một khung hình đầu tiên đẹp mắt, trong đó hành động chính đã hiện hữu.
+- Chuyển động đặc trưng: Một chiếc xuồng chở khách thấp lướt dưới cầu và trôi dọc theo dòng kênh rộng, mái chèo lần lượt chạm nước ở hai bên. Gắn mỗi nhịp chèo với một xoáy nước ngắn và cú lao về phía trước. Để các thuyền trong chợ chòng chành trong giới hạn của dây neo.
+- Chuyển động phụ: Làm đèn lồng phát sáng bằng lõi phát xạ, chỉ dùng hai đèn fill cục bộ và các vệt phản chiếu thủ tục hẹp, đứt quãng, neo bên dưới mỗi cụm. Hơi nước cuộn lên từ nồi. Đèn giấy trôi thành một hàng uể oải, còn đom đóm chớp sáng giữa những bộ rễ tối.
+- Dùng thời gian đã trôi qua và chuyển động tuần hoàn mượt mà, không dùng số khung hình. Giữ các bộ phận chuyển động trong tọa độ cục bộ để turntable không bao giờ tách chúng khỏi môi trường xung quanh. Tái sử dụng particle và lệch thời điểm các cử chỉ chờ để tránh đồng bộ máy móc.
+
+RENDERING
+- Dùng WebGLRenderer với khử răng cưa, đầu ra sRGB, tone mapping ACESFilmic và PCFSoftShadowMap. Chiếu sáng mô hình thu nhỏ bằng đèn chính định hướng (shadow map 2048, frustum khớp chặt, normal bias nhẹ), đèn fill bán cầu mềm và đèn viền mờ. Thêm bóng tiếp xúc mềm bên dưới bệ cùng vignette tinh tế, đồng thời giữ mô hình sắc nét.
+- Dùng camera orthographic bắt đầu ở khoảng 31 độ phía trên đường chân trời. Khớp toàn bộ giới hạn bao quát, bao gồm phần tử chuyển động cao nhất và đường chéo của bệ, với khoảng đệm thoải mái ở cả khổ dọc lẫn khổ ngang. Bật OrbitControls với damping, zoom và xoay; tắt pan và autoRotate; ngăn không cho nhìn từ bên dưới bệ. Xử lý resize và giới hạn devicePixelRatio ở mức 2.
+- Chỉ phủ một tiêu đề serif nhỏ, thanh lịch, giãn ký tự, “LANTERN DELTA” ở góc trên bên trái, với dòng “Supper on the floating market” bên dưới. Dùng font hệ thống và độ tương phản đủ với nền. Giữ văn bản cố định, nằm ngoài đường viền và không gây phân tâm.
+- Hướng tới phát lại thời gian thực mượt mà với dưới khoảng 300k triangle hiển thị. Instance các chi tiết lặp, batch hình học tĩnh tương thích và tránh cấp phát trong vòng lặp render. Giữ các lớp trong suốt ở mức thưa, sắp xếp chúng có chủ đích và tránh các bề mặt đồng phẳng.
+
+YÊU CẦU MÃ
+- Mọi thứ nằm trong một tệp HTML. Ghim three.js r160+ và các addon của nó về cùng một phiên bản CDN thông qua importmap. Import OrbitControls dưới dạng ES module. Không tải model, ảnh, font hay thư viện bổ sung.
+- Tạo toàn bộ hình học, màu sắc và texture trong code bằng tính ngẫu nhiên có seed, mesh thủ tục, texture canvas hoặc shader. Dùng một tỉ lệ nhất quán và bảo đảm mọi điểm tiếp xúc, mối nối và giá đỡ lộ ra đều thuyết phục.
+- Tổ chức code thành các hàm tập trung cho bờ sông, thân thuyền thuôn dần, quầy nổi, dây đèn lồng, dải phản chiếu, chu kỳ chèo, cùng các material dùng chung, ánh sáng, điều khiển, resize và vòng lặp animation.
+- Chỉ xuất toàn bộ tệp HTML có thể chạy, không dùng khối Markdown hay phần giải thích.
+
+Cân bằng những vùng sáng màu mật ong ấm áp với sắc ngọc bích và tím đậm. Giữ lại chi tiết của giờ xanh trên mái nhà và gương mặt thay vì dìm toàn cảnh thành màu đen.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/tropical-river-market-threejs-diorama) · [Bài đăng gốc](https://x.com/TraffAlex/status/2132144648889966948) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2132146567935111453"></a>
+
+### Trò chơi trình duyệt: Ngôi nhà biết đi ấm cúng
+
+[rewind](https://x.com/rewind02) · 2026-12-13
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/cozy-walking-house-hill-game"><img src="../assets/previews/6e28559a7c0a3120bdcbad92ff3449dbf569aa9fabea540b0272133b1eea47a9.jpg" width="840" loading="lazy" alt="Trò chơi trình duyệt: Ngôi nhà biết đi ấm cúng"></a>
+
+Một trò chơi có thể chơi trên trình duyệt, trong đó bạn điều khiển một ngôi nhà ấm cúng trên những chân máy khi nó băng qua các ngọn đồi.
+
+**Prompt**
+
+```text
+một ngôi nhà biết đi ấm cúng trên những chân máy, băng qua các ngọn đồi, có thể chơi trên trình duyệt
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/cozy-walking-house-hill-game) · [Bài đăng gốc](https://x.com/rewind02/status/2132146567935111453) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2132153622163288400"></a>
+
+### Glacier Mail: Sa bàn 3D tạo hình thủ tục với đoàn tàu chuyển động
+
+[AlexAImaginator](https://x.com/TraffAlex) · 2026-12-13
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/glacier-mail-train-3d-diorama"><img src="../assets/previews/67746d8502e228632585415413d9fc9ff5fa8712afcf586a26e8ec9227e88759.jpg" width="840" loading="lazy" alt="Glacier Mail: Sa bàn 3D tạo hình thủ tục với đoàn tàu chuyển động"></a>
+
+Prompt yêu cầu tạo một sa bàn Three.js bằng HTML, hoạt động độc lập, mô phỏng đoàn tàu thư màu đỏ thắm băng qua một sông băng trong mờ phía trên cảng cá Bắc Âu. Prompt nêu rõ cảnh quan thu nhỏ nhiều chi tiết, hình học thủ tục, mô hình trưng bày xoay, chuyển động của đoàn tàu và cảng cá, điều khiển camera tương tác, các ràng buộc kết xuất và đầu ra là một tệp HTML hoàn chỉnh có thể chạy ngay. Tác giả mô tả bài đăng gốc là phiên bản Web Work và cho biết phiên bản Pi Agent sử dụng cùng một prompt.
+
+**Prompt**
+
+```text
+Tạo một tệp HTML độc lập duy nhất (three.js qua CDN, ES modules, không cần bước build, không dùng tài nguyên bên ngoài — mọi thứ đều được tạo theo quy trình) để kết xuất một diorama 3D cách điệu, được điêu khắc mượt mà và xoay chậm: một đoàn tàu bưu chính đỏ son băng qua sông băng trong mờ phía trên một cảng cá Bắc Âu tí hon. Trình bày cảnh như một mô hình sưu tầm thủ công, quan sát từ góc 3/4 gần kiểu phối cảnh isometric trên nền hồng băng liền mạch.
+
+BỐ CỤC / ĐỊNH HƯỚNG NGHỆ THUẬT
+- Bố cục: Tạo một cầu đường sắt cao, chạy chéo từ đường hầm đá tối màu đến nhà ga phủ tuyết. Bên dưới là một cửa hang băng xanh rực mở ra vịnh hẹp kín gió. Ba nhà thuyền màu vàng đất ấm và một tàu cá màu cam nhỏ tạo thêm một lớp tỷ lệ cho nửa dưới cảnh.
+- Phần đế và mặt cắt: Cắt một khối hình nêm kích thước 23 x 19 gồm sông băng và biển, hạ xuống một bệ màu xanh midnight phủ màu nhuộm. Làm lộ các lớp tuyết trắng bị nén, dải băng cyan, những đường sỏi mảnh mắc kẹt và đá granite tối màu. Ở phần vịnh hẹp, cho thấy các thể tích lớn hơn nằm dưới mặt nước của nhiều mảnh băng nổi.
+- Hình khối chủ đạo: Tạo sông băng từ những cánh đồng băng dốc rộng, bị chia cắt bởi các khe nứt thuôn dần. Khoét sâu hang bằng những vòng xanh bất quy tắc lồng vào nhau, với một đoạn uốn tối bên trong và bậc thềm màu ngọc lam phát sáng. Tạo vài măng băng không đều dọc lối vào, tuyệt đối không dùng một màn gồm các mũi nhọn giống hệt nhau lặp lại.
+- Môi trường và cấu trúc: Dựng một nhịp cầu giàn thép với hệ thanh tam giác dễ nhận biết, các mố cầu bằng đá và nền đường ray phủ bụi tuyết. Mô hình hóa một đầu máy màu đỏ thẫm nhỏ gọn và hai toa bưu chính có cửa màu kem. Cho nhà ga mái xanh dốc, mái che bằng gang, xe đẩy bưu kiện và các cửa sổ màu hổ phách ấm.
+- Nhân vật và những chi tiết khám phá: Một nhân viên bưu chính kéo xe trượt chở các bưu kiện được gói về phía đoàn tàu. Một thủy thủ cuộn dây thừng trên tàu cá. Đặt một con hải cẩu và hải cẩu con trên tảng băng trôi, thêm hàng rào chắn tuyết dọc sống núi và những ụ tuyết bị gió bào mòn ở phía khuất gió của các tòa nhà.
+- Phong cách: Các đường cong liên tục mềm mại, mối nối được chế tác sắc nét, cạnh vát nhỏ bắt nắng, bề mặt sơn mờ và một vài điểm nhấn bóng có chủ đích. Dùng các gam trung tính bão hòa, vùng sáng ấm và bóng có màu. Gom các chi tiết nhỏ thành những cụm dễ đọc, chừa các khoảng thoáng giữa chúng. Hoàn thiện mặt sau và hai bên với tiêu chuẩn tương đương khung hình mở đầu.
+- Hình dáng đặc trưng: Để một lớp tuyết mềm phủ tràn lên băng xanh nứt vỡ, cuộn qua miệng hang thành một gờ tuyết không đều. Hòa ánh sáng ngọc lam ở mép nước vào sắc xanh mực bên trong hang. Chỉ giữ các mặt tách sắc nét trên phần băng trơ. Cho đoàn tàu đỏ mái cong nhẹ, các hốc cửa sổ màu kem lõm vào, máng hứng nước mưa mảnh và vành bánh xe tiện tròn. Lặp lại vệt đỏ son của đoàn tàu bằng một phản chiếu đứt đoạn mảnh giữa những thân tàu cá cong.
+
+TẠO MÔ HÌNH VÀ HOÀN THIỆN
+- Thiết kế để quan sát cận cảnh như một mô hình tỷ lệ sơn thủ công. Bắt đầu từ đường bao đặc trưng của từng đối tượng, sau đó dựng các mặt cắt và mối nối. Dùng pháp tuyến đỉnh mượt trên các đường cong liên tục (flatShading: false); tách pháp tuyến tại những nếp gấp có chủ ý. Dùng 32–64 phân đoạn xuyên tâm cho các bộ phận tròn nổi bật và 2–4 bước vát ở nơi cạnh bắt sáng. Thêm đủ hình học để loại bỏ các góc nhìn thấy trên đường bao cong; chỉ làm mượt một lưới thô là chưa đủ.
+- Chỉ dùng các khối hộp đơn giản cho những cấu trúc thực sự thẳng. Tạo hình cho các cạnh lộ rõ, khoét lõm các ô mở và tạo độ dày cho những lớp vỏ mỏng. Không dùng cảnh voxel, người dạng hình khối tạm, tán cây dạng quả cầu đa giác hay các chồng khối rời rạc không liên quan. Điêu khắc nhân vật với tay chân thuôn, vai tròn, quần áo có hình khối, đầu rõ ràng và tư thế chịu lực tự nhiên.
+- Tạo chiều sâu cho bề mặt bằng các chuyển sắc màu sơn tinh tế, vùng tối tiếp xúc mềm tại mối nối và độ nhám phù hợp với từng vật liệu. Giữ vùng sáng hẹp trên chi tiết viền đánh bóng, rộng trên sơn satin và tán xạ trên bề mặt tự nhiên. Bảo toàn màu sắc trong vùng bóng. Tránh vùng trắng cháy sáng, đường viền nặng và độ bóng nhựa đồng nhất.
+- Kiểm tra khung hình mở đầu ở kích thước thumbnail và kiểm tra đường bao trong suốt một vòng xoay. Giữ một nền rõ ràng phía sau tiêu điểm đang chuyển động. Ưu tiên hình học cho các đường cong, đoạn chuyển tiếp và chi tiết tiền cảnh; đơn giản hóa các mặt bị che khuất và dùng instance cho những chi tiết nhỏ lặp lại thay vì làm thô các hình khối chính.
+
+ANIMATION
+- Xoay một group cha duy nhất chứa toàn bộ mô hình trưng bày, bao gồm cả phần đế, quanh trục Y thẳng đứng một vòng trong 58 giây. Giữ camera và đèn studio cố định cho đến khi người xem tương tác. Tạo một khung hình đầu tiên đẹp mắt, trong đó hành động chính đã hiện rõ.
+- Chuyển động chủ đạo: Cho đoàn tàu chạy qua cầu trên một tuyến vòng núi ẩn. Phanh ở nhà ga, mở toa bưu chính và đẩy xe chở bưu kiện vào tầm nhìn. Điều khiển các luồng khói phụt từ đầu máy theo tốc độ; để chúng trôi ngang và tan dần trước khi che khuất giàn cầu.
+- Chuyển động phụ: Những tảng băng nhỏ từ từ xoay hướng trong cảng, trong khi hải cẩu quay đầu. Con thuyền kéo căng dây neo ở mũi. Một ánh lấp lánh chạy dọc vách hang và thỉnh thoảng có giọt nước rơi từ măng băng, để lại những vòng xanh-trắng trên mặt nước tối.
+- Dùng thời gian đã trôi qua và chuyển động tuần hoàn mượt mà, không dùng số khung hình. Giữ các bộ phận chuyển động trong tọa độ cục bộ để turntable không tách chúng khỏi môi trường xung quanh. Tái sử dụng particle và làm lệch thời điểm các cử chỉ chờ để tránh đồng bộ máy móc.
+
+RENDERING
+- Dùng WebGLRenderer với khử răng cưa, đầu ra sRGB, ACESFilmic tone mapping và PCFSoftShadowMap. Chiếu sáng mô hình bằng nguồn sáng chính định hướng (shadow map 2048, frustum khớp sát, bias pháp tuyến nhẹ), ánh sáng môi trường bán cầu mềm và một rim light mờ. Thêm bóng tiếp xúc mềm bên dưới đế cùng vignette tinh tế, đồng thời giữ mô hình sắc nét.
+- Dùng camera orthographic bắt đầu ở khoảng 31 độ phía trên đường chân trời. Căn toàn bộ bounding box, bao gồm phần tử chuyển động cao nhất và đường chéo của đế, với khoảng đệm thoải mái ở cả bố cục dọc lẫn ngang. Bật damping, zoom và xoay cho OrbitControls; tắt pan và autoRotate; ngăn không cho quan sát từ bên dưới đế. Xử lý resize và giới hạn devicePixelRatio ở mức 2.
+- Chỉ phủ một tiêu đề serif nhỏ, thanh lịch, giãn chữ “GLACIER MAIL” ở góc trên bên trái, bên dưới là “The smallest station in the north”. Dùng font hệ thống và độ tương phản đủ với nền. Giữ văn bản cố định, nằm ngoài đường bao và không gây chú ý.
+- Hướng đến phát lại mượt theo thời gian thực với khoảng dưới 300k tam giác hiển thị. Dùng instance cho các chi tiết lặp lại, gộp các hình học tĩnh tương thích và tránh cấp phát trong vòng lặp render. Giữ các lớp trong mờ thưa, sắp xếp chúng có chủ đích và tránh các bề mặt đồng phẳng.
+
+YÊU CẦU MÃ
+- Mọi thứ nằm trong một tệp HTML duy nhất. Ghim three.js r160+ và các addon của nó vào cùng một phiên bản CDN thông qua importmap. Import OrbitControls dưới dạng ES module. Không tải model, hình ảnh, font hay thư viện bổ sung.
+- Tạo toàn bộ hình học, màu sắc và texture trong mã bằng random có seed, mesh tạo theo quy trình, texture canvas hoặc shader. Dùng tỷ lệ nhất quán và khiến mọi điểm tiếp xúc, mối nối và giá đỡ nhìn hợp lý.
+- Tổ chức mã thành các hàm tập trung cho các lớp sông băng, vòng hang, hình học giàn cầu, chuyển động đường ray, sân ga bưu chính, tảng băng neo cố định, cùng các vật liệu dùng chung, ánh sáng, điều khiển, resize và vòng lặp animation.
+- Chỉ xuất tệp HTML hoàn chỉnh có thể chạy, không dùng khối Markdown hay lời giải thích.
+
+Dùng màu đỏ son ấm trên nền băng phát sáng, không dùng một mảng trắng tinh. Mỗi mảng tuyết cần đủ bóng lạnh để thể hiện độ dày.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/glacier-mail-train-3d-diorama) · [Bài đăng gốc](https://x.com/TraffAlex/status/2132153629222019573) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2132171050947682309"></a>
+
+### Hoạt ảnh chân thực về tế bào miễn dịch ăn vi khuẩn
+
+[Synthex](https://x.com/Synthexfr) · 2026-12-13
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/immune-cell-bacterium-engulfment-animation"><img src="../assets/previews/aef436f53e23340089d3209bd3197a187f3f3b3c6a12c1b82a88a86e810e7b3a.jpg" width="840" loading="lazy" alt="Hoạt ảnh chân thực về tế bào miễn dịch ăn vi khuẩn"></a>
+
+Tác giả cung cấp rõ ràng câu lệnh một câu được dùng để tạo hoạt ảnh chân thực dài 15 giây về một tế bào miễn dịch bao lấy vi khuẩn. Trình tự minh họa cho thấy tế bào bao quanh vi khuẩn, kéo vi khuẩn vào bên trong rồi đóng kín trong một bong bóng; phần nhạc và hiệu ứng âm thanh được tạo bằng mã.
+
+**Prompt**
+
+```text
+một hoạt ảnh chân thực dài 15 giây về tế bào miễn dịch ăn vi khuẩn
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/immune-cell-bacterium-engulfment-animation) · [Bài đăng gốc](https://x.com/Synthexfr/status/2132171050947682309) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2132172459340398768"></a>
+
+### Những người trục vớt chuông: Phim ngắn điện ảnh chân thực như ảnh về đại dương lơ lửng
+
+[Hayden](https://x.com/haydenbleasel) · 2026-12-13
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/suspended-ocean-bell-fishers-cinematic-film"><img src="../assets/previews/9731c4c9b345df5234f174b2c3008d442b578e0dcfb8e131348143498ff8f36d.jpg" width="840" loading="lazy" alt="Những người trục vớt chuông: Phim ngắn điện ảnh chân thực như ảnh về đại dương lơ lửng"></a>
+
+Một prompt chi tiết cho phim ngắn điện ảnh dài 40 giây, lấy bối cảnh bên dưới một đại dương lơ lửng, theo chân những người trục vớt khi họ thu hồi một chiếc chuông nhà thờ bằng đồng. Prompt mô tả một thế giới lấy cảm hứng từ Địa Trung Hải, cú máy liên tục từ dưới nước lên mặt nước, mô phỏng nước và ánh sáng dựa trên nguyên lý vật lý, quy trình kết xuất tùy chỉnh, âm thanh đồng bộ và các yêu cầu bàn giao.
+
+**Prompt**
+
+```text
+Tạo một phim ngắn điện ảnh dài 40 giây, có độ chân thực phi thường, mang tên The Bell Fishers, lấy bối cảnh trong một thế giới nguyên bản nơi toàn bộ đại dương lơ lửng cách bề mặt Trái Đất khoảng 100 mét.
+
+Bên dưới đại dương là một thành phố ven biển Địa Trung Hải bị bỏ hoang, chứa đầy kiến trúc hàng trăm năm tuổi, mái ngói đất nung, những con phố lát đá cuội hẹp, các nhà thờ lớn, cầu dẫn nước đổ nát và những khu vườn phủ đầy cây cỏ. Phía trên thành phố, tàu thuyền di chuyển trên một vùng nước rộng vô tận, hoàn toàn không biết đến thế giới phi thường bên dưới thân tàu, ngoại trừ những gì có thể nhìn thấy qua tầng nước biển.
+
+Cư dân của thế giới này đã thích nghi với hiện tượng địa chất bất khả thi ấy. Họ sống trên những khu định cư nổi khổng lồ trên bề mặt đại dương lơ lửng và sử dụng các tàu đánh bắt công nghiệp để trục vớt tàn tích của nền văn minh cũ từ những thành phố bỏ hoang bên dưới.
+
+Bộ phim theo chân hành trình trục vớt chiếc chuông đồng cuối cùng từ nhà thờ của một thành phố đã bị lãng quên.
+
+Trong vũ trụ này chỉ có đúng một hiện tượng vật lý bất khả thi: đại dương lơ lửng trên bầu trời. Mọi khía cạnh khác của thế giới phải vận hành với độ chân thực vật lý phi thường. Trọng lực, động lượng, lực nổi, tán xạ khí quyển, động lực học chất lưu, tương tác vật liệu, lực căng cơ học, cũng như sự lan truyền của ánh sáng và âm thanh đều phải tạo cảm giác hoàn toàn đáng tin.
+
+Bộ phim cần mang cảm giác như một tác phẩm khoa học viễn tưởng live-action khổ lớn, kinh phí cao, được quay tại một địa điểm có thật. Phim phải bí ẩn, đẹp đến nghẹt thở, giàu sức mạnh cảm xúc và khác biệt với mọi thứ người xem từng chứng kiến.
+
+0–4 giây — Có điều gì đó không ổn
+
+Mở đầu bằng một khuôn hình cố định ngang tầm mặt đất, ghi lại một con phố kiểu Ý tuyệt đẹp nhưng bị bỏ hoang vào sáng sớm. Những tòa nhà đá vôi phong hóa, cửa chớp màu phấn bạc màu, dây thường xuân leo bám, chậu đất nung vỡ và hoa dại mọc giữa các viên đá cuội.
+
+Một vũng nước nhỏ nằm ở tiền cảnh. Bề mặt vũng nước bắt đầu rung động.
+
+Những hoa văn ánh sáng xanh ngọc lam khúc xạ khổng lồ, chuyển động chậm, gợn qua con phố và kiến trúc xung quanh. Một bóng đen lớn đến mức phi lý lướt qua các tòa nhà, nhấn chìm toàn bộ con phố vào bóng tối.
+
+Trong hình phản chiếu của vũng nước, ta thoáng thấy không thể nhầm lẫn hình bóng của một con tàu khổng lồ đang đi xuyên qua bầu trời.
+
+Chưa được để lộ đại dương.
+
+4–9 giây — Bầu trời bất khả thi
+
+Cắt sang một toàn cảnh thiết lập siêu rộng phi thường từ nóc một nhà thờ bỏ hoang.
+
+Để lộ toàn bộ thành phố trải dài về phía những dãy núi xa xôi. Phía trên thành phố, chiếm phần lớn bố cục, là mặt dưới gợn sóng của một đại dương lơ lửng khổng lồ.
+
+Hàng triệu tấn nước xanh ngọc lam rực rỡ treo trên bầu trời. Ánh nắng xuyên qua lòng nước, tạo ra những cột sáng thể tích khổng lồ từ từ quét qua kiến trúc bên dưới. Những đàn cá bơi ngay phía trên đầu. Bóng tàu di chuyển qua các lớp nước xa. Ranh giới dưới của đại dương nhẹ nhàng uốn lượn, thỉnh thoảng trút xuống những giọt nước khổng lồ, rơi như những trận mưa cô lập lên thành phố.
+
+Máy quay hầu như không chuyển động. Hãy để người xem có thời gian cảm nhận quy mô bất khả thi của cảnh tượng trước mắt.
+
+9–13 giây — Những người đánh cá
+
+Cắt đến bề mặt đại dương.
+
+Một tàu trục vớt màu đỏ gỉ, phong hóa nặng nề, chòng chành dữ dội trên biển khơi dưới ánh nắng ban mai rực rỡ. Những tời cơ khí khổng lồ quay dưới sức căng. Các dây cáp thép dày biến mất vào làn nước dữ dội.
+
+Thể hiện một chuỗi cận cảnh thân mật về các chi tiết cơ khí mang tính điện ảnh. Nước mặn chảy dọc thép bị ăn mòn. Những bánh răng khổng lồ ăn khớp. Từng sợi cáp bện siết lại dưới tải trọng. Một bàn tay đeo găng vận hành cần điều khiển bằng đồng thau cũ. Nước bắn tung tóe vào mạn tàu.
+
+Cỗ máy phải tạo cảm giác nặng nề, hữu dụng, nguy hiểm và vô cùng quen thuộc với những người vận hành nó.
+
+13–18 giây — Chiếc chuông cuối cùng
+
+Cắt trở lại bên dưới đại dương, bên trong tàn tích lộ thiên của tháp chuông một nhà thờ đồ sộ.
+
+Một chiếc chuông đồng khổng lồ được chạm khắc tinh xảo treo trên kết cấu đỡ bằng gỗ đang mục nát. Bề mặt chuông phủ lớp oxy hóa hàng thế kỷ, lớp gỉ xanh tuyệt đẹp, những dòng chữ khắc đã mòn và bụi tích tụ.
+
+Một thiết bị trục vớt cơ khí treo trên các dây cáp thép thả xuống từ đại dương phía trên đã cố định quanh đỉnh chuông.
+
+Các dây cáp căng dần.
+
+Kết cấu gỗ bắt đầu nứt vỡ dưới tải trọng. Bụi rơi qua những cột sáng xanh ngọc lam. Chim bồ câu bay vọt ra từ kiến trúc xung quanh. Chiếc chuông khổng lồ chuyển động lần đầu tiên sau nhiều thập kỷ, phát ra một âm vang kim loại trầm và ám ảnh.
+
+Phần kết cấu đỡ còn lại sụp xuống, và chiếc chuông bắt đầu được kéo lên.
+
+18–32 giây — Cú máy bất khả thi
+
+Đây là trung tâm của toàn bộ bộ phim. Thực hiện chuỗi cảnh này bằng một cú máy duy nhất, liên tục và có tính vật lý nhất quán, không cắt cảnh, không hòa tan, không chuyển cảnh ẩn và không thay đổi môi trường bằng thao tác hình ảnh.
+
+Bắt đầu ngay bên cạnh chiếc chuông đồng khổng lồ khi nó được kéo lên khỏi tháp nhà thờ. Máy quay di chuyển lên cùng chuông, duy trì bố cục cận ba phần tư trong khi thành phố bỏ hoang dần chìm xuống bên dưới.
+
+Chiếc chuông xoay chậm dưới sức căng của dây cáp. Những mảnh gỗ gãy, bụi và mảnh vữa rơi xuống theo trọng lực. Máy quay nhẹ nhàng bay vòng quanh chuông, để lộ vùng đại dương lơ lửng rộng lớn ngay phía trên.
+
+Khi chiếc chuông tiến gần bề mặt dưới của đại dương, ánh sáng trở nên ngày càng phức tạp. Những vệt phản quang chuyển động lướt qua bề mặt đồng được chạm khắc. Các giọt nước riêng lẻ tách khỏi ranh giới khổng lồ đang gợn sóng phía trên và đập vào ống kính máy quay.
+
+Sau đó, chiếc chuông đi vào đại dương từ bên dưới.
+
+Bề mặt nước phía dưới biến dạng quanh chiếc chuông. Nước kéo dài xuống thành những màn nước trong mờ khổng lồ trước khi vỡ thành hàng nghìn giọt riêng lẻ. Không khí bị giữ lại bên trong lòng chuông rỗng. Các xoáy nước hỗn loạn, bong bóng, bọt và nước bị đẩy dạt bao quanh vật thể đang được kéo lên.
+
+Bám theo chiếc chuông đi thẳng qua ranh giới không khí–nước bên dưới.
+
+Giờ đây máy quay hoàn toàn ở dưới nước. Toàn bộ đặc tính hình ảnh và âm thanh của bộ phim thay đổi tức thì. Ánh nắng trực tiếp được thay thế bằng ánh sáng xanh lục lam tán xạ. Thành phố bên dưới bị bóp méo qua ranh giới dưới đang chuyển động của đại dương. Những đàn cá bạc tản ra quanh chiếc chuông đang đi lên. Hàng nghìn bong bóng khí nổi qua máy quay, phản chiếu và khúc xạ môi trường xung quanh.
+
+Bề mặt phía trên ngày càng sáng. Thân tàu trục vớt khổng lồ, tối đen, hiện ra qua màn mờ dưới nước. Chân vịt, thân tàu ăn mòn, dây thừng và thiết bị treo dần hiện rõ hơn.
+
+Cuối cùng, chiếc chuông trồi qua bề mặt trên của đại dương.
+
+Bám theo chuông đi xuyên qua mặt nước vào ánh nắng ban mai rực rỡ, chói lòa. Một khối lượng nước biển khổng lồ tuôn ra từ bên trong chuông và đổ xuống bề mặt khắc hoa văn. Hàng nghìn giọt nước tản ra thành những cung chậm tuyệt đẹp, được ngược sáng. Ống kính máy quay bị nước phủ một phần; nước tự nhiên chảy đi dưới tác động của trọng lực.
+
+Máy quay trồi lên cạnh tàu trục vớt khi chiếc chuông đung đưa, treo lơ lửng phía trên biển khơi.
+
+Toàn bộ cú máy dài mười bốn giây này phải diễn ra trong một môi trường ba chiều duy nhất, nhất quán về không gian. Người xem phải có thể theo dõi trọn vẹn hành trình vật lý của chiếc chuông, từ nền văn minh bỏ hoang bên dưới đến thế giới phía trên.
+
+Thiết kế độ sâu đại dương, độ cao của tháp, tốc độ tời, quỹ đạo máy quay và kích thước vật lý của môi trường sao cho cú máy này khả thi và thuyết phục.
+
+32–36 giây — Tiếng nói của nó
+
+Cắt sang cận cảnh thân mật chiếc chuông đồng khổng lồ ướt sũng đang treo phía trên boong tàu.
+
+Nước tiếp tục nhỏ từ mép dưới. Ánh nắng ban mai làm lộ những hoa văn chạm khắc tinh xảo bên dưới lớp ăn mòn hàng thế kỷ. Con tàu nhẹ nhàng chòng chành bên dưới.
+
+Một bàn tay người phong hóa đưa vào khuôn hình và thả quả lắc đang bị giữ của chuông.
+
+Chuông ngân.
+
+Để âm thanh vang vọng trên đại dương tưởng như trống vắng. Loại bỏ gần như mọi thành phần khác khỏi nhạc nền.
+
+36–40 giây — Mái nhà
+
+Cắt sang một toàn cảnh telephoto cực rộng, trên cao, nhìn vượt qua tàu trục vớt.
+
+Để lộ cả một thành phố Địa Trung Hải nổi trải dài đến tận đường chân trời.
+
+Hàng nghìn tàu thuyền liên kết với nhau, vườn nổi, mái ngói đất nung được trục vớt, cầu treo, cối xay gió, những chiếc phao nổi khổng lồ và các mảnh kiến trúc cổ tuyệt đẹp đã được lắp ghép thành một nền văn minh thịnh vượng trên bề mặt đại dương.
+
+Các chi tiết kiến trúc phải gợi nhắc rõ ràng đến thành phố bỏ hoang ta đã thấy bên dưới mặt nước. Những cửa chớp xanh ngọc lam dễ nhận biết, các vòm đá vôi nhạt màu và hình dáng đặc trưng của nhà thờ nguyên bản đã được tái dựng bên trên những con sóng.
+
+Ở trung tâm khu định cư là một tháp chuông tráng lệ với một vòm trống nổi bật.
+
+Từng chiếc một, những tiếng chuông xa xôi khắp thành phố nổi bắt đầu đáp lại chiếc chuông trở về.
+
+Giữ nguyên bố cục. Cắt sang màu đen.
+
+Định hướng nghệ thuật
+
+Tạo một bản sắc hình ảnh hoàn toàn nguyên bản, bắt nguồn từ kiến trúc Địa Trung Hải, kỹ thuật hàng hải thế kỷ 19, các cộng đồng đánh cá truyền thống và thể loại viễn tưởng suy đoán mang tầm vóc sử thi.
+
+Thế giới phải mang cảm giác cổ xưa, ấm áp, giàu tính vật chất và đậm chất con người. Kết hợp đá vôi bạc màu vì nắng, đồng oxy hóa, đồng phong hóa, đất nung phai màu, sơn bong tróc, gỗ ngấm muối, thép công nghiệp đỏ gỉ và những sắc độ phi thường của làn nước xanh ngọc lam trong mờ.
+
+Mỗi bề mặt phải kể một câu chuyện. Hãy đưa vào các lớp muối tích tụ, hàu và sinh vật bám, dấu vết sửa chữa kết cấu, rêu, địa y, dấu phong hóa, từng viên ngói riêng lẻ, lớp vữa sứt mẻ, chi tiết liên kết bị ăn mòn, dây thừng bện, những khiếm khuyết tinh tế trên kính và thảm thực vật đang chiếm lại các kiến trúc bị bỏ hoang.
+
+Tạo sự phân biệt hình ảnh mạnh mẽ giữa hai thế giới. Thành phố bỏ hoang bên dưới đại dương phải tĩnh lặng, mộng mị, bí ẩn và được chiếu sáng bởi ánh sáng dưới nước luôn biến đổi. Nền văn minh phía trên phải ấm áp, rực rỡ, lộng gió, tràn đầy sức sống và ngập tràn tinh thần lạc quan của một khởi đầu mới.
+
+Phát triển mọi môi trường, thiết kế kiến trúc, tàu thuyền, vật thể và yếu tố hình ảnh từ con số không. Tạo một vũ trụ hoàn toàn nguyên bản, không có các tham chiếu dễ nhận biết đến những thương hiệu hư cấu hoặc cảnh phim điện ảnh có sẵn.
+
+Mô phỏng nước và quang học
+
+Hãy xem việc kết xuất nước là thách thức kỹ thuật trung tâm của dự án này. Tôi muốn đây trở thành một trong những mô phỏng nước thuyết phục nhất từng được tạo ra bằng một bộ kết xuất tùy biến trong khoảng thời gian cho phép.
+
+Triển khai hệ thống đại dương dựa trên vật lý với nhiều quy mô chuyển động của sóng, từ những đợt sóng lớn khổng lồ đến các gợn mao quản ở quy mô centimet.
+
+Đại dương lơ lửng phải có hai ranh giới vật lý được hoạt ảnh độc lập: một bề mặt trên hỗn loạn và một bề mặt dưới gợn nhẹ, bao quanh một thể tích nước ba chiều liên tục.
+
+Triển khai các hiện tượng sau với độ trung thực cao nhất có thể đạt được.
+- Phản xạ và khúc xạ dựa trên vật lý qua nhiều giao diện không khí–nước.
+- Độ phản xạ Fresnel và phản xạ toàn phần.
+- Sự hấp thụ phụ thuộc bước sóng và tán xạ ánh sáng dưới nước.
+- Các vệt phản quang khúc xạ động chiếu lên hình học kiến trúc phức tạp.
+- Các cột sáng thể tích dưới nước và vật chất dạng hạt lơ lửng.
+- Sự dịch chuyển chất lưu cục bộ quanh các vật thể ba chiều đang chuyển động.
+- Sức căng bề mặt, màn nước mỏng, giọt nước, bọt hỗn loạn, tia nước, bong bóng và nước bắn tung tóe.
+- Nước tích tụ trên và chảy khỏi các bề mặt hình học phức tạp.
+- Vật liệu ướt thuyết phục về mặt vật lý, với độ nhám và độ phản xạ thay đổi.
+- Giọt nước tương tác với ống kính máy quay, tạo ra biến dạng quang học cục bộ.
+- Chuyển tiếp chân thực giữa độ phơi sáng, độ tương phản và đáp ứng màu dưới nước và trên mặt nước.
+Đặc biệt chú ý đến tương tác giữa chiếc chuông đồng và cả hai ranh giới nước. Nước phải phản ứng thuyết phục với hình học chính xác, vận tốc, khối lượng, hướng xoay và phần lòng rỗng của chuông.
+
+Duy trì tính liên tục về vật lý và thời gian trong toàn bộ chuỗi cảnh. Mọi phản chiếu phải tương ứng với môi trường xung quanh. Mọi bóng đổ phải có nguồn sáng nhất quán. Sóng phải lan truyền tự nhiên. Bong bóng phải nổi lên. Vật thể phải có trọng lượng, động lượng và quán tính đáng tin.
+
+Quay phim
+
+Mô phỏng một máy quay điện ảnh kỹ thuật số khổ lớn kết hợp với ống kính anamorphic cổ điển. Kết xuất ở tỷ lệ khung hình điện ảnh 2.39:1, 24fps, với nhòe chuyển động chính xác về mặt vật lý, góc màn trập tự nhiên 180 độ, độ sâu trường ảnh chân thực, quang sai màu tinh tế, hiện tượng lens breathing, biến dạng quang học, hiệu ứng halation trên vùng sáng, hạt phim nhẹ và flare anamorphic được tiết chế đẹp mắt.
+
+Sử dụng các bố cục có chủ đích, lấy cảm hứng từ nguyên tắc của nhiếp ảnh mỹ thuật cổ điển. Chú ý kỹ đến khoảng âm, khung tiền cảnh, phối cảnh khí quyển, thứ bậc thị giác, sự tách biệt màu sắc và mối quan hệ giữa các vật thể ở quy mô con người với những môi trường đồ sộ.
+
+Chỉ giới hạn chuyển động máy quay ở những thời điểm mà nó thực sự đóng góp cho việc kể chuyện. Cú máy liên tục dài mười bốn giây phải tạo cảm giác phi thường chính bởi các cảnh xung quanh được dàn dựng có chủ đích và tiết chế đến vậy.
+
+Tránh mỹ học trò chơi điện tử, màu sắc bão hòa quá mức, bloom nhân tạo, bề mặt thủ tục quá sạch sẽ, chuyển động không trọng lượng, sự lặp lại lộ liễu và hậu kỳ điện ảnh chung chung.
+
+Mỗi khung hình phải trông như một bức ảnh chụp thứ không thể tồn tại.
+
+Thiết kế âm thanh
+
+Tạo một không gian âm thanh đồng bộ hoàn toàn nguyên bản. Thu âm hoặc tổng hợp theo quy trình âm thanh của gió lùa qua những con phố bỏ hoang, chim ở xa, gỗ kẽo kẹt, tời cơ khí, dây cáp thép căng, sóng biển, dòng chảy hỗn loạn dưới nước, bong bóng và nước đập vào máy quay.
+
+Mô phỏng sự thay đổi mạnh mẽ trong cách âm thanh lan truyền khi máy quay đi qua từng ranh giới nước.
+
+Đặc biệt chú ý đến chiếc chuông đồng. Sử dụng tổng hợp mode hoặc một kỹ thuật dựa trên vật lý khác để tạo ra các tần số cộng hưởng, họa âm kim loại phức tạp và độ ngân tự nhiên kéo dài dựa trên kích thước ước tính và đặc tính vật liệu của chuông.
+
+Xây dựng một bản nhạc nguyên bản xoay quanh các tần số cộng hưởng của chính chiếc chuông. Đưa những tần số đó vào thật tinh tế trong các cảnh mở đầu, để khi chuông cuối cùng ngân lên, người xem nhận ra họ đã nghe thấy những mảnh âm thanh từ tiếng nói của nó trong suốt bộ phim.
+
+Những tiếng chuông đáp lại từ nền văn minh xa xôi ở cuối phim phải hoàn tất bản nhạc.
+
+Thực hiện kỹ thuật
+
+Tạo bộ máy kết xuất tăng tốc bằng GPU tùy biến của riêng bạn bằng C++ hoặc Rust. Phát hiện phần cứng hiện có và chọn các API đồ họa, tính toán phù hợp nhất.
+
+Phát triển các hệ thống hình học thủ tục, vật liệu dựa trên vật lý, kết xuất khí quyển, mô phỏng nước, hệ thống hạt, chiếu sáng động, mô phỏng máy quay điện ảnh, hoạt ảnh và quy trình hậu kỳ cần thiết để hiện thực hóa tầm nhìn này.
+
+Kết hợp thông minh ray tracing, rasterization, compute shader, cấu trúc tăng tốc không gian, tích lũy theo thời gian, mô phỏng đa quy mô, lấy mẫu thích ứng và tiền tính toán ngoại tuyến khi phù hợp. Tập trung độ trung thực mô phỏng cao nhất vào những vùng tương tác trực tiếp với máy quay và các vật thể chính.
+
+Toàn bộ hình ảnh cuối phải được tạo bằng bộ kết xuất tùy biến của bạn. Không sử dụng mô hình tạo ảnh hoặc video, phông nền ảnh dựng sẵn, cảnh quay từ các bộ phim hiện có, tài sản cảnh tải xuống hoặc biến dạng ảnh hai chiều để mô phỏng các hiệu ứng ba chiều chính.
+
+Đặt mục tiêu độ phân giải 4K nguyên bản ở 24fps. Nếu giới hạn tính toán buộc phải thỏa hiệp, hãy ưu tiên độ trung thực hình ảnh, tính hợp lý vật lý và tính nhất quán theo thời gian hơn độ phân giải danh nghĩa.
+
+Làm việc này trong 6 giờ. Sử dụng toàn bộ thời gian có thể để đạt được kết quả phi thường nhất mà bạn có khả năng tạo ra.
+
+Bắt đầu bằng việc xác lập định hướng hình ảnh, kích thước vật lý, bố cục cảnh quay và ngân sách hiệu năng kết xuất. Phát triển sớm cú máy liên tục dưới nước vì đây là thách thức kỹ thuật lớn nhất của bộ phim.
+
+Trong suốt quá trình, liên tục kết xuất và kiểm tra trực quan các khung hình thử. Tạo contact sheet về quá trình sản xuất đang phát triển. Đánh giá đầu ra thực tế một cách nghiêm khắc theo tiêu chuẩn hiệu ứng hình ảnh của phim truyện chuyên nghiệp. Kiểm tra chi tiết ở độ phân giải đầy đủ, phản chiếu, bóng đổ, giao tuyến với nước, chuyển động và ánh sáng. Xác định những điểm yếu nhất trong mỗi cảnh và cải thiện chúng một cách có hệ thống.
+
+Thiết lập bản xem trước đầu-cuối của toàn bộ bộ phim từ lâu trước hạn kết xuất cuối. Dành đủ thời gian để kết xuất, mã hóa và kiểm tra trực quan toàn bộ 960 khung hình. Không để một thách thức kỹ thuật riêng lẻ nào ngăn cản việc hoàn thành bộ phim.
+
+Bàn giao các hạng mục sau:
+- Bộ phim điện ảnh hoàn chỉnh dài 40 giây với âm thanh nguyên bản đồng bộ.
+- Mã nguồn đầy đủ, có thể tái lập của bộ kết xuất và các mô phỏng.
+- Tuyển tập ảnh tĩnh sản xuất điện ảnh ở độ phân giải đầy đủ.
+- Một video phân tích kỹ thuật ngắn riêng, thể hiện hình học, wireframe, mô phỏng chất lưu, các lớp ánh sáng và kết quả compositing cuối của cú máy liên tục dưới nước.
+- Một báo cáo kỹ thuật ngắn gọn ghi lại những gì đã triển khai, phần cứng được sử dụng, hiệu năng kết xuất và mọi phép xấp xỉ đã thực hiện.
+Không đưa lớp phủ kỹ thuật, văn bản, tiêu đề, watermark hoặc phần giới thiệu tên tuổi vào bộ phim chính.
+
+Trên hết, tôi muốn người xem trải nghiệm một điều họ chưa từng thấy. Hãy khiến điều bất khả thi trở nên chân thực về mặt vật lý. Hãy khiến thế giới này đủ đẹp để họ ước nó tồn tại. Và đến khi tiếng chuông cuối cùng ngân lên, hãy khiến họ hiểu vì sao một người lại sẵn sàng đi xa đến mức phi thường như vậy để đưa nó về nhà.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/suspended-ocean-bell-fishers-cinematic-film) · [Bài đăng gốc](https://x.com/haydenbleasel/status/2132172470140666365) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2132187064946905258"></a>
+
+### Cảnh drone rượt đuổi điện ảnh qua thành phố ướt trong Blender
+
+[Ce0.Absolute](https://x.com/Vagovod196858) · 2026-12-13
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/cinematic-drone-chase-wet-city"><img src="../assets/previews/7609086b8a66142efb6caa7eb80299637383ce72f1b8571f9c8f486f37bfcd98.jpg" width="840" loading="lazy" alt="Cảnh drone rượt đuổi điện ảnh qua thành phố ướt trong Blender"></a>
+
+Tạo một cảnh Blender điện ảnh dài 15 giây, bám theo một chiếc drone bốn cánh quạt tốc độ cao xuyên qua thành phố lúc chiều tối ướt mưa, luồn qua các chướng ngại vật đô thị và vượt qua những đoàn tàu điện trước khi bay lên trên các mái nhà. Prompt này yêu cầu camera rượt đuổi liên tục, hệ thống ánh sáng và phản chiếu chi tiết, cùng đầu ra là một cảnh Blender có thể chỉnh sửa.
+
+**Prompt**
+
+```text
+Tạo một cảnh Blender điện ảnh dài 15 giây ở 60 fps. Ngay từ khung hình đầu tiên, một drone bốn cánh quạt nhỏ đã bay nhanh ở độ cao ngang mặt đường, với các cánh quạt đang quay. Drone lướt sát trên con phố ướt lúc chiều tối, nghiêng gấp vào một con hẻm hẹp, luồn qua các dây cáp treo, cầu thang thoát hiểm và biển hiệu cửa hàng phát sáng, rồi xuyên qua một khoảng trống hẹp giữa hai đoàn tàu điện đang chạy qua. Hiển thị khoảng trống mở ra trước khi drone bay vào, đồng thời tạo tia nước bắn ngang từ một vũng nước khi drone ngóc lên và bay qua các mái nhà.
+
+Sử dụng một camera rượt đuổi duy nhất, liên tục, đặt hơi chếch phía sau và cao hơn drone. Luôn giữ đường bay và khoảng trống trong khung hình, không cắt cảnh hoặc zoom. Thêm thân drone chi tiết với đèn LED nhấp nháy và cánh quạt nhòe chuyển động, mặt đường nhựa ướt có phản chiếu, hơi nước bốc lên từ các miệng thông gió trên phố, biển neon không có chữ đọc được, cùng đường chân trời thành phố ở xa với những ô cửa sổ ánh vàng dưới nền hoàng hôn cam tím dịu.
+
+Cảnh toàn màn hình duy nhất. Không dùng màn hình chia đôi, HUD, giao diện người dùng hoặc lớp phủ văn bản. Lưu cảnh có thể chỉnh sửa dưới dạng drone_run.blend.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/cinematic-drone-chase-wet-city) · [Bài đăng gốc](https://x.com/Vagovod196858/status/2132187474210213930) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2132260848588444095"></a>
+
+### Trình mô phỏng phá dỡ tòa nhà bằng chất nổ
+
+[np](https://x.com/Nlckp73) · 2026-12-13
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/building-demolition-explosives-game"><img src="../assets/previews/0e74c592d8044166dfd8a737fdef80ad51a69c9df04bf46ea97ae7e1f5badc75.jpg" width="840" loading="lazy" alt="Trình mô phỏng phá dỡ tòa nhà bằng chất nổ"></a>
+
+Prompt do người khác đề xuất và tác giả bài đăng đã thử nghiệm trên Astra 6.2 và 6.3. Yêu cầu tạo một trò chơi phá dỡ tòa nhà bằng chất nổ, với các cấp độ ngày càng khó và hệ thống phần thưởng, được tối ưu cho trình duyệt trên máy tính và thiết bị di động.
+
+**Prompt**
+
+```text
+Tôi muốn bạn tạo một trò chơi siêu chân thực nhưng đủ nhẹ để chơi trên trình duyệt web bằng cả máy tính và thiết bị di động. Trò chơi là một trình mô phỏng phá dỡ tòa nhà, tiến triển qua nhiều giai đoạn, bắt đầu với các cấp độ dễ rồi tăng dần độ khó. Hãy thiết kế một hệ thống phần thưởng. Ý tưởng là thực hiện việc phá dỡ bằng chất nổ thay vì công cụ thủ công. Tôi muốn bạn thiết kế trò chơi hấp dẫn nhất có thể mà vẫn đảm bảo tính chính xác về mặt kỹ thuật.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/building-demolition-explosives-game) · [Bài đăng gốc](https://x.com/Nlckp73/status/2132260848588444095) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2132461422005108867"></a>
+
+### Phim tài liệu kỹ thuật về máy quét quang khắc EUV
+
+[Leohuan](https://x.com/leohuanfang) · 2026-12-14
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/euv-lithography-scanner-documentary"><img src="../assets/previews/44ba1fec4480b60f93fb1a3a376ddbaeb731361aa46c55a393123c8440f26506.jpg" width="840" loading="lazy" alt="Phim tài liệu kỹ thuật về máy quét quang khắc EUV"></a>
+
+Tác giả cung cấp prompt này cho một dự án Blender mô phỏng máy quét quang khắc EUV có thiết kế tổng quát và hình ảnh chân thực, đồng thời trình bày đường đi của ánh sáng qua máy trong một phim tài liệu kỹ thuật dài 90 giây. Prompt nêu rõ quy trình tạo ánh sáng và các thành phần quang học của máy, chuỗi máy quay gồm sáu phần, thiết kế âm thanh nguyên bản, cùng các bản xuất 4K ngang và dọc được dàn dựng lại.
+
+**Prompt**
+
+```text
+Dùng Blender để dựng mô hình chân thực và chính xác về mặt kỹ thuật của một máy quét quang khắc cực tím sâu (EUV), cỗ máy phức tạp nhất được sử dụng để sản xuất các chip tiên tiến, đồng thời tạo một phim 4K dài 90 giây bám theo đường đi của ánh sáng qua máy.
+
+Nghiên cứu chuyên sâu bằng các nguồn kỹ thuật công khai: cách tạo ra ánh sáng EUV (các giọt thiếc rộng khoảng 30 micromet, bị xung laser CO2 tác động hai lần, với tần suất khoảng 50.000 lần mỗi giây, tạo ra plasma phát xạ ánh sáng bước sóng 13,5 nm), gương hội tụ, hệ thống chân không, các gương đa lớp của hệ quang học chiếu sáng và chiếu, reticle phản xạ (mặt nạ), bàn wafer chuyển động với tốc độ và độ chính xác cực cao, cùng phòng sạch bao quanh máy. Thiết kế một cỗ máy tổng quát; không hiển thị logo hoặc thương hiệu của bất kỳ công ty nào.
+
+Không để con người xuất hiện. Thay vào đó, thể hiện dấu vết của họ: bộ đồ phòng sạch treo cạnh buồng khóa khí, máy tính bảng hiển thị danh sách kiểm tra quy trình, dấu giày trên thảm dính bụi.
+
+Trình tự phim:
+1. Toàn cảnh cỗ máy bên trong phòng sạch được chiếu sáng màu vàng, cho thấy quy mô của nó (xấp xỉ kích thước một chiếc xe buýt).
+2. Máy quay xuyên qua lớp vỏ vào buồng chân không.
+3. Chuyển động siêu chậm: một giọt thiếc rơi xuống, bị xung laser đầu tiên làm dẹt, rồi phát nổ thành plasma phát sáng dưới tác động của xung thứ hai.
+4. Bám theo ánh sáng 13,5 nm vô hình (được trực quan hóa thành một chùm tia tím nhạt) phản xạ qua lại giữa các gương.
+5. Mẫu trên reticle thu nhỏ và in lên wafer; máy quay lao xuống bề mặt wafer cho đến khi thấy các cấu trúc transistor rộng vài nanomet.
+6. Lùi ra để thấy toàn bộ wafer phủ đầy hàng trăm chip, lấp lánh ánh màu.
+
+Tận dụng tối đa persistent mode và nhiều tác vụ con để phản biện kết quả theo các khía cạnh: độ chính xác của vật lý và kỹ thuật, thay đổi tỷ lệ, cách dựng plasma và ánh sáng, vật liệu kim loại và gương, ngôn ngữ máy quay, cũng như độ chân thực tổng thể. Tiếp tục cải thiện cho đến khi sản phẩm có chất lượng như một phim tài liệu kỹ thuật cao cấp.
+
+Âm thanh: tổng hợp nhạc nền và thiết kế âm thanh nguyên bản bằng mã (tiếng ù của chân không, các xung laser thể hiện như những tiếng click theo nhịp). Không sử dụng bất kỳ bản nhạc có sẵn nào.
+
+Bàn giao: bản master 16:9 4K dài 90 giây; phiên bản dọc 9:16 được dàn dựng lại cho khung dọc (không cắt từ bản ngang); toàn bộ dự án Blender; nhật ký các cải tiến chính qua từng vòng lặp; 5 ảnh tĩnh render trong quá trình thực hiện.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/euv-lithography-scanner-documentary) · [Bài đăng gốc](https://x.com/leohuanfang/status/2132461426337825255) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
+<a id="2132463438530052572"></a>
+
+### Website portfolio phòng 3D phong cách thập niên 90
+
+[Eddie Monteiro](https://x.com/TheOnlyOtherEd) · 2026-12-14
+
+<a href="https://www.tripo3d.ai/vi/3d-prompts/90s-3d-room-portfolio-website"><img src="../assets/previews/300a98bc8aeb4e144cadb61f6269ab8dc3f11dbed9623ba0719d961fd4222172.jpg" width="840" loading="lazy" alt="Website portfolio phòng 3D phong cách thập niên 90"></a>
+
+Website portfolio dựa trên những gì Astra biết về tác giả và các dự án họ đã cùng thực hiện, được thiết kế như một căn phòng 3D phong cách thập niên 90.
+
+**Prompt**
+
+```text
+Tạo một website portfolio ấn tượng nhất dựa trên những gì bạn biết về tôi và các dự án chúng ta đã cùng thực hiện. Thiết kế website trông như một căn phòng 3D từ thập niên 90.
+```
+
+[Xem chi tiết ↗](https://www.tripo3d.ai/vi/3d-prompts/90s-3d-room-portfolio-website) · [Bài đăng gốc](https://x.com/TheOnlyOtherEd/status/2132463438530052572) · [Bản demo](https://eduardomonteiro.com/) · [Về danh sách ví dụ](#all-prompts)
+
+---
+
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 447 ví dụ trên trang chính thức →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/vi/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Xem toàn bộ 467 ví dụ trên trang chính thức →</a></strong></p>
 <p><sub>Để README trên GitHub hiển thị mượt mà, chỉ 100 ví dụ mới nhất được trình bày tại đây.</sub></p>
 <br>
 </td></tr>

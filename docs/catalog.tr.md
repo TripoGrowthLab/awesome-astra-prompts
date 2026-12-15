@@ -28,7 +28,7 @@
 **Bir sonraki oyununuz, sahneniz veya etkileşimli dünyanız için bir başlangıç noktası.**
 
 
-**447 · En yeni Astra istemleri**
+**467 · En yeni Astra istemleri**
 
 ## Öne çıkan projeler
 
@@ -55,26 +55,7 @@
 - [Blender’da DeLorean Zaman Makinesi 3B Modeli](#2126381294569292123) · GitHub
 - [Sonsuz Retro-Fütürist GT Bulvarı](#2127463406248534267) · GitHub
 - [İki omuz askılı pamuklu bez çanta](#2129242428494225561) · GitHub
-- [Alacakaranlıkta kayalık uçurumdaki eski taş deniz feneri](#2110054195734982817)
-- [3B Flappy Bird tarzı tropik oyun](#2110069699597971828)
-- [Rolex esintili saatin patlatılmış görünümü](#2110070382002921482)
-- [Yürüme animasyonlu Ogre Blender modeli](#2110139804805693469)
-- [Etkileşimli 3B oyuncu faresi açıklaması](#2110371046071382042)
-- [Samanyolu’nda İlerleyen Güneş Sistemi: 3B Vidalı Yörünge Simülasyonu](#2110380365269639613)
-- [Etkileşimli 3B koi göleti web sitesi](#2111817735181332826)
-- [three.js'te steampunk saat kulesi gece sahnesi](#2112137926922686800)
-- [Şişede Sinematik Fırtına Animasyonu](#2112552671890874585)
-- [3B Lüks İskelet Saat](#2112556579153178940)
-- [Kuzey Atlantik Fırtınası — Gerçekçi 3B Okyanus ve Deniz Feneri Simülasyonu](#2112916773838454922)
-- [Oyuna hazır saman talim mankeni 3B modeli](#2113321027325300784)
-- [Chalk Square: piksel sanatlı 3B dört kare oyunu](#2113602050172785117)
-- [YÜZEN DÜNYA etkileşimli 3B ada sığınağı](#2113627142772899916)
-- [Çalışan End portalına sahip tarayıcı Minecraft oyunu](#2113722581610033330)
-- [Windsock Field etkileşimli piksel sanatlı havaalanı](#2113849897438834851)
-- [Karmaşık prosedürel Three.js 3B sahnesi](#2113900384695755129)
-- [Etkileşimli Prosedürel Tüylü Penguen Oyuncağı](#2113978820302708888)
-- [Disney Esintili Kayalık Adada Masal Şatosu](#2114049877189480835)
-- [Blender’da sinematik Antik Yunan savaş gemisi](#2114056027641413870)
+- [Ultra gerçekçi FPS oyunu ve MP4 fragmanı](#2131784895093707209) · GitHub
 - [Blender’da Sinematik Truva Atı Modeli](#2114060132610957601)
 - [Eyfel Kulesi'ni oluştur](#2114080244046954999)
 - [Ayrıntılı, yıpranmış 3B buharlı tren](#2114092197595201850)
@@ -150,6 +131,25 @@
 - [Spider-Verse Tarzında 3B Dövüş Oyunu Çatı Sahnesi](#2131729356477145139)
 - [YouTube Shorts için 5 Saniyelik Animasyon Oluşturun](#2131776351329833053)
 - [WebGPU'da Yüzen Kamerayla Gerçekçi Su Sahnesi](#2131777346210591154)
+- [Sekme Yerçekimi: Etkileşimli Tarayıcı Fizik Oyuncağı](#2131804764879175837)
+- [Prosedürel Diorama Tarzında Fantastik Kasaba Simülatörü](#2131821994635325513)
+- [Sri Lanka'daki Antik Sigiriya'yı Sinematik Animasyonlarla Yeniden Oluşturun](#2131841432574886272)
+- [Mekânsal Gök Gürültülü Gerilimli Fırtınaya Sahip Gerçekçi Three.js Kano Sahnesi](#2131841529488556365)
+- [Tek Bir HTML Dosyasında Mekanik Saat Açıklama Animasyonu](#2131854418337558901)
+- [Noel Gecesi Şehre Doğru Giden Kırmızı Spor Araba](#2131857809289466362)
+- [Şiddetli Fırtınada Üç Direkli Korsan Kalyonu](#2131862597431664771)
+- [《Nantianmen Projesi · Lingxiao》 Bilim Kurgu Animasyon Kısa Filmi](#2131888346712646123)
+- [C++ ve Metal ile oluşturulan gün batımında göl kıyısında fotogerçekçi video](#2131894163415421082)
+- [Gerçekçi Off-Road Keşif Oyunu](#2132133602838131064)
+- [Three.js ile Tropik Nehir Pazarı Dioraması](#2132144641176986071)
+- [Sevimli Yürüyen Ev Tarayıcı Oyunu](#2132146567935111453)
+- [Buzul Postası: Hareketli Trenli Prosedürel 3B Diorama](#2132153622163288400)
+- [Gerçekçi Bakteri Yutan Bağışıklık Hücresi Animasyonu](#2132171050947682309)
+- [Çan Balıkçıları: Fotogerçekçi Asılı Okyanus Sinematik Kısa Filmi](#2132172459340398768)
+- [Blender'da Islak Şehirde Sinematik Drone Takibi](#2132187064946905258)
+- [Patlayıcılarla Bina Yıkma Simülatörü](#2132260848588444095)
+- [EUV Litografi Tarayıcısı: Mühendislik Belgeseli](#2132461422005108867)
+- [90'lar Esintili 3B Oda Portföy Sitesi](#2132463438530052572)
 
 </details>
 
@@ -269,720 +269,23 @@ iki omuz askılı pamuklu bez çanta
 
 ---
 
-<a id="2110054195734982817"></a>
+<a id="2131784895093707209"></a>
 
-### Alacakaranlıkta kayalık uçurumdaki eski taş deniz feneri
+### Ultra gerçekçi FPS oyunu ve MP4 fragmanı
 
-[JOH](https://x.com/JeurgenHubatsch) · 2026-10-13
+[RezAIT00](https://x.com/RezAIT00) · 2026-12-12
 
-<a href="https://www.tripo3d.ai/tr/3d-prompts/old-stone-lighthouse-dusk-threejs-scene"><img src="../assets/previews/3372900a7318c2aced864caf8be0878a49c17159a768534b8e64e91940397b0d.jpg" width="840" loading="lazy" alt="Alacakaranlıkta kayalık uçurumdaki eski taş deniz feneri"></a>
+<a href="https://www.tripo3d.ai/tr/3d-prompts/realistic-fps-game-trailer"><img src="../assets/previews/69ee615cd853566d0b1643efe3826cd00fb0fb1c77149ec61c56b87f778d7b4c.jpg" width="840" loading="lazy" alt="Ultra gerçekçi FPS oyunu ve MP4 fragmanı"></a>
 
-Paylaşımı yapan kişinin hem Gemini 4 Argon hem de GPT-6 Astra için paylaştığı tek seferlik bir prompt. Prompt, eski taş bir deniz fenerini alacakaranlıkta, dönen ışık huzmesini, fener bekçisinin kulübesini, kıvrımlı bir patikayı, kayalara çarpan dalgaları ve martıları içeren bir Three.js sahnesi ister; tüm sahne tek bir index.html dosyasında yer almalıdır.
-
-**İstem**
-
-```text
-alacakaranlıkta kayalık uçurumdaki eski taş deniz feneri, dönen ışık huzmesi, fener bekçisinin kulübesi, kıvrımlı patika, kayalara çarpan dalgalar, martılar. tek bir index.html dosyası, Three.js
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/old-stone-lighthouse-dusk-threejs-scene) · [Orijinal gönderi](https://x.com/JeurgenHubatsch/status/2110054584769302982) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2110069699597971828"></a>
-
-### 3B Flappy Bird tarzı tropik oyun
-
-[Ivana](https://x.com/ivanainai) · 2026-10-13
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/tropical-3d-flappy-bird-game"><img src="../assets/previews/2d1e98836fad59895d992542f572247007587970c4d4b7ee9b0435c7be18449a.jpg" width="840" loading="lazy" alt="3B Flappy Bird tarzı tropik oyun"></a>
-
-Tek bir HTML dosyasında oynanabilir, yandan görünümlü 3B Flappy Bird tarzı bir oyun için eksiksiz Three.js/WebGL prompt'u. Renkli tropik bir kıyı ortamı, özgün animasyonlu sarı bir kuş, deterministik boru üretimi, sabit fizik değerleri, manuel kontroller, skor, çarpışmalar, yeniden başlatma davranışı ve Otomatik Demo modu tanımlar.
+İçerik sahibinin ilgili gönderisinden alıntılanan istek: Ultra gerçekçi bir FPS oyunu oluşturun ve MP4 formatında bir fragman hazırlayın. Metin, oynanış mekaniklerini veya sahne ayrıntılarını belirtmiyor.
 
 **İstem**
 
 ```text
-Three.js/WebGL kullanarak, TEK bir eksiksiz ve kopyalanıp doğrudan kullanılabilir HTML dosyasında tamamen oynanabilir, yandan görünümlü 3B Flappy Bird tarzı bir oyun oluşturun.
-
-Özgün, renkli bir kuş ve ortam oluşturun. Oyun ekran görüntüsünde güzel görünmeli ve oynanırken hızlı tepki vermelidir.
-
-HTML'nin tamamını TEK bir html kod bloğu içinde döndürün. Kod <!DOCTYPE html> ile başlamalı ve </html> ile bitmelidir. Tüm CSS ve JavaScript'i dahil edin. Açıklama, parça kod veya ek dosya sunmayın.
-
-GÖRSEL YÖN
-
-Turkuaz bir deniz, sıcak güneş ışığı, yumuşak beyaz bulutlar, uzaktaki adalar ve hafif atmosferik derinlik içeren aydınlık, zengin renkli tropik bir kıyı dünyası oluşturun.
-
-Ön planı net ve doygun tutun. Kuşun ve engellerin kolayca görülebilmesi için hafif paralaks içeren, özenle kompoze edilmiş bir arka plan kullanın.
-
-Ana karakter, turuncu gagalı, etkileyici gözlere, küçük hareketli kanatlara ve ayrı ayrı şekillendirilmiş kuyruk tüylerine sahip sevimli, altın sarısı bir 3B kuş olsun. Özenle tasarlanmış bir oyun karakteri hissi vermesini sağlayın.
-
-Kanat çırpışlarını ve hafif gövde hareketlerini canlandırın; kuş yükselirken veya düşerken gövde açısının yumuşak biçimde değişmesini sağlayın.
-
-Engeller, belirgin kalınlığa sahip yuvarlatılmış kenarlı, parlak zümrüt yeşili borular olsun; gerçekçi gölgeler ve güzel yansımalar içersin. Gezilebilir bir boşluğa sahip, katı nesneler olarak net biçimde algılanmalıdırlar.
-
-Zevkli bir aydınlatma, pürüzsüz geometri, yumuşak gölgeler ve ölçülü yansımalar kullanın. Sarı kuş, yeşil borular ve mavi ortam arasında güçlü kontrastı koruyun.
-
-Açılış ekranı bitmiş dünyayı, kuşu ve birkaç boruyu hemen göstermelidir. Arayüzü küçük ve sade tutun.
-
-GAMEPLAY
-
-Gerçek 3B geometri ve derinlik içeren, yandan görünümlü bir oynanış düzlemi kullanın. Açıklıkların ve çarpışmaların kolayca değerlendirilmesi için sabit bir kamera kullanın.
-
-Tıklamak, dokunmak veya Space tuşuna basmak kuşun yukarı doğru kanat çırpmasını sağlar. Kanat çırpışları arasında yerçekimi kuşu aşağı çeker.
-
-Borular sabit hızla kuşa doğru hareket eder. Her boru çifti farklı bir yükseklikte boşluğa sahip olur. Kuş bir çifti başarıyla geçtiğinde tam olarak bir puan verin.
-
-Bir boruya, zemine veya üst oynanış sınırına çarpmak oyunu bitirir. Kısa ve net bir çarpma tepkisi ile son skoru ve çalışan bir Yeniden Başlat düğmesini içeren bir Oyun Bitti paneli gösterin.
-
-Yeniden başlatma; sayfayı yeniden yüklemeden kuşu, boruları, skoru, engel dizisini ve simülasyon durumunu sıfırlamalıdır.
-
-Şu oynanış parametrelerini aynen kullanın:
-
-Kuş konumu: x = -4.5.
-Kuş çarpışma yarıçapı: 0.35 dünya birimi.
-Dikey oynanış sınırları: y = -5.4 ve +5.4.
-Yerçekimi: saniyede kare başına 18 dünya birimi, aşağı yönlü.
-Her kanat çırpışında yukarı yönlü hız 6.8 dünya birimi/saniye olarak ayarlanır.
-Boru hareket hızı: 3 dünya birimi/saniye.
-Boru genişliği: 1.2 dünya birimi.
-Dikey boşluk boyutu: 3.4 dünya birimi.
-Boru çiftleri arasındaki yatay mesafe: 5.5 dünya birimi.
-Boşluk merkezleri y = -2 ile +2 arasında değişir.
-
-Sabit bir simülasyon zaman adımı ve görünen kuş gövdesiyle boru geometrisine karşılık gelen çarpışma kontrolleri kullanın.
-
-Engel yüksekliklerini, başlangıç tohumu 42 olan özel bir tohumlanmış rastgele sayı üreteciyle deterministik olarak oluşturun. Yeniden başlatma aynı engel dizisini yeniden üretmelidir. Dekoratif rastgelelik bu diziyi etkilememelidir.
-
-OTOMATİK DEMO
-
-Üç küçük kontrol sağlayın: Oyna, Otomatik Demo ve Yeniden Başlat.
-
-Otomatik Demo, gerçek oyunu otomatik olarak oynamalıdır. Denetleyicisi yalnızca insan oyuncunun kullanabildiği aynı kanat çırpma eylemini gerçekleştirebilir.
-
-Manuel oyunda kullanılan yerçekimini, engelleri, çarpışma algılamayı ve skor sistemini aynen kullanmalıdır. Kuşu doğrudan yeniden konumlandırmamalı, çarpışmaları devre dışı bırakmamalı veya kuşu ölümsüz kılmamalıdır.
-
-En az 20 saniye süren, akıcı ve izlenebilir bir demo hedefleyin. Denetleyici başarısız olursa gerçek Oyun Bitti durumunu gösterin.
-
-D tuşuna basmak oyunu sıfırlamalı ve Otomatik Demo'yu başlangıçtan başlatmalıdır.
-
-Skoru korurken menüleri ve düğmeleri kaldıran bir Arayüzü Gizle anahtarı sağlayın. Bu özellik temiz ekran kayıtları içindir.
-
-TEKNİK GEREKSİNİMLER
-
-Kurulum veya derleme adımı olmadan masaüstü tarayıcıda doğrudan açılan tek bir HTML dosyası teslim edin. Three.js için sabitlenmiş bir CDN içe aktarmasına izin verilir.
-
-Görünen tüm varlıkları kodla oluşturun. İçe aktarılan model, görüntü dosyası, özgün Flappy Bird sprite'ı veya harici yazı tipi kullanmayın.
-
-Öncelikle kare 1080 × 1080 görüntü alanı için kompoze edin; aynı zamanda duyarlı yeniden boyutlandırmayı destekleyin. Oyun boyunca kuşu ve yaklaşan engelleri görünür tutun.
-
-Net görüntüleme ve akıcı 60 fps hareket hedefleyin. Tarayıcı sekmesi gizlendiğinde simülasyonu duraklatın; böylece geri dönüldüğünde ani bir sıçrama yaşanmaz.
-
-Tarayıcı araçları mevcutsa oluşturulan sonucu inceleyin ve manuel kanat çırpmayı, skorlamayı, boru çarpışmalarını, sınır çarpışmalarını, Yeniden Başlat'ı ve Otomatik Demo'yu test edin.
-
-Güzel görsellere, hızlı tepki veren kontrollere, doğru çarpışmalara ve gerçekten oynanabilir bir oyuna öncelik verin.
-
-Yalnızca eksiksiz HTML'yi tek bir html kod bloğu içinde döndürün.
+BİR FPS OYUNU YAPIN, HER ŞEY ULTRA GERÇEKÇİ OLSUN; ardından güzel bir MP4 fragmanı hazırlayın
 ```
 
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/tropical-3d-flappy-bird-game) · [Orijinal gönderi](https://x.com/ivanainai/status/2110073220946592038) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2110070382002921482"></a>
-
-### Rolex esintili saatin patlatılmış görünümü
-
-[bluumik](https://x.com/bluumik) · 2026-10-13
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/exploded-rolex-inspired-watch-visualization"><img src="../assets/previews/6badd28d27f4e05ffd6d091bcfa30bbc3b2893133cd9f742b643ffc31d3ba969.jpg" width="840" loading="lazy" alt="Rolex esintili saatin patlatılmış görünümü"></a>
-
-bluumik'in, GPT-6 ve Opus 5.5'e verilen aynı yedi kelimelik istek olarak sunduğu bir prompt. İstek, saatin patlatılmış görünümünü talep ediyor; paylaşımda GPT-6'nın sonucunun, saat parçalarının havada birbirinden uzaklaştığı koyu yeşil, etkileşimli bir site olduğu belirtiliyor.
-
-**İstem**
-
-```text
-Rolex esintili saatin patlatılmış görünümü.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/exploded-rolex-inspired-watch-visualization) · [Orijinal gönderi](https://x.com/bluumik/status/2110070382002921482) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2110139804805693469"></a>
-
-### Yürüme animasyonlu Ogre Blender modeli
-
-[Cong Le](https://x.com/CongLe) · 2026-10-13
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/ogre-blender-model-walking-animation"><img src="../assets/previews/dfe08b35c0bb14d6207937da3d095b4c3d91c31026c0dc3a716d1aa7d94ce047.jpg" width="840" loading="lazy" alt="Yürüme animasyonlu Ogre Blender modeli"></a>
-
-Blender’da yürüme animasyonuna sahip bir Ogre oluşturmak için yeniden kullanılabilir bir brief. Asıl yazar, bu brief’in GPT-6 Astra dahil beş yapay zekâ modeliyle, her birinde sıfırdan başlatılan 15 dakikalık oturumlarda kullanıldığını belirtiyor.
-
-**İstem**
-
-```text
-Blender’da yürüme animasyonuna sahip bir Ogre oluştur.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/ogre-blender-model-walking-animation) · [Orijinal gönderi](https://x.com/CongLe/status/2110139804805693469) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2110371046071382042"></a>
-
-### Etkileşimli 3B oyuncu faresi açıklaması
-
-[shmopix](https://x.com/shmopixbzn) · 2026-10-14
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/interactive-3d-gaming-mouse-explainer"><img src="../assets/previews/7975840d72a0c7bfef77c1000d3d0bce5eb9c93d12a1561634196c27b0496a1f.jpg" width="840" loading="lazy" alt="Etkileşimli 3B oyuncu faresi açıklaması"></a>
-
-Ana yazar, tırnak içindeki metni istem olarak etiketliyor ve etkileşimli bir 3B Superlight mouse açıklaması sunuyor. İstekte, bir oyuncu faresinin kullanıcının elinden bilgisayara kadar nasıl çalıştığının gösterilmesi isteniyor.
-
-**İstem**
-
-```text
-Bir oyuncu faresinin elimden bilgisayara kadar nasıl çalıştığını göster
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/interactive-3d-gaming-mouse-explainer) · [Orijinal gönderi](https://x.com/shmopixbzn/status/2110371046071382042) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2110380365269639613"></a>
-
-### Samanyolu’nda İlerleyen Güneş Sistemi: 3B Vidalı Yörünge Simülasyonu
-
-[AI TANUKI（AIたぬき）](https://x.com/ecsamuraigold) · 2026-10-14
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/solar-system-3d-screw-orbit-simulation"><img src="../assets/previews/719c9ba50a1f92cffa6f8f55c5fec029b60b306f3cdbe3947405f33246eb6986.jpg" width="840" loading="lazy" alt="Samanyolu’nda İlerleyen Güneş Sistemi: 3B Vidalı Yörünge Simülasyonu"></a>
-
-Samanyolu’nda ilerleyen Güneş’i ve hareket yönüne yaklaşık 60° eğimli ekliptik düzlemi koruyarak yörüngede dönen 8 gezegeni gösteren, tek HTML dosyasından oluşan etkileşimli bir 3B animasyon oluşturma istemi. Her gezegen için helisel izler, yıldızlı gökyüzü, yörünge kılavuzları, yandan görünüm dalga biçimi monitörü, hız ve tur sayısı HUD’ı, kamera kontrolleri ve oynatma denetimleri tanımlanıyor. Paylaşımı yapan kişi bu konuyu birden fazla modelle denedikten sonra istemi yorumlarda yayınlamış.
-
-**İstem**
-
-```text
-Samanyolu’nda yaklaşık 220 km/s hızla ilerleyen Güneş’in ve onu takip ederken üç boyutlu uzayda vida (helis) biçiminde yörüngede dönen 8 gezegenli Güneş Sistemi’nin 3B animasyonunu, Artifacts’te önizlenebilecek tek dosyalık bir HTML (HTML5 Canvas veya Three.js) olarak oluşturun.
-
-【Görselleştirme ve fizik modeli gereksinimleri】
-1. Güneş’in hareketi ve ekliptik düzlemin eğimi (önemli)
-   - Güneş, Samanyolu’ndaki hareket yönü vektörü (altın renkli ok bulunan eksen) boyunca ilerlemeye devam eder.
-   - Gezegenlerin yörünge düzlemi (ekliptik), Güneş’in hareket yönüne göre yaklaşık 60° eğimli aynı düzlemi koruyarak Güneş’le birlikte ilerler (gezegenler Güneş’in arkasında koni biçiminde gecikip sürüklenmez; sürekli olarak Güneş’le aynı eğimli düzlemde yörüngede dönerken üç boyutlu uzayda tirbuşon benzeri helisel bir yörünge çizer).
-   - Güneş’in mevcut konumunda, yaklaşık 60° eğimli ekliptik düzlemin kılavuz halkasını (her gezegenin dairesel yörüngesi) ve çapraz ekseni yarı saydam olarak gösterin.
-
-2. 8 gezegen ve 3B helisel yörüngeler (vida yörüngeleri)
-   - Merkür, Venüs, Dünya (+ Ay), Mars, Jüpiter, Satürn (+ halkaları), Uranüs ve Neptün olmak üzere 8 gezegeni görüntüleyin.
-   - Kepler yasalarına dayanarak yörünge sürelerini dengeleyin: iç gezegenler daha kısa yörünge sürelerine ve daha sıkı aralıklı helislere, dış gezegenler ise daha yavaş ilerleyen ve daha geniş aralıklı helislere sahip olsun.
-   - Her gezegenin geçmiş konumlarını birleştiren canlı renklerde 3B helisel izleri (sona doğru solan şerit veya çizgi) uzayda bırakın.
-   - Her gezegenin yanında Türkçe etiketler (Güneş, Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs, Neptün) gösterin.
-   - Arka plana, galaktik uzayda hareket hissi vermek için akan yıldızlar (yıldız alanı) ve silindirik derinlik kılavuz halkaları yerleştirin.
-
-3. Ekran düzeni ve kullanıcı arayüzü panelleri (koyu tema, 16:9 düzen)
-   - Sol–orta alan (ana 3B görünüm):
-     - Sol üstte “Samanyolu’nda İlerleyen Güneş Sistemi: 3B Vidalı (Helisel) Yörünge Simülasyonu” başlığını ve “Yaklaşık 220 km/s hızla ilerleyen Güneş’i, yaklaşık 60° eğimli ekliptik düzlemde yörüngede dönen gezegenler takip eder ve 3B uzayda helisel yörüngeler çizer” alt başlığını gösterin.
-     - Sol altta şu açıklama rozetini gösterin: “Önemli: Gezegenler Güneş’in arkasında gecikip sürüklenmez; hareket yönüne göre yaklaşık 60° eğimli aynı düzlemi (ekliptik düzlemi) koruyarak Güneş’le birlikte ilerler. Bu nedenle üç boyutlu uzaydan bakıldığında tirbuşon (vida) benzeri helisel bir yörünge çizerler.”
-   - Sağ alan (HUD bilgi paneli):
-     - Üst bölüm: “Yandan Görünümde Vida Dalga Biçimi (Yan Projeksiyon)” başlıklı bir alt monitör çerçevesi oluşturun ve her gezegenin Güneş’in hareket eksenine (yatay çizgi) göre yukarı ve aşağı çizdiği sinüs dalgası biçimindeki dalga formunu gerçek zamanlı olarak görüntüleyin.
-     - Orta bölümde “Güneş’in Samanyolu yörünge hızı: yaklaşık 220 km/s” ve “Galaktik uzayda katedilen mesafe (milyon km cinsinden, Dünya yılı karşılığı)” için gerçek zamanlı sayaçları gösterin.
-     - Alt bölümde 8 gezegenin her biri için renkli nokta, ad (Türkçe/İngilizce), gerçek ortalama yörünge hızı (Merkür 47,4 km/s–Neptün 5,4 km/s), toplam tur sayısı (〇〇 tur) ve mevcut turun ilerleme çubuğunu gösterin.
-
-4. Etkileşimli kontroller
-   - 3B kamera açısının fareyle sürüklenerek serbestçe döndürülebilmesini ve tekerlekle yakınlaştırma yapılabilmesini sağlayın (kamera sürekli ilerleyen Güneş’i her zaman takip etsin).
-   - Oynat/duraklat düğmesi, simülasyon hızı kaydırıcısı ve kamera görünümünü sıfırlama düğmesi ekleyin.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/solar-system-3d-screw-orbit-simulation) · [Orijinal gönderi](https://x.com/ecsamuraigold/status/2110381109494354145) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2111817735181332826"></a>
-
-### Etkileşimli 3B koi göleti web sitesi
-
-[Harry Jackson](https://x.com/keydol123) · 2026-10-18
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/interactive-3d-koi-pond-website"><img src="../assets/previews/e4e7df34ede661a5265b6197b50151548e235aa852f375ad1af8c25b80141059.jpg" width="840" loading="lazy" alt="Etkileşimli 3B koi göleti web sitesi"></a>
-
-Gönderiyi paylaşan kişinin, güzel ve etkileşimli bir 3B koi göleti web sitesi oluşturma isteğiyle GPT Astra 6 ve Claude Opus 5.5’e aynı görev olarak verdiğini belirttiği bir prompt.
-
-**İstem**
-
-```text
-Güzel ve etkileşimli bir 3B koi göleti web sitesi oluştur.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/interactive-3d-koi-pond-website) · [Orijinal gönderi](https://x.com/keydol123/status/2111817735181332826) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2112137926922686800"></a>
-
-### three.js'te steampunk saat kulesi gece sahnesi
-
-[AgentSky](https://x.com/agentsky_dev) · 2026-10-19
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/steampunk-clock-tower-threejs-night-scene"><img src="../assets/previews/808aee55eda00c6e97663d5af667bc2e7d186cffa4a08e6b2b80692e579b76f9.jpg" width="840" loading="lazy" alt="three.js'te steampunk saat kulesi gece sahnesi"></a>
-
-Yazar, okuyucuların GPT-6 Astra veya adı geçen diğer ajanlarla kendi başlarına çalıştırabilmesi için bu istemi paylaşıyor. İstem; sisli bir şehrin üzerinde yükselen steampunk saat kulesi, çevresinde dönen pirinç bir hava gemisi, gerçek zamanı gösteren bir saat kadranı, sis, aydınlatma ve otomatik kamera yörüngesi içeren, kendi kendine çalışan bir three.js gece sahnesi oluşturulmasını istiyor.
-
-**İstem**
-
-```text
-Ge%C3%A7erli%20klas%C3%B6rde%2C%20tek%20bir%20dosya%20olan%20index.html%20i%C3%A7inde%20three.js%20kullanarak%203B%20bir%20gece%20sahnesi%20olu%C5%9Ftur.%0A%0ASahne%3A%20gece%20sisli%20k%C3%BC%C3%A7%C3%BCk%20bir%20%C5%9Fehrin%20%C3%BCzerinde%20y%C3%BCkselen%20bir%20steampunk%20saat%20kulesi.%20D%C3%B6nen%20pervaneli%20pirin%C3%A7%20bir%20hava%20gemisi%20kulenin%20%C3%A7evresinde%20yava%C5%9F%C3%A7a%20d%C3%B6ner.%20Ay%20%C4%B1%C5%9F%C4%B1%C4%9F%C4%B1%2C%20s%C4%B1cak%20%C4%B1%C5%9F%C4%B1kl%C4%B1%20pencereler%2C%20akrep%20ve%20yelkovan%C4%B1%20ger%C3%A7ek%20g%C3%BCncel%20saati%20g%C3%B6steren%20parlayan%20bir%20saat%20kadran%C4%B1%2C%20s%C3%BCz%C3%BClen%20sis%20veya%20bulutlar%20ile%20sahneye%20hi%C3%A7bir%20girdi%20olmadan%20canl%C4%B1%20kalmas%C4%B1n%C4%B1%20sa%C4%9Flayan%20yava%C5%9F%20bir%20otomatik%20kamera%20y%C3%B6r%C3%BCngesi%20bulunsun.%0A%0AKurallar%3A%0A-%20three.js%27i%20yaln%C4%B1zca%20https%3A//unpkg.com/three%400.170.0/%20adresinden%20y%C3%BCkle%20%28import%20map%20%C3%BCzerinden%20ES%20mod%C3%BClleri%29.%20Ba%C5%9Fka%20harici%20dosya%20kullanma%3B%20her%20modeli%20kod%20i%C3%A7inde%20three.js%20%C3%B6%C4%9Feleriyle%20olu%C5%9Ftur.%0A-%20Sayfa%20y%C3%BCklendi%C4%9Finde%20olu%C5%9Fturulmal%C4%B1%20ve%20ak%C4%B1c%C4%B1%20bir%20kare%20h%C4%B1z%C4%B1nda%20animasyonunu%20s%C3%BCrd%C3%BCrmeli.%0A%0A%C3%87al%C4%B1%C5%9Ft%C4%B1%C4%9F%C4%B1nda%2C%20siz%20i%C5%9Finizi%20bitirdikten%20sonra%20da%20%C3%A7al%C4%B1%C5%9F%C4%B1r%20durumda%20kalmas%C4%B1%20i%C3%A7in%20bu%20klas%C3%B6r%C3%BC%20arka%20planda%20sunun%3A%20nohup%20python3%20-m%20http.server%208000%20%3E/dev/null%202%3E%261%20%26%0AArd%C4%B1ndan%20ne%20olu%C5%9Fturdu%C4%9Funuzu%20s%C3%B6yleyen%20tek%20sat%C4%B1rl%C4%B1k%20bir%20yan%C4%B1t%20ver.%0A
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/steampunk-clock-tower-threejs-night-scene) · [Orijinal gönderi](https://x.com/agentsky_dev/status/2112137931498688982) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2112552671890874585"></a>
-
-### Şişede Sinematik Fırtına Animasyonu
-
-[AI Fun](https://x.com/ai_funss) · 2026-10-20
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/cinematic-storm-in-a-bottle-animation"><img src="../assets/previews/0992d3d29a102ad7cff233d80f5928e79615584ab1698442e1df244a1be3efa0.jpg" width="840" loading="lazy" alt="Şişede Sinematik Fırtına Animasyonu"></a>
-
-Doğrulanmış bir yorumda, içeriğin asıl sahibi tarafından paylaşılan Blender promptu. İçinde minyatür bir okyanus ve yelkenli gemi bulunan cam bir şişede, içeride oluşan ve ardından dinen gerçekçi, sinematik bir animasyon oluşturulmasını ister.
-
-**İstem**
-
-```text
-Blender’da tamamen sıfırdan, gerçekçi ve sinematik bir “şişede fırtına” animasyonu oluştur. Cam bir şişe, loş ve sıcak ışıklandırılmış, rahat bir odada ahşap bir masanın üzerinde yan yatıyor. Şişenin içinde minik bir okyanus ve minik bir yelkenli gemi bulunuyor. Animasyon boyunca şişenin içinde bir fırtına oluşsun: su yükselerek yuvarlanan dalgalara dönüşsün, camın altında koyu bulutlar toplansın, yağmur yağsın, şimşek çaksın ve tüm odayı aydınlatsın; küçük gemi de yalpalayıp yuvarlansa ancak fırtınayı atlatsın. Ardından fırtına dinerken su yeniden hafifçe sallansın.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/cinematic-storm-in-a-bottle-animation) · [Orijinal gönderi](https://x.com/ai_funss/status/2112552780707815467) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2112556579153178940"></a>
-
-### 3B Lüks İskelet Saat
-
-[Havis \| Claude Code](https://x.com/HavisT83099) · 2026-10-20
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/luxury-skeleton-watch-3d-model"><img src="../assets/previews/4166477990fcdb73d56e07f9b4be7cf8abd3a138a2f35e078f2bb55a02eb66b2.jpg" width="840" loading="lazy" alt="3B Lüks İskelet Saat"></a>
-
-Altın kasalı, akrep ve yelkovanı işleyen, kadranın arkasında görünür durumdaki dişlileri dönen 3B lüks bir iskelet saat talebi.
-
-**İstem**
-
-```text
-3B lüks bir iskelet saat. Altın kasa, işleyen akrep ve yelkovan, kadranın arkasında dönen dişliler
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/luxury-skeleton-watch-3d-model) · [Orijinal gönderi](https://x.com/HavisT83099/status/2112556579153178940) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2112916773838454922"></a>
-
-### Kuzey Atlantik Fırtınası — Gerçekçi 3B Okyanus ve Deniz Feneri Simülasyonu
-
-[Kunal](https://x.com/kunal_twts) · 2026-10-21
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/north-atlantic-storm-ocean-lighthouse-simulation"><img src="../assets/previews/db5e62bb1faa929291477696b98bdcbb5035ad17c5438128e4fd66e80ffd97b3.jpg" width="840" loading="lazy" alt="Kuzey Atlantik Fırtınası — Gerçekçi 3B Okyanus ve Deniz Feneri Simülasyonu"></a>
-
-Modelleri karşılaştırmak için içeriği paylaşan kişi tarafından hazırlanmış bir test istemi. Fiziksel olarak tepki veren bir balıkçı trol teknesi, katmanlı okyanus dalgaları, dönen bir deniz feneri ışığı, fırtınalı hava, sinematik kamera açıları, ayarlanabilir fırtına şiddeti ve boşta çalışan bir otomatik pilot içeren gerçek zamanlı, etkileşimli bir 3B Kuzey Atlantik fırtınası simülasyonu talep ediyor.
-
-**İstem**
-
-```text
-# İstem: Kuzey Atlantik Fırtınası — Gerçekçi 3B Okyanus ve Deniz Feneri Simülasyonu
-
-Alacakaranlıkta Kuzey Atlantik fırtınasının gerçekçi, gerçek zamanlı bir 3B simülasyonunu oluşturun: Bir balıkçı trol teknesi, kayalık bir adadaki deniz fenerinin yanından geçerek dev dalgalarla mücadele etsin.
-
-**OKYANUS**
-
-Gürültü eklenmiş düz bir düzlem değil, fiziksel açıdan inandırıcı bir açık okyanus oluşturun: katmanlı dalga spektrumlarından (örneğin Gerstner veya FFT tarzı dalgalardan) oluşturulmuş, 8 ila 12 metre yüksekliğinde büyük ve yuvarlanan kabarmalar; üstlerinde daha küçük çırpıntılı dalgalar bulunsun. Dalga tepeleri beyaz köpüklere dönüşerek kırılsın, köpük izleri rüzgâr yönünde uzansın ve tepelerden su zerrecikleri savrulsun. Su, derinliğe bağlı renkler göstersin (çukurlarda koyu mavi-gri, ışığın bir dalga tepesinden geçtiği yerlerde yarı saydam yeşil); fırtınalı gökyüzünün Fresnel yansımaları ve su altı saçılımı bulunsun.
-
-**TROL TEKNESİ**
-
-Kırmızı gövdeli, pencereleri aydınlatılmış beyaz bir kumanda köşküne, direklere, donanıma, ağlara ve güverte ışıklarına sahip, 30 metre uzunluğunda çelik bir balıkçı trol teknesi oluşturun. Tekne dalgalara fiziksel olarak uyum sağlamalı; kabarmayla birlikte baş-kıç ve yalpa hareketi yapmalı, başı bir dalganın içine gömülerek beyaz su zerrecikleri savurmalı, yeşil su güverteyi yıkamalı ve arkasındaki iz çalkalanarak ilerlemeli.
-
-**DENİZ FENERİ**
-
-Tırtıklı, koyu renkli kayalık bir adanın üzerinde beyaz ve kırmızı taşlardan yapılmış bir deniz feneri oluşturun. Lambası dönsün ve ışık huzmesi yağmurla su zerreciklerinin arasından görünür biçimde tarama yapsın. Dalgalar kayalara çarparak dev köpük ve su zerrecikleri halinde yukarı doğru patlasın.
-
-**HAVA DURUMU**
-
-Rüzgârın sürüklediği şiddetli yağmur, tepede hızla ilerleyen alçak ve koyu fırtına bulutları, bulutları ve denizi bir anlığına aydınlatan ara sıra yıldırımlar ve ses eklerseniz bunların ardından duyulan gök gürültüsü uğultusu olsun; deniz kuşları da rüzgâra karşı zorlanarak uçsun.
-
-**AYDINLATMA VE KAMERA**
-
-Kapalı gökyüzünden gelen loş, doğal mavi-gri alacakaranlık ışığı; tek sıcak ışık kaynakları olarak sıcak deniz feneri huzmesi ve trol teknesinin güverte ışıkları; fizik tabanlı malzemeler ve doğal renkler kullanın. Yavaş, sinematik kamera hareketleri kullanın: bir dalga objektifin önünde yükselirken suyun hemen üzerinde alçak bir çekim, trol teknesinin arkasından takip çekimi ve teknenin deniz fenerinin yanından geçişini gösteren geniş açı çekimi.
-
-**KONTROLLER**
-
-Fareyle yörünge görünümünü kontrol edin, kaydırma tekerleğiyle yakınlaştırıp uzaklaştırın; kamera açıları arasında geçiş yapmak ve fırtına şiddetini artırıp azaltmak için tuşları kullanın.
-
-**SUNUM GEREKSİNİMLERİ**
-
-- Yapay bir tam ekran renk tonu veya yoğun renk düzenleme olmadan, fiziksel açıdan makul, doğal aydınlatma ve renkler kullanılmalı.
-- Fizik tabanlı malzemelerle gerçek dünya ölçeği ve oranları kullanılmalı.
-- Başlat düğmesine tek tıklamayla veya Enter tuşuyla başlamalı (başlangıç ekranı isteğe bağlıdır).
-- Otomatik oynatma: Başlatıldıktan sonra 3 saniye boyunca oyuncu girdisi olmazsa yerleşik bir otomatik pilot kontrolü devralmalı ve simülasyonu sinematik biçimde kendi kendine oynatmalı; böylece ekran kaydında etkileyici görünmeli. Herhangi bir tuşa veya fareye giriş yapıldığında kontrol tekrar kullanıcıya geçmeli.
-- Küçük ve sade bir ekran üstü HUD ile kısa bir kontrol ipucu bulunmalı.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/north-atlantic-storm-ocean-lighthouse-simulation) · [Orijinal gönderi](https://x.com/kunal_twts/status/2112916777244197347) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2113321027325300784"></a>
-
-### Oyuna hazır saman talim mankeni 3B modeli
-
-[Max](https://x.com/maxt3chno) · 2026-10-22
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/straw-training-dummy-game-ready-3d-model"><img src="../assets/previews/45bfb8696293be7c212f69c0b6bd3157abd43f788fa548d3132dd42d12574f65.jpg" width="840" loading="lazy" alt="Oyuna hazır saman talim mankeni 3B modeli"></a>
-
-Ekli referans görsele dayalı bu Blender promptu; ayrı ve parçalanabilir kafa ile kol nesnelerine, toplam 1,85 m gerçek dünya ölçeğine, üçgen ve doku sınırlarına, ayrıca GLB, Blend ve render çıktılarının alınmasına sahip, oyuna hazır bir saman talim mankeni oluşturur. Yazar, aynı promptun GPT-6 Astra ve Claude Opus 5.5 için kullanıldığını belirtiyor.
-
-**İstem**
-
-```text
-Blender MCP aracılığıyla Blender'ı kullanarak ekli görseldeki saman talim mankeninin oyuna hazır bir 3B modelini oluştur. Doğrudan Blender'da çalış: modeli oluştur, sonucu incele, referansla karşılaştır ve gerekli düzeltmeleri yap. Şekli, oranları, malzemeleri ve renkleri referansa olabildiğince yakın eşleştir.
-
-Gereksinimler:
-Gerçek dünya ölçeği: toplam yükseklik yaklaşık 1,85 m. Origin, direğin alt merkezinde olsun.
-Toplamda en fazla 15.000 üçgen.
-Dokular en fazla 2048 px: temel renk, normal, pürüzlülük. Saman için saydamlığa izin verilir.
-Gerçekçi bir tropik ada nişancı oyununa yerleştirilmeye hazır olsun.
-
-Parçalar (oyunda kopabilmeleri için ayrı ve adlandırılmış nesneler):
-"head" (çuval bezi kaplamasıyla birlikte), pivot boynun tabanında;
-"arm_left" ve "arm_right" (bambu direğin gövdede ikiye ayrıldığı kısımlar), her birinin pivotu gövdeyle birleştiği noktada;
-"body": diğer her şey (direk, saman gövde, ip, atkı) tek bir nesne olarak.
-Parçaların birleştiği yüzeyleri kapat: kafa veya kollardan biri koptuğunda görünür delik kalmasın.
-
-Çıktı:
-Tüm parçaların ve dokuların gömülü olduğu tek bir .glb dosyası.
-.blend dosyası.
-Sonucun referansla karşılaştırılabilmesi için düz bir arka planda ön görünüş ve üç çeyrek görünüş renderı.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/straw-training-dummy-game-ready-3d-model) · [Orijinal gönderi](https://x.com/maxt3chno/status/2113321949090717982) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2113602050172785117"></a>
-
-### Chalk Square: piksel sanatlı 3B dört kare oyunu
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-23
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/chalk-square-pixel-art-3d-game"><img src="../assets/previews/2c807caf73920fff28ce7ba56647853f52db15276311b85ec6e88d7f29f8bda9.jpg" width="840" loading="lazy" alt="Chalk Square: piksel sanatlı 3B dört kare oyunu"></a>
-
-Yüzen bir adadaki arka bahçede geçen, tek dosyalı bir Three.js 3B dört kare futbol oyunu. Oyunda sekiz yapay zekâ kontrollü çocuk, top fiziği ve saha kuralları, piksel sanatı oluşturma kontrolleri, tebeşiri silip yeniden çizen hava durumu ve mobil uyumlu İngilizce bir arayüz bulunur. Ana promptun yazarı, bu promptun GPT-6 Astra ve Claude Opus 5.5 için de kullanıldığını özellikle belirtir.
-
-**İstem**
-
-```text
-"Chalk Square" adlı, yüzen bir adadaki arka bahçede futbol topuyla oynanan dört kare oyununun tek dosyalı HTML + three.js (r160) sahnesini oluştur. Bu, keskin piksel sanatı olarak oluşturulan gerçek bir 3B sahne olmalı.
-
-Oluşturma: 90° adımlarla döndürmek için sürüklenebilen, yakınlaştırmak için kaydırma tekerleği veya kıstırma hareketi destekleyen ortografik izometrik kamera kullan. Derinlik dokusuna sahip küçük, düşük çözünürlüklü bir hedefe oluştur; ardından texelFetch ile tüm ekran piksellerine ölçekle. Derinlik tabanlı dış çizgiler ekle ve her pikseli OKLab'de sabit, yaklaşık 60 renkli bir palete kuantize et; isteğe bağlı Bayer dithering kullan. "Pixel art / Raw 3D" geçişi, piksel boyutu kaydırıcısı ve Palette / Dither / Outlines onay kutuları ekle.
-
-Bahçe: asfalt adanın kenarlarında çim ve toprak bulunan, yamalı ve çatlak bir zemin; kenarında bordür. Asfaltın çevresine şunları yerleştir:
-- Üzerinde boyalı ve numaralı kapılar bulunan bir sıra kilitli garaj; bu garajların üstüne taşan düz bir çatı;
-- Uyarı levhası olan tuğla bir trafo kulübesi;
-- Yanında bank ve bankta oturan bir büyükanne bulunan bir kavak;
-- Bir barfiks demiri, halı bulunan bir halı askısı ve çalılar;
-- Bir direğin üzerinde lamba ve bir garaj kapısının üzerinde başka bir lamba.
-Güvercinler yürüyüp gagalayarak yerde gezinir; top veya çocuklardan biri yaklaştığında kanat çırparak çatılara uçarlar. Garajın çatısındaki bir kedi, başını hareket ettirerek topu takip eder.
-
-Tebeşir: asfaltın üzerinde bir veri dokusu kullan. Bu doku, harfler ve bir taçla birlikte dört bölgeye (King, Queen, Jack, Dunce) ayrılmış 4,8 m'lik kareyi, ayrıca seksek ve karalamaları içerir. Her texel, kendi çizgisi boyunca sırasını saklar; böylece çizgiler aşamalı olarak yeniden çizilebilir.
-
-Oyun (her biri beceri, güç ve oyun tarzına sahip 8 çocuk: power / trick / safe / lob):
-- Dört çocuk oynar, dört çocuk sırada bekler. King, topu yere bırakarak ve sekmeden sonra tekmeleyerek servisi kullanır.
-- Top kendi bölgenizde bir kez sekmeli, ardından başka bir bölgeye tekmelenmelidir. İki dokunuş kuralı geçerliyse topu önce yumuşatarak kontrol edebilirsiniz.
-- Şu durumlarda oyun dışı kalırsınız: topun dışarı düşmesi, kendi bölgenize düşmesi, ikinci kez sekmesi veya (ayarlanmışsa) orta çizginin üzerine düşmesi. Bunların dışındaki çizgi temaslarında oyun tekrarlanır.
-- Oyun dışı kalan çocuk sıranın en arkasına geçer. Arkasındaki herkes bir bölge yukarı çıkar ve sıradaki çocuk Dunce bölgesine girer. Bir çocuk topu alıp King'e atar.
-
-Top ve yapay zekâ: gerçekçi top fiziği kullan (yerçekimi, sekmeler, yuvarlanma, su birikintilerinde daha yumuşak sekmeler ve duvarlar). Her karşılayan çocuk topun hareketini ileriye dönük simüle eder, topun ayak hizasına geldiği anı seçer, arkasında durmak için koşar ve tekme atar. Şutlar drive, lob veya çizginin hemen üzerinden geçen dink şeklinde olur; hedef çocuktan uzağa yönlendirilir ve herkes King'i hedef alır. Top hızlandıkça, temas süresi uzadıkça ve beceri azaldıkça hedefleme ve güç hataları büyür; arada bir tekme ıskalanır.
-
-Çocuklar: iki kemikli IK kullanan kutu rig'leriyle oluşturulmalı. Pozlar: koşma, hazır bekleme çömelmesi, top yüksekliğinde vuruş yapan tekme, yumuşak kontrol, tutma, atma, alkışlama, hakeme itiraz etme ve tebeşir çizerken çömelerek yürüme.
-
-Zaman ve hava durumu: Day / Dusk / Night (lambalar sahayı aydınlatır), Dry / Rain.
-- Rain: yağmur çizgileri, sıçramalar, koyulaşan asfalt, aynalı bir oluşturma geçişiyle bahçeyi yansıtan su birikintileri ve silinip solan tebeşir.
-- Çocuklar garaj çatısının altına sığınır. Asfalt kuruduğunda ikisi kareyi yeniden çizer ve oyun devam eder.
-
-Arayüz (İngilizce, açık ve koyu temalar, mobil düzen):
-- Rally sayısını, saat + durumu, King'in mevcut saltanatını ve en uzun saltanatı gösteren aydınlatmalı bir skor tabelası.
-- Şunları içeren bir yan panel: Time & weather (asfalt ve tebeşir çubuklarıyla); ladder (King / Queen / Jack / Dunce ve "Next up"); Rules (One/Two touches; Liners: Replay/Out); "Gang up on the King" ve Pause seçeneklerini içeren bir oyun akışı; View.
-- Karedeki bir çocuğa tıklayın; herkes hedefini ona yöneltsin. Özgün tasarım, gerçek marka kullanma.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/chalk-square-pixel-art-3d-game) · [Orijinal gönderi](https://x.com/vib3coded/status/2113602161607069911) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2113627142772899916"></a>
-
-### YÜZEN DÜNYA etkileşimli 3B ada sığınağı
-
-[SiliconFlow](https://x.com/SiliconFlowAI) · 2026-10-23
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/floating-world-interactive-3d-island"><img src="../assets/previews/b01b4446070b691a5047432574bb059724cc886cb5721670c976c7ffb37eecae.jpg" width="840" loading="lazy" alt="YÜZEN DÜNYA etkileşimli 3B ada sığınağı"></a>
-
-SiliconFlow tarafından paylaşılan ve DeepSeek V4.1 Flash 1017 ile GPT-6 Astra karşılaştırmasında kullanılan, yeniden kullanılabilir bir prompt. Yüzen bir Doğu fantezisi adası, köşk, Ay Köprüsü, göletler, şelaleler, animasyonlu bir köpek, önemli noktaları gösteren kamera görünümleri ve altın saatten alacakaranlığa geçiş için bir atmosfer denetimi içeren, tek dosyalı prosedürel bir WebGL deneyimi ister.
-
-**İstem**
-
-```text
-“FLOATING WORLD” adlı eksiksiz, tek dosyalık bir Three.js/WebGL deneyimi oluştur: altın saat ışığında, sonsuz bulut denizinin üzerinde süzülen sinematik ve etkileşimli bir Doğu fantezisi ada sığınağı. Yalnızca prosedürel geometri ve dokular kullan; harici 3B varlıklar, görseller, ücretli API'ler, yer tutucular veya TODO kullanma. Three.js bir CDN üzerinden yüklenebilir. Eksik WebGL durumunu, yeniden boyutlandırmayı ve mobil düzenleri sorunsuz şekilde ele al. Görünen tüm metinler yalnızca İngilizce olmalı; hiçbir yerde Çince karakter kullanılmamalı.
-
-SCENE
-Katmanlı kayalık alt yüzeye, yosunlu kenarlara, sarmaşıklara, teraslı bahçelere ve uzakta süzülen adalara sahip büyük bir merkezi ada.
-Önde, iki katlı merkezi bir köşk; ön sağdaki göletin üzerinde kemerli bir Ay Köprüsü; solunda daha küçük, çimenlerle çevrili bir gölet; solda yaşlı bir çam ağacı ve adanın kenarında iki şelale.
-Zengin malzemeler: yıpranmış taş, koyu ahşap, sırlı koyu teal çatı kiremitleri, koyu yeşil yosun ve bitki örtüsü, su ve ölçülü altın detaylar.
-Ön plan, orta plan ve arka plan arasında belirgin ayrım; atmosferik sis, yumuşak gölgeler, sıcak kenar ışığı ve kontrollü bloom.
-Adanın tamamı nazikçe yukarı aşağı salınsın (±0.3 birim, 11–18 saniyelik periyotlar). Bulut denizi, uzaktaki adalar, gökyüzü ve aydınlatma sabit kalsın.
-GRASS
-Her biri yaklaşık 8 kıvrımlı yapraktan oluşan yaklaşık 20.000 kısa çim öbeği. Öbekler yoğun biçimde üst üste gelmeli ve soluk dikenler gibi değil, kesintisiz ve derin orman yeşili bir çim alanı gibi görünmeli.
-Yüksekliği, yönelimi, doygunluğu ve açıklığı çeşitlendir.
-Aralıklardan kahverengi toprağın görünmemesi için arazinin kendisine koyu renkli, prosedürel bir çim örtüsü dokusu ver.
-Çimleri köşkten, köprüden, göletlerden, dereden ve ana yoldan uzak tut.
-PAVILION
-Taş kaideli, ahşap sütunlu, korkuluklu ve basamaklı iki katlı Doğu köşkü; sunak, çan, sıcak fenerler ve kenarları altın süslemeli iki koyu kırmızı sancak ekle.
-Her iki çatı da koyu sırlı teal/yeşil olmalı; kesinlikle beyaz veya dokusuz olmamalı.
-Mahyadan saçağa uzanan belirgin dikey kiremit kanalları, güçlü kiremit dokusu, bump mapping ve gerçekten yükseltilmiş 3B kiremit kaburgaları ekle.
-Çatıyı düşük beyaz speküler yansımaya sahip mat bir yüzey olarak tut. Koyu kırma çatı mahyaları, altın köşe süsleri ve altın bir çatı alemi ekle.
-Sancaklardaki monogramlar Çince karakterler yerine İngilizce “F” ve “W” olmalı.
-GÖLETLER VE SU
-Yaklaşık (10, 8) konumunda, yarıçapı ~5 olan ana gölet; yükseltilmiş taş bordürü ve kemerli taş Ay Köprüsü ile birlikte.
-Yaklaşık (5.5, 15.1) konumunda, yarıçapı ~2 olan sol çimen göleti; taş bordür, sazlıklar, taşlar ve çevresinde çimlerle birlikte.
-Her iki gölet ve kıyıdaki tüm taşlar tamamen ada silüetinin içinde kalmalı. Su veya taşların dışarı taşmasını ve küçük ek yaya köprüsünü kaldır; dereyi kısalt.
-Her iki göletin kenarlarını taşlar, sazlıklar ve çimlerle tamamen kapla; kâğıt gibi görünen açıkta su kenarları bırakma.
-Su shader'ı: prosedürel dalgalanmalar, Fresnel yansıması, gökyüzü yansıması, güneş parıltıları ve hafif köpük.
-Gündüz: sıcak teal/yeşil yansımalar. Alacakaranlık: koyu indigo/mavi-teal; kesinlikle çamurlu sarı-yeşil değil.
-Açık mavi, benekli parıltıyı kaldır. Gece akış hızı, gündüzün yalnızca ~%4'ü olsun.
-Gündüzden alacakaranlığa geçişte su yavaşça ve monoton biçimde yavaşlamalı, geçici olarak asla hızlanmamalı. Birikimli bir su fazı saati kullan.
-WATERFALLS
-Yaklaşık 70° açıdaki sol şelale: üst kısmını yaklaşık y=-2.6 seviyesine indir ve başlangıcını büyük, yosunlu bir uçurum kayası perdesinin arkasına gizle. Yalnızca alt akış görünür olmalı.
-Yaklaşık 36° açıdaki sağ şelale: köprü göletine bağlı olsun; görünür üst kısmını değiştirme.
-Aşağı doğru akan çizgiler, köpük, yumuşak kenarlar ve tabanda sis kullan.
-CLOUDS
-Bulut denizini yaklaşık y=-20.4 seviyesine yükselterek ada tabanını sarmasını sağla.
-Yoğun, çok katmanlı beyaz bulutlar oluştur: adaya yakın bulut kuşağı, uzaktaki kabarık bulutlar, alçak ince bulutlar ve sis.
-Bulutlar düz kâğıt katmanları gibi değil, üst üste binmiş pamuk kümeleri gibi görünmeli; ortada görünür delikler olmamalı.
-Ön sol bulut kümesi: adayı kısmen örten, kabarık ve hacimli yaklaşık 18 bulut parçası.
-Adanın üzerinde daha yüksek dört bulut grubu; her biri yaklaşık 17–21 bulut parçasından oluşmalı, boyut ve derinlikleri çeşitlenmeli ve sıkıca paketlenmeli.
-Tüm bulutlar beyaz veya sıcak beyaz olmalı. Gri bulut malzemeleri ya da gri gölge bulutları kullanma. Sağ taraftaki adayı örten eski bulutu geri getirme.
-BİTKİ ÖRTÜSÜ VE DETAYLAR
-Birkaç koyu yeşil çam/bonsai benzeri ağaç; eğri gövdeli, görkemli taçlı, asılı fenerli ve küçük taş tapınaklı büyük bir Ata Çamı.
-Yosunlu çalılar, kır çiçekleri, sazlıklar, nilüferler, sarmaşıklar, sıcak renkte süzülen ışık parçacıkları ve uzakta birkaç kuş.
-Aşağıdaki sarı köpek dışında hiçbir hayvan olmasın.
-SARI KÖPEK
-Küçük, altın sarısı bir köpek: yuvarlak kapsül biçimli kısa tombul bacaklar ve pürüzsüz kalça eklemleri, kısa kuyruk, yuvarlak gövde ve kafa, siyah burun, gözler, kulaklar ve dil, kırmızı tasma, altın künyesi.
-Koşan bacakları, gövde salınımını, kuyruk sallamasını ve kafa hareketini canlandır.
-Köpeği gerçek hareket yönüne göre yönlendir; yana veya geriye dönük olmasına kesinlikle izin verme.
-Köpeğe yaklaşık (-2.3, 9.2) merkezli, yaklaşık rx=3.0, rz=2.0 elips biçiminde, sınırları belirgin bir çim çayırı ayır.
-(-5.1, 10.5) yakınındaki taş feneri ve yaklaşık 4.6 yarıçap içindeki tüm basamak taşlarını kaldır; kaldırılan taşların yerine yaklaşık 24 koyu çim öbeği yerleştir.
-Köpek bu çayırın içinden rastgele hedefler seçsin, duraklasın ve yeniden seçim yapsın; sabit bir döngü kullanma. Çayırdan asla çıkmamalı; taşlara, yapılara, göletlere veya teraslara kesişmemeli. Ada salınımıyla birlikte hareket etmeli.
-KAMERA VE ETKİLEŞİM
-Düşük bir yan açıdan kahraman görünümüne geçen, yaklaşık 8 saniyelik sinematik bir açılış keşfi.
-Kahraman kamera ~(44, 31, 65), hedef ~(0, 2.8, 0), FOV 43°.
-Sönümlemeli OrbitControls, sürükleyerek yörüngede döndürme, tekerlekle yakınlaştırma ve kaydırma olmadan kullanım; kamerayı düzgün biçimde sıfırlayan bir düğme ekle.
-Akıcı kamera yakın planları ve İngilizce bağlamsal kartları bulunan üç tıklanabilir simge yapı:
-Yeşim Köşkü: ~(18.5, 12.2, 17.2) → (0, 7.4, -2.6), FOV 40.
-Ay Köprüsü: ~(25, 10, 32) → (10, 4.2, 8), FOV 42.
-Ata Çamı: ~(10, 15, 38) → (-10.5, 7, 5.4), FOV 42.
-Simge yapılarda küçük bir hover etiketi göster; sürükleme seçim tetiklememeli.
-AYDINLATMA VE KULLANICI ARAYÜZÜ
-Altın saat: arka soldan gelen sıcak güneş, uzun gölgeler, şeftali tonlu ufuk ve krem rengi bulutlar.
-Alacakaranlık: indigo gökyüzü, turuncu-pembe ufuk, daha sönük güneş, daha parlak fenerler ve koyu indigo su.
-Atmosphere geçiş düğmesiyle 3,6 saniyelik yumuşak bir aydınlatma geçişi.
-ACES ton eşleme, ölçülü bloom, sis ve yumuşak gölgeler.
-Yalnızca İngilizce kullanıcı arayüzü: “FLOATING WORLD”, “A Sanctuary Above the Clouds”, “The Realm of Drifting Clouds”, bir F mührü, atmosfer geçiş düğmesi, sıfırlama kontrolü ve üç sakin yer bağlantısı. Krem, mürekkep ve altın renklerini zarif bir serif/sans yazı tipi eşleşmesiyle kullan.
-Kullanıcı arayüzünde, sancaklarda, etiketlerde, yükleyicide veya geri dönüş ekranında Çince metin bulunmamalı.
-TECHNICAL
-Taş, çim, ahşap, çatı kiremitleri, bulut kümeleri, su, şelaleler ve sancaklar için prosedürel CanvasTexture/shader kullan.
-Masaüstünde 60 FPS hedefi; duyarlı düzen, sınırlandırılmış piksel oranı, çalışan etkileşimler ve çalışma zamanı hatası olmamalı.
-Tek ve özenle hazırlanmış bir HTML dosyası teslim et.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/floating-world-interactive-3d-island) · [Orijinal gönderi](https://x.com/SiliconFlowAI/status/2113627339318042713) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2113722581610033330"></a>
-
-### Çalışan End portalına sahip tarayıcı Minecraft oyunu
-
-[starmex](https://x.com/starmexxx) · 2026-10-23
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/browser-minecraft-game-working-end-portal"><img src="../assets/previews/6a90488e8a5e36abb4163a89e8ebb2d520f09472c068e038603b6611e99ff05f.jpg" width="840" loading="lazy" alt="Çalışan End portalına sahip tarayıcı Minecraft oyunu"></a>
-
-Köyden demirciye, madenlere, Nether’a ve çalışan End portalına sahip bir kaleye ilerleyen, tarayıcıda oynanan eksiksiz bir Minecraft oyunu için prompt.
-
-**İstem**
-
-```text
-tarayıcıda eksiksiz bir Minecraft oyunu oluştur
-
-köy → demirci → madenler → Nether → çalışan End portalına sahip kale
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/browser-minecraft-game-working-end-portal) · [Orijinal gönderi](https://x.com/starmexxx/status/2113722581610033330) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2113849897438834851"></a>
-
-### Windsock Field etkileşimli piksel sanatlı havaalanı
-
-[Vib3Coded](https://x.com/vib3coded) · 2026-10-24
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/windsock-field-interactive-pixel-art-airfield"><img src="../assets/previews/d20625221a95dbe46cbc5200bf35b1a8b8568b8048e9e4a85de555f926048fe9.jpg" width="840" loading="lazy" alt="Windsock Field etkileşimli piksel sanatlı havaalanı"></a>
-
-Gönderi sahibi tarafından sağlanan, etkileşimli Three.js piksel sanatlı 3B havaalanı dioraması için kelimesi kelimesine bir istem. Simüle edilmiş bir pist, taksi yolu, uçak uçuş fiziği, yer operasyonları, hava durumu, gündüz/gece aydınlatması ve etkileşimli kamera ile trafik kontrollerini tanımlar. Ana gönderide, bunun Kimi K3.1 Pro ile ChatGPT-6 Astra karşılaştırmasında kullanılan istemin aynısı olduğu belirtiliyor; bağlantıdaki sonuç bir Kimi sayfası olarak sunuluyor.
-
-**İstem**
-
-```text
-"Windsock Field" adlı tek dosyalı bir HTML + three.js (r160, jsDelivr'dan import map) etkileşimli piksel sanatlı diorama oluşturun: yüzer, köşeleri yuvarlatılmış dikdörtgen bir ada üzerinde küçük bir havaalanı. Diorama, ortografik izometrik kamerayla yaklaşık 480×300 çözünürlüklü bir hedefe işlenmeli; texelFetch ile büyütülmeli; derinlik tabanlı konturlar, sabit 64 renkli palete OKLab niceleme, isteğe bağlı Bayer dithering ve MSAA kullanan bir "Raw 3D" geçişi içermelidir. Her şey kutulardan oluşturulmalı; harici varlık veya gerçek marka kullanılmamalıdır.
-Düzen: Ön taraftan geçen 09/27 pisti (kenar ışıkları, eşik çubukları, boyalı numaralar, merkez çizgisi, hedef noktaları, PAPI ve sıralı yaklaşma ışıkları), dört bağlantılı ve bekleme-kısa çizgili paralel tek şeritli bir taksi yolu, üç burun-öne park pozisyonlu (A1–A3) bir apron, cam ön cepheli ve kanopili bir terminal, döner tepe lambalı bir kontrol kulesi, kemerli bir hangar, yakıt çiftliği, helikopter pisti, küçük bir otopark, park pozisyonlarının arkasında bir servis şeridi, seyircilerin bulunduğu bir çit, ağaçlar ve rüzgârla savrulan, sakin havada aşağı sarkan zincirli bir rüzgâr tulumu.
-Uçaklar (keyframe değil, kendilerine ait fizik): itki eksi sürüklemeyle hava hızı, hız kaybettiren tırmanışlar, koordineli dönüşler (dönüş hızı = g·tanφ/v), hücum açısına dayalı yunuslama, Vr hızında yerde hızlanma/döndürme/kalkış, flare, olası sekmeyle teker koyma. Rüzgâr uçakları taşır; bu nedenle yan rüzgârda burunlarını rüzgâra kırar, ardından teker koyarken doğrulurlar. Son yaklaşmada hızlarına karşı rüzgârın yarısını eklerler.
-Sparrow (yüksek kanatlı eğitim uçağı): Rüzgâr üstü→Yan rüzgâr→Rüzgâr altı→Esas bacak→Son yaklaşma devresini uçar, 2–3 touch-and-go yapar, ardından tam duruşla iner.
-Kestrel (geri çekilebilir iniş takımlı hafif çift motorlu uçak): bagaj römorköründen 3 yolcu ve çantalarını alır, ekran dışına kalkar, tam duruş için geliş yapar, ardından yolcuları indirir.
-Bumblebee (çift kanatlı uçak): kalabalığın önünden geçişlerde iki loop ve bir tono içeren duman gösterisi yapar, ardından devreye katılıp iner.
-Rotor 5 (helikopter): platformdan havalanır, tutumunun ivmeyle yönlendirildiği bir tur uçar ve iner.
-Operasyonlar: pist kilidi; yalnızca son yaklaşmada hiçbir şey yoksa kalkış izni; kısa son yaklaşma kontrolü ve pist doluysa pas geçme; uzun flare veya kaçırılmış yaklaşmada pas geçme; tıklamayla alçak geçiş. Taksi yolu tek şeritlidir: her uçak, kat etmesi gereken taksi yolu bölümünün x aralığını rezerve eder ve gelişlere öncelik verilir; bekleme noktasında bekleyen uçak sabit engel sayılır. Uçaklar pisti önlerindeki ilk boş bağlantıdan terk eder. Rüzgâr modları: Batıdan / Doğudan / Değişken. Sürekli arka rüzgâr etkin pisti tersine çevirir: devreler yeniden katılır (asla doğrudan son yaklaşmaya girilmez) ve taksi yolundaki uçaklar eski bekleme noktalarına kadar devam eder, ardından yol açık olduğunda yeniden yönlendirilir. Uçaklar pist üzeri hariç hiçbir zaman 3 m'nin altına inmez. Watchdog: 90 saniye boyunca sıkışan uçak yolunu zorlayarak geçer.
-Yer yaşamı: işaretçi, elindeki ışıklı çubuklarla geliş uçaklarını park pozisyonuna yönlendirir; pilotlar ve yolcular terminal kapısına gidip gelir. Bir yakıt kamyonu her geliş uçağına yakıt ikmali yapar ve kanat ucundan 1.5 m uzakta park eder. Römorkör, bagaj arabalarını çift motorlu uçağa taşır. Her iki minibüs de tek yönlü bir döngüde ilerler (apronun ön kenarı boyunca batıya, park pozisyonları arasındaki boşluktan kuzeye, ardından servis şeridinden geri), herhangi bir kanat veya hareket hâlindeki uçağın üzerinden geçmek üzere olduğu şerit için durur ve zaten bir uçağın rotasındalarsa yollarına devam ederek uçağın kendilerini beklemesini sağlar. Uçaklar, kanat ucu açıklığını koruyarak minibüsleri engel kabul eder.
-Hava durumu ve zaman: Yağmur izler, ıslak kararma ve alçak noktalardan büyüyen, ikinci bir aynalanmış işleme geçişi gösteren su birikintileri ile tekerlek sıçraması ekler. Gündüz / Alacakaranlık / Gece, 1.6 s içinde birbirine geçer. Geceleyin: kenar ışıkları, etkin pistin yanında yeşil/kırmızı eşik çubukları, sıralı yaklaşma ışıkları, tepe lambası, seyrüsefer ışıkları ve stroboskoplar, projektörler, aydınlatılmış terminal ve kule kabini.
-Arayüz (açık ve koyu temalarda, İngilizce): kicker "Pixel diorama · Airfield", başlık ve kısa giriş. DEPARTURES / saat + durum kayan yazısı / ARRIVALS ile bir rüzgâr satırı ("WIND 270° 8 KT · RWY 27") içeren koyu bir skor tabelası. Sağ panel: Time & weather (Day/Dusk/Night, Dry/Rain, pist ıslaklık çubuğu), Wind (3 mod ve rüzgâr tulumu göstergesi), Traffic (her uçağın canlı durumu, "Send one up", Pause), piksel fontuyla kule/pilot çağrılarının yer aldığı bir Radio akışı (sabit yükseklik), View (sola/sağa dönme, Pixel art/Raw 3D, piksel boyutu, palet, dithering ve kontur geçişleri). Bir uçağı başlatmak veya alçak geçiş istemek için uçağa tıklayın; rüzgârı değiştirmek için rüzgâr tulumuna tıklayın; döndürmek için sürükleyin, yakınlaştırmak için kaydırın. Açılıp kapanabilen bir "How it's drawn" paneli. Mobilde: 16px iç boşluklu tek sütun ve sahnenin altında sağ panel.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/windsock-field-interactive-pixel-art-airfield) · [Orijinal gönderi](https://x.com/vib3coded/status/2113850194106167681) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2113900384695755129"></a>
-
-### Karmaşık prosedürel Three.js 3B sahnesi
-
-[安伈XinAn](https://x.com/AnXin_37) · 2026-10-24
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/procedural-threejs-3d-scene-2"><img src="../assets/previews/15aaac47d06f44e31e64092f3a89b0539ddd464e163c4bfdd7b475a935b0112d.jpg" width="840" loading="lazy" alt="Karmaşık prosedürel Three.js 3B sahnesi"></a>
-
-Gönderinin yazarı, Kimi 3.1 Pro'nun yayın öncesi tanıtım videosunun başında yer alan bu İngilizce istemi kullandığını ve GPT Astra'nın Codex'te oluşturduğu etkileşimli prosedürel 3B havada asılı şehir sonucunu gösterdiğini belirtiyor. İstem, Three.js ile karmaşık bir prosedürel 3B sahne oluşturulmasını istiyor.
-
-**İstem**
-
-```text
-Three.js ile karmaşık bir prosedürel 3B sahne oluştur.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/procedural-threejs-3d-scene-2) · [Orijinal gönderi](https://x.com/AnXin_37/status/2113900384695755129) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2113978820302708888"></a>
-
-### Etkileşimli Prosedürel Tüylü Penguen Oyuncağı
-
-[Fazley \| AI Lab](https://x.com/itsfazley) · 2026-10-24
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/interactive-procedural-fluffy-penguin-toy"><img src="../assets/previews/ca996e23818181a4c72eb92c96df797c6b4391a4c6deaedb32d6fec933eb8218.jpg" width="840" loading="lazy" alt="Etkileşimli Prosedürel Tüylü Penguen Oyuncağı"></a>
-
-Doğrulanmış bir yazar yorumu, tamamen prosedürel geometriyle oluşturulmuş etkileşimli bir 3B tüylü penguen oyuncağı için bir prompt sunuyor. Prompt; sürüklenebilir yumuşak gövde etkileşimlerini, GPU açısından verimli kürkü, paytak yürüyüş hareketini, stüdyo ışıklandırmasını ve harici model ya da doku kullanmadan çalışan bir Three.js, TypeScript ve Vite uygulamasını tanımlıyor. Ana gönderide aynı promptun hem Opus 5.5'e hem de Astra 6'ya verildiği belirtiliyor.
-
-**İstem**
-
-```text
-Three.js kullanarak sevimli, etkileşimli bir 3B tüylü penguen oyuncağı oluşturun.
-
-Pengueni tamamen prosedürel geometriyle oluşturun. Ona
-yuvarlak siyah-beyaz bir gövde, minik kanatlar, turuncu ayaklar, küçük bir gaga,
-ifade dolu gözler ve tek tek animasyonlu binlerce tüy lifi ekleyin.
-
-ETKİLEŞİMLER:
-- Penguene dürtmek, itmek ve çekmek için tıklayıp sürükleyin.
-- Yumuşak gövdesi ezilip büzülmeli, sallanmalı ve zıplamalı.
-- İtildiğinde devrilmeli ve yeniden ayağa kalkmaya çalışmalı.
-- Sevimli, paytak bir boşta durma hareketi animasyonu ekleyin.
-- Kürk, imleç etkileşimine ve harekete yerel olarak tepki vermeli.
-
-GÖRSELLER:
-- GPU'yu verimli kullanan tekniklerle gerçekçi, kabarık kürk.
-- Yumuşak stüdyo ışığı, temas gölgeleri ve sade, pastel bir arka plan.
-- Akıcı ve fiziksel açıdan inandırıcı hareket.
-- Özenle hazırlanmış, minimal bir arayüz.
-
-Three.js, TypeScript ve Vite kullanın. Harici model veya doku kullanmayın.
-Akıcı gerçek zamanlı performans için optimize edin.
-
-Bir maket değil, çalışan bir uygulama oluşturun. Etkileşimleri test edin
-ve hataları düzeltin.
-
-Sevimliliğe, dokunsal fiziğe, ayrıntılı kürke ve akılda kalıcı
-10 saniyelik görsel bir sunuma öncelik verin. Gereksiz özelliklerden kaçının.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/interactive-procedural-fluffy-penguin-toy) · [Orijinal gönderi](https://x.com/itsfazley/status/2113978821271523697) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2114049877189480835"></a>
-
-### Disney Esintili Kayalık Adada Masal Şatosu
-
-[Mugi](https://x.com/reMugi3) · 2026-10-24
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/fairytale-castle-rocky-island-3d-scene"><img src="../assets/previews/8c9027c7b9e095b82dc4ee7cdec3cc8a3548c9af159654db17a0474c7c7ccf39.jpg" width="840" loading="lazy" alt="Disney Esintili Kayalık Adada Masal Şatosu"></a>
-
-Kayalık bir adada, kıyıya kemerli taş köprüyle bağlanan, fildişi renkli ve mavi çatılı kulelere sahip bir masal şatosunu konu alan, özenle hazırlanmış stilize 3B sahne promptu. İstenen mavi saat atmosferinde sakin ve yansıtıcı su, çam ormanı, uzaktaki dağlar, kehribar ışığıyla aydınlanan pencereler ve hafif yüksekten görülen önden üç çeyrek kompozisyon bulunuyor. İçeriğin ana yazarı, aynı promptu Blender'da ChatGPT 6 ve diğer üç modelle birlikte test ettiğini belirtiyor.
-
-**İstem**
-
-```text
-Dairesel, kayalık bir adanın çevresindeki sakin suların ortasına Disney esintili, ayrıntılı bir masal şatosu oluştur.
-
-Sıcak fildişi renkli taş kullan; uzun bir merkezî ana yapı ve farklı seviyelerde, daha küçük kuleler ekle. Koyu mavi konik çatılara, altın alemlere ve küçük altın bayraklara sahip ince kulecikler oluştur. Silüeti, baskın bir merkezî sivri kule etrafında şekillendir.
-
-Görkemli kemerli bir giriş, kehribar rengiyle parlayan pencereler, dekoratif sütunlar, balkonlar ve taş mazgallar ekle. Ana cepheyi simetrik tut; farklı kule yükseklikleriyle arka planda derinlik oluştur.
-
-Girişi, birkaç kemerle desteklenen uzun bir taş köprüyle sağdaki kıyı şeridine bağla. Korkulukları boyunca küçük altın renkli lambalar yerleştir.
-
-Adayı koyu renkli çam ormanları ve uzaktaki dağlarla çevrele. Sahneyi mavi saatte, lacivert gökyüzü, hafif yıldızlar, sıcak aydınlatma ve suda yumuşak yansımalar olacak şekilde ayarla.
-
-Tüm şatoyu ve köprüyü hafif yüksekten görülen önden üç çeyrek açıyla göster. Zarif oranlar ve net mimari ayrıntılarla cilalı, stilize bir 3B görünüm kullan. Metin, logo veya arayüz öğesi olmasın.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/fairytale-castle-rocky-island-3d-scene) · [Orijinal gönderi](https://x.com/reMugi3/status/2114049880750465238) · [Örneklere dön](#all-prompts)
-
----
-
-<a id="2114056027641413870"></a>
-
-### Blender’da sinematik Antik Yunan savaş gemisi
-
-[kairos](https://x.com/ka1r0seve) · 2026-10-24
-
-<a href="https://www.tripo3d.ai/tr/3d-prompts/ancient-greek-warship-blender-model"><img src="../assets/previews/9491fbc085f23de6e1df0b8df4103690797907ec53910315f2c400494b84db14.jpg" width="840" loading="lazy" alt="Blender’da sinematik Antik Yunan savaş gemisi"></a>
-
-Paylaşım sahibi tarafından, ChatGPT 6 da dâhil olmak üzere çeşitli modellere aynı görev olarak verilen istem. Ayrıntılı gövde yapısı, rigging, fiziksel tabanlı malzemeler ve deniz ortamı içeren, tamamen düzenlenebilir bir Antik Yunan savaş gemisi Blender Python modeli oluşturulmasını ister.
-
-**İstem**
-
-```text
-Blender’da, Odysseus’un yolculuğundan ve Assassin’s Creed Odyssey oyunundaki Adrestia’dan esinlenen sinematik bir Antik Yunan savaş gemisi oluşturun.
-
-Blender Python kullanarak gerçek, tamamen düzenlenebilir bir 3B model oluşturun. Tarihî bir macera filminin gerçekçiliğini ve atmosferini hedefleyin.
-
-MODEL
-Zarif, uzun gövdeli, kıvrımlı pruva ve yükseltilmiş kıç bölümü olan ahşap bir tekne gövdesi modelleyin. Tek tek gövde kaplama tahtalarını, yapısal postaları, güverte tahtalarını, küpeşteleri, kürekçi sıralarını, bronz mahmuzu ve yontulmuş gemi figürünü modelleyin. Yan taraflara kalkanlar, halat sargıları, variller, halat koçboynuzları, makaralar ve inandırıcı bir arma donanımı ekleyin.
-
-Tek bir ana direk kullanın; üzerinde dalgalanan bordo renkli kare yelken, altın kartal arması, dikilmiş paneller, güçlendirilmiş kenarlar ve hafif kullanım izleri bulunsun. Tasarımın belirgin biçimde Antik Yunan karakteri taşımasını sağlayın.
-
-MATERIALS
-Fiziksel tabanlı malzemeler kullanın: damarları görünür, hava koşullarından yıpranmış ahşap; ölçülü patinaya sahip yaşlanmış bronz; kaba dokumalı yelken bezi ve bükümlü halat. Gerçekçi pahlar ve ince yüzey kusurları ekleyin. Ölçeği ve yapım biçimini tutarlı tutun.
-
-SAHNE VE ANİMASYON
-Gemiyi turkuaz renkli, dalgalı bir denize yerleştirin; köpüklü bir iz, uzakta kayalık adalar, atmosferik sis ve sıcak güneş ışığı ekleyin.
-```
-
-[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/ancient-greek-warship-blender-model) · [Orijinal gönderi](https://x.com/ka1r0seve/status/2114056030661251276) · [Örneklere dön](#all-prompts)
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/realistic-fps-game-trailer) · [Orijinal gönderi](https://x.com/RezAIT00/status/2131490871396663501) · [Kaynak kodu](https://github.com/RezAIT00/breakwater) · [Örneklere dön](#all-prompts)
 
 ---
 
@@ -3694,10 +2997,796 @@ WebGPU'da, yüzen kamerayla mümkün olan en gerçekçi su sahnesini oluştur.
 
 ---
 
+<a id="2131804764879175837"></a>
+
+### Sekme Yerçekimi: Etkileşimli Tarayıcı Fizik Oyuncağı
+
+[OscarXYoung](https://x.com/OscarXYoung) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/tab-gravity-browser-physics-toy"><img src="../assets/previews/78ff29b2e40fc59dd4e4b24b6da4a95b4efae4f304662538c16b205cff200eab.jpg" width="840" loading="lazy" alt="Sekme Yerçekimi: Etkileşimli Tarayıcı Fizik Oyuncağı"></a>
+
+Sekme Yerçekimi’ni; 47 sekme, renkli 3B Astra harfleri, kısayollar ve arama çubuğu içeren çevrimdışı, etkileşimli bir tarayıcı simülasyonu olarak oluşturun. Bir sekmeyi kapatmak, kalan sekmelerin rijit cisim fiziği ve çarpışma sesleriyle yuvarlanıp savrulmasına neden olur. Deneyim; nesneleri tutup fırlatmayı, yerçekimini tersine çevirmeyi, düzeni geri yüklemeyi ve sesi kapatmayı destekler. İstemde ayrıca kesintisiz 10 saniyelik kare MP4 döngüsü, masaüstü ve mobil kontrol testleri ile HTML, video, kapak görseli, kaynak kodu ve taslak altyazıların teslimi belirtilir.
+
+**İstem**
+
+```text
+Bu tek istemden Tab Gravity adlı eksiksiz bir etkileşimli deneyim oluşturun.
+
+Mavi bir masaüstünde simüle edilmiş bir tarayıcı penceresi oluşturun. Sekme sayacında 47 açık sekme gösterin. Ana sayfada “Astra” yazan renkli 3B harfler, beş kısayol ve “how to close 47 tabs at once” metni önceden yazılı bir arama çubuğu bulunsun.
+
+Bir sekmeyi kapattığımda, diğer 46 sekmenin sekme çubuğundan sayfanın içine doğru yuvarlanıp savrulmasını sağlayın. Birbirlerinden sekerek harfleri yerinden çıkarmaları ve arama çubuğu ile kısayolların önünde yığılmaları için rijit cisim fiziği kullanın. Her çarpışmanın kuvvetiyle uyumlu ses efektleri ekleyin.
+
+Herhangi bir nesneyi fare veya dokunmatik ekranla tutup fırlatmama, yerçekimini tersine çevirmeme, özgün düzeni geri yüklememe ve sesi kapatmama izin verin. Tarayıcı tamamen simüle edilmiş olsun. Gerçek tarayıcı sekmelerine hiçbir zaman erişmeyin veya onları değiştirmeyin.
+
+Tüm bağımlılıkları, yazı tiplerini ve grafikleri çevrimdışı çalışan tek bir HTML dosyasında paketleyin.
+
+Aynı simülasyonu kullanarak, senkronize sesle 1080 × 1080 çözünürlükte ve 60 fps hızında kesintisiz 10 saniyelik bir MP4 döngüsü oluşturun. İmlecin bir sekmeyi kapatmasıyla başlayın. Ardından yığını toplamak için arama çubuğunu kürek gibi kullanın, yerçekimini tersine çevirin, “A” harfini tutup pencerenin karşısına fırlatın. Açılış karesine dönmek için Restore düğmesine bir kez tıklayarak bitirin.
+
+Tasarımı sade tutun. Sol üst köşeye “GPT-6.3 Astra”, sağ üst köşeye “1 prompt” yerleştirin.
+
+Teslimden önce kontrolleri masaüstü ve mobil cihazlarda test edin, ses senkronunu kontrol edin ve döngünün kesintisiz olduğunu doğrulayın. Çevrimdışı HTML dosyasını, videoyu, kapak görselini, tüm kaynak kodunu ve taslak altyazıları ekleyin. Hiçbir şeyi yayımlamayın.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/tab-gravity-browser-physics-toy) · [Orijinal gönderi](https://x.com/OscarXYoung/status/2131804764879175837) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2131821994635325513"></a>
+
+### Prosedürel Diorama Tarzında Fantastik Kasaba Simülatörü
+
+[Still Walking](https://x.com/still_walkingsf) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/procedural-fantasy-town-simulator"><img src="../assets/previews/d102552a2feac91c86ed354573deb113914ff3a28e670bef9cd1b367960addae.jpg" width="840" loading="lazy" alt="Prosedürel Diorama Tarzında Fantastik Kasaba Simülatörü"></a>
+
+Olayların yaşandığı, kasabanın geliştiği, sakinler arasında ilişkilerin kurulduğu ve kahraman ekiplerinin yer aldığı, göz alıcı bir diorama estetiğinde tasarlanmış prosedürel olarak oluşturulan fantastik kasaba simülatörü için önerilen bir prompt. Kaynakta bu, Ethan Mollick’in Mossmere için hazırladığı prompt olarak sunuluyor; paylaşım sahibinin kendi girdisi olduğu belirtilmiyor, yalnızca öneri olarak paylaşılıyor.
+
+**İstem**
+
+```text
+Bir fantastik kasaba simülatörü oluşturun. Göz alıcı, değerli bir diorama gibi görünmeli (isterseniz Blender kullanın) ve prosedürel olarak oluşturulmalı; olaylar yaşanmalı, kasaba gelişmeli, insanlar arasında ilişkiler kurulmalı ve kahraman ekipleri bulunmalı.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/procedural-fantasy-town-simulator) · [Orijinal gönderi](https://x.com/still_walkingsf/status/2131821994635325513) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2131841432574886272"></a>
+
+### Sri Lanka'daki Antik Sigiriya'yı Sinematik Animasyonlarla Yeniden Oluşturun
+
+[Dr Aki Wijesundara](https://x.com/AkshikaW) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/ancient-sigiriya-historical-3d-scene"><img src="../assets/previews/8f935c3253f41971ef3d80a1a363446f099c28da8ed6cbc24c001addc71c5935.jpg" width="840" loading="lazy" alt="Sri Lanka'daki Antik Sigiriya'yı Sinematik Animasyonlarla Yeniden Oluşturun"></a>
+
+Doğrulanmış yazar, arkeolojik kanıtlardan yararlanarak Sri Lanka'daki Sigiriya'nın 1.500 yıl önceki hâlini yeniden oluşturmak için bu istemi hazırladı. İstem ayrıca sinematik animasyonlar, arka plan müziği ve anlatım talep ediyor.
+
+**İstem**
+
+```text
+Sri Lanka'daki Sigiriya'yı, arkeolojik kanıtlara dayanarak 1.500 yıl önceki görünümüyle yeniden oluşturun. Sinematik animasyonlar, arka plan müziği ve anlatım ekleyin.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/ancient-sigiriya-historical-3d-scene) · [Orijinal gönderi](https://x.com/AkshikaW/status/2131841434919801002) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2131841529488556365"></a>
+
+### Mekânsal Gök Gürültülü Gerilimli Fırtınaya Sahip Gerçekçi Three.js Kano Sahnesi
+
+[ramijayd](https://x.com/ramijayd) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/realistic-threejs-thunderstorm-canoe-scene"><img src="../assets/previews/6303bd7612fb2995382a15dbc7f5f1462fb0adf636f19d0f3a26681c4f150da8.jpg" width="840" loading="lazy" alt="Mekânsal Gök Gürültülü Gerilimli Fırtınaya Sahip Gerçekçi Three.js Kano Sahnesi"></a>
+
+Şimşekler, fırtınaya yakalanmış bir kano, suya düşen bir kişi ve ortam ses efektleri içeren son derece gerçekçi bir gök gürültülü fırtına için Three.js sahne istemi. İstem, kaynak açıklaması üzerinden mekânsal ses davranışını açıkça talep ediyor ve sonucun oynanabilir olmaması gerektiğini belirtiyor. Ana gönderide, istem ve video için @ramijayd'a atıf yapılıyor.
+
+**İstem**
+
+```text
+Three.js'te hızlı bir oyun demosu sahnesi oluştur: (zevkine güveniyorum) şimşeklerin çaktığı, son derece gerçekçi bir gök gürültülü fırtına ve fırtınanın ortasındaki kanoya ait ortam ses efektleri olsun. Kişi kanodan suya düşsün. Bunun oynanabilir olmasını istemiyorum.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/realistic-threejs-thunderstorm-canoe-scene) · [Orijinal gönderi](https://x.com/ramijayd/status/2129750101849673916) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2131854418337558901"></a>
+
+### Tek Bir HTML Dosyasında Mekanik Saat Açıklama Animasyonu
+
+[Agostino Grieco](https://x.com/agostino_gr) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/mechanical-watch-html-animation"><img src="../assets/previews/70f98ef2e4f1356e3ad72faf13929f790d1ba6e63d04020140da1d61b8361ec3.jpg" width="840" loading="lazy" alt="Tek Bir HTML Dosyasında Mekanik Saat Açıklama Animasyonu"></a>
+
+Yazar, mekanik bir saatin nasıl çalıştığını açıklayan 20 saniyelik, 60 fps animasyon oluşturmak için kesin bir istem sunuyor. İstem; tek bir HTML dosyası, yalnızca kod, kütüphane kullanılmaması, görsel içermemesi, ses dosyası içermemesi ve Astra ile Claude Opus 5.5 arasında zamanlamalı bir ses aktarımı gerektiriyor.
+
+**İstem**
+
+```text
+Mekanik bir saatin nasıl çalıştığını anlatan 20 saniyelik, 60 fps animasyonlu bir video oluşturun — TEK BİR HTML dosyasında.
+
+Kütüphane yok. Görsel yok. Ses dosyası yok. Yalnızca kod.
+
+Ses AÇIK: Astra (0–10 sn) → Opus 5.5 (10–20 sn).
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/mechanical-watch-html-animation) · [Orijinal gönderi](https://x.com/agostino_gr/status/2131854418337558901) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2131857809289466362"></a>
+
+### Noel Gecesi Şehre Doğru Giden Kırmızı Spor Araba
+
+[zeroxai \| AI explained](https://x.com/zeroxais) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/red-sports-car-christmas-city-driving-game"><img src="../assets/previews/26cc01e8049f28925190e31da0097dd00fae02b267b110137a80ccded6b0bf20.jpg" width="840" loading="lazy" alt="Noel Gecesi Şehre Doğru Giden Kırmızı Spor Araba"></a>
+
+Noel gecesi şehre doğru giden kırmızı bir spor araba için kısa bir prompt. Yazar, aynı promptu ChatGPT 6.3 Astra ve Claude Opus 5.6'ya verdiklerini söylüyor; gönderide ortaya çıkan video sonuçları karşılaştırılıyor.
+
+**İstem**
+
+```text
+kırmızı spor araba, Noel gecesi, şehre doğru sürüş
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/red-sports-car-christmas-city-driving-game) · [Orijinal gönderi](https://x.com/zeroxais/status/2131857809289466362) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2131862597431664771"></a>
+
+### Şiddetli Fırtınada Üç Direkli Korsan Kalyonu
+
+[Astrocade](https://x.com/PlayAstrocade) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/pirate-galleon-storm-sea-threejs-scene"><img src="../assets/previews/5445566289355f3306fe368c90970782eb9681c3ec85e993c16e1cd9821ed077.jpg" width="840" loading="lazy" alt="Şiddetli Fırtınada Üç Direkli Korsan Kalyonu"></a>
+
+Kırmızı yelkenli bir korsan kalyonunun fırtınayla mücadele ettiği, 12 saniyelik gerçek zamanlı bir three.js sahnesi. Sahne; sert dalgalar ve su serpintisi, arkadan aydınlanan fırtına bulutları, dağlar, şiddetli yağmur, iki yıldırım düşmesi, ayrıntılı bir gemi ve gemiyi yavaşça takip eden alçak kamera içeriyor. İstemde tüm varlıkların kodla oluşturulması, indirilen model veya dokuların kullanılmaması isteniyor. Yazar bunu denenmesi gereken bir istem olarak sunuyor ve her iki modelin de aynı istemi aldığını belirtiyor.
+
+**İstem**
+
+```text
+12 saniyelik gerçek zamanlı bir three.js sahnesi oluştur (1920×1080, 60 fps): denizde şiddetli bir fırtınada dalgaları yara yara ilerleyen, üç direkli ve kırmızı yelkenli bir korsan kalyonu.
+Karanlık, çalkantılı bir okyanus; büyük, yuvarlanan kabarmalar, rüzgârın oluşturduğu küçük dalgalar, beyaz köpüklü dalga başları, köpük ve su serpintisi olsun. Gemi pruvası bir dalganın içine dalsın ve su serpintisi oluştursun; dalga tepesi de bordası boyunca ilerlesin.
+Ufkun aşağısında gemiyi arkadan aydınlatacak tek bir parlak açıklık bulunan yoğun fırtına bulutları olsun. Her iki yanda dağlar ve şiddetli yağmur olsun.
+İki yıldırım düşmesi olsun: biri erken aşamada küçük, diğeri sona yakın büyük olsun ve tüm sahneyi aydınlatsın.
+Ayrıntılı bir gemi oluştur: oymalı gövde, top mazgalları, aydınlatılmış kıç pencereleri ve fenerler, eksiksiz arma donanımı, siyah kafatası bayrağı ve güvertede mürettebat.
+Gemi kadraj boyunca ilerlerken onu yavaşça takip eden alçak bir kamera kullan.
+Mümkün olduğunca ultra ayrıntılı ve görsel açıdan karmaşık yap; AAA grafik kalitesi hedefle. Her şey kodla oluşturulmalı (kendi varlıkların için Blender veya Python kullanabilirsin); indirilen model veya doku kullanılmamalı.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/pirate-galleon-storm-sea-threejs-scene) · [Orijinal gönderi](https://x.com/PlayAstrocade/status/2131862599239340223) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2131888346712646123"></a>
+
+### 《Nantianmen Projesi · Lingxiao》 Bilim Kurgu Animasyon Kısa Filmi
+
+[Feicai](https://x.com/zhu185178) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/nantianmen-plan-sci-fi-animation"><img src="../assets/previews/996d70d296dcaca4dbaabe759d50f1808ed06d65130b9f694d2c57fc2e6ecce2.jpg" width="840" loading="lazy" alt="《Nantianmen Projesi · Lingxiao》 Bilim Kurgu Animasyon Kısa Filmi"></a>
+
+Yazar tarafından bu video için bir Prompt olarak açıkça belirtilmiştir. “Nantianmen Projesi” temalı, adı 《Nantianmen Projesi · Lingxiao》 olan bir bilim kurgu animasyon kısa filmi hazırlanması istenmektedir. İçerikte yeraltı komuta merkezi, dev hangar, Chengying meki ve hava-uzay savaş uçağı filosu yer alır; film boyunca Luan Niao hava-uzay uçak gemisi aşamalı olarak ortaya çıkar. Gerçekçi, sinema kalitesinde model ve ortamlar; inandırıcı fiziksel etkileşimler; 2.40:1 geniş ekran kompozisyonu; 24 fps; soğuk mavi ve sıcak altın tonlarına dayalı bir görsel stil; diyalogsuz özgün müzik ve ses tasarımı istenir. Önerilen süre yaklaşık 60 saniyedir. Yazar bunu bir video Prompt'u olarak tanıtmaktadır; ekli video ise gösterim amaçlı medyadır.
+
+**İstem**
+
+```text
+Çin havacılık bilim kurgu tasarımı “Nantianmen Projesi”ni konu alan, Hollywood bilim kurgu gişe filmleri düzeyinde gerçekçi ve sinematik bir görsel kaliteyi hedefleyen bir bilim kurgu animasyon kısa filmi hazırlayın. Filmin adı 《Nantianmen Projesi · Lingxiao》 olsun. Üretimden önce Nantianmen Projesi'nin evrenini, kamuya açık konsept tasarımlarını ve ilgili sergi materyallerini kapsamlı biçimde araştırın. Luan Niao hava-uzay taşıyıcı platformu, Baidi hava-uzay savaş uçağı, Xuannü savaş uçağı, Zihuo dikey kalkış ve iniş aracı, Chengying meki gibi temel araçların dış görünüşünü, tasarım dilini, boyut oranlarını ve yapısal özelliklerini derinlemesine inceleyin. Özgün konsept tasarımlarına saygı göstererek bunları sinematik bir yaklaşımla geliştirin; kamuya açık materyallerde bulunmayan ayrıntıları makul biçimde tamamlayarak tüm araçlara tutarlı, inandırıcı ve son derece fütüristik bir endüstriyel tasarım estetiği kazandırın. Filmin temelinde olağanüstü gerçekçilik, görsel etki, sürükleyicilik ve destansı ölçek bulunmalıdır. Amaç, geleceğin dünyasında gerçekten varmış gibi görünen bir Çin hava-uzay teknolojisi sistemi sunmaktır. Film; görkemli ve yoğun çalışan bir yeraltı komuta merkeziyle ve dev bir hangarla başlayabilir. Ardından Chengying mekinin uyanışı, mekanik eklemlerin birlikte çalışması, ağır adımların su birikintilerini yararak ilerlemesi, yer ekibinin yönlendirmeleri, Zihuo'nun dikey kalkışı, pilot kokpitinin yakın planı, Baidi'nin hangardan hızla çıkışı, savaş uçağı filosunun karlı kanyonların üzerinden alçak uçuşu, yüksek hızlı yatışlar, büyük açılı eğilmeler, çapraz geçişler, dikey tırmanış, yoğun bulutların yarılması ve alçak Dünya yörüngesine doğru uçuş gibi ritmik sahnelerle ilerleyin. Sonunda savaş uçakları ile Luan Niao arasındaki devasa ölçek farkını kullanarak hava-uzay uçak gemisinin geniş gövde altını, karmaşık güvertelerini, köprüsünü ve eksiksiz siluetini kademeli olarak ortaya çıkarın. Dünya'nın görkemli eğriliği, terminatör çizgisi, güneşin şafak ışığı ve hava-uzay filosunun destansı görüntüleri içinde görsel doruk noktasına ulaşın. Tüm modeller sinema görsel efektleri düzeyinde ayrıntıya sahip olmalıdır. Genel siluet, orta ölçekli yapılar ve mikro yüzey ayrıntılarından oluşan çok katmanlı bir tasarım kurun; zırh panellerinin birleşimlerini, hassas mekanik eklemleri, hidrolik yapıları, boru hatlarını, perçinleri, cıvataları, bakım kapaklarını, soğutma ızgaralarını, lombozları, gövde işaretlerini, endüstriyel uyarı boyalarını ve hafif kullanım izlerini eksiksiz biçimde gösterin. Yüksek hassasiyetli PBR fiziksel malzemeler, yüksek çözünürlüklü dokular, normal haritaları, pürüzlülük haritaları, metalik haritalar, displacement haritaları ve gerçekçi ortam yansımaları kullanın. Havacılık sınıfı metalin, mat alaşımın, seramik kompozit zırhın, karbon fiberin, ısıya dayanıklı kaplamanın, kauçuğun ve çok katmanlı kaplamalı camın optik özelliklerini birbirinden dikkatle ayırın. Farklı açılarda, farklı ışık koşullarında ve hareket sırasında nesne yüzeylerinin zengin, incelikli ve fizik kurallarına uygun değişimler göstermesini sağlayın; plastik, oyuncak, blok model, düşük poligon görünümünden ve aşırı kaba prosedürel gürültüden kaçının. Ortamlar gerçek üç boyutlu mekâna ve dinamik değişime sahip olmalıdır. Gerçek arazi yükselti verileri, uydu görüntüleri, yüksek hassasiyetli çevre dokuları, dinamik hacimsel bulutlar, katmanlı atmosferik saçılım, gerçek hava durumu sistemleri ve prosedürel doğal çevreler bir arada kullanılabilir. Uzak dağların, kanyonların, bulut denizlerinin, Dünya'nın, okyanusların ve fırtına sistemlerinin zengin ayrıntılara, doğal paralaks etkisine ve bağımsız harekete sahip olduğundan emin olun; sabit arka plan görüntülerini hareketli ana nesnelerin arkasına basitçe eklemek kesinlikle yasaktır. Tüm nesneler çevreleriyle inandırıcı fiziksel etkileşim kurmalıdır. Meki yere indiğinde ağırlık etkisi, zeminin sarsılması, su sıçramaları ve dalgacıklar; araç kalkarken aşağı yönlü hava akımı, savrulan toz, bozulan sis, ısı dalgası kırılması, motor alevi, kanat ucu yoğuşması, bulut geçişindeki türbülans ve yüksek hızın oluşturduğu hava değişimleri gösterilmelidir. Mekanik araçlara gerçek kütle, atalet ve güç hissi kazandırın. İnsanlar da son derece gerçekçi, sinema kalitesinde tasarlanmalıdır. Yüz derisini, bakışları, göz kırpmayı, nefes almayı, kas hareketlerini, kask malzemesini, vizör yansımalarını, giysi dokusunu ve doğal beden hareketlerini ayrıntılı biçimde işleyin. İnsanlarla dev araçlar arasındaki oran ilişkisini kullanarak etkileyici bir ölçek duygusu oluşturun. Kamera tasarımında gerçek sinema çekimi mantığını izleyin. 2.40:1 geniş ekran kompozisyonu ve 24 fps sinema kare hızını kullanın; ultra geniş açı, telefoto sıkıştırması, makro yakın plan, alçak açı, zemine yakın takip, hava çekimi, çevresel kamera hareketi, ön plan engellemesi, odak geçişi ve yüksek hızlı takip çekimlerinden esnek biçimde yararlanın. Gerçek kameranın ağırlığını, ataletini, obtüratörünü, alan derinliğini, pozlama değişimlerini ve doğal hareket bulanıklığını simüle edin. Kamera hareketlerinin belirgin bir anlatı amacı ve duygusal gerilimi olmalı; görkemli sahneler ile hassas ayrıntıları dengelerken tekdüze uçuş gösterilerinden ve mekanik, sabit hızlı kamera hareketlerinden kaçının. Sinema kalitesinde küresel aydınlatma, ışın izleme, ortam perdeleme, dolaylı aydınlatma, temas gölgeleri, hacimsel ışık ve yüksek dinamik aralıklı görüntüleme kullanın. Işık yönünü, aydınlık-karanlık ilişkisini, soğuk-sıcak karşıtlığını ve mekânsal katmanları özenle tasarlayın. Derin soğuk mavi, metalik gri, ölçülü sıcak altın rengi şafak ışığı ve doğal endüstriyel aydınlatma ile tutarlı bir görsel stil oluşturun. Karanlık alanları geçirgen, parlaklık geçişlerini yumuşak, siyah seviyelerini sağlam ve orta tonları incelikli ve zengin tutun; görüntünün griye dönmesinden, aşırı pozlamadan, kapkara gölgelerden, aşırı keskinlikten, ucuz parlamalardan, yapay ışık lekelerinden ve aşırı doygunluktan kaçının. Sinema kalitesinde renk yönetimi ve son işlem renk düzenleme kullanın. Fiziksel gerçekliği korurken dramatik etkiyi ve destansı atmosferi güçlendirin. Blender, Cycles, fizik simülasyonu, prosedürel modelleme, profesyonel render motorları ve yüksek kaliteli görüntüler üretmeye uygun diğer teknikler kullanılabilir. En iyi üretim yaklaşımını bağımsız biçimde seçin; geometri hassasiyetini, doku çözünürlüğünü, aydınlatma kalitesini, kenar yumuşatmayı ve render örnekleme kalitesini mümkün olduğunca yükseltin. Ses tarafında özgün, destansı orkestral müziği fütüristik elektronik müzikle birleştirin. Buna gerçekçi mekân hissine ve dinamik aralığa sahip mekanik çalışma sesleri, ağır adımlar, hava akımı, motor uğultusu, kokpit nefesi, ortam yankısı ve güçlü düşük frekanslar eşlik etsin. Sürükleyiciliği artırmak için sesin uzaklık ve yön değişimlerinden ve kısa sessizliklerden yerinde yararlanın. Film boyunca diyalog ve anlatıcı sesi bulunmasın. Önerilen süre yaklaşık 60 saniyedir; kesin süre tamamen içeriğe, anlatı ritmine ve nihai yapımın kalitesine bağlı olsun. Tüm yaratıcı kararlar için en yüksek öncelik gerçekçilik, sinematik kalite ve görsel ifade gücü olmalıdır. Üretim boyunca çalışmanızı yönetmen, görüntü yönetmeni, görsel efekt süpervizörü, ışık sanatçısı, malzeme sanatçısı ve ses tasarımcısı standartlarıyla tekrar tekrar değerlendirin. Model oranları, malzeme görünümü, ışık-gölge mantığı, fiziksel tepkiler, plan geçişleri, karakter oyunculuğu, çevre dinamikleri ve ses tasarımındaki eksikleri proaktif biçimde tespit edip düzeltin. Tüm film görsel stil, ayrıntı yoğunluğu, gerçekçilik ve sinematik bütünlük açısından son derece tutarlı bir seviyeye ulaşana kadar birden çok test render'ı, plan plan inceleme, önce-sonra karşılaştırması ve öz yineleme gerçekleştirin. Nihai amaç, izleyicide gerçek bir Hollywood bilim kurgu gişe filminin etkileyici bir sahnesini izlediği duygusunu uyandırmaktır. İzleyiciler bu devasa ve gelişmiş gelecek araçlarının gerçekten var olduğuna inanmalı ve filmi bitirdiklerinde içtenlikle “Demek Nantianmen Projesi buymuş; ne kadar sarsıcı, ne kadar görkemli ve ne kadar hayranlık uyandırıcı” diye düşünmelidir.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/nantianmen-plan-sci-fi-animation) · [Orijinal gönderi](https://x.com/zhu185178/status/2131888346712646123) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2131894163415421082"></a>
+
+### C++ ve Metal ile oluşturulan gün batımında göl kıyısında fotogerçekçi video
+
+[おのふみ\| 3D×動画生成×個人開発](https://x.com/onofumi_AI) · 2026-12-12
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/photorealistic-lakeside-sunset-film"><img src="../assets/previews/43da4574fb5878fa99eca56c355dbbc017d91b2c6c769bcd9bf0ae342822a71b.jpg" width="840" loading="lazy" alt="C++ ve Metal ile oluşturulan gün batımında göl kıyısında fotogerçekçi video"></a>
+
+Boş bir klasörden başlayarak C++20 ve Apple Metal ile özel bir render sistemi oluşturup, gün batımında bir göl kıyısında geçen 12 saniyelik bir video üretme talimatı. Uzak dağlar, gün batımını yansıtan göl, tekneler, karşı kıyıdaki şehir manzarası ve iskelede yürüyen iki kişi tasvir edilecek; yürüyüş animasyonu ve ortam sesleri de eklenecek. Çıktı, 3840×1920 çözünürlükte, 30 fps H.264 MP4 olacak; test render'ları, görsel kontroller ve düzeltmeler tekrarlanacak.
+
+**İstem**
+
+```text
+C++, Metal, shader programlama ve fotogerçekçi 3B içerik üretimi konusunda uzman bir grafik mühendisisiniz.
+
+Şu anda açık olan boş klasörde C++ × Metal kullanarak özel bir 3B render sistemini sıfırdan oluşturun ve gerçek çekimden ayırt edilemeyecek düzeyde bir video üretin.
+
+【Kullanılacak teknolojiler】
+・C++20
+・Objective-C++
+・Apple Metal
+・Metal Shading Language
+・Metal Performance Shaders
+・Python (ortam sesi üretimi)
+・FFmpeg (video dışa aktarma)
+
+Blender, Three.js, Unreal Engine ve Unity kullanmadan, GPU'dan doğrudan yararlanan yerel bir render sistemi oluşturun.
+
+【İçerik】
+Gün batımında bir göl kıyısında geçen, sinema filminden bir sahneyi andıran video.
+
+Uzakta uzanan dağları, batmak üzere olan güneşi, gün batımını yansıtan göl yüzeyini, su üzerinde yüzen tekneleri, karşı kıyıdaki şehir manzarasını, ahşap bir iskeleyi, sokak lambalarını ve bir bisikleti yerleştirin.
+
+İskelede doğal biçimde yürüyen iki kişiyi uzak planda tasvir edin.
+
+【Görüntü kalitesi】
+Aşağıdaki tekniklerden yararlanarak görüntüyü olabildiğince gerçek çekime yaklaştırın.
+
+・Fizik tabanlı render
+・Atmosferik saçılım ve hava perspektifi
+・Hacimsel bulutlar
+・Fizik kurallarını dikkate alan su yüzeyi simülasyonu
+・Fresnel yansımaları
+・Gerçek zamanlı yansımalar ve kırılmalar
+・Doğal gölgeler ve ortam oklüzyonu
+・HDR aydınlatma
+・Alan derinliği
+・Hareket bulanıklığı
+・Doğal bloom
+・Film gren
+・Sinematik renk düzenleme
+・Yüksek kaliteli kenar yumuşatma
+
+Karakterlere doğal yürüyüş animasyonu uygulayın; ayağın yere basmasını, ağırlık merkezinin aktarımını, kol salınımını ve yürüyüş döngülerindeki farklılıkları da yansıtın.
+
+Gerektiğinde, lisans izinleri doğrulanabilen harici 3B varlıklar veya hareket verilerinden yararlanın.
+
+【Çıkış ayarları】
+・Video süresi: 12 saniye
+・3840×1920
+・30 fps
+・Dahili render çözünürlüğü: 7680×3840
+・Kare başına 4 kez zamansal örnekleme
+・MP4 formatı
+・H.264
+・AAC stereo ses
+
+Dalga, rüzgâr ve kuş seslerinin yanı sıra yürüyüşle senkronize ayak sesleri de üretin.
+
+【İşlem hızlandırma】
+Öncelikle bilgisayarın donanım özelliklerini ve geliştirme ortamını kontrol edin.
+
+GPU'nun paralel işlem gücünden, önbelleklemeden, LOD'dan, bellek yönetiminden, ekran dışı render işleminden ve FFmpeg'e pipe üzerinden çıktı göndermekten yararlanarak, görüntü kalitesini korurken render hızını mümkün olduğunca artırın.
+
+Dahili render ayarlarını bilgisayarın performansına göre optimize edin.
+
+【Üretim adımları】
+1. Geliştirme ortamını ve bağımlılıkları kontrol edin
+2. Gerekli dosyaları ve programları oluşturun
+3. Derleyip çalıştırın
+4. Test render'ı alın
+5. Oluşturulan görüntüyü kendiniz görsel olarak kontrol edin
+6. Görüntünün neden bilgisayar üretimi gibi göründüğünü analiz edin
+7. Düzeltme ve render işlemlerini tekrarlayın
+8. Son render'ı yüksek çözünürlükte alın
+9. Videonun tamamını kontrol edin ve doğal görünmeyen bölümleri düzeltin
+10. Tamamlanan MP4 videoyu masaüstüne de kaydedin
+
+【Önemli hususlar】
+Programın bir kez çalışmasıyla işi tamamlanmış kabul etmeyin.
+
+Görüntü kalitesini en yüksek öncelik olarak ele alın ve gerçek çekimlerle karşılaştırarak geliştirilebilecek noktaları titizlikle iyileştirin.
+
+Yalnızca kaynak kodunu sunup işi bitirmeyin; dosyaları gerçekten oluşturun, derleyin, çalıştırın, render alın, kaliteyi kontrol edin, düzeltmeleri yapın ve videoyu dışa aktarın.
+
+Tamamlandıktan sonra üretim süresini, render süresini, kullanılan teknolojileri ve çıktı dosyasının kayıt konumunu bildirin.
+
+Ayrıca bir sonraki çalışmalarda da sahneyi doğal dildeki talimatlarla özgürce değiştirebilmek için kaynak kodunu, varlıkları, derleme betiğini, render betiğini ve README dosyasını kaydedin.
+
+Teknik kararları size bırakıyorum. Gerekli kontroller dışında üretimi özerk biçimde ilerletin.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/photorealistic-lakeside-sunset-film) · [Orijinal gönderi](https://x.com/onofumi_AI/status/2131894163415421082) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2132133602838131064"></a>
+
+### Gerçekçi Off-Road Keşif Oyunu
+
+[David Shapiro (L/0)](https://x.com/DaveShapi) · 2026-12-13
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/realistic-off-road-exploration-game"><img src="../assets/previews/f0581dfec4636ffa39b9184e06117fd7287402341affa4125e6cd9547de41811.jpg" width="840" loading="lazy" alt="Gerçekçi Off-Road Keşif Oyunu"></a>
+
+EXPEDITIONS: A MudRunner Game’den ilham alan, iki saatlik süre sınırına sahip, zorlu ve gerçekçi bir off-road keşif oyunu oluşturma promptu. Yazar daha sonra geçitlerden geçiş, tırmanış mücadeleleri ve çamur çukurları isteyen, yolların minimumda tutulduğu yönlendirme promptları ekledi; ancak bunlar ayrı promptlardır.
+
+**İstem**
+
+```text
+Tamam, mümkün olduğunca iyi bir off-road keşif oyunu yapmak için 2 saatin var. İstediğin kaynakları kullan (internet, Blender, GPU’m; umurumda değil). EXPEDITIONS (MudRunner oyunu) gibi oyunları düşün; ama SnowRunner olmasın. Sibirya’da kütük taşımakla ilgilenmiyorum. Kastettiğim şey zorlu arazilerde off-road keşif. Elinden geldiğince iyi ve gerçekçi yap. Saat şimdi, yerel saatle 07.22’de başlıyor.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/realistic-off-road-exploration-game) · [Orijinal gönderi](https://x.com/DaveShapi/status/2132133602838131064) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2132144641176986071"></a>
+
+### Three.js ile Tropik Nehir Pazarı Dioraması
+
+[AlexAImaginator](https://x.com/TraffAlex) · 2026-12-13
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/tropical-river-market-threejs-diorama"><img src="../assets/previews/c3b8e11bd0ad5a48edce4d04cd6e9c0cd2a038489e0b4f9be5b6b1cd06cc8a2e.jpg" width="840" loading="lazy" alt="Three.js ile Tropik Nehir Pazarı Dioraması"></a>
+
+Mavi saatte el işçiliğiyle hazırlanmış tropik bir nehir pazarını betimleyen, kendi başına çalışan bir Three.js sahnesi. İstemde yedi ticaret teknesi, kazıklar üzerindeki evler, ahşap bir köprü, fener yansımaları, yontulmuş figürler ve kesitli bir taban belirtiliyor. Yavaş bir döner tabla animasyonu, kürek çekme döngüsüne sahip bir kano, ince ikincil hareketler, yörünge kontrolleri, prosedürel varlıklar ve çalıştırılmaya hazır eksiksiz bir HTML dosyası isteniyor.
+
+**İstem**
+
+```text
+Tek bir bağımsız HTML dosyası oluşturun (CDN üzerinden three.js, ES modülleri, derleme adımı yok, harici varlık yok — her şey prosedürel) ve yavaşça dönen, pürüzsüz biçimde modellenmiş stilize bir 3B diyorama oluşturun: mavi saatte fenerli tekneler ve kazıklar üzerine kurulmuş evlerle tropik bir nehir pazarı. Bunu, kesintisiz, yumuşak tonlu alacakaranlık pervinkle arka plan önünde, izometrik benzeri 3/4 açıdan görülen el yapımı bir koleksiyon minyatürü olarak sunun.
+
+SAHNE / SANAT YÖNLENDİRMESİ
+- Kompozisyon: Geniş, yeşim renginde bir kanalı, nehir kıyısındaki kompakt bir yerleşimin içinden kıvrılarak geçirin. Arka sağ tarafa küçük, kemerli bir ahşap köprü; ön tarafa da hilal biçiminde bir tekne dizisi yerleştirin. Parlayan kehribar renkli bir gölgelik altındaki tek vermilyon renkli erişte teknesi en parlak odak noktası olsun. Fener yansımalarının arasında koyu su alanları bırakın.
+- Taban ve kesit: Mangrov çamuru, dışarı çıkan kökler ve yavaş akan nehir boyunca 22 x 20 boyutlarında bir blokta kesit oluşturun. Yakın kenar boyunca derin yeşil bir su bölümü ve her iki kıyının yakınında sıcak tonlu sığ birer raf gösterin. Sahneyi, üzerinde tek dar pirinç kakma bulunan cilalı koyu ahşap üzerine yerleştirin.
+- Ana geometri: Yedi uzun ahşap tekneyi, uçları yükseltilmiş, konik gövde bölümlerinden; içeri gömülü tabanlardan ve küpeştelerden şekillendirin. Her tekneye farklı bir ticaret ürünü verin: narenciye piramitleri, pembe nilüfer demetleri, yeşil sebzeler, toprak kaplar veya erişte kaseleri. Her teknenin tentesini farklılaştırın; ancak teknelerin hepsini farklı bir gökkuşağına dönüştürmeyin.
+- Çevre ve yapı: Kıyıları beş dar kazık ev, çıtalı kepenkler, düzensiz ahşap yürüyüş yolları ve sırlı turkuaz kiremit çatılarla sıralayın. Kaburgalı kâğıt fener dizilerini, gerçek direklere bağlanmış sarkık kordonlar boyunca asın. Her iki uçta geometriyi muz yaprakları, banyan kökleri ve çiçekli sarmaşıklarla yumuşatın.
+- Karakterler ve küçük keşifler: Bir aşçı, buharı tüten bir tencerenin üzerinde kepçesini kaldırırken, bir müşteri komşu tekneden uzansın. Basamaklardan balıklara yem atan bir çocuk, ürün sepetine kıvrılmış bir kedi ve köprünün altında oturan iki müzisyen ekleyin. Sepetleri, bağlama düğümlerini ve minik katlanmış kâğıt lambaları serpiştirin.
+- Stil: Zarif kesintisiz kıvrımlar, kusursuz işlenmiş bağlantılar, güneşi yakalayan küçük pahlar, mat boyalı yüzeyler ve seçici birkaç parlak vurgu kullanın. Doygun orta tonlar, sıcak vurgular ve renkli gölgeler kullanın. İnce ayrıntıları okunaklı kümeler halinde gruplayın ve aralarında sakin alanlar bırakın. Arka ve yan görünümleri, açılış karesiyle aynı kalite standardında tamamlayın.
+- İmza şekiller: Pazarı geniş, karanlık ve nazikçe kıvrılan bir su yolunun çevresinde kurgulayın. Her gövdeyi, giderek daralan 16–24 kıvrımlı bölümden loft ederek oluşturun; iç ve dış kaplamaları ayırın ve ince bir kenar şeridini pruvaya doğru yükselterek süpürün. Kumaş tenteleri bağ noktalarının arasında kavisli tutun. Kaburgalı ipek fenerlerin nehir boyunca parçalı kayısı ve gül rengi yansımalar oluşturmasını sağlayın. Sivri uçlara doğru incelen mangrov köklerini evlerin altından geçirin ve katlanmış yaprakları gökyüzüne doğru yelpaze gibi açın.
+
+MODELLEME VE SON İŞLEM
+- Yakından görülen, elle boyanmış ölçekli bir model için tasarlayın. Her nesnenin karakteristik dış hatlarıyla başlayın, ardından kesitlerini ve birleşimlerini oluşturun. Sürekli kıvrımlarda yumuşak vertex normalleri kullanın (flatShading: false); bilinçli kırıklarda normalleri ayırın. Öne çıkan yuvarlak parçalarda 32–64 radyal segment, ışığı yakalayan kenarlarda 2–4 pah adımı kullanın. Kıvrımlı silüetlerde görünen köşeleri ortadan kaldıracak kadar geometri ekleyin; kaba bir mesh'i yalnızca yumuşatmak yeterli değildir.
+- Basit kutuları yalnızca gerçekten düz yapılar için kullanın. Görünen kenarları şekillendirin, açıklıkları içeri gömün ve ince kabuklara kalınlık verin. Voksel manzaralar, ilkel yer tutucu insanlar, poligon toplar biçiminde bitki örtüsü veya birbiriyle ilgisiz katı cisim yığınları kullanmayın. Figürleri konik uzuvlar, yuvarlak omuzlar, biçimlendirilmiş giysiler, ayırt edilebilir başlar ve ağırlığı doğal biçimde taşıyan pozlarla şekillendirin.
+- İnce boyalı renk geçişleri, birleşimlerde yumuşak temas kararması ve malzemeye özgü pürüzlülükle yüzeylere derinlik kazandırın. Cilalı süslemelerde vurguları dar, saten boyada geniş, doğal yüzeylerde dağınık tutun. Gölgelerde rengi koruyun. Patlamış beyazlardan, ağır dış çizgilerden ve her yerde aynı plastik parlaklıktan kaçının.
+- Açılış karesini küçük resim boyutunda ve tam dönüş boyunca silüetleri kontrol edin. Hareketli odak noktasının arkasında net bir arka plan bırakın. Geometriyi önce kıvrımlara, geçişlere ve ön plan ayrıntılarına ayırın; gizli yüzleri basitleştirin ve ana şekilleri kabalaştırmak yerine küçük tekrarları instance olarak çoğaltın.
+
+ANIMATION
+- Tabanı da dahil olmak üzere serginin tamamını içeren tek bir üst grubu, dikey Y ekseni etrafında her 54 saniyede bir döndürün. Kullanıcı etkileşime geçene kadar kamerayı ve stüdyo ışıklarını sabit tutun. Ana eylemin zaten görünür olduğu güzel bir ilk kare oluşturun.
+- İmza hareketi: Alçak bir yolcu kanosu köprünün altından süzülerek açık kanal boyunca ilerlesin; küreği dönüşümlü olarak iki farklı tarafta suya girsin. Her kürek çekişini kısa bir girdap ve ileri doğru bir ivmelenmeyle ilişkilendirin. Pazar teknelerinin bağlama halatlarının izin verdiği sınırlar içinde sallanmasını sağlayın.
+- İkincil hareket: Fenerleri emisyon çekirdekleriyle parlatın; yalnızca iki yerel dolgu ışığı ve her küme için aşağıya sabitlenmiş, dar ve kesintili prosedürel yansıma izleri kullanın. Tencereden buhar kıvrılarak yükselsin. Kâğıt lambalar ağır ağır ilerleyen bir sıra halinde süzülsün ve ateşböcekleri karanlık köklerin arasında yanıp sönsün.
+- Kare sayılarını değil, geçen süreyi ve yumuşak periyodik hareketi kullanın. Hareketli parçaları yerel koordinatlarda tutun; böylece döner tabla onları çevrelerinden ayırmasın. Mekanik eşzamanlılığı önlemek için parçacıkları yeniden kullanın ve boşta yapılan hareketleri kademelendirin.
+
+RENDERING
+- Antialiasing, sRGB çıktısı, ACESFilmic ton eşleme ve PCFSoftShadowMap ile WebGLRenderer kullanın. Minyatürü bir yönlü ana ışıkla (2048 gölge haritası, sıkı biçimde ayarlanmış frustum, hafif normal bias), yumuşak bir hemisfer dolgu ışığıyla ve soluk bir kenar ışığıyla aydınlatın. Tabanın altına yumuşak bir temas gölgesi ve hafif bir vinyet ekleyin; minyatürü keskin tutun.
+- Ufuktan yaklaşık 31 derece yukarıda başlayan ortografik bir kamera kullanın. En yüksek hareketli öğe ve tabanın köşegeni de dahil olmak üzere, tam kapsama alanını portre ve yatay yönlerde rahat kenar boşluklarıyla kadraja sığdırın. Damping, zoom ve rotation etkin; pan ve autoRotate devre dışı olacak şekilde OrbitControls kullanın. Tabanın altından bakılmasını engelleyin. Yeniden boyutlandırmayı yönetin ve devicePixelRatio değerini 2 ile sınırlayın.
+- Yalnızca sol üst köşeye, harf aralığı açılmış küçük ve zarif bir serif başlık olan “LANTERN DELTA”yı, hemen altına da “Supper on the floating market” metnini yerleştirin. Sistem yazı tiplerini ve arka planla yeterli kontrastı kullanın. Metni sabit, silüetin dışında ve göze batmayacak şekilde tutun.
+- Yaklaşık 300 bin görünür üçgenin altında akıcı gerçek zamanlı oynatmayı hedefleyin. Tekrarlanan ayrıntıları instance olarak çoğaltın, uyumlu statik geometriyi batch edin ve render döngüsünde bellek tahsislerinden kaçının. Yarı saydam katmanları seyrek tutun, bunları bilinçli biçimde sıralayın ve koplanar yüzeylerden kaçının.
+
+KOD GEREKSİNİMLERİ
+- Her şey tek bir HTML dosyasında olsun. three.js r160+ sürümünü ve eklentilerini bir importmap aracılığıyla aynı CDN sürümüne sabitleyin. OrbitControls'u ES modülü olarak içe aktarın. İndirilmiş model, görsel, yazı tipi veya ek kütüphane kullanmayın.
+- Tüm geometriyi, renkleri ve dokuları, tohumlanmış rastgelelik, prosedürel mesh'ler, canvas dokuları veya shader'lar kullanarak kod içinde üretin. Tutarlı bir ölçek kullanın ve görünen her temasın, birleşimin ve desteğin inandırıcı olmasını sağlayın.
+- Kodu nehir kıyıları, konik gövdeler, yüzen tezgâhlar, fener kordonları, yansıma şeritleri, kürek döngüsü ile paylaşılan malzemeler, ışıklandırma, kontroller, yeniden boyutlandırma ve animasyon döngüsü için odaklanmış işlevler halinde düzenleyin.
+- Yalnızca çalıştırılabilir HTML dosyasının tamamını çıktı olarak verin; Markdown çitleri veya açıklama eklemeyin.
+
+Sıcak bal ışığı havuzlarını derin yeşim ve mor tonlarla dengeleyin. Sahneyi tamamen siyaha boğmak yerine çatılardaki ve yüzlerdeki mavi saat ayrıntılarını koruyun.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/tropical-river-market-threejs-diorama) · [Orijinal gönderi](https://x.com/TraffAlex/status/2132144648889966948) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2132146567935111453"></a>
+
+### Sevimli Yürüyen Ev Tarayıcı Oyunu
+
+[rewind](https://x.com/rewind02) · 2026-12-13
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/cozy-walking-house-hill-game"><img src="../assets/previews/6e28559a7c0a3120bdcbad92ff3449dbf569aa9fabea540b0272133b1eea47a9.jpg" width="840" loading="lazy" alt="Sevimli Yürüyen Ev Tarayıcı Oyunu"></a>
+
+Mekanik bacakları üzerinde tepeleri aşan sevimli bir evi yönlendirdiğiniz, tarayıcıda oynanabilen bir oyun.
+
+**İstem**
+
+```text
+Tepeleri aşan, mekanik bacaklar üzerinde yürüyen sevimli bir ev; tarayıcıda oynanabilir
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/cozy-walking-house-hill-game) · [Orijinal gönderi](https://x.com/rewind02/status/2132146567935111453) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2132153622163288400"></a>
+
+### Buzul Postası: Hareketli Trenli Prosedürel 3B Diorama
+
+[AlexAImaginator](https://x.com/TraffAlex) · 2026-12-13
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/glacier-mail-train-3d-diorama"><img src="../assets/previews/67746d8502e228632585415413d9fc9ff5fa8712afcf586a26e8ec9227e88759.jpg" width="840" loading="lazy" alt="Buzul Postası: Hareketli Trenli Prosedürel 3B Diorama"></a>
+
+İstem, İskandinav tarzı bir balıkçı limanının üzerinde, yarı saydam bir buzuldan geçen kızıl bir posta trenini konu alan, kendi içinde çalışan bir HTML Three.js dioraması ister. Ayrıntılı minyatür tarzı manzarayı, prosedürel geometriyi, dönen bir sergiyi, trenin ve limanın hareketini, etkileşimli kamera kontrollerini, oluşturma kısıtlamalarını ve çıktı olarak tamamen çalıştırılabilir bir HTML dosyasını tanımlar. Yazar, ana gönderiyi Web Work sürümü olarak tanımlar ve Pi Agent sürümünün aynı istemi kullandığını belirtir.
+
+**İstem**
+
+```text
+Tek bir bağımsız HTML dosyası oluştur (CDN üzerinden three.js, ES modülleri, derleme adımı yok, harici varlık yok — her şey prosedürel) ve yavaşça dönen, akıcı biçimde şekillendirilmiş stilize bir 3B diyorama oluştur: yarı saydam bir buzulun üzerinde, küçük bir Nordik balıkçı limanının üstünden geçen kızıl bir posta treni. Sahneyi, kusursuz buz pembesi bir arka plan önünde, izometrik görünümlü 3/4 açıdan izlenen el işçiliği bir koleksiyon minyatürü olarak sun.
+
+SAHNE / SANAT YÖNLENDİRMESİ
+- Kompozisyon: Koyu kayalık bir tünelden karla kaplı bir istasyona uzanan yüksek, çapraz bir demir yolu köprüsü oluştur. Köprünün altında, korunaklı bir fiyorda açılan parlak mavi bir buz mağarası yer alsın. Üç sıcak aşı boyası tonunda kayıkhane ve küçük turuncu bir balıkçı teknesi, alt yarıya ikinci bir ölçek duygusu katsın.
+- Taban ve kesit: Buzul ile denizden 23 x 19 ölçülerinde bir kama keserek gece mavisi boyanmış bir kaideye kadar indir. Sıkışmış beyaz karı, camgöbeği buz katmanlarını, ince hapsolmuş çakıl damarlarını ve koyu graniti görünür kıl. Fiyort kesitinde, yüzen birkaç buz parçasının su altındaki daha büyük hacimleri görülsün.
+- Ana geometri: Buzulu, sivrilen yarıklarla bölünmüş geniş ve eğimli buz alanlarından oluştur. Mağarayı, koyu iç kıvrımı ve ışıldayan turkuaz eşiği olan, iç içe geçmiş düzensiz mavi halkalarla geriye doğru oy. Giriş boyunca birkaç düzensiz buz sarkıtı oluştur; birbirinin aynı sivri uçlardan oluşan tekrarlı bir perde kullanma.
+- Çevre ve yapım: Okunabilir üçgen kafes örgüsüne, taş ayaklara ve karla tozlanmış ray yatağına sahip bir çelik makas köprü açıklığı oluştur. Kompakt kızıl bir lokomotif ve krem rengi kapılı iki posta vagonu modelle. İstasyona dik bir yeşil çatı, dökme demir kanopi, paket arabası ve sıcak amber renkli pencereler ekle.
+- Karakterler ve küçük keşifler: Bir posta görevlisi, sarılı paketlerle dolu bir kızağı trene doğru çeksin. Bir mürettebat üyesi balıkçı teknesinde halat sarsın. Bir buz kütlesinin üzerine bir fok ve yavrusunu yerleştir; sırt boyunca kar çitleri, binaların korunaklı tarafında ise rüzgârın şekillendirdiği kar yığınları ekle.
+- Stil: Zarif ve kesintisiz eğriler, kusursuz işlenmiş birleşimler, güneş ışığını yakalayan küçük pahlar, mat boyalı yüzeyler ve seçici birkaç parlak vurgu kullan. Doygun orta tonlar, sıcak vurgular ve renkli gölgeler tercih et. İnce ayrıntıları okunabilir kümeler hâlinde grupla; aralarında sakin boşluklar bırak. Arka ve yan görünümleri de ilk kareyle aynı ayrıntı standardında tamamla.
+- İmza biçimler: Yumuşak bir kar örtüsünü çatlamış mavi buzun üzerinden akıt; bu örtü mağara ağzının üzerine düzensiz bir korniş gibi kıvrılsın. Su seviyesindeki turkuaz ışığı mağaranın içindeki mürekkep mavisine yedir. Keskin kırılma düzlemlerini yalnızca çıplak buzda kullan. Kırmızı trene bombeli bir çatı, gömme krem rengi pencere girintileri, ince yağmur olukları ve tornalanmış tekerlek çemberleri ver. Kızıl rengin izini, kıvrımlı balıkçı teknelerinin arasında ince ve kesintili bir yansımayla tekrarla.
+
+MODELLEME VE SONLANDIRMA
+- Yakından görülen, elle boyanmış bir ölçekli maket için tasarla. Her nesnenin karakteristik dış hatlarıyla başla; ardından kesitlerini ve birleşimlerini oluştur. Sürekli eğrilerde yumuşak vertex normalleri kullan (flatShading: false); bilinçli kırılmalarda normalleri ayır. Belirgin yuvarlak parçalarda 32–64 radyal segment, bir kenarın ışığı yakaladığı yerlerde 2–4 pah adımı kullan. Kavisli silüetlerde görünen köşeleri ortadan kaldıracak kadar geometri ekle; kaba bir mesh'i tek başına yumuşatmak yeterli değildir.
+- Basit kutuları yalnızca gerçekten düz yapılar için ayır. Görünen kenarları şekillendir, açıklıkları içeri göm ve ince kabuklara kalınlık ver. Voksel çevre, ilkel yer tutucu insanlar, poligon kürelerden yapılmış bitki örtüsü veya birbiriyle ilgisiz katı cisim yığınları kullanma. Figürleri sivrilen uzuvlar, yuvarlak omuzlar, biçimlendirilmiş giysiler, belirgin başlar ve ağırlığı doğal biçimde taşıyan pozlarla şekillendir.
+- İnce boyalı renk geçişleri, birleşimlerde yumuşak temas kararması ve malzemeye özgü pürüzlülükle yüzeylere derinlik kazandır. Cilalı aksesuarlarda vurguları dar, saten boyada geniş, doğal yüzeylerde ise dağınık tut. Gölgedeki rengi koru. Patlamış beyazlardan, ağır konturlardan ve her yerde aynı plastik parlaklıktan kaçın.
+- Açılış karesini küçük resim boyutunda ve silüetleri tam bir dönüş boyunca kontrol et. Hareketli odak noktasının arkasında belirgin bir arka plan bırak. Geometriyi önce eğrilere, geçişlere ve ön plan ayrıntılarına ayır; gizli yüzleri basitleştir ve ana biçimleri kabalaştırmak yerine küçük tekrarları instance olarak çoğalt.
+
+ANIMATION
+- Tabanı da dâhil olmak üzere tüm sergiyi içeren tek bir üst grubu, dikey Y ekseni etrafında 58 saniyede bir kez döndür. İzleyici etkileşime geçene kadar kamerayı ve stüdyo ışıklarını sabit tut. Ana eylemin zaten görünür olduğu etkileyici bir ilk kare oluştur.
+- İmza hareketi: Treni gizli bir dağ döngüsü üzerinde köprüden geçir. İstasyonda fren yap, posta vagonunu aç ve bir paket arabasını kadraja sür. Lokomotifin egzoz püskürmelerini hıza göre hareket ettir; makas köprüsünü kapatmadan önce yana doğru sürüklenip solmalarını sağla.
+- İkincil hareket: Limandaki küçük buz kütleleri yavaşça yalpa yaparken foklar başlarını çevirsin. Tekne baş halatını çeksin. Bir parıltı mağara duvarı boyunca ilerlesin; buz sarkıtlarından ara sıra damlalar düşerek karanlık suda mavi-beyaz halkalar oluştursun.
+- Kare sayılarını değil, geçen süreyi ve yumuşak periyodik hareketleri kullan. Hareketli parçaları yerel koordinatlarda tut; böylece döner tabla onları çevrelerinden ayırmasın. Mekanik bir eşzamanlılığı önlemek için parçacıkları yeniden kullan ve bekleme hareketlerini zamana yay.
+
+RENDERING
+- Antialiasing, sRGB çıktısı, ACESFilmic ton eşleme ve PCFSoftShadowMap ile WebGLRenderer kullan. Minyatürü yönlü bir ana ışıkla (2048 gölge haritası, sıkı biçimde ayarlanmış görüş hacmi, hafif normal bias), yumuşak bir hemisfer dolgu ışığı ve soluk bir kenar ışığıyla aydınlat. Tabanın altına yumuşak bir temas gölgesi ve ince bir vinyet ekle; minyatürü keskin tut.
+- Ufuktan yaklaşık 31 derece yukarıda başlayan ortografik kamera kullan. En yüksek hareketli öğe ve tabanın köşegeni dâhil tüm taranmış sınırları, dikey ve yatay yönlerde rahat kenar boşluklarıyla kadraja sığdır. Damping, yakınlaştırma ve döndürme etkin; pan ve autoRotate devre dışı olacak şekilde OrbitControls kullan. Tabanın altından bakılmasını engelle. Yeniden boyutlandırmayı yönet ve devicePixelRatio değerini 2 ile sınırla.
+- Üst sol köşeye yalnızca küçük, zarif ve harf aralığı açılmış serif başlık “GLACIER MAIL” yerleştir; altına “Kuzeydeki en küçük istasyon” yaz. Sistem yazı tiplerini ve arka plana karşı yeterli kontrastı kullan. Metni sabit, silüetin dışında ve dikkat çekmeyecek şekilde tut.
+- ~300k görünür üçgenin altında akıcı gerçek zamanlı oynatmayı hedefle. Tekrarlanan ayrıntıları instance olarak çoğalt, uyumlu statik geometriyi gruplayarak tek seferde çiz ve render döngüsünde bellek ayırmaktan kaçın. Yarı saydam katmanları seyrek kullan, bunları bilinçli biçimde sırala ve aynı düzlemdeki yüzeylerden kaçın.
+
+KOD GEREKSİNİMLERİ
+- Her şey tek bir HTML dosyasında olacak. three.js r160+ ve eklentilerini bir importmap üzerinden aynı CDN sürümüne sabitle. OrbitControls'ü ES modülü olarak içe aktar. İndirilmiş model, görsel, yazı tipi veya ek kütüphane kullanma.
+- Tüm geometriyi, renkleri ve dokuları seeded randomness, prosedürel mesh'ler, canvas dokuları veya shader'lar kullanarak kod içinde oluştur. Tutarlı bir ölçek kullan ve görünen her temasın, birleşimin ve desteğin inandırıcı olmasını sağla.
+- Kodu buzul katmanları, mağara halkaları, makas köprü geometrisi, ray hareketi, posta platformu, sabitlenmiş buz kütleleri ve ortak malzemeler, ışıklandırma, kontroller, yeniden boyutlandırma ile animasyon döngüsü için odaklanmış işlevlere ayır.
+- Yalnızca çalıştırılabilir eksiksiz HTML dosyasını çıktı olarak ver; Markdown çiti veya açıklama ekleme.
+
+Saf beyaz bir alan yerine parlak buz üzerinde sıcak kızıl tonlar kullan. Her kar parçasında, kalınlığını ortaya çıkaracak kadar soğuk gölge bulunmalı.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/glacier-mail-train-3d-diorama) · [Orijinal gönderi](https://x.com/TraffAlex/status/2132153629222019573) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2132171050947682309"></a>
+
+### Gerçekçi Bakteri Yutan Bağışıklık Hücresi Animasyonu
+
+[Synthex](https://x.com/Synthexfr) · 2026-12-13
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/immune-cell-bacterium-engulfment-animation"><img src="../assets/previews/aef436f53e23340089d3209bd3197a187f3f3b3c6a12c1b82a88a86e810e7b3a.jpg" width="840" loading="lazy" alt="Gerçekçi Bakteri Yutan Bağışıklık Hücresi Animasyonu"></a>
+
+Yazar, bir bağışıklık hücresinin bakteriyi içine aldığı gerçekçi 15 saniyelik animasyonu oluşturmak için kullanılan tek cümlelik istemi açıkça sunuyor. Gösterilen sekans, hücrenin bakterinin etrafını sarıp onu içine çekmesini ve bir baloncuk içinde mühürlemesini içeriyor; müzik ve ses efektleri için de kod üretiliyor.
+
+**İstem**
+
+```text
+bir bağışıklık hücresinin bakteriyi içine aldığı gerçekçi 15 saniyelik animasyon
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/immune-cell-bacterium-engulfment-animation) · [Orijinal gönderi](https://x.com/Synthexfr/status/2132171050947682309) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2132172459340398768"></a>
+
+### Çan Balıkçıları: Fotogerçekçi Asılı Okyanus Sinematik Kısa Filmi
+
+[Hayden](https://x.com/haydenbleasel) · 2026-12-13
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/suspended-ocean-bell-fishers-cinematic-film"><img src="../assets/previews/9731c4c9b345df5234f174b2c3008d442b578e0dcfb8e131348143498ff8f36d.jpg" width="840" loading="lazy" alt="Çan Balıkçıları: Fotogerçekçi Asılı Okyanus Sinematik Kısa Filmi"></a>
+
+Asılı bir okyanusun altında geçen 40 saniyelik sinematik kısa film için ayrıntılı bir istem. Film, bronz bir katedral çanını su yüzeyine çıkaran kurtarma ekibini izliyor. Akdeniz esintili bir dünya, su altından su yüzeyine kesintisiz kamera çekimi, fiziksel temelli su ve ışık simülasyonu, özel render, senkronize ses ve teslim gereksinimleri tanımlanıyor.
+
+**İstem**
+
+```text
+The Bell Fishers adlı, 40 saniyelik, olağanüstü fotogerçekçi bir sinematik kısa film oluştur. Film, Dünya yüzeyinin yaklaşık 100 metre üzerinde asılı duran bütünüyle özgün bir okyanusun bulunduğu bir dünyada geçsin.
+
+Okyanusun altında; asırlık mimarisi, pişmiş toprak kiremitli çatıları, dar parke taşlı sokakları, görkemli katedralleri, yıkılmakta olan su kemerleri ve yabani bitkilerle kaplanmış bahçeleriyle terk edilmiş bir Akdeniz kıyı şehri uzansın. Üstünde gemiler, gövdelerinin altında görünen bu olağanüstü dünyanın derinlikler dışında farkında olmadan, uçsuz bucaksız açık sularda ilerlesin.
+
+Bu dünyanın sakinleri, bu imkânsız jeolojik olguya uyum sağlamıştır. Asılı okyanusun yüzeyindeki devasa yüzen yerleşimlerde yaşar ve terk edilmiş şehirlerin altında kalan eski uygarlıklarının kalıntılarını kurtarmak için endüstriyel balıkçı teknelerini kullanırlar.
+
+Film, unutulmuş bir şehrin katedralinden geriye kalan son bronz çanın çıkarılmasını konu alır.
+
+Bu evrende fizik kurallarına aykırı tam olarak tek bir olgu vardır: Okyanus gökyüzünde asılı durur. Dünyanın diğer tüm yönleri olağanüstü bir fiziksel gerçekçilikle davranmalıdır. Yerçekimi, momentum, kaldırma kuvveti, atmosferik saçılım, akışkanlar dinamiği, malzeme etkileşimleri, mekanik gerilim ve ışıkla sesin yayılımı tamamen inandırıcı hissettirmelidir.
+
+Film, gerçek bir mekânda çekilmiş pahalı, canlı aksiyonlu, büyük formatlı bir bilimkurgu yapımı gibi hissettirmelidir. Gizemli, nefes kesici derecede güzel, duygusal açıdan güçlü ve izleyicinin daha önce gördüğü hiçbir şeye benzemeyen bir film olsun.
+
+0–4 sn — Bir Terslik Var
+
+Filmi, sabahın erken saatlerinde terk edilmiş, güzel bir İtalyan tarzı sokakta geçen sabit, yer seviyesinden bir planla aç. Yıpranmış kireç taşı binalar, solmuş pastel kepenkler, duvarlara tırmanan sarmaşıklar, kırık pişmiş toprak saksılar ve parke taşlarının arasından çıkan kır çiçekleri görünsün.
+
+Ön planda küçük bir su birikintisi olsun. Yüzeyi titreşmeye başlasın.
+
+Kırılan turkuaz güneş ışığının devasa ve yavaşça hareket eden desenleri sokakla çevredeki mimarinin üzerinde dalgalansın. İmkânsız derecede büyük bir gölge binaların üzerinden geçerek sokağın tamamını karanlığa gömsün.
+
+Su birikintisinin yansımasında, gökyüzünden geçen devasa bir geminin ayırt edilemez olmayan siluetini kısa süreliğine görelim.
+
+Okyanusu henüz gösterme.
+
+4–9 sn — İmkânsız Gökyüzü
+
+Terk edilmiş bir katedralin çatısından çekilmiş olağanüstü, ultra geniş bir genel planla kesme yap.
+
+Uzak dağlara doğru uzanan şehrin tamamını göster. Kompozisyonun büyük bölümünü, üzerinde dalgalanan devasa asılı okyanusun alt yüzeyi kaplasın.
+
+Milyonlarca tonluk parlak turkuaz su gökyüzünde asılı dursun. Güneş ışığı suyun derinliklerinden geçerek aşağıdaki mimarinin üzerinde yavaşça süzülen devasa hacimsel ışık huzmeleri oluştursun. Balık sürüleri doğrudan tepede yüzsün. Gemilerin siluetleri, uzaktaki su katmanlarının içinden ilerlesin. Okyanusun alt sınırı nazikçe dalgalansın; zaman zaman devasa damlalar koparak şehrin üzerine ayrı ayrı sağanaklar gibi düşsün.
+
+Kamera neredeyse hiç hareket etmesin. İzleyiciye tanık olduğu şeyin imkânsız ölçeğini kavraması için zaman tanı.
+
+9–13 sn — Balıkçılar
+
+Okyanusun yüzeyine kesme yap.
+
+Ağır biçimde yıpranmış, pas kırmızısı bir kurtarma gemisi, parlak sabah güneşinin altında açık denizde şiddetle sallansın. Devasa mekanik vinçler gerilim altında dönsün. Kalın çelik kablolar çalkantılı suyun içinde kaybolsun.
+
+Sinematik mekanik ayrıntılardan oluşan samimi bir sekans göster: Aşınmış çelikten aşağı süzülen tuzlu su. Birbirine geçen devasa dişliler. Yük altında gerilen örgülü kablonun tek tek telleri. Eski bir pirinç kontrol kolunu çalıştıran eldivenli bir el. Gemi gövdesinin yan tarafına çarpıp patlayan su serpintileri.
+
+Makineler ağır, işlevsel, tehlikeli ve onları kullanan insanlar için son derece tanıdık hissettirmelidir.
+
+13–18 sn — Son Çan
+
+Okyanusun altına, açığa çıkmış görkemli bir katedralin çan kulesinin içindeki harabelere kesme yap.
+
+Son derece ayrıntılı gravürlerle işlenmiş devasa bir bronz çan, çürümekte olan ahşap bir destek yapısından sarksın. Yüzeyi, yüzyılların oksidasyonuyla, güzel yeşil bir patinayla, aşınmış yazıtlarla ve birikmiş tozla kaplı olsun.
+
+Yukarıdaki okyanustan aşağı sarkan çelik kablolara bağlı mekanik bir kurtarma düzeneği, çanın tepesini çevreleyecek şekilde sabitlenmiş olsun.
+
+Kablolar gerilsin.
+
+Ahşap yapı yük altında kıymıklanmaya başlasın. Turkuaz ışık huzmelerinin içinden tozlar düşsün. Güvercinler çevredeki mimariden fırlayıp havalansın. Devasa çan, onlarca yıldır ilk kez hareket ederek derin ve tekinsiz bir metalik yankı çıkarsın.
+
+Geriye kalan destek yapısı çöksün ve çan yükselmeye başlasın.
+
+18–32 sn — İmkânsız Plan
+
+Bu, filmin tamamının merkezindeki sekans olmalı. Bu sekansı kesmeler, geçişler, gizli geçişler veya görüntü manipülasyonuyla ortam değişiklikleri olmadan, tek ve kesintisiz, fiziksel olarak sürekliliğini koruyan bir kamera planı olarak gerçekleştir.
+
+Dev bronz çan katedral kulesinin üzerine yükselirken hemen yanında başla. Kamera onunla birlikte yukarı ilerlesin; terk edilmiş şehir altımızda uzaklaşırken yakın, dörtte üç açılı kompozisyonu korusun.
+
+Çan, kablolarının gerilimi altında yavaşça dönsün. Kırık kereste parçaları, toz ve duvar örgüsü kırıntıları yerçekimiyle aşağı düşsün. Kamera çanın çevresinde nazikçe dolanarak doğrudan tepemizdeki asılı okyanusun uçsuz bucaksız genişliğini ortaya çıkarsın.
+
+Çan okyanusun alt yüzeyine yaklaştıkça ışık giderek karmaşıklaşsın. Hareketli kaustik desenler, gravürlü bronz yüzeyinin üzerinde hızla ilerlesin. Yukarıdaki devasa dalgalı sınırdan tek tek damlalar koparak kamera lensine çarpsın.
+
+Ardından çan, okyanusa alttan girsin.
+
+Alt su yüzeyi çanın çevresinde deforme olsun. Su, parçalanıp binlerce tekil damlaya ayrılmadan önce devasa yarı saydam örtüler hâlinde aşağı doğru uzasın. Çanın içindeki hava hapsolsun. Çalkantılı girdaplar, kabarcıklar, köpük ve yer değiştiren su yükselen nesnenin çevresini sarsın.
+
+Çanı doğrudan alt hava-su sınırından geçirerek takip et.
+
+Kamera artık tamamen su altında. Filmin tüm görsel ve akustik karakteri anında değişsin. Doğrudan güneş ışığının yerini dağılmış mavi-yeşil aydınlatma alsın. Altımızdaki şehir, okyanusun hareketli alt sınırından bakıldığında bozulmuş görünsün. Gümüş renkli balık sürüleri yükselen çanın çevresine dağılsın. Binlerce hava kabarcığı kameranın yanından yükselerek çevredeki ortamı yansıtsın ve kırsın.
+
+Yukarıdaki yüzey giderek aydınlansın. Kurtarma gemisinin devasa, karanlık gövdesi su altı pusunun içinden belirsin. Pervaneleri, aşınmış gövdesi, halatları ve asılı ekipmanları giderek daha görünür hâle gelsin.
+
+Sonunda çan, okyanusun üst yüzeyini aşsın.
+
+Onu suyun içinden geçirerek parlak ve göz kamaştırıcı sabah güneşine doğru takip et. Devasa miktarda deniz suyu çanın içinden boşalarak gravürlü yüzeyinden aşağı çağlasın. Binlerce damla, arkadan güzelce aydınlatılmış yavaş çekim yaylar hâlinde dağılsın. Kamera lensinin bir bölümü suyla kaplansın; su, yerçekiminin etkisiyle doğal biçimde süzülüp aksın.
+
+Çan açık denizin üzerinde asılı hâlde sallanırken kamera kurtarma gemisinin yanında yüzeye çıksın.
+
+Bu on dört saniyelik planın tamamı, tek bir mekânsal olarak tutarlı üç boyutlu ortam içinde gerçekleşmelidir. İzleyici, çanın aşağıdaki terk edilmiş uygarlıktan yukarıdaki dünyaya uzanan fiziksel yolculuğunun tamamını takip edebilmelidir.
+
+Bu planı mümkün ve inandırıcı kılmak için okyanusun derinliğini, kulenin yüksekliğini, vinç hızını, kamera yörüngesini ve ortamın fiziksel boyutlarını özel olarak tasarla.
+
+32–36 sn — Sesi
+
+Geminin güvertesinin üzerinde asılı duran devasa, ıslak bronz çanın samimi bir yakın planına kesme yap.
+
+Alt kenarından su damlamaya devam etsin. Sabah güneşi, yüzyıllarca süren aşınmanın altındaki karmaşık gravürleri ortaya çıkarsın. Gemi, çanın altında nazikçe sallansın.
+
+Yıpranmış bir insan eli kadraja uzanarak çanın sabitlenmiş dilini serbest bıraksın.
+
+Çan çalsın.
+
+Sesin görünüşte boş okyanusta yankılanmasına izin ver. Film müziğindeki diğer unsurların neredeyse tamamını kaldır.
+
+36–40 sn — Ev
+
+Kurtarma gemisinin ötesine bakan, olağanüstü geniş ve yüksek bir telefoto planına kesme yap.
+
+Ufka kadar uzanan yüzen bir Akdeniz şehrinin tamamını ortaya çıkar.
+
+Birbirine bağlanmış binlerce gemi, yüzen bahçeler, kurtarılmış pişmiş toprak çatılar, asma köprüler, yel değirmenleri, devasa pontonlar ve antik mimarinin güzel parçaları, okyanusun yüzeyinde gelişen bir uygarlık oluşturacak şekilde bir araya getirilmiştir.
+
+Mimari ayrıntılar, suyun altında gördüğümüz terk edilmiş şehri açıkça yankılamalıdır. Tanınabilir turkuaz kepenkler, soluk kireç taşı kemerler ve özgün katedralin ayırt edici silueti dalgaların üzerinde yeniden inşa edilmiştir.
+
+Yerleşimin merkezinde, gözle görülür biçimde boş bir kemeri bulunan görkemli bir çan kulesi yükselir.
+
+Yüzen şehirdeki uzak çanlar birer birer geri dönen çana yanıt vermeye başlasın.
+
+Kompozisyonu sabit tut. Siyah ekrana kes.
+
+Sanat yönetimi
+
+Akdeniz mimarisine, on dokuzuncu yüzyıl denizcilik mühendisliğine, geleneksel balıkçı topluluklarına ve görkemli spekülatif kurguya dayanan tamamen özgün bir görsel kimlik oluştur.
+
+Dünya kadim, sıcak, dokunsal ve son derece insani hissettirmelidir. Güneşte ağarmış kireç taşını, oksitlenmiş bakırı, yıpranmış bronzu, solmuş pişmiş toprağı, dökülmüş boyayı, tuz lekeli keresteyi, pas kırmızısı endüstriyel çeliği ve yarı saydam turkuaz suyun olağanüstü tonlarını birleştir.
+
+Her yüzey bir hikâye anlatmalıdır. Birikmiş tuz tortuları, midye ve diğer kabuklular, yapısal onarımlar, yosun, liken, hava koşullarının izleri, tek tek çatı kiremitleri, kopmuş sıva, aşınmış bağlantı elemanları, örgülü halatlar, camdaki ince kusurlar ve terk edilmiş mimariyi geri alan bitkiler ekle.
+
+İki dünya arasında güçlü bir görsel ayrım oluştur. Okyanusun altındaki terk edilmiş şehir sessiz, düşsel, gizemli ve sürekli değişen su altı ışığıyla aydınlanmış hissettirmeli. Yukarıdaki uygarlık ise sıcak, parlak, rüzgârlı, canlı ve yeni bir başlangıcın iyimserliğiyle dolu görünmeli.
+
+Her ortamı, mimari tasarımı, gemiyi, nesneyi ve görsel unsuru sıfırdan geliştir. Mevcut kurgu serilerine veya sinematik sahnelere tanınabilir göndermeler içermeyen, bütünüyle özgün bir evren oluştur.
+
+Su ve optik simülasyonu
+
+Suyun render edilmesini bu projenin temel teknik zorluğu olarak ele al. Bunun, mevcut süre içinde özel bir renderer tarafından üretilmiş en inandırıcı su simülasyonlarından biri olmasını istiyorum.
+
+Devasa kabarmalardan santimetre ölçeğindeki kapiler dalgalara kadar, birden çok dalga hareketi ölçeğine sahip, fizik temelli bir okyanus sistemi uygula.
+
+Asılı okyanusun, sürekli bir üç boyutlu su hacmini çevreleyen, birbirinden bağımsız olarak animasyonlu iki fiziksel sınırı olmalıdır: çalkantılı bir üst yüzey ve nazikçe dalgalanan bir alt yüzey.
+
+Aşağıdaki olguları ulaşılabilecek en yüksek aslına uygunlukla uygula.
+- Birden çok hava-su arayüzünde fiziksel tabanlı yansıma ve kırılma.
+- Fresnel yansıtırlığı ve tam iç yansıma.
+- Dalga boyuna bağlı soğurulma ve su altı ışık saçılımı.
+- Karmaşık mimari geometrinin üzerine yansıtılan dinamik kırılma kaustikleri.
+- Hacimsel su altı ışık huzmeleri ve askıdaki parçacıklar.
+- Hareketli üç boyutlu nesnelerin çevresinde yerel akışkan yer değiştirmesi.
+- Yüzey gerilimi, ince su örtüleri, damlalar, çalkantılı köpük, su serpintileri, kabarcıklar ve sıçramalar.
+- Karmaşık geometrik yüzeylerde su birikmesi ve suyun bu yüzeylerden akıp gitmesi.
+- Pürüzlülüğü ve yansıtıcılığı değişen, fiziksel açıdan inandırıcı ıslak malzemeler.
+- Kamera lensiyle etkileşime girerek yerel optik bozulma oluşturan su damlaları.
+- Su altı ve su üstü pozlama, kontrast ve renk tepkisi arasında gerçekçi geçişler.
+Bronz çanın her iki su sınırıyla etkileşimine özellikle dikkat et. Su; çanın kesin geometrisine, hızına, kütlesine, yönelimine ve içinin boş olmasına inandırıcı biçimde tepki vermelidir.
+
+Tüm sekans boyunca fiziksel ve zamansal sürekliliği koru. Her yansıma çevredeki ortama karşılık gelmeli. Her gölgenin tutarlı bir kaynağı olmalı. Dalgalar doğal biçimde yayılmalı. Kabarcıklar yükselmeli. Nesneler inandırıcı bir ağırlığa, momentuma ve eylemsizliğe sahip olmalı.
+
+Sinematografi
+
+Eski tip anamorfik lenslerle eşleştirilmiş büyük formatlı bir dijital sinema kamerasını simüle et. 24 fps hızında, 2.39:1 sinematik en-boy oranıyla render al; fiziksel olarak doğru hareket bulanıklığı, doğal 180 derecelik obtüratör açısı, gerçekçi alan derinliği, ince renk sapması, lens soluması, optik bozulma, parlak alan halasyonu, narin film grenleri ve ölçülü, güzel anamorfik lens parlamaları kullan.
+
+Klasik güzel sanatlar fotoğrafçılığının ilkelerinden esinlenen bilinçli kompozisyonlar kullan. Negatif alana, ön plan çerçevelemesine, atmosferik perspektife, görsel hiyerarşiye, renk ayrışmasına ve insan ölçeğindeki nesnelerle anıtsal ortamlar arasındaki ilişkiye büyük özen göster.
+
+Kamera hareketini yalnızca anlatıya anlamlı katkı sağladığı anlarla sınırla. On dört saniyelik kesintisiz plan, çevresindeki planlar bu kadar bilinçli ve ölçülü olduğu için olağanüstü hissettirmelidir.
+
+Video oyunu estetiğinden, aşırı doygunluktan, yapay bloom efektinden, gereğinden fazla temiz prosedürel yüzeylerden, ağırlıksız hareketlerden, göze batan tekrarlardan ve jenerik sinematik son işlemeden kaçın.
+
+Her kare, var olması imkânsız bir şeyin fotoğrafı gibi görünmelidir.
+
+Ses tasarımı
+
+Tamamen özgün, senkronize bir ses manzarası oluştur. Terk edilmiş sokaklarda ilerleyen rüzgârın, uzaktaki kuşların, gıcırdayan kerestenin, mekanik vinçlerin, gerilim altındaki çelik kabloların, okyanus dalgalarının, su altı çalkantısının, kabarcıkların ve kameraya çarpan suyun sesini kaydet veya prosedürel olarak sentezle.
+
+Kamera her su sınırından geçerken akustik yayılımda meydana gelen dramatik değişimi simüle et.
+
+Bronz çana özel önem ver. Yaklaşık boyutlarına ve malzeme özelliklerine dayanarak rezonans frekanslarını, karmaşık metalik üst tonlarını ve uzun doğal sönümünü üretmek için modal sentez veya fizik temelli başka bir teknik kullan.
+
+Çanın kendi rezonans frekansları çevresinde özgün bir müzik bestesi oluştur. Bu frekansları açılış planları boyunca ince biçimde tanıt ki çan sonunda çaldığında izleyici, film boyunca onun sesinin parçalarını duyduğunu fark etsin.
+
+Uzaktaki uygarlıktan gelen son karşılık çanları müzikal kompozisyonu sonuca ulaştırsın.
+
+Teknik uygulama
+
+C++ veya Rust ile özel, GPU hızlandırmalı kendi render motorunu oluştur. Kullanılabilir donanımı tespit et ve en uygun grafik ile hesaplama API'lerini seç.
+
+Bu vizyonu gerçekleştirmek için gereken prosedürel geometri sistemlerini, fiziksel tabanlı malzemeleri, atmosferik render'ı, su simülasyonunu, parçacık sistemlerini, dinamik aydınlatmayı, sinematik kamera simülasyonunu, animasyonu ve son işlem hattını geliştir.
+
+Uygun yerlerde ışın izleme, rasterleştirme, compute shader'lar, uzamsal hızlandırma yapıları, zamansal biriktirme, çok ölçekli simülasyon, uyarlamalı örnekleme ve çevrimdışı ön hesaplamayı akıllı biçimde birleştir. En yüksek simülasyon aslına uygunluğunu doğrudan kamerayla ve ana nesnelerle etkileşen bölgelere yoğunlaştır.
+
+Tüm nihai görüntüler özel renderer'ından gelmelidir. Üretken görüntü veya video modelleri, önceden render edilmiş fotoğraf arka planları, mevcut filmlerden görüntüler, indirilmiş sahne varlıkları veya temel üç boyutlu efektleri yaklaşık olarak oluşturmak için iki boyutlu görüntü bükme kullanma.
+
+24 fps hızında doğal 4K çözünürlüğü hedefle. Hesaplama kısıtları bir uzlaşma gerektirirse nominal çözünürlük yerine görsel aslına uygunluğa, fiziksel inandırıcılığa ve zamansal tutarlılığa öncelik ver.
+
+Bunun üzerinde 6 saat çalış. Üretebileceğin en olağanüstü sonucu elde etmek için mevcut sürenin tamamını kullan.
+
+Görsel yönü, fiziksel boyutları, plan kompozisyonunu ve render performansı bütçesini belirleyerek başla. En büyük teknik zorluğu temsil ettiği için kesintisiz su altı planını erken geliştir.
+
+Süreç boyunca test karelerini sürekli render alarak görsel olarak incele. Gelişen prodüksiyondan kontakt baskı sayfaları oluştur. Gerçek çıktıyı profesyonel uzun metraj görsel efekt standartlarına göre eleştirel biçimde değerlendir. Tam çözünürlüklü ayrıntıları, yansımaları, gölgeleri, su kesişimlerini, hareketi ve aydınlatmayı incele. Her planın en zayıf yönlerini belirle ve sistematik olarak iyileştir.
+
+Nihai render teslim tarihinden çok önce tüm filmin uçtan uca bir ön izlemesini oluştur. 960 karenin tamamını render almak, kodlamak ve görsel olarak doğrulamak için yeterli zaman ayır. Tek bir teknik zorluğun filmin tamamlanmasını engellemesine izin verme.
+
+Şunları teslim et:
+- Senkronize özgün ses içeren eksiksiz 40 saniyelik sinematik film.
+- Renderer'ın ve simülasyonların eksiksiz, yeniden üretilebilir kaynak kodu.
+- Tam çözünürlüklü sinematik prodüksiyon karelerinden bir seçki.
+- Kesintisiz su altı planının geometrisini, wireframe'lerini, akışkan simülasyonunu, ışık geçişlerini ve son kompozitlenmiş sonucunu gösteren ayrı, kısa bir teknik breakdown.
+- Uygulanan çalışmaları, kullanılan donanımı, render performansını ve yapılan yaklaşık hesapları belgeleyen kısa bir teknik rapor.
+Ana filme hiçbir teknik katman, metin, başlık, filigran veya jenerik ekleme.
+
+Her şeyin üzerinde, izleyicinin daha önce hiç görmediği bir şeyi deneyimlemesini istiyorum. İmkânsızı fiziksel olarak gerçek hissettir. Dünyayı, izleyicinin var olmasını dileyeceği kadar güzel kıl. Ve son çan çaldığında, birinin onu eve getirmek için neden böylesine olağanüstü çabalara girişeceğini anlamalarını sağla.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/suspended-ocean-bell-fishers-cinematic-film) · [Orijinal gönderi](https://x.com/haydenbleasel/status/2132172470140666365) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2132187064946905258"></a>
+
+### Blender'da Islak Şehirde Sinematik Drone Takibi
+
+[Ce0.Absolute](https://x.com/Vagovod196858) · 2026-12-13
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/cinematic-drone-chase-wet-city"><img src="../assets/previews/7609086b8a66142efb6caa7eb80299637383ce72f1b8571f9c8f486f37bfcd98.jpg" width="840" loading="lazy" alt="Blender'da Islak Şehirde Sinematik Drone Takibi"></a>
+
+Islak bir akşam şehrinde, kentsel engellerin arasından süzülüp tramvayların yanından geçerek çatıların üzerine tırmanan hızlı bir quadcopter'ı takip eden 15 saniyelik sinematik bir Blender sahnesi oluşturun. İstem; kesintisiz bir takip kamerası, ayrıntılı aydınlatma ve yansımaların yanı sıra düzenlenebilir bir Blender sahnesi çıktısı tanımlar.
+
+**İstem**
+
+```text
+60 fps'de 15 saniyelik sinematik bir Blender sahnesi oluşturun. Küçük bir quadcopter drone, ilk karede pervaneleri dönüyor halde, sokak seviyesinde yüksek hızla uçuyor olsun. Islak bir akşam sokağının hemen üzerinden süzülerek alçaktan ilerlesin, dar bir ara sokağa sert bir dönüşle girsin, sarkan kabloların, yangın merdivenlerinin ve ışıklı dükkân tabelalarının arasından geçsin, ardından hareket hâlindeki iki tramvay arasındaki dar bir boşluktan süzülsün. Drone girmeden önce boşluğun açıldığını gösterin; drone yükselip çatıların üzerine tırmanırken bir su birikintisinden yana doğru su sıçrasın.
+
+ Drone'un biraz arkasında ve üzerinde konumlanan tek bir kesintisiz takip kamerası kullanın. Uçuş rotasını ve boşluğu çekim boyunca görünür tutun; kesme veya yakınlaştırma kullanmayın. Yanıp sönen LED'lere ve hareket bulanıklığı uygulanmış pervanelere sahip ayrıntılı bir drone gövdesi, yansımalar içeren ıslak asfalt, sokak havalandırmalarından yükselen buhar, okunabilir metin içermeyen neon tabelalar ve yumuşak turuncu-mor bir gün batımının altında sıcak ışıklı pencerelere sahip uzak bir şehir silüeti ekleyin.
+
+ Tek bir tam ekran sahnesi kullanın. Bölünmüş ekran, HUD, kullanıcı arayüzü veya metin katmanı kullanmayın. Düzenlenebilir sahneyi drone_run.blend olarak kaydedin.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/cinematic-drone-chase-wet-city) · [Orijinal gönderi](https://x.com/Vagovod196858/status/2132187474210213930) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2132260848588444095"></a>
+
+### Patlayıcılarla Bina Yıkma Simülatörü
+
+[np](https://x.com/Nlckp73) · 2026-12-13
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/building-demolition-explosives-game"><img src="../assets/previews/0e74c592d8044166dfd8a737fdef80ad51a69c9df04bf46ea97ae7e1f5badc75.jpg" width="840" loading="lazy" alt="Patlayıcılarla Bina Yıkma Simülatörü"></a>
+
+Başka bir kullanıcı tarafından önerilen ve gönderi sahibi tarafından Astra 6.2 ve 6.3'te test edilen prompt. Masaüstü bilgisayarlarda ve mobil cihazlarda tarayıcılar için optimize edilmiş, patlayıcılarla bina yıkma oyunu; giderek zorlaşan seviyeler ve ödül sistemi talep ediyor.
+
+**İstem**
+
+```text
+Hem masaüstü hem de mobil cihazlarda web tarayıcısında oynanabilecek kadar hafif, hipergerçekçi bir oyun oluşturmanı istiyorum. Oyun, kolay seviyelerle başlayıp zorluk derecesini kademeli olarak artıran aşamalı bir bina yıkma simülatörü olmalı. Bir ödül sistemi tasarla. Yıkımın manuel aletler yerine patlayıcılar kullanılarak gerçekleştirilmesi fikrine dayanmalı. Teknik doğruluğunu korurken oyunu olabildiğince eğlenceli olacak şekilde tasarlamanı istiyorum.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/building-demolition-explosives-game) · [Orijinal gönderi](https://x.com/Nlckp73/status/2132260848588444095) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2132461422005108867"></a>
+
+### EUV Litografi Tarayıcısı: Mühendislik Belgeseli
+
+[Leohuan](https://x.com/leohuanfang) · 2026-12-14
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/euv-lithography-scanner-documentary"><img src="../assets/previews/44ba1fec4480b60f93fb1a3a376ddbaeb731361aa46c55a393123c8440f26506.jpg" width="840" loading="lazy" alt="EUV Litografi Tarayıcısı: Mühendislik Belgeseli"></a>
+
+Yazar, genel amaçlı ve fotogerçekçi bir EUV litografi tarayıcısını modelleyen ve ışığın içinden nasıl geçtiğini 90 saniyelik bir mühendislik belgeseliyle gösteren bir Blender projesi için bu istemi sağladı. İstem; makinenin ışık üretim sürecini ve optik bileşenlerini, altı bölümlü bir kamera sekansını, özgün ses tasarımını ve 4K yatay ile yeniden kadrajlanmış dikey çıktılarını tanımlar.
+
+**İstem**
+
+```text
+Blender kullanarak, ileri düzey çiplerin üretiminde kullanılan en karmaşık makine olan aşırı morötesi (EUV) litografi tarayıcısının fotogerçekçi ve mühendislik açısından doğru bir modelini oluşturun; ardından ışığın makine içindeki yolunu izleyen 90 saniyelik, 4K bir film hazırlayın.
+
+Herkese açık teknik kaynaklardan derinlemesine araştırma yapın: EUV ışığının nasıl üretildiğini (yaklaşık 30 mikron genişliğindeki kalay damlacıklarına saniyede yaklaşık 50.000 kez, iki ayrı CO2 lazer darbesi uygulanır; bunun sonucunda 13,5 nm dalga boyunda ışık yayan plazma oluşur), kolektör aynasını, vakum sistemini, aydınlatma ve projeksiyon optiklerindeki çok katmanlı aynaları, yansıtıcı retikülü (maskeyi), son derece yüksek hız ve hassasiyetle hareket eden wafer tablasını ve makinenin çevresindeki temiz odayı gösterin. Genel bir makine tasarlayın; hiçbir şirketin logosunu veya markasını göstermeyin.
+
+İnsanlar görünmesin. Bunun yerine insan varlığının izlerini gösterin: hava kilidinin yanında asılı bir temiz oda tulumu, işlem kontrol listesi açık bir tablet ve yapışkan paspasın üzerindeki ayak izleri.
+
+Film sekansı:
+1. Sarı ışıkla aydınlatılan temiz odanın içindeki makineyi geniş planda gösterin; boyutunu, yaklaşık bir otobüs büyüklüğünde olduğunu, vurgulayın.
+2. Kamera, muhafazanın içinden geçerek vakum haznesine girsin.
+3. Aşırı ağır çekim: Bir kalay damlacığı düşsün, ilk lazer darbesiyle yassılaşsın, ardından ikinci darbeyle parlayan bir plazmaya dönüşerek patlasın.
+4. Görünmez 13,5 nm dalga boyundaki ışığı, aynalar arasında yansıyan soluk mor bir ışın olarak görselleştirerek izleyin.
+5. Retiküldeki desen wafer üzerine küçülerek aktarılsın; kamera wafer yüzeyine doğru hızla yaklaşsın ve sonunda birkaç nanometre genişliğinde transistör yapılarını görelim.
+6. Geri çekilerek yüzlerce çiple kaplı waferın tamamını gösterin; çipler renklerle parıldasın.
+
+Persistent mode'u ve birden çok alt ajanı tam anlamıyla kullanarak sonucu fizik ve mühendislik doğruluğu, ölçek değişimleri, plazma ve ışık oluşturma, metal ve ayna malzemeleri, kamera dili ve genel gerçekçilik açılarından eleştirin. Görüntü üst düzey bir mühendislik belgeseli gibi görünene kadar geliştirmeye devam edin.
+
+Ses: Özgün bir müzik ve ses tasarımını kodla sentezleyin (vakum uğultusu, ritmik tıkırtılar olarak lazer darbeleri). Mevcut hiçbir müziği kullanmayın.
+
+Teslim edilecekler: 16:9 oranında 4K, 90 saniyelik ana film; dikey için yeniden kadrajlanmış 9:16 sürüm (kırpılmış değil); Blender projesinin tamamı; her iterasyondaki önemli geliştirmelerin günlüğü; ilerleme aşamalarından 5 render karesi.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/euv-lithography-scanner-documentary) · [Orijinal gönderi](https://x.com/leohuanfang/status/2132461426337825255) · [Örneklere dön](#all-prompts)
+
+---
+
+<a id="2132463438530052572"></a>
+
+### 90'lar Esintili 3B Oda Portföy Sitesi
+
+[Eddie Monteiro](https://x.com/TheOnlyOtherEd) · 2026-12-14
+
+<a href="https://www.tripo3d.ai/tr/3d-prompts/90s-3d-room-portfolio-website"><img src="../assets/previews/300a98bc8aeb4e144cadb61f6269ab8dc3f11dbed9623ba0719d961fd4222172.jpg" width="840" loading="lazy" alt="90'lar Esintili 3B Oda Portföy Sitesi"></a>
+
+Astra'nın yazar ve birlikte gerçekleştirdikleri projeler hakkında bildiklerinden yararlanan, 90'lardan kalma bir 3B oda görünümünde tasarlanmış portföy sitesi.
+
+**İstem**
+
+```text
+Hakkımda ve birlikte üzerinde çalıştığımız projeler hakkında bildiklerine dayanarak en etkileyici portföy sitesini oluştur. Site, 90'lı yıllardan kalma bir 3B oda gibi görünsün.
+```
+
+[Ayrıntıları görüntüle ↗](https://www.tripo3d.ai/tr/3d-prompts/90s-3d-room-portfolio-website) · [Orijinal gönderi](https://x.com/TheOnlyOtherEd/status/2132463438530052572) · [Canlı demo](https://eduardomonteiro.com/) · [Örneklere dön](#all-prompts)
+
+---
+
 <table align="center">
 <tr><td align="center">
 <br>
-<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 447 örneğin tümünü keşfet →</a></strong></p>
+<p><strong><a href="https://www.tripo3d.ai/tr/3d-prompts/models/gpt-6-astra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_astra_prompts&amp;utm_content=catalog_bottom">Resmî sitede 467 örneğin tümünü keşfet →</a></strong></p>
 <p><sub>GitHub README sayfasının akıcı görüntülenmesi için burada yalnızca en yeni 100 örnek gösterilir.</sub></p>
 <br>
 </td></tr>
