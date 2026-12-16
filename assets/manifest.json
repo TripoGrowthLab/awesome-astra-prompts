@@ -23,6 +23,16 @@
       ]
     },
     {
+      "path": "assets/previews/04114d42ef8ceeef1a9cdb52e7c3a92f74c84ccd1615428ba180a52b597736b0.webp",
+      "fingerprint": "e8b2f63c3aedb615792897990e30c6d9a1bca3dca23d201bfeee0a43ca20def3",
+      "sha256": "04114d42ef8ceeef1a9cdb52e7c3a92f74c84ccd1615428ba180a52b597736b0",
+      "bytes": 26966,
+      "sourceUrl": "https://x.com/jaredliu_bravo",
+      "promptIds": [
+        "red-light-green-light"
+      ]
+    },
+    {
       "path": "assets/previews/097f64c77ff797b0325d56cda5e109fe3603bbbbe4ef4226ee78be0c94d66d7f.jpg",
       "fingerprint": "fdff3a932b29acb01488f04428da9da6782e0c3c3788b222dd817ea7ae7dd002",
       "sha256": "097f64c77ff797b0325d56cda5e109fe3603bbbbe4ef4226ee78be0c94d66d7f",
@@ -30,6 +40,16 @@
       "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2125682917112266752/img/i3M-FStAdVJV-YZj.jpg",
       "promptIds": [
         "2125683094019772805"
+      ]
+    },
+    {
+      "path": "assets/previews/0992d3d29a102ad7cff233d80f5928e79615584ab1698442e1df244a1be3efa0.jpg",
+      "fingerprint": "7304d5dc9c1e05ef7fec5bbf3f5caae9872225a20156a4311ea82965441c71b6",
+      "sha256": "0992d3d29a102ad7cff233d80f5928e79615584ab1698442e1df244a1be3efa0",
+      "bytes": 93609,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2112184518857641984/img/nqFjCvnFJVYPMVq4.jpg",
+      "promptIds": [
+        "2112552671890874585"
       ]
     },
     {
@@ -73,13 +93,13 @@
       ]
     },
     {
-      "path": "assets/previews/0e74c592d8044166dfd8a737fdef80ad51a69c9df04bf46ea97ae7e1f5badc75.jpg",
-      "fingerprint": "5ae93574d33b5b26203bc805349b49dc0840907346ebc3fbaeaed392861745bf",
-      "sha256": "0e74c592d8044166dfd8a737fdef80ad51a69c9df04bf46ea97ae7e1f5badc75",
-      "bytes": 106428,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2132260283292766208/img/RFKZXRmlW6-aPlaA.jpg",
+      "path": "assets/previews/0f2cc98d286c448c959255fae28afea86dc8ee7a516410e2c27e6fb5c3bca23b.webp",
+      "fingerprint": "a6f96aec3cf35091eb78c30793ecaa3b5f96e699c177ab6aba03b44ecc7f3736",
+      "sha256": "0f2cc98d286c448c959255fae28afea86dc8ee7a516410e2c27e6fb5c3bca23b",
+      "bytes": 78214,
+      "sourceUrl": "https://x.com/jaredliu_bravo",
       "promptIds": [
-        "2132260848588444095"
+        "red-light-green-light"
       ]
     },
     {
@@ -93,6 +113,16 @@
       ]
     },
     {
+      "path": "assets/previews/113062eda931b7ae2121b96f424460155c1d365397d8d64dc5446f4794939860.jpg",
+      "fingerprint": "a2cae1bc34ec3de533ddb9e9be54dd4f4a8b01a7549e74134d773681d0b754f4",
+      "sha256": "113062eda931b7ae2121b96f424460155c1d365397d8d64dc5446f4794939860",
+      "bytes": 80947,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2110014349251084288/img/uC_b9kCbqLuK6swA.jpg",
+      "promptIds": [
+        "2110014604524896392"
+      ]
+    },
+    {
       "path": "assets/previews/11df57b5c6036bb1f74379b796466c46e27b4083e824a45ff04d5d1e7063e661.jpg",
       "fingerprint": "80e880a1cf4e0c5441e959ca9c01c1e73df9cf2e4649eeb1069dd5e5970814fe",
       "sha256": "11df57b5c6036bb1f74379b796466c46e27b4083e824a45ff04d5d1e7063e661",
@@ -103,16 +133,6 @@
       ]
     },
     {
-      "path": "assets/previews/120942dc7cada2a69fcbd181e7d11e5cda4321c0a2ed10acb998f6178d5af664.webp",
-      "fingerprint": "cf9d643dd4b66956d84da9d512257cc57dfe346787d7e1fddbdd8290f962dd4e",
-      "sha256": "120942dc7cada2a69fcbd181e7d11e5cda4321c0a2ed10acb998f6178d5af664",
-      "bytes": 24774,
-      "sourceUrl": "https://golden-miner.tripo.page/",
-      "promptIds": [
-        "golden-miner"
-      ]
-    },
-    {
       "path": "assets/previews/13b46f90519810f7e8ed338f9bc45df005fb6cc930f26385c60265cfe5c02b75.jpg",
       "fingerprint": "c4024b5261757c1ebd34a0141fd7f2918070fe7a672e5e25ee02c8cac36edb2c",
       "sha256": "13b46f90519810f7e8ed338f9bc45df005fb6cc930f26385c60265cfe5c02b75",
@@ -120,6 +140,16 @@
       "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2130856960371130368/img/wJYa_xt0Nk0w7MwI.jpg",
       "promptIds": [
         "2130857209626288251"
+      ]
+    },
+    {
+      "path": "assets/previews/15aaac47d06f44e31e64092f3a89b0539ddd464e163c4bfdd7b475a935b0112d.jpg",
+      "fingerprint": "e33e89911062899620499cbf6112c30e660471c582622cbb7f086fe1a4796e90",
+      "sha256": "15aaac47d06f44e31e64092f3a89b0539ddd464e163c4bfdd7b475a935b0112d",
+      "bytes": 102425,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2113899168846716928/img/NukY8dZ7tuu5o-bo.jpg",
+      "promptIds": [
+        "2113900384695755129"
       ]
     },
     {
@@ -153,26 +183,6 @@
       ]
     },
     {
-      "path": "assets/previews/21f17c3e7db3800417bf4658f72d323b3200b5bae489605e715c6818a4e6c463.jpg",
-      "fingerprint": "50dab34fa2b3b35e2ce7dd38d49a96e9d46b06c7b745e40c8fcd6259ee91d1f1",
-      "sha256": "21f17c3e7db3800417bf4658f72d323b3200b5bae489605e715c6818a4e6c463",
-      "bytes": 91988,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131478755516502016/img/GfjSWsYtrx0PXnG_.jpg",
-      "promptIds": [
-        "2131479428744319343"
-      ]
-    },
-    {
-      "path": "assets/previews/26cc01e8049f28925190e31da0097dd00fae02b267b110137a80ccded6b0bf20.jpg",
-      "fingerprint": "2027c4fdf80a23acd1f401adb3630bc021039f72443afd727d978ccb2802e633",
-      "sha256": "26cc01e8049f28925190e31da0097dd00fae02b267b110137a80ccded6b0bf20",
-      "bytes": 77836,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131857789693644800/img/D-mY-y6ZGrz_JGwZ.jpg",
-      "promptIds": [
-        "2131857809289466362"
-      ]
-    },
-    {
       "path": "assets/previews/273690211b0ce7b55515acaec2166290d1f11c62431fb9ee3e042ef31b40da3e.jpg",
       "fingerprint": "3e1082e6144a591c6cb0aa234f5c38acf78eaa6d5a6404b54bcfee838c2a8299",
       "sha256": "273690211b0ce7b55515acaec2166290d1f11c62431fb9ee3e042ef31b40da3e",
@@ -193,6 +203,16 @@
       ]
     },
     {
+      "path": "assets/previews/288746ae7c32efddbfb5b8455af62b45358f51901856ac884452f990ae10196c.webp",
+      "fingerprint": "c12f2e8078ba8b8e5463fc664c4e21179f5a0cfce0b24d347a460fdbd06bc69e",
+      "sha256": "288746ae7c32efddbfb5b8455af62b45358f51901856ac884452f990ae10196c",
+      "bytes": 72856,
+      "sourceUrl": "https://x.com/jaredliu_bravo",
+      "promptIds": [
+        "red-light-green-light"
+      ]
+    },
+    {
       "path": "assets/previews/2c7053e4f10dcee0a031db0c7ec78d7ae559ad8d6ed0c92be5c45e982d3cf116.jpg",
       "fingerprint": "63b8ec05c71fc29c9765779e84ec3ff5482174e6f90ac541c628052f9d7400aa",
       "sha256": "2c7053e4f10dcee0a031db0c7ec78d7ae559ad8d6ed0c92be5c45e982d3cf116",
@@ -200,6 +220,26 @@
       "sourceUrl": "https://pbs.twimg.com/media/HWHuXANbkAAghKv.jpg",
       "promptIds": [
         "2117235402100940908"
+      ]
+    },
+    {
+      "path": "assets/previews/2c807caf73920fff28ce7ba56647853f52db15276311b85ec6e88d7f29f8bda9.jpg",
+      "fingerprint": "d0f5e0bca9d7e25d273ab6e8e4e66e111baa62cdb7bd6cab3bebe02ffc2daf90",
+      "sha256": "2c807caf73920fff28ce7ba56647853f52db15276311b85ec6e88d7f29f8bda9",
+      "bytes": 111631,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2113601799215108097/img/NlxhpC135VtcLGkI.jpg",
+      "promptIds": [
+        "2113602050172785117"
+      ]
+    },
+    {
+      "path": "assets/previews/2d1e98836fad59895d992542f572247007587970c4d4b7ee9b0435c7be18449a.jpg",
+      "fingerprint": "7c75917a107383b50796f4a050d522343fc200fb46ae5bf3162aaa9453b9e772",
+      "sha256": "2d1e98836fad59895d992542f572247007587970c4d4b7ee9b0435c7be18449a",
+      "bytes": 102146,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2110069488410345472/img/9NnlxtQk1NSC5tXx.jpg",
+      "promptIds": [
+        "2110069699597971828"
       ]
     },
     {
@@ -233,13 +273,13 @@
       ]
     },
     {
-      "path": "assets/previews/300a98bc8aeb4e144cadb61f6269ab8dc3f11dbed9623ba0719d961fd4222172.jpg",
-      "fingerprint": "45d1dbc3d5e939c9f87309ed551ea56abec5df46e8049f74b3f43480da6bd62e",
-      "sha256": "300a98bc8aeb4e144cadb61f6269ab8dc3f11dbed9623ba0719d961fd4222172",
-      "bytes": 138929,
-      "sourceUrl": "https://pbs.twimg.com/media/HZgF55WXsAAggcg.jpg",
+      "path": "assets/previews/3372900a7318c2aced864caf8be0878a49c17159a768534b8e64e91940397b0d.jpg",
+      "fingerprint": "15e21961943a3c1cc3af2bd1217698a7e14f5e72822d329b01d0ec37a37222bb",
+      "sha256": "3372900a7318c2aced864caf8be0878a49c17159a768534b8e64e91940397b0d",
+      "bytes": 106168,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2110053969594843136/img/PdvK4PmQON2_NeIR.jpg",
       "promptIds": [
-        "2132463438530052572"
+        "2110054195734982817"
       ]
     },
     {
@@ -273,23 +313,13 @@
       ]
     },
     {
-      "path": "assets/previews/36dd9794926870c64ec819e98510f542fd76884d86d510d32d86d8b82ca85129.webp",
-      "fingerprint": "93c8e0b6ebeca9b3d4ae1b1cb82fbce6962faa9c8f439d11ea0a636158f135ec",
-      "sha256": "36dd9794926870c64ec819e98510f542fd76884d86d510d32d86d8b82ca85129",
-      "bytes": 63528,
-      "sourceUrl": "https://golden-miner.tripo.page/",
+      "path": "assets/previews/385d9e2014a3f7ad5f57382f100f391f741e59e4d1bde729dd9811d6e1f8fdf8.webp",
+      "fingerprint": "17783a8059bec633008128f0907e2e3ace57e64489f4d21eac9ba8ccf8d7e75e",
+      "sha256": "385d9e2014a3f7ad5f57382f100f391f741e59e4d1bde729dd9811d6e1f8fdf8",
+      "bytes": 83826,
+      "sourceUrl": "https://x.com/jaredliu_bravo",
       "promptIds": [
-        "golden-miner"
-      ]
-    },
-    {
-      "path": "assets/previews/372fc37c27af1e92680e65a23a714ee2f682877baa814f3f06535e8df4ecd439.webp",
-      "fingerprint": "cf63ac5e17b785ebc1e5d2dd310ef21b248a3a580b932f7d6de2e52377ec7a46",
-      "sha256": "372fc37c27af1e92680e65a23a714ee2f682877baa814f3f06535e8df4ecd439",
-      "bytes": 71858,
-      "sourceUrl": "https://golden-miner.tripo.page/",
-      "promptIds": [
-        "golden-miner"
+        "red-light-green-light"
       ]
     },
     {
@@ -343,23 +373,23 @@
       ]
     },
     {
-      "path": "assets/previews/43da4574fb5878fa99eca56c355dbbc017d91b2c6c769bcd9bf0ae342822a71b.jpg",
-      "fingerprint": "bb8283fa8bf29c57f974b56c15661ef021a12fc7bfbc3b4b34f61123ba5a1d08",
-      "sha256": "43da4574fb5878fa99eca56c355dbbc017d91b2c6c769bcd9bf0ae342822a71b",
-      "bytes": 95317,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131894067797843968/img/xYPp-2ulVgElhNPd.jpg",
+      "path": "assets/previews/4166477990fcdb73d56e07f9b4be7cf8abd3a138a2f35e078f2bb55a02eb66b2.jpg",
+      "fingerprint": "3c18738d99ab31f70f236711625c5619b861f6bb19e54baaa7a06aecaeec0795",
+      "sha256": "4166477990fcdb73d56e07f9b4be7cf8abd3a138a2f35e078f2bb55a02eb66b2",
+      "bytes": 60085,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2112556514934161408/img/gmw-rz9o9tgmtjVK.jpg",
       "promptIds": [
-        "2131894163415421082"
+        "2112556579153178940"
       ]
     },
     {
-      "path": "assets/previews/44ba1fec4480b60f93fb1a3a376ddbaeb731361aa46c55a393123c8440f26506.jpg",
-      "fingerprint": "5a9e91535fa8acf9e7b2b04c24284a8df82035881922aca993ca3791294dd69f",
-      "sha256": "44ba1fec4480b60f93fb1a3a376ddbaeb731361aa46c55a393123c8440f26506",
-      "bytes": 113290,
-      "sourceUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2132461247534682112/pu/img/UQU9ajOfeZ35xpMI.jpg",
+      "path": "assets/previews/45bfb8696293be7c212f69c0b6bd3157abd43f788fa548d3132dd42d12574f65.jpg",
+      "fingerprint": "e30bee468c1876b3d10c412d48bb596e0562f8c79d7cfc0f4d083ae9ea190eba",
+      "sha256": "45bfb8696293be7c212f69c0b6bd3157abd43f788fa548d3132dd42d12574f65",
+      "bytes": 124961,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2113320969100001280/img/BmBgBpKZj3WsKMro.jpg",
       "promptIds": [
-        "2132461422005108867"
+        "2113321027325300784"
       ]
     },
     {
@@ -393,6 +423,16 @@
       ]
     },
     {
+      "path": "assets/previews/4a418cd1973a7b18131f58ad925c2f6423d5627181a16ad5a4b743beaa5033f6.webp",
+      "fingerprint": "bea7ebe4f02beca0061d2f0e498bf5225cbf8ac92082fb3d005f69438777d54a",
+      "sha256": "4a418cd1973a7b18131f58ad925c2f6423d5627181a16ad5a4b743beaa5033f6",
+      "bytes": 86010,
+      "sourceUrl": "https://x.com/jaredliu_bravo",
+      "promptIds": [
+        "red-light-green-light"
+      ]
+    },
+    {
       "path": "assets/previews/4c024e9079efef835a94b58427246b1557fb9827898976298053957200aa61db.jpg",
       "fingerprint": "582ea75d012a825ba0d113417f0223d795edca1e177de6f149c6c3af164b7f05",
       "sha256": "4c024e9079efef835a94b58427246b1557fb9827898976298053957200aa61db",
@@ -413,16 +453,6 @@
       ]
     },
     {
-      "path": "assets/previews/5445566289355f3306fe368c90970782eb9681c3ec85e993c16e1cd9821ed077.jpg",
-      "fingerprint": "6d3e33bf9661808e8bf2661277cd019172e188420ee9d2e7a4151b6d65d7d40f",
-      "sha256": "5445566289355f3306fe368c90970782eb9681c3ec85e993c16e1cd9821ed077",
-      "bytes": 157748,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131861669878067200/img/21seDiM01pvKZJkF.jpg",
-      "promptIds": [
-        "2131862597431664771"
-      ]
-    },
-    {
       "path": "assets/previews/560405505297f512258393746f0f306f46218ade2f9af25d9e2cd1373e79178d.jpg",
       "fingerprint": "fa39e08b5e3e86d47d9d378e4b8d8a7ff033ab6307c41fd3a330ae23821d110a",
       "sha256": "560405505297f512258393746f0f306f46218ade2f9af25d9e2cd1373e79178d",
@@ -440,16 +470,6 @@
       "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2115448656161550336/img/AoZ7ffrxeb_7v9l4.jpg",
       "promptIds": [
         "2115449826481463529"
-      ]
-    },
-    {
-      "path": "assets/previews/5f30e5d81148b95b2c37f98eb3462320df7009650679962024ce434fd8437666.jpg",
-      "fingerprint": "5c5d2509e0706baf1b0575c3dee20c7e0bac39ea2b99d10734fc9ac58c59595f",
-      "sha256": "5f30e5d81148b95b2c37f98eb3462320df7009650679962024ce434fd8437666",
-      "bytes": 90482,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131519220458340354/img/CNwk3dQF0izbgTW9.jpg",
-      "promptIds": [
-        "2131520222808990026"
       ]
     },
     {
@@ -513,16 +533,6 @@
       ]
     },
     {
-      "path": "assets/previews/67746d8502e228632585415413d9fc9ff5fa8712afcf586a26e8ec9227e88759.jpg",
-      "fingerprint": "eed68884d99f36cb73d2c9dd0a4b236d9df747801c0dd64aa0e993ba6d9a54da",
-      "sha256": "67746d8502e228632585415413d9fc9ff5fa8712afcf586a26e8ec9227e88759",
-      "bytes": 71490,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2132151221477601281/img/K-aY_Atip665i1uL.jpg",
-      "promptIds": [
-        "2132153622163288400"
-      ]
-    },
-    {
       "path": "assets/previews/684017e8bc4d68a383ca18738c860ae242aa036fb1d066d58e4b3730646f73ad.jpg",
       "fingerprint": "1c1add5c638555d7f180eebbadc6eb2cef296660eb5e57350c67fbd2c188c8ea",
       "sha256": "684017e8bc4d68a383ca18738c860ae242aa036fb1d066d58e4b3730646f73ad",
@@ -543,33 +553,33 @@
       ]
     },
     {
-      "path": "assets/previews/6e28559a7c0a3120bdcbad92ff3449dbf569aa9fabea540b0272133b1eea47a9.jpg",
-      "fingerprint": "ede389a695b92e89434c7a3e4c90e42e8fd71cf543e6e5947580d669d55b9888",
-      "sha256": "6e28559a7c0a3120bdcbad92ff3449dbf569aa9fabea540b0272133b1eea47a9",
-      "bytes": 211508,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2132146502881447936/img/pJZofXxn6eOLXzCu.jpg",
+      "path": "assets/previews/6a90488e8a5e36abb4163a89e8ebb2d520f09472c068e038603b6611e99ff05f.jpg",
+      "fingerprint": "8fba217b961969e6e492a1aee85b452faafbf660201cab45f697c1858030e548",
+      "sha256": "6a90488e8a5e36abb4163a89e8ebb2d520f09472c068e038603b6611e99ff05f",
+      "bytes": 142259,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2113722412181147648/img/XPXDeSlWS5h6xact.jpg",
       "promptIds": [
-        "2132146567935111453"
+        "2113722581610033330"
       ]
     },
     {
-      "path": "assets/previews/70f98ef2e4f1356e3ad72faf13929f790d1ba6e63d04020140da1d61b8361ec3.jpg",
-      "fingerprint": "6a1f7cab3e498ee38f4e382e6b8bcfcc351797f68961707f1997169508fadf33",
-      "sha256": "70f98ef2e4f1356e3ad72faf13929f790d1ba6e63d04020140da1d61b8361ec3",
-      "bytes": 75734,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131854208739471361/img/au05nghsRlgrF0ZR.jpg",
+      "path": "assets/previews/6badd28d27f4e05ffd6d091bcfa30bbc3b2893133cd9f742b643ffc31d3ba969.jpg",
+      "fingerprint": "ca2071539de68dba4a7c1a27514af03a41136c4aa6b665e36a2dc6ac9a2957df",
+      "sha256": "6badd28d27f4e05ffd6d091bcfa30bbc3b2893133cd9f742b643ffc31d3ba969",
+      "bytes": 90258,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2110069562582454272/img/eGFNJYnb3hBLHHCj.jpg",
       "promptIds": [
-        "2131854418337558901"
+        "2110070382002921482"
       ]
     },
     {
-      "path": "assets/previews/7609086b8a66142efb6caa7eb80299637383ce72f1b8571f9c8f486f37bfcd98.jpg",
-      "fingerprint": "b1b6886315fcfaa1756b644d64266f15e8ae0afdcf61f616c48b913997ac7427",
-      "sha256": "7609086b8a66142efb6caa7eb80299637383ce72f1b8571f9c8f486f37bfcd98",
-      "bytes": 155084,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2132187001054990336/img/MJv_aC4_eOTX8Ps2.jpg",
+      "path": "assets/previews/719c9ba50a1f92cffa6f8f55c5fec029b60b306f3cdbe3947405f33246eb6986.jpg",
+      "fingerprint": "3e31e46d37b6876df9473e2b432f5916824b578299feb851f5ee4257a190a6c5",
+      "sha256": "719c9ba50a1f92cffa6f8f55c5fec029b60b306f3cdbe3947405f33246eb6986",
+      "bytes": 91961,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2110379782785654784/img/CvZneMGDOH9fzEwU.jpg",
       "promptIds": [
-        "2132187064946905258"
+        "2110380365269639613"
       ]
     },
     {
@@ -583,23 +593,13 @@
       ]
     },
     {
-      "path": "assets/previews/78ff29b2e40fc59dd4e4b24b6da4a95b4efae4f304662538c16b205cff200eab.jpg",
-      "fingerprint": "d74e732611fdf34cd31c79d32fc3d216fb143ebc8569edca22716f852cf54272",
-      "sha256": "78ff29b2e40fc59dd4e4b24b6da4a95b4efae4f304662538c16b205cff200eab",
-      "bytes": 108145,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131803913498378240/img/l6THUs9__4MVKkS7.jpg",
+      "path": "assets/previews/7975840d72a0c7bfef77c1000d3d0bce5eb9c93d12a1561634196c27b0496a1f.jpg",
+      "fingerprint": "9a9fe47ea242fae82c784c319227acf20f58eca69c43b3c6af7b440e9b716098",
+      "sha256": "7975840d72a0c7bfef77c1000d3d0bce5eb9c93d12a1561634196c27b0496a1f",
+      "bytes": 33703,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2110370413700116480/img/mjSfgvJDkEl92_OY.jpg",
       "promptIds": [
-        "2131804764879175837"
-      ]
-    },
-    {
-      "path": "assets/previews/79bfe64f9a04cc2d0a3e0e0d648181b449e08ce157966f8626205b2b513a608e.webp",
-      "fingerprint": "04695f2197073aac447c66dc6bb033a53b5b654fc0993c7227f8a1ca5099c9e3",
-      "sha256": "79bfe64f9a04cc2d0a3e0e0d648181b449e08ce157966f8626205b2b513a608e",
-      "bytes": 34036,
-      "sourceUrl": "https://golden-miner.tripo.page/",
-      "promptIds": [
-        "golden-miner"
+        "2110371046071382042"
       ]
     },
     {
@@ -613,16 +613,6 @@
       ]
     },
     {
-      "path": "assets/previews/7b026fd7cfcbf1398c6b77062abb333fe61e020e75b514aeab2eff40db94984e.png",
-      "fingerprint": "759b3ac1a842f16122aad5188f048bb2c386d522b8bd07c7b21a479ccd62c3b2",
-      "sha256": "7b026fd7cfcbf1398c6b77062abb333fe61e020e75b514aeab2eff40db94984e",
-      "bytes": 735381,
-      "sourceUrl": "https://x.com/jaredliu_bravo",
-      "promptIds": [
-        "crazy-tanks-3d-island-artillery"
-      ]
-    },
-    {
       "path": "assets/previews/7b2228ae07e6a1555c5d28ea7be232ed818aad4d59287d8ff26b18fa0525969a.jpg",
       "fingerprint": "e8fb8b4df47e2ded61b885389f6b260acb9b8540eb1f92ff9d3c4ccf8f81e918",
       "sha256": "7b2228ae07e6a1555c5d28ea7be232ed818aad4d59287d8ff26b18fa0525969a",
@@ -633,23 +623,13 @@
       ]
     },
     {
-      "path": "assets/previews/803191f912c939f4eb3ca5958e1736f71e9dc94f62b22df32300757685d3a0f2.jpg",
-      "fingerprint": "c12581ac6d363f2855b71d4358115fa1336ee523b88f5d25291b63a4465510ef",
-      "sha256": "803191f912c939f4eb3ca5958e1736f71e9dc94f62b22df32300757685d3a0f2",
-      "bytes": 80560,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131500340944224256/img/p139CF6AAG7riNpk.jpg",
+      "path": "assets/previews/808aee55eda00c6e97663d5af667bc2e7d186cffa4a08e6b2b80692e579b76f9.jpg",
+      "fingerprint": "3b23ec198c963f6729824fc14ddb0c2ef1db48e3749c8671746683b5d69e787a",
+      "sha256": "808aee55eda00c6e97663d5af667bc2e7d186cffa4a08e6b2b80692e579b76f9",
+      "bytes": 45313,
+      "sourceUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2112137744931831808/pu/img/apBGUgWwwhBDvpd9.jpg",
       "promptIds": [
-        "2131501244489564427"
-      ]
-    },
-    {
-      "path": "assets/previews/804ff98b5bbd18f23ba66fe1a98ef14b46381b11adb913f606281899db4ecbc0.jpg",
-      "fingerprint": "a581b4d9ea8b3722d9dcddd00b950a5d86424ce2674c8bd948bd1e42616d0b80",
-      "sha256": "804ff98b5bbd18f23ba66fe1a98ef14b46381b11adb913f606281899db4ecbc0",
-      "bytes": 1461476,
-      "sourceUrl": "https://x.com/jaredliu_bravo",
-      "promptIds": [
-        "titanic-the-last-light"
+        "2112137926922686800"
       ]
     },
     {
@@ -693,33 +673,23 @@
       ]
     },
     {
-      "path": "assets/previews/8f935c3253f41971ef3d80a1a363446f099c28da8ed6cbc24c001addc71c5935.jpg",
-      "fingerprint": "5275a054be7d3d6881a8244ff702ce80af08c2efa581341469a910050bb349c9",
-      "sha256": "8f935c3253f41971ef3d80a1a363446f099c28da8ed6cbc24c001addc71c5935",
-      "bytes": 100983,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131841246351998977/img/fUJBhu0jgUNP3XcK.jpg",
+      "path": "assets/previews/8c9027c7b9e095b82dc4ee7cdec3cc8a3548c9af159654db17a0474c7c7ccf39.jpg",
+      "fingerprint": "8a391b8e269bd2f62d8e14f5bffcfd136637192d29f221747157677e0cf9700e",
+      "sha256": "8c9027c7b9e095b82dc4ee7cdec3cc8a3548c9af159654db17a0474c7c7ccf39",
+      "bytes": 106545,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2114048609641459712/img/VAI9Nac9bkFKrqJj.jpg",
       "promptIds": [
-        "2131841432574886272"
+        "2114049877189480835"
       ]
     },
     {
-      "path": "assets/previews/912ba6a336af30a1753fbb1088b67f8839b4d07c7c4b1fb362c6b0638e34b22b.jpg",
-      "fingerprint": "360fd12774e81345d54b75abc10f96225275297ba937ce55f7864ea0383aedee",
-      "sha256": "912ba6a336af30a1753fbb1088b67f8839b4d07c7c4b1fb362c6b0638e34b22b",
-      "bytes": 176703,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131638722085236736/img/EuXhJD3r7-hMYycZ.jpg",
+      "path": "assets/previews/9491fbc085f23de6e1df0b8df4103690797907ec53910315f2c400494b84db14.jpg",
+      "fingerprint": "92777caf86bf536b55beb0475fa658c86ba8decea66a9d0c4e903a900eac8244",
+      "sha256": "9491fbc085f23de6e1df0b8df4103690797907ec53910315f2c400494b84db14",
+      "bytes": 171884,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2114055363234238464/img/g2_R9GdT92VGoiVu.jpg",
       "promptIds": [
-        "2131639171362226214"
-      ]
-    },
-    {
-      "path": "assets/previews/91383db3d2d0caedbbd5f6ce33c730e8ba7e8696882bbf4a1fa5d709b31d9342.webp",
-      "fingerprint": "c46f2f3dc288ef4e34247050681b611f2b2b22f58ac24f54744ae00e8be6be55",
-      "sha256": "91383db3d2d0caedbbd5f6ce33c730e8ba7e8696882bbf4a1fa5d709b31d9342",
-      "bytes": 81976,
-      "sourceUrl": "https://golden-miner.tripo.page/",
-      "promptIds": [
-        "golden-miner"
+        "2114056027641413870"
       ]
     },
     {
@@ -740,26 +710,6 @@
       "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2129594598171512832/img/CCB5GeIiavXJC_4C.jpg",
       "promptIds": [
         "2129594724462022978"
-      ]
-    },
-    {
-      "path": "assets/previews/9731c4c9b345df5234f174b2c3008d442b578e0dcfb8e131348143498ff8f36d.jpg",
-      "fingerprint": "02aef90791613b5d24d8f1f54220c54eaae876e8f64807e0b166ae955d841c69",
-      "sha256": "9731c4c9b345df5234f174b2c3008d442b578e0dcfb8e131348143498ff8f36d",
-      "bytes": 157322,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2132159455445831680/img/_1PjduyvwDRVUSlG.jpg",
-      "promptIds": [
-        "2132172459340398768"
-      ]
-    },
-    {
-      "path": "assets/previews/996d70d296dcaca4dbaabe759d50f1808ed06d65130b9f694d2c57fc2e6ecce2.jpg",
-      "fingerprint": "0a3041be7cd36120b84459aeda1cee3117a957f7d01eacf2a84695e3548ab242",
-      "sha256": "996d70d296dcaca4dbaabe759d50f1808ed06d65130b9f694d2c57fc2e6ecce2",
-      "bytes": 27228,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131888076326871040/img/SYKvP2gy-g0geMf7.jpg",
-      "promptIds": [
-        "2131888346712646123"
       ]
     },
     {
@@ -793,13 +743,23 @@
       ]
     },
     {
-      "path": "assets/previews/aef436f53e23340089d3209bd3197a187f3f3b3c6a12c1b82a88a86e810e7b3a.jpg",
-      "fingerprint": "cfc3d5ccf7bf3f110d5cc946105391f0551f43d7cee047fc1de90a0ea8c299f3",
-      "sha256": "aef436f53e23340089d3209bd3197a187f3f3b3c6a12c1b82a88a86e810e7b3a",
-      "bytes": 68825,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2132170932508573697/img/z7b-wX1duDubnlRM.jpg",
+      "path": "assets/previews/a8d43c8ee628e55bffdfb3f4038ceb33a76ad2f959f5a3f4861135dd2e8b7fd2.jpg",
+      "fingerprint": "d575384d1a198519cc0e20a27b68f294dcfe4800e1f18792a2ca2da751f3604a",
+      "sha256": "a8d43c8ee628e55bffdfb3f4038ceb33a76ad2f959f5a3f4861135dd2e8b7fd2",
+      "bytes": 73047,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2109288603134095361/img/qa9H95s_BaCqmnYg.jpg",
       "promptIds": [
-        "2132171050947682309"
+        "2109288662319919127"
+      ]
+    },
+    {
+      "path": "assets/previews/b01b4446070b691a5047432574bb059724cc886cb5721670c976c7ffb37eecae.jpg",
+      "fingerprint": "24cdb67d08d17ffb5b3790392c4d5d03a3a79f35cfaed04b601aecbe3cdc1aa2",
+      "sha256": "b01b4446070b691a5047432574bb059724cc886cb5721670c976c7ffb37eecae",
+      "bytes": 94090,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2113625766005260289/img/ImSZSc8Ll2fXxN-2.jpg",
+      "promptIds": [
+        "2113627142772899916"
       ]
     },
     {
@@ -833,6 +793,16 @@
       ]
     },
     {
+      "path": "assets/previews/babdc040c775ff28d6495632d3b86ad9a8b1501a5021b968dfa364eb965066fa.jpg",
+      "fingerprint": "228444e01735ee063d1fd65802aba885ed8acb841ab4952150c68ed1df0d965e",
+      "sha256": "babdc040c775ff28d6495632d3b86ad9a8b1501a5021b968dfa364eb965066fa",
+      "bytes": 152434,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2110019222839414784/img/GSYKUQcrhXbbCC7t.jpg",
+      "promptIds": [
+        "2110045415412281495"
+      ]
+    },
+    {
       "path": "assets/previews/bb1efb1a9ecae617d6a444ea42f34a4037ceb21d7b3839aef91aa8cef418b511.jpg",
       "fingerprint": "ddd3f69aa2189d6949cec460e09ce8157dea05bacd0ed1bfa80f1b6fecf26fd2",
       "sha256": "bb1efb1a9ecae617d6a444ea42f34a4037ceb21d7b3839aef91aa8cef418b511",
@@ -843,26 +813,6 @@
       ]
     },
     {
-      "path": "assets/previews/bb5332f058fc6fbf6ebfcae2f5070ce1dd7246b26ecfef39015f088699bd4a32.jpg",
-      "fingerprint": "29f3de54f8d0ddbc53ea17a9997346505bf25b623b0b081dedaf35994a12e434",
-      "sha256": "bb5332f058fc6fbf6ebfcae2f5070ce1dd7246b26ecfef39015f088699bd4a32",
-      "bytes": 94840,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131776326356922369/img/7ZxrldFWSukSHegr.jpg",
-      "promptIds": [
-        "2131776351329833053"
-      ]
-    },
-    {
-      "path": "assets/previews/c05df815d9f8599688e5aeb206d9535b91d540305ad50179b6eb2bf0cab05a1c.jpg",
-      "fingerprint": "e02a6ff4dc70ff616b200eb1290b44fd5880f051e466a75a7fd6f7d77b29b195",
-      "sha256": "c05df815d9f8599688e5aeb206d9535b91d540305ad50179b6eb2bf0cab05a1c",
-      "bytes": 182275,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131584420427505664/img/yDFWIPFqUoeYnQtq.jpg",
-      "promptIds": [
-        "2131777346210591154"
-      ]
-    },
-    {
       "path": "assets/previews/c2a072a0a5cc6ab2acb4daf5178afe91790be5e30343b65e43cd19a3460fd006.jpg",
       "fingerprint": "2173b04fe7d18f5f447e75d5441b4d3948b7bfaef4d795acdca2d5e9e0817b8d",
       "sha256": "c2a072a0a5cc6ab2acb4daf5178afe91790be5e30343b65e43cd19a3460fd006",
@@ -870,16 +820,6 @@
       "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131053614953029632/img/UfRXWizb1IZ0p-eL.jpg",
       "promptIds": [
         "2131063895494140111"
-      ]
-    },
-    {
-      "path": "assets/previews/c3b8e11bd0ad5a48edce4d04cd6e9c0cd2a038489e0b4f9be5b6b1cd06cc8a2e.jpg",
-      "fingerprint": "94849258650c5a45c967b2aaad957495a739c7d4aaa74bcdcf33723156617e5c",
-      "sha256": "c3b8e11bd0ad5a48edce4d04cd6e9c0cd2a038489e0b4f9be5b6b1cd06cc8a2e",
-      "bytes": 90853,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2132141232935575552/img/Pze9RZD68MIqtZEy.jpg",
-      "promptIds": [
-        "2132144641176986071"
       ]
     },
     {
@@ -913,6 +853,16 @@
       ]
     },
     {
+      "path": "assets/previews/ca996e23818181a4c72eb92c96df797c6b4391a4c6deaedb32d6fec933eb8218.jpg",
+      "fingerprint": "a56817887b081775d2ed2c3489636ec46cb7468614668a2fcc5cb7702fecfcd1",
+      "sha256": "ca996e23818181a4c72eb92c96df797c6b4391a4c6deaedb32d6fec933eb8218",
+      "bytes": 65481,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2113298377110896640/img/R12Sy1XEhlfxyYKM.jpg",
+      "promptIds": [
+        "2113978820302708888"
+      ]
+    },
+    {
       "path": "assets/previews/cfd162910ad90e2d76ebecdef1996be3e46c94092d4a2cbeea219bfde5217280.jpg",
       "fingerprint": "1b402d070824ccfe706b3c9ce71bcaa9ac5801545484ea82db46c85468f376df",
       "sha256": "cfd162910ad90e2d76ebecdef1996be3e46c94092d4a2cbeea219bfde5217280",
@@ -920,16 +870,6 @@
       "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2127057055953608705/img/hbB4VWWe2RUp-EBQ.jpg",
       "promptIds": [
         "2127057080884637859"
-      ]
-    },
-    {
-      "path": "assets/previews/d102552a2feac91c86ed354573deb113914ff3a28e670bef9cd1b367960addae.jpg",
-      "fingerprint": "6a3437710ef268f553c461e4a11fcc603a03b7142aac7abffad1d7e7070dcb9c",
-      "sha256": "d102552a2feac91c86ed354573deb113914ff3a28e670bef9cd1b367960addae",
-      "bytes": 177567,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131821676828454912/img/26rHFKWLVJKNupjd.jpg",
-      "promptIds": [
-        "2131821994635325513"
       ]
     },
     {
@@ -943,13 +883,13 @@
       ]
     },
     {
-      "path": "assets/previews/d27aff11241a964335f4196dd9866ecaef97383619a6aba2ef141efc158f624b.jpg",
-      "fingerprint": "309546bd6c163ad6cffb276c4f173460f3c58d846a71dbdd40008c210fc34717",
-      "sha256": "d27aff11241a964335f4196dd9866ecaef97383619a6aba2ef141efc158f624b",
-      "bytes": 86002,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131500386838306816/img/4aF_mZ-nOg8S2yUG.jpg",
+      "path": "assets/previews/d20625221a95dbe46cbc5200bf35b1a8b8568b8048e9e4a85de555f926048fe9.jpg",
+      "fingerprint": "217633203bd6a88cccd6a64a0c8150306f8662f48eba97a516ca24e4c85b158e",
+      "sha256": "d20625221a95dbe46cbc5200bf35b1a8b8568b8048e9e4a85de555f926048fe9",
+      "bytes": 180482,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2113849838198530049/img/A2Ghi6Tg83UwCohp.jpg",
       "promptIds": [
-        "2131502013624229932"
+        "2113849897438834851"
       ]
     },
     {
@@ -963,16 +903,6 @@
       ]
     },
     {
-      "path": "assets/previews/d97cecedf1cbb3ea0fe4323285251e5922683d5a3f279afd02bf40fb9a6c4072.jpg",
-      "fingerprint": "4e7e3fc6911400a72d07cefebdaeeead82cae6aa99be5f47b73529b4a95476c5",
-      "sha256": "d97cecedf1cbb3ea0fe4323285251e5922683d5a3f279afd02bf40fb9a6c4072",
-      "bytes": 149020,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131729198792257536/img/-qOpZrwlA85Fg3Tg.jpg",
-      "promptIds": [
-        "2131729356477145139"
-      ]
-    },
-    {
       "path": "assets/previews/d9c3a6ea35bac22b901753a4917d7028dc0534add7b40da39f7e171ad8189576.jpg",
       "fingerprint": "bb5be96994800e704c361470c1682322451a4af4c6187a56c62a050c09c262f1",
       "sha256": "d9c3a6ea35bac22b901753a4917d7028dc0534add7b40da39f7e171ad8189576",
@@ -980,6 +910,26 @@
       "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2125952895506096128/img/vkr9oROffVXUk4Re.jpg",
       "promptIds": [
         "2125960271386578991"
+      ]
+    },
+    {
+      "path": "assets/previews/db5e62bb1faa929291477696b98bdcbb5035ad17c5438128e4fd66e80ffd97b3.jpg",
+      "fingerprint": "3798adb44bfd16ee0da47a966fb82551eea75c27b595a36f497cc45ad8b59048",
+      "sha256": "db5e62bb1faa929291477696b98bdcbb5035ad17c5438128e4fd66e80ffd97b3",
+      "bytes": 123079,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2112915017792430080/img/SPY6flNXeQa3-P7e.jpg",
+      "promptIds": [
+        "2112916773838454922"
+      ]
+    },
+    {
+      "path": "assets/previews/dbd611bbd2d43158546b3e8d865f4c0262d20f0f5303ce9138b503db55d268c1.jpg",
+      "fingerprint": "fddfad84fe2efeba74276ca3fa296cbc7aa495c303617b51521b72614cc4facd",
+      "sha256": "dbd611bbd2d43158546b3e8d865f4c0262d20f0f5303ce9138b503db55d268c1",
+      "bytes": 26624,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2109322191015686144/img/CPvBpyKd9t0gFXBq.jpg",
+      "promptIds": [
+        "2109323102912156142"
       ]
     },
     {
@@ -1000,6 +950,16 @@
       "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2131139078368186368/img/cUuHny02675UkaYw.jpg",
       "promptIds": [
         "2131139175646728357"
+      ]
+    },
+    {
+      "path": "assets/previews/dfe08b35c0bb14d6207937da3d095b4c3d91c31026c0dc3a716d1aa7d94ce047.jpg",
+      "fingerprint": "dd29b74b96e62e74c16e02ab97d56867e049087dce511fd866b747e31bcd328b",
+      "sha256": "dfe08b35c0bb14d6207937da3d095b4c3d91c31026c0dc3a716d1aa7d94ce047",
+      "bytes": 59954,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2110139415133560832/img/MfuKcrMWGPcRJBT0.jpg",
+      "promptIds": [
+        "2110139804805693469"
       ]
     },
     {
@@ -1033,6 +993,16 @@
       ]
     },
     {
+      "path": "assets/previews/e4e7df34ede661a5265b6197b50151548e235aa852f375ad1af8c25b80141059.jpg",
+      "fingerprint": "95de325039ffa1f371b1a3deda3c5342cd938fbb524d92f07278c63dc85a37ee",
+      "sha256": "e4e7df34ede661a5265b6197b50151548e235aa852f375ad1af8c25b80141059",
+      "bytes": 131198,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2111817451415719937/img/xwNsTTgf7_II2x1D.jpg",
+      "promptIds": [
+        "2111817735181332826"
+      ]
+    },
+    {
       "path": "assets/previews/e7bb457569d7a8655a4550b0d235b0a38d9b2db80f2f40fb856e403054f369de.jpg",
       "fingerprint": "698067714156490683cd5b66194e64b169fc8810411f3e9c6a26431d678ae33f",
       "sha256": "e7bb457569d7a8655a4550b0d235b0a38d9b2db80f2f40fb856e403054f369de",
@@ -1043,13 +1013,13 @@
       ]
     },
     {
-      "path": "assets/previews/e9180abfae92dc2319bb9b62f6ee89602336de5599b5f1c98f0feffeda618cdb.png",
-      "fingerprint": "a1ce8029c926e3ef4090c382130a2fd8e13ac8baf82119f6b6e62478b5767b87",
-      "sha256": "e9180abfae92dc2319bb9b62f6ee89602336de5599b5f1c98f0feffeda618cdb",
-      "bytes": 1246257,
-      "sourceUrl": "https://x.com/jaredliu_bravo",
+      "path": "assets/previews/ebf163b3e1d01f3a9a0571d7a0fb1a03020518d7e20db952e56e161ab071beaf.jpg",
+      "fingerprint": "86ac8cfd6e38aa7236361bc97938c9d9c165d93d02eae9dcae714652e0616561",
+      "sha256": "ebf163b3e1d01f3a9a0571d7a0fb1a03020518d7e20db952e56e161ab071beaf",
+      "bytes": 70702,
+      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2109267581756456960/img/ZPs-UcuA3Sgqh8RD.jpg",
       "promptIds": [
-        "battle-city-3d"
+        "2109268147068862675"
       ]
     },
     {
@@ -1063,13 +1033,13 @@
       ]
     },
     {
-      "path": "assets/previews/f0581dfec4636ffa39b9184e06117fd7287402341affa4125e6cd9547de41811.jpg",
-      "fingerprint": "719766cf37447ece9d3213c97d4c00fe93e88b4941b1e7e888470c85b3f37563",
-      "sha256": "f0581dfec4636ffa39b9184e06117fd7287402341affa4125e6cd9547de41811",
-      "bytes": 86739,
-      "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2132133239233929216/img/LMXRscN-pKsX30Jd.jpg",
+      "path": "assets/previews/f0cd12ce7ed0dc81cf023e84cfc2e428e21400ed984c6e6405b89eec2d6158ac.webp",
+      "fingerprint": "797b6175ac3d4352e3c2f89edc83128370964fd8d43ad6cfe433b77f0ea1d4f9",
+      "sha256": "f0cd12ce7ed0dc81cf023e84cfc2e428e21400ed984c6e6405b89eec2d6158ac",
+      "bytes": 92598,
+      "sourceUrl": "https://x.com/jaredliu_bravo",
       "promptIds": [
-        "2132133602838131064"
+        "red-light-green-light"
       ]
     },
     {
@@ -1121,54 +1091,6 @@
       "promptIds": [
         "2121330766919688268"
       ]
-    },
-    {
-      "path": "assets/featured/golden-miner.webp",
-      "fingerprint": "ed71721551085e473dc42e7530217214e5e3b9d764f7b87f01f1f6560183fe81",
-      "sha256": "3107366485613ef0a2a2bcf0bd1e6abf2df9b7327fb0e73cdf127ee4434c3d4e",
-      "bytes": 34018,
-      "sourceUrl": "https://golden-miner.tripo.page/",
-      "promptIds": [
-        "golden-miner"
-      ],
-      "width": 840,
-      "height": 525
-    },
-    {
-      "path": "assets/featured/crazy-tanks-3d-island-artillery.webp",
-      "fingerprint": "516fe95494ce9e5298ee78873b8d9bfd66604d458e966a305cb5842b13e5ffe6",
-      "sha256": "819b82c369e87b94b963ced0954ac5f7c414b3e6b0280f8b079291d654cd1989",
-      "bytes": 31176,
-      "sourceUrl": "https://x.com/jaredliu_bravo",
-      "promptIds": [
-        "crazy-tanks-3d-island-artillery"
-      ],
-      "width": 840,
-      "height": 525
-    },
-    {
-      "path": "assets/featured/battle-city-3d.webp",
-      "fingerprint": "2378d06dc324a55f36838a372a0c33537d5e53dac9fb0c7e9b68e124e18ba1b5",
-      "sha256": "588e105a094c071113b4f2e5cb9714a8a533e186b256f19028e4dff25ba62ec4",
-      "bytes": 86942,
-      "sourceUrl": "https://x.com/jaredliu_bravo",
-      "promptIds": [
-        "battle-city-3d"
-      ],
-      "width": 840,
-      "height": 525
-    },
-    {
-      "path": "assets/featured/titanic-the-last-light.webp",
-      "fingerprint": "6286707fa893469dda261b706c9103e16e3bf9293365833f64c2ba6b8d3b3899",
-      "sha256": "5db6f911eadce0d25c6fe1164949905deef556579749984174d389c6ef94b904",
-      "bytes": 34042,
-      "sourceUrl": "https://x.com/jaredliu_bravo",
-      "promptIds": [
-        "titanic-the-last-light"
-      ],
-      "width": 840,
-      "height": 525
     }
   ]
 }
